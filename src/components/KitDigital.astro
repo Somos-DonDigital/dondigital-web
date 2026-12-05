@@ -1,0 +1,18 @@
+---
+const B = import.meta.env.BASE_URL; // «/» en producción, «/dondigital-web/» en GitHub Pages
+// Sección «KitDigital» de la home. Solo marcado: los estilos están en src/styles/global.css
+---
+<!-- ============ KIT DIGITAL ============ -->
+<section class="kd sec wrap" id="kit" aria-labelledby="t-kd">
+  <div class="fila">
+    <div>
+      <p class="eb">Kit Digital</p><h2 id="t-kd">Somos agentes digitalizadores. <b>Usa tu bono con nosotros.</b></h2>
+      <div class="opc">
+        <a href="#"><h3>Ya tengo el bono</h3><p>Firmamos el acuerdo, hacemos el proyecto y lo justificamos. No adelantas lo que cubre el bono.</p></a>
+        <a href="#"><h3>Todavía no lo he pedido</h3><p>Comprobamos si puedes pedirlo y te avisamos cuando se abra el plazo.</p></a>
+      </div>
+      <img class="ue" width="1000" height="77" src={`${B}img/kd-ue.webp`} alt="Financiado por la Unión Europea, NextGenerationEU, Gobierno de España, Red.es y Plan de Recuperación" loading="lazy">
+    </div>
+    <picture><source type="image/avif" srcset={`${B}img/kit-digital-800.avif 800w, ${B}img/kit-digital.avif 1536w`} sizes="(max-width: 860px) 100vw, 600px"><img class="foto" src={`${B}img/kit-digital-800.webp`} srcset={`${B}img/kit-digital-800.webp 800w, ${B}img/kit-digital.webp 1536w`} sizes="(max-width: 860px) 100vw, 600px" width="1536" height="1024" alt="Dueño de un negocio local consultando su móvil" loading="lazy"></picture>
+  </div>
+</section>

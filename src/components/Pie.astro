@@ -1,0 +1,34 @@
+---
+const B = import.meta.env.BASE_URL; // «/» en producción, «/dondigital-web/» en GitHub Pages
+// Pie común a todas las páginas.
+---
+<!-- ============ PIE ============ -->
+<footer>
+  <img class="agua" src={`${B}img/isotipo-blanco.svg`} width="862" height="471" loading="lazy" alt="" aria-hidden="true">
+  <div class="wrap">
+    <div class="habla" id="hablamos">
+      <h2>¿Hablamos?</h2>
+      <div class="bajo">
+        <div>
+          <p>Si buscas un proveedor, hay muchos. Si buscas un socio digital, hablemos.</p>
+          <p>Tanto si estás empezando como si quieres dar un salto de nivel, te ayudamos a ordenar ideas y a definir el mejor camino.</p>
+        </div>
+        <div class="cta"><a class="btn blanco" href="#hablamos">Pedir presupuesto</a><a class="btn borde-blanco" href="#hablamos">Agendar una reunión</a></div>
+      </div>
+    </div>
+    <div class="cols">
+      <div class="marca">
+        <div><img class="logo" src={`${B}img/logo-blanco.svg`} width="150" height="23" alt="DonDigital"><p>Agencia de informática y marketing digital. Trabajamos en toda España.</p></div>
+        <div class="sello"><img src={`${B}img/aepd.webp`} alt="Esquema de certificación AEPD-DPD" width="72" height="72"><span>Delegado de Protección<br>de Datos certificado</span></div>
+      </div>
+      <nav aria-label="Web y marca"><h4>Web y marca</h4><a href="#"><span>01</span>Diseño web</a><a href="#"><span>02</span>Tiendas online</a><a href="#"><span>03</span>Mantenimiento web</a><a href="#"><span>04</span>Branding y logotipo</a></nav>
+      <nav aria-label="Marketing"><h4>Marketing</h4><a href="#"><span>05</span>Posicionamiento SEO</a><a href="#"><span>06</span>Redes sociales</a><a href="#"><span>07</span>Google Ads y Meta Ads</a><a href="#"><span>08</span>Vídeos para redes</a></nav>
+      <nav aria-label="Tecnología"><h4>Tecnología</h4><a href="#"><span>09</span>Mantenimiento informático</a><a href="#"><span>10</span>Ciberseguridad</a><a href="#"><span>11</span>Digitalización y Odoo</a><a href="#"><span>12</span>Delegado de Protección de Datos</a></nav>
+      <div class="fcont"><h4>Contacto</h4><a href="tel:+34856308562">856 30 85 62 · WhatsApp</a><a href="mailto:marketing@dondigital.es">marketing@dondigital.es</a><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">LinkedIn</a></div>
+    </div>
+    <div class="legal">
+      <span>DonDigital Sistemas, S.L. · NIF: B27597251 · C/ Real, 72, bajo, 51001 Ceuta · Registro Mercantil de Ceuta, hoja CE-3841, inscripción 1.ª</span>
+      <span><a href="#">Privacidad y aviso legal</a> · <a href="#">Cookies</a> · <a href="#">Mapa del sitio</a> · <a href="#">¿Cuál es mi IP?</a></span>
+    </div>
+  </div>
+</footer>

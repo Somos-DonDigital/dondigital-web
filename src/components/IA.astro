@@ -1,0 +1,30 @@
+---
+const B = import.meta.env.BASE_URL; // «/» en producción, «/dondigital-web/» en GitHub Pages
+// Sección «IA» de la home. Solo marcado: los estilos están en src/styles/global.css
+---
+<!-- ============ IA ============ -->
+<section class="ia sec wrap" aria-labelledby="t-ia">
+  <div class="fila">
+    <div class="escena">
+      <picture><source type="image/avif" srcset={`${B}img/tienda-ia-800.avif 800w, ${B}img/tienda-ia.avif 1536w`} sizes="(max-width: 860px) 100vw, 640px"><img src={`${B}img/tienda-ia-800.webp`} srcset={`${B}img/tienda-ia-800.webp 800w, ${B}img/tienda-ia.webp 1536w`} sizes="(max-width: 860px) 100vw, 640px" width="1536" height="1024" alt="Responsable de una tienda online preparando pedidos" loading="lazy"></picture>
+      <div class="odoo"><i></i><span><b>Nuevo pedido en Odoo</b><br>Lucía Martín · Bolso de piel</span></div>
+      <div class="chat" aria-hidden="true">
+        <div class="c1"><span class="av">MB</span><div><b>Moda Brisa</b><small>Asistente con IA · en línea</small></div></div>
+        <div class="msg cli">¿Os queda el bolso marrón?</div>
+        <div class="msg bot">Sí, nos quedan 3. ¿Te lo reservo?</div>
+        <div class="msg cli">Sí, resérvamelo.</div>
+        <div class="msg bot">Hecho. Te llega el jueves.</div>
+      </div>
+    </div>
+    <div>
+      <p class="eb">Inteligencia artificial</p><h2 id="t-ia">Ponemos la IA a trabajar <b>en tu empresa.</b></h2>
+      <ul class="puntos">
+        <li><span>01</span><h3>Asistentes con IA</h3><p>En WhatsApp y en tu web, a cualquier hora.</p></li>
+        <li><span>02</span><h3>Automatización de procesos</h3><p>Presupuestos, facturas y CRM que se hacen solos.</p></li>
+        <li><span>03</span><h3>IA y programación a medida</h3><p>Conectada con el software que ya usáis.</p></li>
+        <li><span>04</span><h3>Formación en IA</h3><p>Tu equipo usando Claude y ChatGPT.</p></li>
+      </ul>
+      <div class="cta"><a class="btn" href="#">Ver IA para empresas</a><small>o llámanos al <a href="tel:+34856308562">856 30 85 62</a></small></div>
+    </div>
+  </div>
+</section>

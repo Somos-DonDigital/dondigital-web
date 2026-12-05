@@ -1,0 +1,39 @@
+---
+const B = import.meta.env.BASE_URL; // «/» en producción, «/dondigital-web/» en GitHub Pages
+// Cabecera común a todas las páginas.
+---
+<!-- ============ CABECERA ============ -->
+<header class="top sobre">
+  <div class="wrap">
+    <a href="#" aria-label="DonDigital, inicio"><img src={`${B}img/logo-blanco.svg`} width="128" height="20" alt="DonDigital"></a>
+    <nav aria-label="Principal">
+      <!-- Servicios abre un popover nativo: Esc, clic fuera y foco los gestiona el navegador -->
+      <button type="button" id="b-serv" popovertarget="mega" aria-controls="mega">Servicios <span aria-hidden="true">▾</span></button>
+      <a href="#casos">Proyectos</a>
+      <a href="#kit">Kit Digital</a>
+      <a href="#">Blog</a>
+      <a href="#hablamos">Contacto</a>
+    </nav>
+    <div class="der">
+      <a class="btn blanco peq" href="#hablamos">Contáctanos</a>
+      <button class="burg" type="button" popovertarget="movil" aria-controls="movil">
+        <svg aria-hidden="true" width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="#fff" stroke-width="1.6"><path d="M0 1h22M0 8h22M0 15h22"/></svg>
+        <span class="sr">Menú</span>
+      </button>
+    </div>
+  </div>
+  <div class="mega" id="mega" popover>
+    <div class="wrap">
+      <div><h4>Web y marca</h4><a href="#">Diseño web</a><a href="#">Tiendas online</a><a href="#">Branding y logotipo</a><a href="#">Mantenimiento web</a></div>
+      <div><h4>Marketing</h4><a href="#">Posicionamiento SEO</a><a href="#">Vídeos y redes sociales</a><a href="#">Google Ads y Meta Ads</a><a href="#">Marketing digital</a></div>
+      <div><h4>Tecnología</h4><a href="#">Inteligencia artificial</a><a href="#">Informática y ciberseguridad</a><a href="#">Digitalización y Odoo</a><a href="#">Delegado de Protección de Datos</a></div>
+    </div>
+  </div>
+  <nav class="movil" id="movil" popover aria-label="Principal">
+    <h4>Web y marca</h4><a href="#">Diseño web</a><a href="#">Tiendas online</a><a href="#">Branding y logotipo</a><a href="#">Mantenimiento web</a>
+    <h4>Marketing</h4><a href="#">Posicionamiento SEO</a><a href="#">Vídeos y redes sociales</a><a href="#">Google Ads y Meta Ads</a><a href="#">Marketing digital</a>
+    <h4>Tecnología</h4><a href="#">Inteligencia artificial</a><a href="#">Informática y ciberseguridad</a><a href="#">Digitalización y Odoo</a><a href="#">Delegado de Protección de Datos</a>
+    <h4>DonDigital</h4><a href="#casos">Proyectos</a><a href="#kit">Kit Digital</a><a href="#">Blog</a><a href="#hablamos">Contacto</a>
+    <a class="btn" href="#hablamos">Pide presupuesto</a>
+  </nav>
+</header>

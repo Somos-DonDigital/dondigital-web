@@ -1,0 +1,33 @@
+---
+const B = import.meta.env.BASE_URL; // «/» en producción, «/dondigital-web/» en GitHub Pages
+// Sección «Logos» de la home. Solo marcado: los estilos están en src/styles/global.css
+---
+<!-- ============ LOGOS DE CLIENTES ============ -->
+<section class="logos wrap" aria-labelledby="t-logos">
+  <p class="eb" id="t-logos">Confían en nosotros</p>
+  <div class="marquee" id="marquee">
+    <!-- Cinta de logos en bucle. La segunda copia es solo visual (aria-hidden).
+         Todos tienen la misma superficie óptica: alto = 44 px × √(4 / proporción). -->
+    <div class="cinta">
+      <ul class="muro">
+      <li><img src={`${B}img/logos/puerto-benalmadena-muro.svg`} width="400" height="400" style="--h:64px" alt="Puerto Deportivo de Benalmádena" loading="lazy"></li>
+      <li><img src={`${B}img/logos/optica-andalus.svg`} width="4893" height="1488" style="--h:48.5px" alt="Óptica Andalus" loading="lazy"></li>
+      <li><img src={`${B}img/logos/ameller.svg`} width="1632" height="350" style="--h:40.8px" alt="Ameller" loading="lazy"></li>
+      <li><img src={`${B}img/logos/fpc.svg`} width="1472" height="358" style="--h:43.4px" alt="Federación de Pádel de Ceuta" loading="lazy"></li>
+      <li><img src={`${B}img/logos/rentmacon.svg`} width="670" height="68" style="--h:23.8px" alt="Rentmacon" loading="lazy"></li>
+      <li><img src={`${B}img/logos/greennap.svg`} width="1004" height="616" style="--h:77.2px" alt="Greennap" loading="lazy"></li>
+      <li><img src={`${B}img/logos/dialectia.svg`} width="340" height="92" style="--h:45.8px" alt="Dialectia" loading="lazy"></li>
+      </ul>
+      <ul class="muro" aria-hidden="true">
+      <li><img src={`${B}img/logos/puerto-benalmadena-muro.svg`} width="400" height="400" style="--h:64px" alt="" loading="lazy"></li>
+      <li><img src={`${B}img/logos/optica-andalus.svg`} width="4893" height="1488" style="--h:48.5px" alt="" loading="lazy"></li>
+      <li><img src={`${B}img/logos/ameller.svg`} width="1632" height="350" style="--h:40.8px" alt="" loading="lazy"></li>
+      <li><img src={`${B}img/logos/fpc.svg`} width="1472" height="358" style="--h:43.4px" alt="" loading="lazy"></li>
+      <li><img src={`${B}img/logos/rentmacon.svg`} width="670" height="68" style="--h:23.8px" alt="" loading="lazy"></li>
+      <li><img src={`${B}img/logos/greennap.svg`} width="1004" height="616" style="--h:77.2px" alt="" loading="lazy"></li>
+      <li><img src={`${B}img/logos/dialectia.svg`} width="340" height="92" style="--h:45.8px" alt="" loading="lazy"></li>
+      </ul>
+    </div>
+  </div>
+  <button class="pausa" type="button" aria-pressed="false" aria-label="Pausar la cinta de logos"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path class="i-pausa" d="M2 1h3v10H2zM7 1h3v10H7z" fill="currentColor"/><path class="i-play" d="M2 1l9 5-9 5z" fill="currentColor"/></svg></button>
+</section>

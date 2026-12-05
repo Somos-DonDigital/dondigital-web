@@ -1,0 +1,51 @@
+# ==========================================================
+# dondigital.es · LucusHost (LiteSpeed)
+# Cabeceras de seguridad (controles de la ISO 27001 aplicables a la web),
+# HTTPS obligatorio, caché y compresión.
+# Si se añade un servicio de terceros nuevo, hay que darlo de alta en la CSP.
+# ==========================================================
+
+Options -Indexes
+ServerSignature Off
+
+# --- HTTPS y dominio sin www ---
+RewriteEngine On
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://dondigital.es%{REQUEST_URI} [L,R=301]
+
+# --- Redirecciones 301 heredadas de WordPress (ver docs/URLS.md) ---
+# Include redirecciones.conf no está permitido en .htaccess: se pegan aquí debajo.
+# RewriteRule ^ruta-antigua/?$ /ruta-nueva/ [L,R=301]
+
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  # CSP: sin JS en línea. Solo nuestro dominio + Cookiebot + Google (GTM/GA4/Ads) + Meta.
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' https://consent.cookiebot.com https://consentcdn.cookiebot.com https://www.googletagmanager.com https://www.google-analytics.com https://googleads.g.doubleclick.net https://connect.facebook.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://*.doubleclick.net https://www.facebook.com https://imgsct.cookiebot.com; font-src 'self'; connect-src 'self' https://consentcdn.cookiebot.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.facebook.com; frame-src https://consentcdn.cookiebot.com https://www.googletagmanager.com; form-action 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; upgrade-insecure-requests"
+  Header unset X-Powered-By
+</IfModule>
+
+# --- Caché: los recursos con huella (_astro/) son inmutables ---
+<IfModule mod_headers.c>
+  <FilesMatch "\.(woff2|avif|webp|svg|jpg|png)$">
+    Header set Cache-Control "public, max-age=31536000"
+  </FilesMatch>
+  <If "%{REQUEST_URI} =~ m#^/_astro/#">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </If>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+</IfModule>
+
+# --- Bloquear archivos que nunca deben servirse ---
+<FilesMatch "^\.|\.(env|ini|log|sh|sql|bak|md|lock)$">
+  Require all denied
+</FilesMatch>
+
+ErrorDocument 404 /404.html

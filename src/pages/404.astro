@@ -1,0 +1,13 @@
+---
+// Página 404. LucusHost la sirve vía ErrorDocument en .htaccess.
+import Base from '../layouts/Base.astro';
+const B = import.meta.env.BASE_URL;
+---
+<Base title="Página no encontrada | DonDigital" description="La página que buscas no existe o ha cambiado de dirección.">
+  <section class="sec wrap" style="padding-top:clamp(140px,14vw,200px)">
+    <p class="eb">Error 404</p>
+    <h2>Esta página no existe. <b>Pero nosotros sí.</b></h2>
+    <p style="margin-top:20px;color:var(--gris)">Puede que la dirección haya cambiado.</p>
+    <p style="margin-top:28px"><a class="btn" href={B}>Volver al inicio</a></p>
+  </section>
+</Base>

@@ -1,0 +1,73 @@
+---
+/**
+ * Plantilla base de todas las páginas.
+ *
+ * - SEO: title, description, canonical, Open Graph y JSON-LD por página.
+ * - Vista previa (GitHub Pages): añade noindex para no competir con dondigital.es.
+ * - Terceros: Cookiebot primero (bloquea lo demás hasta el consentimiento) y
+ *   después GTM con Consent Mode v2 en «denied» por defecto. Nuestro código no
+ *   escribe cookies ni localStorage.
+ * - Tipografía servida desde el propio dominio (sin Google Fonts).
+ */
+import '@fontsource-variable/inter-tight/wght.css';
+import '../styles/global.css';
+import Cabecera from '../components/Cabecera.astro';
+import Pie from '../components/Pie.astro';
+import { EMPRESA } from '../data/empresa.js';
+
+interface Props {
+  title: string;
+  description: string;
+  ogTitle?: string;
+  ogDescription?: string;
+  ogImage?: string;
+  jsonLd?: object[];
+}
+const { title, description, ogTitle = title, ogDescription = description, ogImage = 'img/og-dondigital.jpg', jsonLd = [] } = Astro.props;
+const esPages = import.meta.env.ES_PAGES;
+const B = import.meta.env.BASE_URL;
+// Canonical siempre a producción, también en la vista previa
+const canonical = new URL(Astro.url.pathname.replace(B, '/'), 'https://dondigital.es').href;
+---
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  {esPages
+    ? <meta name="robots" content="noindex, nofollow" />
+    : <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />}
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content={EMPRESA.nombre} />
+  <meta property="og:title" content={ogTitle} />
+  <meta property="og:description" content={ogDescription} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={ogImage.startsWith('http') ? ogImage : new URL(ogImage, 'https://dondigital.es/').href} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href={`${B}favicon.svg`} type="image/svg+xml" />
+  <meta name="theme-color" content="#3771CB" />
+
+  {!esPages && (
+    <>
+      {/* 1. Consent Mode por defecto (antes que cualquier etiqueta). Archivo propio: sin JS en línea. */}
+      <script is:inline src={`${B}js/consentimiento.js`}></script>
+      {/* 2. Cookiebot: bloquea scripts marcados hasta que el usuario acepta */}
+      <script is:inline id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid={EMPRESA.cookiebot} data-blockingmode="auto"></script>
+      {/* 3. Google Tag Manager (GA4 y píxel se gestionan dentro de GTM) */}
+      <script is:inline src={`${B}js/gtm.js`} data-gtm={EMPRESA.gtm}></script>
+    </>
+  )}
+
+  {jsonLd.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <Cabecera />
+  <main id="contenido"><slot /></main>
+  <Pie />
+</body>
+</html>

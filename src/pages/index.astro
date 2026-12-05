@@ -1,0 +1,78 @@
+---
+/**
+ * Home de dondigital.es
+ * Orden: hero → logos → proyectos → servicios → IA → cómo trabajamos → Kit Digital → DPO → opiniones.
+ * Title, description y JSON-LD mantienen los de la web actual (inventario del 27/11/2026).
+ */
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Logos from '../components/Logos.astro';
+import Proyectos from '../components/Proyectos.astro';
+import Servicios from '../components/Servicios.astro';
+import IA from '../components/IA.astro';
+import Proceso from '../components/Proceso.astro';
+import KitDigital from '../components/KitDigital.astro';
+import DPO from '../components/DPO.astro';
+import Opiniones from '../components/Opiniones.astro';
+import { EMPRESA } from '../data/empresa.js';
+
+const title = 'Agencia de marketing digital, web e informática | DonDigital';
+const description = 'Diseño web, SEO, redes sociales, informática y DPO para empresas, con un solo equipo. Agentes digitalizadores del Kit Digital. Pide presupuesto.';
+const ogTitle = 'DonDigital · Marketing, web e informática para empresas';
+const ogDescription = 'Diseño web, SEO, redes sociales, informática y DPO con un solo equipo. Pide presupuesto o te llamamos.';
+// TODO al migrar: copiar esta imagen a public/img/ y apuntar aquí a la copia local.
+const ogImage = 'https://dondigital.es/wp-content/uploads/2026/10/dondigital-agencia-marketing-digital-web-informatica.jpg';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': ['ProfessionalService', 'Organization'],
+    '@id': 'https://dondigital.es/#organization',
+    name: EMPRESA.nombre,
+    legalName: EMPRESA.razonSocial,
+    taxID: EMPRESA.cif,
+    description: 'DonDigital es una agencia de informática y marketing digital con base en Ceuta que trabaja en toda España. Ofrece diseño web, branding e identidad de marca, SEO, gestión de redes sociales, mantenimiento informático, producción audiovisual, reels para redes sociales y campañas de publicidad, con un enfoque directo y orientado a resultados.',
+    address: { '@type': 'PostalAddress', addressLocality: EMPRESA.localidad, addressRegion: EMPRESA.localidad, addressCountry: 'ES' },
+    knowsAbout: ['Diseño web', 'Tiendas online', 'Posicionamiento SEO', 'Gestión de redes sociales', 'Meta Ads', 'Branding', 'Mantenimiento informático', 'Ciberseguridad', 'Protección de datos', 'Kit Digital', 'Inteligencia artificial'],
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog', name: 'Servicios de DonDigital',
+      itemListElement: ['Delegado de Protección de Datos (DPD/DPO) para empresas', 'Diseño de páginas web', 'Tiendas online', 'Gestión de redes sociales y Meta Ads', 'Posicionamiento SEO', 'Mantenimiento informático y ciberseguridad']
+        .map((name) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name } })),
+    },
+    url: EMPRESA.web,
+    telephone: EMPRESA.telefono,
+    email: EMPRESA.email,
+    areaServed: { '@type': 'Country', name: 'España' },
+    openingHoursSpecification: EMPRESA.horario.map((h) => ({
+      '@type': 'OpeningHoursSpecification', dayOfWeek: h.dias, opens: h.abre, closes: h.cierra,
+    })),
+    aggregateRating: { '@type': 'AggregateRating', ratingValue: EMPRESA.resenas.media, reviewCount: EMPRESA.resenas.total },
+    sameAs: EMPRESA.redes,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': 'https://dondigital.es/#website',
+    url: EMPRESA.web,
+    name: EMPRESA.nombre,
+    inLanguage: 'es-ES',
+    publisher: { '@id': 'https://dondigital.es/#organization' },
+  },
+];
+---
+<Base {title} {description} {ogTitle} {ogDescription} {ogImage} {jsonLd}>
+  <Hero />
+  <Logos />
+  <Proyectos />
+  <Servicios />
+  <IA />
+  <Proceso />
+  <KitDigital />
+  <DPO />
+  <Opiniones />
+</Base>
+
+<script>
+  // Interacción de la home (carruseles, cinta de logos, chat, cabecera). Sin cookies ni localStorage.
+  import '../scripts/home.js';
+</script>
