@@ -359,6 +359,19 @@ footer .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px
   .pj:hover .portada .pt-iso{transform:translate(-3%,-3%)}
   .pj:hover .portada .pt-grande{transform:translateY(3%)}
 }
+/* Móviles con capturas reales dentro de las portadas */
+.portada .pt-movil{position:absolute;inline-size:34%;aspect-ratio:9/18.6;border-radius:clamp(18px,2.4vw,34px);background:#111;padding:clamp(5px,.55vw,8px);
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.45),0 8px 18px -8px rgba(0,0,0,.3)}
+.portada .pt-movil picture{display:block;inline-size:100%;block-size:100%;border-radius:clamp(13px,1.9vw,27px);overflow:clip}
+.portada .pt-movil img{position:static;inline-size:100%;block-size:100%;object-fit:cover;object-position:top}
+.portada .pt-movil.solo{inline-size:52%;right:12%;top:30%}
+.portada .pt-movil.m1{inline-size:27%;right:33%;top:22%}
+.portada .pt-movil.m2{inline-size:27%;right:4%;top:34%}
+@media (prefers-reduced-motion:no-preference){
+  .portada .pt-movil{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+  .pj:hover .portada .pt-movil{transform:translateY(-4%)}
+  .pj:hover .portada .pt-movil.m2{transform:translateY(-7%)}
+}
 @media (max-width:860px){.pjs{grid-template-columns:1fr}.pj.ancho,.pj.estrecho{grid-column:auto}.pj.estrecho .pj-img{aspect-ratio:4/3;max-block-size:none}}
 
 /* Bloques azules: mismo marco que el hero */
