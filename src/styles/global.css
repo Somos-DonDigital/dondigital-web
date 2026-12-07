@@ -343,6 +343,22 @@ footer .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px
 .pj-pie p{grid-column:1;color:var(--gris);font-size:.9375rem}
 .pj-flecha{grid-column:2;grid-row:1/3;inline-size:48px;block-size:48px;border-radius:999px;border:1px solid var(--linea);display:grid;place-items:center;transition:background .3s,color .3s,border-color .3s}
 .pj:hover .pj-flecha{background:var(--azul);border-color:var(--azul);color:#fff}
+
+/* Portadas de identidad: composición gráfica en vectorial, como la portada de un caso de estudio */
+.portada{position:relative;background:var(--bg);isolation:isolate}
+.portada img{position:absolute;object-fit:contain}
+.portada .pt-iso{inline-size:96%;block-size:auto;right:-16%;bottom:-20%;inset-inline-start:auto;inset-block-start:auto;opacity:.95}
+.portada .pt-marca{inline-size:34%;block-size:auto;top:clamp(22px,3vw,44px);left:clamp(22px,3vw,44px)}
+.portada .pt-grande{inline-size:auto;block-size:auto;width:150%;max-inline-size:none;left:50%;top:50%;translate:-50% -50%;rotate:-90deg;width:calc(var(--alto-pt,100%) * 1.0)}
+.portada.vertical .pt-grande{width:88cqh;left:62%}
+.portada.vertical{container-type:size}
+.portada .pt-paleta{position:absolute;left:clamp(22px,3vw,44px);bottom:clamp(22px,3vw,44px);display:flex;gap:6px}
+.portada .pt-paleta i{inline-size:clamp(18px,1.6vw,26px);aspect-ratio:1;border-radius:4px;background:var(--c);box-shadow:inset 0 0 0 1px var(--b,rgba(255,255,255,.35))}
+@media (prefers-reduced-motion:no-preference){
+  .portada .pt-iso,.portada .pt-grande{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+  .pj:hover .portada .pt-iso{transform:translate(-3%,-3%)}
+  .pj:hover .portada .pt-grande{transform:translateY(3%)}
+}
 @media (max-width:860px){.pjs{grid-template-columns:1fr}.pj.ancho,.pj.estrecho{grid-column:auto}.pj.estrecho .pj-img{aspect-ratio:4/3;max-block-size:none}}
 
 /* Bloques azules: mismo marco que el hero */

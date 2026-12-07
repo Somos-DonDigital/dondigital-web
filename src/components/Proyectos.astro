@@ -1,6 +1,6 @@
 ---
 const B = import.meta.env.BASE_URL; // «/» en producción, «/dondigital-web/» en GitHub Pages
-// Sección «Proyectos» de la home. Solo marcado: los estilos están en src/styles/global.css
+// Sección «Proyectos» de la home: 4 casos destacados. Estilos en src/styles/global.css
 ---
 <!-- ============ PROYECTOS ============
   Cuatro proyectos destacados, una imagen cada uno. Rejilla asimétrica:
@@ -12,11 +12,18 @@ const B = import.meta.env.BASE_URL; // «/» en producción, «/dondigital-web/�
   </div>
   <div class="pjs">
     <article class="pj ancho">
-      <a href="#" class="pj-img"><picture><source type="image/avif" srcset={`${B}img/g-andalus-fachada.avif`}><img src={`${B}img/g-andalus-fachada.webp`} width="1337" height="1000" alt="Rótulo de la fachada de Óptica Andalus con su nueva identidad" loading="lazy" style="object-position:50% 40%"></picture></a>
+      <a href="#" class="pj-img portada" style="--bg:#124057" aria-label="Óptica Andalus, identidad visual">
+        <img class="pt-iso" src={`${B}img/logos/optica-andalus-iso-cristalino.svg`} width="2520" height="1488" alt="">
+        <img class="pt-marca" src={`${B}img/logos/optica-andalus-blanco.svg`} width="4893" height="1488" alt="Óptica Andalus">
+        <span class="pt-paleta" aria-hidden="true"><i style="--c:#124057;--b:#C7D6E5"></i><i style="--c:#C7D6E5"></i><i style="--c:#334D3D"></i><i style="--c:#BFCFBD"></i><i style="--c:#4F4036"></i><i style="--c:#BAAB96"></i></span>
+      </a>
       <div class="pj-pie"><h3><a href="#">Óptica Andalus</a></h3><p>Identidad visual</p><span class="pj-flecha"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
     </article>
     <article class="pj estrecho">
-      <a href="#" class="pj-img"><picture><source type="image/avif" srcset={`${B}img/mk-ameller-bolsa.avif`}><img src={`${B}img/mk-ameller-bolsa.webp`} width="1202" height="1000" alt="Bolsa de papel kraft con el logotipo de Ameller" loading="lazy"></picture></a>
+      <a href="#" class="pj-img portada vertical" style="--bg:#F5EBBA" aria-label="Ameller, logotipo y marca">
+        <img class="pt-grande" src={`${B}img/logos/ameller.svg`} width="1632" height="350" alt="Ameller">
+        <span class="pt-paleta" aria-hidden="true"><i style="--c:#543A1E"></i><i style="--c:#F5EBBA;--b:#543A1E"></i></span>
+      </a>
       <div class="pj-pie"><h3><a href="#">Ameller</a></h3><p>Logotipo y marca</p><span class="pj-flecha"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
     </article>
     <article class="pj estrecho">
