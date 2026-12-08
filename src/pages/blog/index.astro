@@ -1,45 +1,44 @@
 ---
-/** /blog/: todas las entradas (la web anterior también las mostraba todas en una página). */
+/**
+ * /blog/: todas las entradas en una sola página (como en la web anterior).
+ * La más reciente va destacada arriba y el resto en rejilla de tres columnas.
+ */
 import Base from '../../layouts/Base.astro';
 import { especial, entradas, img, fechaLarga } from '../../lib/contenido.js';
 const p = especial('blog');
-const lista = entradas();
-const [primera, ...resto] = lista;
+const [primera, ...resto] = entradas();
 ---
 <Base title={p.seo.t} description={p.seo.d} ogTitle={p.seo.ogt || p.seo.t} ogDescription={p.seo.ogd || p.seo.d} ogImage={p.seo.og || undefined} ldCrudo={p.seo.ld}>
   <section class="phero">
     <div class="wrap">
-      <h1 class="h1 bl__h1" data-a="aparece">Guías y consejos <em>para vender más en internet.</em></h1>
-      <p class="lead bl__lead" data-a="aparece">Cuánto cuesta una web, los vídeos para redes sociales o el mantenimiento de tu empresa, y qué tener en cuenta antes de contratar. Explicado sin letra pequeña.</p>
+      <h1 class="h1 h1-pagina max-w-[18ch]" data-a="aparece">Guías y consejos <em>para vender más en internet.</em></h1>
+      <p class="lead mt-6" data-a="aparece">Cuánto cuesta una web, los vídeos para redes sociales o el mantenimiento de tu empresa, y qué tener en cuenta antes de contratar. Explicado sin letra pequeña.</p>
     </div>
   </section>
   <section class="sec">
     <div class="wrap">
-      <a class="dest zoom" href={primera.url} data-r>
-        <span class="dest__img"><img src={img(primera.imagen)} alt={primera.alt} fetchpriority="high" /></span>
-        <span class="dest__t"><span class="bl__f">{fechaLarga(primera.fecha)}</span><span class="h2">{primera.h1}</span><span class="lead">{primera.descripcion}</span></span>
+      {/* Entrada destacada */}
+      <a class="zoom mb-[clamp(48px,5vw,80px)] grid grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] items-center gap-[clamp(24px,4vw,64px)] max-lg:grid-cols-1" href={primera.url} data-r>
+        <span class="aspect-[16/10] overflow-hidden rounded-xl bg-gris"><img class="size-full object-cover" src={img(primera.imagen)} alt={primera.alt} fetchpriority="high" /></span>
+        <span class="grid gap-4">
+          <span class="text-[14px] font-semibold text-azul">{fechaLarga(primera.fecha)}</span>
+          <span class="h2 text-[clamp(28px,2.8vw,48px)]">{primera.h1}</span>
+          <span class="lead">{primera.descripcion}</span>
+        </span>
       </a>
-      <div class="rejilla rejilla--3 bl__g">
+      {/* Resto de entradas */}
+      <div class="rejilla rejilla--3 gap-y-6">
         {resto.map((e: any) => (
           <a class="tarjeta zoom" href={e.url} data-r>
             {e.imagen && <span class="tarjeta__foto"><img src={img(e.imagen)} alt={e.alt} loading="lazy" /></span>}
-            <span class="tarjeta__cuerpo"><span class="bl__f">{fechaLarga(e.fecha)}</span><span class="h3">{e.h1}</span><span class="tarjeta__texto">{e.descripcion}</span></span>
+            <span class="tarjeta__cuerpo">
+              <span class="text-[14px] font-semibold text-azul">{fechaLarga(e.fecha)}</span>
+              <span class="h3">{e.h1}</span>
+              <span class="tarjeta__texto">{e.descripcion}</span>
+            </span>
           </a>
         ))}
       </div>
     </div>
   </section>
 </Base>
-<style>
-  .phero { background: var(--gris); padding-block: clamp(140px, 13vw, 200px) clamp(56px, 6vw, 96px); }
-  .bl__h1 { font-size: clamp(40px, 4.8vw, 88px); line-height: 1.04; max-width: 18ch; }
-  .bl__lead { margin-top: 24px; }
-  .bl__f { font-size: 14px; color: var(--azul); font-weight: 600; }
-  .dest { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: center; margin-bottom: clamp(48px, 5vw, 80px); }
-  .dest__img { border-radius: var(--r-xl); overflow: hidden; aspect-ratio: 16 / 10; background: var(--gris); }
-  .dest__img img { width: 100%; height: 100%; object-fit: cover; }
-  .dest__t { display: grid; gap: 16px; }
-  .dest .h2 { font-size: clamp(28px, 2.8vw, 48px); }
-  .bl__g { row-gap: 24px; }
-  @media (max-width: 900px) { .dest { grid-template-columns: 1fr; } }
-</style>

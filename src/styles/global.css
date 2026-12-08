@@ -1,209 +1,328 @@
 /* ==========================================================================
-   DonDigital · Sistema de diseño
+   DonDigital · Sistema de diseño con Tailwind CSS v4
    --------------------------------------------------------------------------
-   Mismo sistema que la web del Puerto Deportivo de Benalmádena (DonDigital):
-   ancho amplio, gris Apple alterno, botones en píldora, titulares a dos tonos,
-   tarjetas con foto y radios grandes. Aquí el acento es el azul de marca.
-   1. Tokens · 2. Base · 3. Disposición · 4. Componentes · 5. Utilidades
+   Mismo sistema que la web del Puerto Deportivo de Benalmádena: ancho amplio,
+   gris claro alterno, botones en píldora, titulares a dos tonos y radios grandes.
+
+   Cómo está organizado:
+     1. @theme       Tokens de diseño. Cada token genera sus clases de Tailwind
+                     (p. ej. --color-azul → bg-azul, text-azul, border-azul).
+     2. :root        Medidas fluidas que no son tokens de Tailwind (ancho, márgenes).
+     3. @layer base  Estilos de etiquetas HTML, accesibilidad y estados de animación.
+     4. @layer components
+                     Piezas que se repiten en muchas páginas (botones, titulares,
+                     rejillas, tarjetas, formularios, preguntas frecuentes…).
+                     Lo que solo usa un componente va como clases de Tailwind en
+                     su propio .astro, no aquí.
+     5. Estados      Clases que añade JavaScript (cabecera fija, menú abierto).
+     6. Contenido generado: texto de Markdown (.prosa) y modales de SweetAlert2,
+                     cuyo HTML no escribimos nosotros y no admite clases de Tailwind.
+
+   Puntos de corte (se usan con max-*, igual que el diseño original, que es de
+   escritorio a móvil): max-lg: = menos de 900 px, max-md: = menos de 700 px…
    ========================================================================== */
 
-/* 1. TOKENS ================================================================ */
+@import 'tailwindcss';
+
+/* 1. TOKENS =============================================================== */
+@theme {
+  /* Paleta propia: se anula la de Tailwind para no usar colores fuera de marca */
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-azul: #3771cb;          /* azul DonDigital: botones, marcas y pie */
+  --color-azul-o: #2c5ead;        /* azul al pasar el ratón */
+  --color-azul-s: #eaf1fb;        /* azul muy suave para fondos */
+  --color-gris: #f5f5f7;          /* secciones alternas */
+  --color-gris-2: #ededf0;        /* fondo de imágenes mientras cargan */
+  --color-gris-hero: #efefef;     /* fondo de la foto de la bombilla */
+  --color-linea: #d2d2d7;         /* bordes y separadores */
+  --color-linea-suave: #e5e5ea;
+  --color-oscuro: #1d1d1f;
+  --color-tinta: #1d1d1f;         /* texto principal */
+  --color-tinta-2: #6e6e73;       /* texto secundario (contraste AA sobre blanco y gris) */
+  --color-prosa: #2b2b2e;         /* cuerpo de los artículos */
+  --color-estrella: #f4b400;      /* estrellas de las opiniones */
+  --color-error: #b3261e;         /* campos con error */
+
+  /* Una sola familia tipográfica, servida desde el propio dominio */
+  --font-sans: 'Inter Tight Variable', 'Inter Tight', system-ui, sans-serif;
+
+  /* Radios: rounded-s, rounded-m, rounded-l y rounded-xl */
+  --radius-s: 14px;
+  --radius-m: 22px;
+  --radius-l: 28px;
+  --radius-xl: 32px;
+
+  /* Curvas de movimiento: ease-dd (general) y ease-salida (entradas rápidas) */
+  --ease-dd: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-salida: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Puntos de corte del diseño original */
+  --breakpoint-*: initial;
+  --breakpoint-xs: 35rem;      /* 560 px */
+  --breakpoint-sm: 40rem;      /* 640 px */
+  --breakpoint-md: 43.75rem;   /* 700 px */
+  --breakpoint-lg: 56.25rem;   /* 900 px: móvil / escritorio */
+  --breakpoint-xl: 62.5rem;    /* 1000 px */
+  --breakpoint-2xl: 68.75rem;  /* 1100 px */
+  --breakpoint-3xl: 73.75rem;  /* 1180 px: aparece la navegación de la cabecera */
+}
+
+/* 2. MEDIDAS FLUIDAS ====================================================== */
 :root {
-  /* Superficies */
-  --blanco: #ffffff;
-  --gris: #f5f5f7;          /* secciones alternas */
-  --gris-2: #ededf0;
-  --linea: #d2d2d7;
-  --linea-suave: #e5e5ea;
-  --oscuro: #1d1d1f;
-
-  /* Texto */
-  --tinta: #1d1d1f;
-  --tinta-2: #6e6e73;       /* secundario, AA sobre blanco y gris */
-  --tinta-clara: rgba(255, 255, 255, 0.72);
-
-  /* Marca */
-  --azul: #3771cb;          /* azul DonDigital: botones, marcas, pie */
-  --azul-o: #2c5ead;
-  --azul-s: #eaf1fb;
-
-  /* Tipografía: una sola familia */
-  --f: 'Inter Tight Variable', 'Inter Tight', system-ui, sans-serif;
-
-  /* Medidas: ancho amplio, el contenido respira en pantallas grandes */
-  --ancho: 1840px;
-  --margen: clamp(20px, 4.2vw, 96px);
-  --sec: clamp(64px, 9vw, 144px);
-  --r-s: 14px;
-  --r-m: 22px;
-  --r-l: 28px;
-  --r-xl: 32px;
-  --marco: clamp(20px, 2.4vw, 36px);
-  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ancho: 1840px;                          /* ancho máximo del contenido */
+  --margen: clamp(20px, 4.2vw, 96px);       /* margen lateral */
+  --sec: clamp(64px, 9vw, 144px);           /* aire vertical de cada sección */
+  --marco: clamp(20px, 2.4vw, 36px);        /* radio inferior de la tarjeta blanca del contenido */
+  --alto-hero: clamp(140px, 13vw, 200px);   /* hueco superior de las cabeceras de página (bajo la cabecera fija) */
 }
 
-/* 2. BASE ================================================================== */
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; background: var(--azul); overflow-x: clip; }
-body {
-  margin: 0; font-family: var(--f); font-size: 16px; line-height: 1.62; letter-spacing: -0.005em;
-  color: var(--tinta); background: var(--azul); -webkit-font-smoothing: antialiased; overflow-x: clip;
-}
-img, svg, video { display: block; max-width: 100%; }
-img { height: auto; }
-picture { display: contents; }
-a { color: inherit; text-decoration: none; }
-button, input, select, textarea { font: inherit; color: inherit; }
-h1, h2, h3, h4 { margin: 0; font-weight: inherit; text-wrap: balance; }
-p { margin: 0; text-wrap: pretty; }
-ul, ol { margin: 0; padding: 0; list-style: none; }
-::selection { background: var(--azul); color: #fff; }
+/* 3. BASE ================================================================= */
+@layer base {
+  /* El azul de fondo asoma por debajo del contenido y es el color del pie */
+  html { background: var(--color-azul); overflow-x: clip; -webkit-text-size-adjust: 100%; }
+  body {
+    font-size: 16px; line-height: 1.62; letter-spacing: -0.005em;
+    color: var(--color-tinta); background: var(--color-azul);
+    -webkit-font-smoothing: antialiased; overflow-x: clip;
+  }
+  picture { display: contents; }
+  h1, h2, h3, h4 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  ::selection { background: var(--color-azul); color: #fff; }
+  :focus-visible { outline: 3px solid var(--color-azul); outline-offset: 3px; border-radius: 4px; }
 
-/* Titulares: seminegra apretada; <em> no es cursiva, pone la segunda parte en gris */
-.d { font-weight: 600; letter-spacing: -0.022em; }
-.h1, .h2, .h3 { font-weight: 600; }
-.h1 { letter-spacing: -0.03em; font-size: clamp(44px, 6.2vw, 118px); line-height: 1; }
-.h2 { letter-spacing: -0.026em; font-size: clamp(32px, 3.8vw, 68px); line-height: 1.04; }
-.h3 { letter-spacing: -0.02em; font-size: clamp(21px, 1.8vw, 26px); line-height: 1.18; }
-.d em, .h1 em, .h2 em, .h3 em { font-style: normal; color: var(--tinta-2); }
-.sobre-azul .d em, .sobre-azul .h1 em, .sobre-azul .h2 em, .sobre-azul .h3 em { color: rgba(255, 255, 255, 0.66); }
+  /* Lenis (desplazamiento suave) */
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
+  .lenis.lenis-stopped { overflow: clip; }
 
-.eb { font-weight: 600; font-size: 12px; line-height: 1.4; letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 20px; color: var(--azul); }
-.sobre-azul .eb, .eb--blanco { color: rgba(255, 255, 255, 0.85); }
-.lead { font-size: clamp(17px, 1.25vw, 19px); line-height: 1.6; color: var(--tinta-2); max-width: 62ch; }
-.num { font-variant-numeric: tabular-nums; }
+  /* Estado inicial de las animaciones, para que no parpadeen. public/js/anim.js pone
+     .anim en <html> antes de pintar; sin JS o con movimiento reducido no se aplica. */
+  html.anim [data-r] { opacity: 0; transform: translateY(48px); }
+  html.anim [data-a='aparece'] { opacity: 0; transform: translateY(24px); }
+  html.anim [data-a='linea'] { transform: translateY(110%); }
+  html.anim [data-a='foto'] { clip-path: inset(100% 0% 0% 0% round var(--radius-xl)); }
 
-/* Lenis */
-html.lenis, html.lenis body { height: auto; }
-.lenis.lenis-smooth { scroll-behavior: auto !important; }
-.lenis.lenis-stopped { overflow: clip; }
-
-/* Estado inicial de las animaciones (sin parpadeo). La clase .anim la pone Base.astro
-   antes de pintar; sin JS o con movimiento reducido no se aplica y todo se ve. */
-html.anim [data-r] { opacity: 0; transform: translateY(48px); }
-html.anim [data-a='aparece'] { opacity: 0; transform: translateY(24px); }
-html.anim [data-a='linea'] { transform: translateY(110%); }
-html.anim [data-a='foto'] { clip-path: inset(100% 0% 0% 0% round var(--r-xl)); }
-
-@view-transition { navigation: auto; }
-@media (prefers-reduced-motion: reduce) {
-  @view-transition { navigation: none; }
-  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  /* Transiciones suaves entre páginas; desactivadas con movimiento reducido */
+  @view-transition { navigation: auto; }
+  @media (prefers-reduced-motion: reduce) {
+    @view-transition { navigation: none; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
 }
 
-/* Accesibilidad */
-:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; border-radius: 4px; }
-.sr { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.saltar { position: absolute; left: 16px; top: -80px; z-index: 100; background: var(--oscuro); color: #fff; padding: 14px 20px; border-radius: 999px; font-weight: 700; transition: top 0.2s; }
-.saltar:focus { top: 16px; }
+/* 4. COMPONENTES ========================================================== */
+@layer components {
+  /* --- Disposición ------------------------------------------------------ */
 
-/* 3. DISPOSICIÓN =========================================================== */
-.wrap { width: 100%; max-width: var(--ancho); margin: 0 auto; padding-inline: var(--margen); }
-.sec { padding-block: var(--sec); }
-.sec--gris { background: var(--gris); }
-.sec--azul { background: var(--azul); color: #fff; }
+  /* Contenedor: ancho máximo y márgenes laterales fluidos */
+  .wrap { width: 100%; max-width: var(--ancho); margin-inline: auto; padding-inline: var(--margen); }
 
-/* El contenido es una tarjeta blanca redondeada sobre el azul; el pie queda debajo y se descubre */
-#contenido { position: relative; z-index: 1; background: var(--blanco); border-radius: 0 0 var(--marco) var(--marco); overflow: clip; }
+  /* Sección con su aire vertical; --gris para alternar el fondo */
+  .sec { padding-block: var(--sec); }
+  .sec--gris { background: var(--color-gris); }
 
-/* Cabecera de sección: título a la izquierda, texto o acciones a la derecha */
-.cabeza { display: flex; flex-wrap: wrap; gap: 28px 64px; justify-content: space-between; align-items: flex-end; margin-bottom: clamp(40px, 4vw, 64px); }
-.cabeza__titulo { flex: 1 1 520px; max-width: 1040px; }
-.cabeza__lateral { flex: 0 1 420px; }
-.cabeza__lateral .lead { margin-bottom: 24px; }
+  /* Cabecera de las páginas interiores: fondo gris con hueco para la cabecera fija */
+  .phero { background: var(--color-gris); padding-block: var(--alto-hero) clamp(56px, 6vw, 96px); }
 
-.rejilla { display: grid; gap: 16px; }
-.rejilla--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.rejilla--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.rejilla--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-@media (max-width: 1100px) { .rejilla--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 900px) { .rejilla--3, .rejilla--2 { grid-template-columns: 1fr; } }
-@media (max-width: 560px) { .rejilla--4 { grid-template-columns: 1fr; } }
+  /* Cabecera de sección: título a la izquierda, texto o acciones a la derecha */
+  .cabeza { display: flex; flex-wrap: wrap; gap: 28px 64px; justify-content: space-between; align-items: flex-end; margin-bottom: clamp(40px, 4vw, 64px); }
+  .cabeza__titulo { flex: 1 1 520px; max-width: 1040px; }
+  .cabeza__lateral { flex: 0 1 420px; }
+  .cabeza__lateral .lead { margin-bottom: 24px; }
+  .cabeza__lateral .lead + .lead { margin-top: 12px; }
 
-/* 4. COMPONENTES =========================================================== */
+  /* Rejillas de 2, 3 y 4 columnas que se apilan en móvil */
+  .rejilla { display: grid; gap: 16px; }
+  .rejilla--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rejilla--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rejilla--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  @media (width < 68.75rem) { .rejilla--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (width < 56.25rem) { .rejilla--3, .rejilla--2 { grid-template-columns: 1fr; } }
+  @media (width < 35rem) { .rejilla--4 { grid-template-columns: 1fr; } }
 
-/* Botones · 56 px, píldora */
-.btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-  height: 56px; padding: 0 28px; border-radius: 999px; border: 1px solid transparent;
-  font: 600 15px/1 var(--f); white-space: nowrap; cursor: pointer;
-  transition: transform 0.3s, background-color 0.3s, color 0.3s, border-color 0.3s;
+  /* --- Tipografía --------------------------------------------------------- */
+
+  /* Titulares: seminegra apretada. Dentro, <em> no es cursiva: pinta la segunda parte en gris */
+  .d, .h1, .h2, .h3 { font-weight: 600; }
+  .d { letter-spacing: -0.022em; }
+  .h1 { letter-spacing: -0.03em; font-size: clamp(44px, 6.2vw, 118px); line-height: 1; }
+  .h2 { letter-spacing: -0.026em; font-size: clamp(32px, 3.8vw, 68px); line-height: 1.04; }
+  .h3 { letter-spacing: -0.02em; font-size: clamp(21px, 1.8vw, 26px); line-height: 1.18; }
+  :is(.d, .h1, .h2, .h3) em { font-style: normal; color: var(--color-tinta-2); }
+  .sobre-azul :is(.d, .h1, .h2, .h3) em { color: rgb(255 255 255 / 0.66); }
+
+  /* Titular de las páginas interiores (un punto menor que el de la home) */
+  .h1-pagina { font-size: clamp(38px, 4.6vw, 84px); line-height: 1.04; }
+
+  /* Entradilla */
+  .lead { font-size: clamp(17px, 1.25vw, 19px); line-height: 1.6; color: var(--color-tinta-2); max-width: 62ch; }
+
+  /* Máscara de cada línea del titular animado (deja sitio a tildes y descendentes) */
+  .ln { display: block; overflow: hidden; padding: 0.12em 0 0.16em; margin: -0.12em 0 -0.16em; }
+  .ln > span { display: block; }
+
+  /* Estrellas de valoración */
+  .estrellas { color: var(--color-estrella); letter-spacing: 0.1em; font-size: 15px; }
+
+  /* --- Botones y enlaces ---------------------------------------------------- */
+
+  /* Botón en píldora de 56 px; --s es la versión pequeña de 44 px */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    height: 56px; padding: 0 28px; border-radius: 999px; border: 1px solid transparent;
+    font-weight: 600; font-size: 15px; line-height: 1; white-space: nowrap; cursor: pointer;
+    transition: transform 0.3s, background-color 0.3s, color 0.3s, border-color 0.3s;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn svg { flex: 0 0 auto; }
+  .btn--azul { background: var(--color-azul); color: #fff; }
+  .btn--azul:hover { background: var(--color-azul-o); }
+  .btn--blanco { background: #fff; color: var(--color-tinta); }
+  .btn--linea { background: #fff; color: var(--color-tinta); border-color: var(--color-linea); }
+  .btn--linea:hover { border-color: var(--color-tinta); }
+  .btn--cristal { background: transparent; color: #fff; border-color: rgb(255 255 255 / 0.5); }
+  .btn--cristal:hover { background: #fff; color: var(--color-azul); }
+  .btn--s { height: 44px; padding: 0 18px; font-size: 14px; }
+  .btn--icono { width: 44px; padding: 0; }
+
+  /* Grupo de botones */
+  .acciones { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+
+  /* Enlace que se aclara al pasar el ratón */
+  .ul { transition: opacity 0.2s; }
+  .ul:hover { opacity: 0.62; }
+
+  /* Cierre de sección: botón + «o llámanos al…» */
+  .cta-fin { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: clamp(40px, 4vw, 56px); color: var(--color-tinta-2); font-size: 15px; }
+  .cta-fin a.tel { color: var(--color-tinta); font-weight: 700; }
+
+  /* --- Bloques ------------------------------------------------------------- */
+
+  /* Tarjeta con foto (blog). Gris sobre secciones blancas y blanca sobre las grises */
+  .tarjeta { background: #fff; border-radius: var(--radius-l); overflow: hidden; display: flex; flex-direction: column; height: 100%; }
+  .sec:not(.sec--gris) .tarjeta { background: var(--color-gris); }
+  .tarjeta__foto { aspect-ratio: 4 / 3; overflow: hidden; background: var(--color-gris-2); }
+  .tarjeta__foto img { width: 100%; height: 100%; object-fit: cover; }
+  .tarjeta__cuerpo { padding: 24px 26px 28px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .tarjeta__texto { font-size: 15px; line-height: 1.55; color: var(--color-tinta-2); }
+
+  /* Caja gris redondeada (blanca dentro de una sección gris) */
+  .caja { background: var(--color-gris); border-radius: var(--radius-l); padding: clamp(28px, 3vw, 44px); }
+  .sec--gris .caja { background: #fff; }
+
+  /* La imagen se acerca al pasar el ratón por la tarjeta */
+  .zoom img { transition: transform 1.4s var(--ease-dd); }
+  .zoom:hover img, .zoom:focus-visible img { transform: scale(1.06); }
+
+  /* Preguntas frecuentes en acordeón (<details>), ver components/Faq.astro */
+  .faq { border-top: 1px solid var(--color-linea); max-width: 1040px; }
+  .faq__i { border-bottom: 1px solid var(--color-linea); }
+  .faq__i summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 24px 0; font-size: clamp(18px, 1.4vw, 22px); font-weight: 600; letter-spacing: -0.01em; }
+  .faq__i summary::-webkit-details-marker { display: none; }
+  .faq__i summary svg { flex: none; transition: transform 0.3s; color: var(--color-azul); }
+  .faq__i[open] summary svg { transform: rotate(90deg); }
+  .faq__a { padding: 0 0 26px; color: var(--color-tinta-2); max-width: 72ch; display: grid; gap: 10px; }
+  .faq__a a { color: var(--color-azul); font-weight: 600; }
+
+  /* --- Formularios ---------------------------------------------------------- */
+
+  /* Rejilla del formulario del modal «Pide presupuesto» (scripts/avisos.js) */
+  .form { display: grid; gap: 14px 18px; text-align: left; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .form .ancho { grid-column: 1 / -1; }
+  @media (width < 43.75rem) { .form { grid-template-columns: 1fr; } }
+
+  /* Campo: etiqueta encima y control de 52 px */
+  .campo { display: flex; flex-direction: column; gap: 6px; }
+  .campo label { font-size: 14px; font-weight: 700; color: var(--color-tinta); }
+  .campo :is(input, select, textarea) {
+    width: 100%; min-height: 52px; padding: 12px 16px; border-radius: var(--radius-s);
+    border: 1px solid var(--color-linea); background: #fff; font-size: 16px; transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .campo textarea { min-height: 120px; resize: vertical; line-height: 1.55; }
+  .campo :is(input, select, textarea):focus { outline: none; border-color: var(--color-azul); box-shadow: 0 0 0 3px rgb(55 113 203 / 0.18); }
+  [aria-invalid='true'] { border-color: var(--color-error) !important; }
+
+  /* Casilla de aceptación de la política de privacidad */
+  .check { display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 1.5; color: var(--color-tinta-2); }
+  .check input { width: 20px; height: 20px; margin: 1px 0 0; flex: 0 0 auto; accent-color: var(--color-azul); }
+  .check a { font-weight: 700; color: var(--color-tinta); border-bottom: 1px solid currentColor; }
+
+  /* Campo trampa contra robots: invisible para las personas */
+  .trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
 }
-.btn:hover { transform: translateY(-2px); }
-.btn svg { flex: 0 0 auto; }
-.btn--azul { background: var(--azul); color: #fff; }
-.btn--azul:hover { background: var(--azul-o); }
-.btn--oscuro { background: var(--oscuro); color: #fff; }
-.btn--oscuro:hover { background: #000; }
-.btn--blanco { background: #fff; color: var(--tinta); }
-.btn--linea { background: #fff; color: var(--tinta); border-color: var(--linea); }
-.btn--linea:hover { border-color: var(--tinta); }
-.btn--cristal { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.5); }
-.btn--cristal:hover { background: #fff; color: var(--azul); }
-.btn--s { height: 44px; padding: 0 18px; font-size: 14px; }
-.btn--icono { width: 44px; padding: 0; }
-.acciones { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 
-.lnk { font-weight: 700; border-bottom: 2px solid var(--azul); padding-bottom: 3px; transition: color 0.2s; }
-.lnk:hover { color: var(--azul); }
-.ul { transition: opacity 0.2s; }
-.ul:hover { opacity: 0.62; }
+/* 5. ESTADOS QUE PONE JAVASCRIPT (scripts/ui.js) ===========================
+   Fuera de las capas a propósito: así mandan sobre las clases de Tailwind del
+   propio elemento (p. ej. «absolute» y «h-[104px]» de la cabecera). */
 
-/* CTA al cerrar sección: botón + «o llámanos al…» */
-.cta-fin { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: clamp(40px, 4vw, 56px); color: var(--tinta-2); font-size: 15px; }
-.cta-fin a.tel { color: var(--tinta); font-weight: 700; }
-.sobre-azul .cta-fin { color: var(--tinta-clara); }
-.sobre-azul .cta-fin a.tel { color: #fff; }
-
-/* Tarjeta con foto */
-.tarjeta { background: #fff; border-radius: var(--r-l); overflow: hidden; display: flex; flex-direction: column; height: 100%; }
-.sec:not(.sec--gris) .tarjeta { background: var(--gris); }
-.tarjeta__foto { aspect-ratio: 4 / 3; overflow: hidden; background: var(--gris-2); }
-.tarjeta__foto img { width: 100%; height: 100%; object-fit: cover; }
-.tarjeta__cuerpo { padding: 24px 26px 28px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
-.tarjeta__cuerpo .eb { margin: 0; }
-.tarjeta__texto { font-size: 15px; line-height: 1.55; color: var(--tinta-2); }
-.tarjeta__pie { margin-top: auto; padding-top: 10px; font-size: 14px; font-weight: 700; display: flex; align-items: center; gap: 8px; color: var(--azul); }
-
-/* Bloque gris redondeado */
-.caja { background: var(--gris); border-radius: var(--r-l); padding: clamp(28px, 3vw, 44px); }
-.sec--gris .caja { background: #fff; }
-
-/* Zoom de la imagen al pasar el ratón */
-.zoom img { transition: transform 1.4s var(--ease); }
-.zoom:hover img, .zoom:focus-visible img { transform: scale(1.06); }
-
-/* Máscara de línea del titular animado (deja sitio a tildes y descendentes) */
-.ln { display: block; overflow: hidden; padding: 0.12em 0 0.16em; margin: -0.12em 0 -0.16em; }
-.ln > span { display: block; }
-
-/* Formularios (dentro de los modales) */
-.form { display: grid; gap: 14px 18px; text-align: left; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.form .ancho { grid-column: 1 / -1; }
-@media (max-width: 700px) { .form { grid-template-columns: 1fr; } }
-.campo { display: flex; flex-direction: column; gap: 6px; }
-.campo label { font-size: 14px; font-weight: 700; color: var(--tinta); }
-.campo input, .campo select, .campo textarea {
-  width: 100%; min-height: 52px; padding: 12px 16px; border-radius: var(--r-s);
-  border: 1px solid var(--linea); background: #fff; font-size: 16px; transition: border-color 0.2s, box-shadow 0.2s;
+/* Cabecera fija en blanco al hacer scroll; entra deslizándose desde arriba */
+.cab.cab--fija {
+  position: fixed; top: 0; background: rgb(255 255 255 / 0.88);
+  backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px);
+  box-shadow: 0 1px 0 var(--color-linea-suave); transform: translateY(0);
+  transition: transform 0.55s var(--ease-salida), background-color 0.3s; will-change: transform;
 }
-.campo textarea { min-height: 120px; resize: vertical; line-height: 1.55; }
-.campo input:focus, .campo select:focus, .campo textarea:focus { outline: none; border-color: var(--azul); box-shadow: 0 0 0 3px rgba(55, 113, 203, 0.18); }
-.check { display: flex; gap: 12px; align-items: flex-start; font-size: 14px; line-height: 1.5; color: var(--tinta-2); }
-.check input { width: 20px; height: 20px; margin: 1px 0 0; flex: 0 0 auto; accent-color: var(--azul); }
-.check a { font-weight: 700; color: var(--tinta); border-bottom: 1px solid currentColor; }
-.trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.cab.cab--fija.cab--oculta { transform: translateY(-101%); transition-duration: 0.4s; }
+.cab.cab--sin-trans { transition: none !important; }
+.cab--fija [data-cab-cont] { height: 76px; }
 
-/* SweetAlert2 con la identidad de DonDigital */
-.swal2-popup { font-family: var(--f) !important; border-radius: var(--r-l) !important; padding: 2.2em 2em !important; }
-.swal2-title { font-weight: 600 !important; letter-spacing: -0.03em !important; font-size: 1.9em !important; color: var(--tinta) !important; line-height: 1.05 !important; }
-.swal2-html-container { color: var(--tinta-2) !important; font-size: 16px !important; line-height: 1.6 !important; }
+/* Menú a pantalla completa: el fondo aparece y los enlaces suben escalonados (--i) */
+@keyframes menu-fondo { from { opacity: 0; } }
+@keyframes menu-sube { from { opacity: 0; transform: translateY(28px); } }
+.menu:not([hidden]) { animation: menu-fondo 0.35s ease-out both; }
+.menu:not([hidden]) .menu__principal a { animation: menu-sube 0.7s var(--ease-salida) calc(0.12s + var(--i) * 0.05s) both; }
+.menu:not([hidden]) :is(.menu__servicios, .menu__pie) { animation: menu-fondo 0.6s ease-out 0.35s both; }
+
+/* 6. CONTENIDO GENERADO ===================================================== */
+
+/* Texto de los artículos y de los textos legales (HTML que sale del Markdown).
+   .prosa--legal: versión más compacta para la política de privacidad. */
+.prosa { font-size: 18px; line-height: 1.75; color: var(--color-prosa); }
+.prosa > * + * { margin-top: 1.1em; }
+.prosa h2 { font-size: clamp(26px, 2.3vw, 36px); line-height: 1.12; letter-spacing: -0.025em; font-weight: 600; color: var(--color-tinta); margin-top: 2em; scroll-margin-top: 110px; }
+.prosa h3 { font-size: 21px; font-weight: 600; letter-spacing: -0.01em; color: var(--color-tinta); margin-top: 1.6em; }
+.prosa h3 + p em:only-child { color: var(--color-tinta-2); font-style: normal; }  /* subtítulo de un ### */
+.prosa ul { list-style: disc; padding-left: 1.2em; }
+.prosa ol { list-style: decimal; padding-left: 1.2em; }
+.prosa li + li { margin-top: 0.4em; }
+.prosa li::marker { color: var(--color-azul); }
+.prosa a { color: var(--color-azul); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.prosa strong { font-weight: 650; color: var(--color-tinta); }
+.prosa img { border-radius: var(--radius-l); width: 100%; }
+.prosa table { width: 100%; border-collapse: collapse; font-size: 16px; display: block; overflow-x: auto; }
+.prosa :is(th, td) { padding: 12px 14px; border-bottom: 1px solid var(--color-linea); text-align: left; vertical-align: top; }
+.prosa th { font-weight: 700; background: var(--color-gris); }
+/* Bloque «En 30 segundos» (:::resumen en el Markdown) */
+.prosa .resumen { background: var(--color-azul-s); border-radius: var(--radius-l); padding: 26px 30px; }
+.prosa .resumen__t { font-weight: 700; color: var(--color-azul); }
+.prosa .resumen ul { margin-top: 10px; }
+/* Preguntas frecuentes de los artículos (#### pregunta → <details class="pf">) */
+.prosa .pf { border-bottom: 1px solid var(--color-linea); }
+.prosa .pf + .pf { margin-top: 0; }
+.prosa .pf summary { cursor: pointer; list-style: none; padding: 18px 0; font-weight: 600; color: var(--color-tinta); }
+.prosa .pf summary::after { content: '+'; float: right; color: var(--color-azul); font-weight: 400; font-size: 24px; line-height: 1; }
+.prosa .pf[open] summary::after { content: '–'; }
+.prosa .pf p { padding-bottom: 16px; }
+
+.prosa--legal { font-size: 16px; line-height: 1.7; }
+.prosa--legal > * + * { margin-top: 1em; }
+.prosa--legal h2 { letter-spacing: -0.02em; }
+.prosa--legal h3 { font-size: 20px; }
+.prosa--legal a { font-weight: 400; text-decoration: none; }
+.prosa--legal table { display: table; font-size: 15px; }
+.prosa--legal thead { display: none; }
+.prosa--legal td:first-child { width: 34%; }
+
+/* SweetAlert2 con la identidad de DonDigital (sus clases vienen de la librería) */
+.swal2-popup { font-family: var(--font-sans) !important; border-radius: var(--radius-l) !important; padding: 2.2em 2em !important; }
+.swal2-title { font-weight: 600 !important; letter-spacing: -0.03em !important; font-size: 1.9em !important; color: var(--color-tinta) !important; line-height: 1.05 !important; }
+.swal2-html-container { color: var(--color-tinta-2) !important; font-size: 16px !important; line-height: 1.6 !important; }
 .swal2-styled { border-radius: 999px !important; padding: 1em 1.9em !important; font-weight: 700 !important; box-shadow: none !important; }
-.swal2-styled.swal2-confirm { background: var(--azul) !important; }
-.swal2-styled.swal2-cancel { background: #fff !important; color: var(--tinta) !important; border: 1px solid var(--linea) !important; }
-.swal2-validation-message { border-radius: var(--r-s) !important; }
+.swal2-styled.swal2-confirm { background: var(--color-azul) !important; }
+.swal2-styled.swal2-cancel { background: #fff !important; color: var(--color-tinta) !important; border: 1px solid var(--color-linea) !important; }
+.swal2-validation-message { border-radius: var(--radius-s) !important; }
 .swal-ancho.swal2-popup { width: min(760px, 94vw) !important; }
-
-/* 5. UTILIDADES ============================================================ */
-.solo-movil { display: none !important; }
-@media (max-width: 900px) { .solo-escritorio { display: none !important; } .solo-movil { display: block !important; } }

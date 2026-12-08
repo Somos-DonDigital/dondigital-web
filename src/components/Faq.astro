@@ -1,0 +1,20 @@
+---
+/**
+ * Preguntas frecuentes en acordeón accesible (<details>), sin JavaScript.
+ * Se usa en las páginas de servicio, las calculadoras y /presupuestos/.
+ * Estilos en global.css (.faq).
+ *   <Faq items={[{ q: 'Pregunta', a: ['Párrafo 1', 'Párrafo 2'] }]} />
+ * El texto llega en HTML desde el contenido migrado (puede traer enlaces y negritas).
+ */
+import Icono from './Icono.astro';
+interface Props { items: { q: string; a: string[] }[] }
+const { items } = Astro.props;
+---
+<div class="faq">
+  {items.map((f) => (
+    <details class="faq__i" data-r>
+      <summary><span set:html={f.q} /><Icono n="der" t={18} grosor={2} /></summary>
+      <div class="faq__a">{f.a.map((t) => <p set:html={t} />)}</div>
+    </details>
+  ))}
+</div>

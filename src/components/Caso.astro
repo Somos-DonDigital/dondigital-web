@@ -1,38 +1,43 @@
 ---
-/** Caso de cliente (páginas de proyecto de la web anterior): ficha y relato. */
+/**
+ * Caso de cliente: las páginas de proyecto de la web anterior (/rentmacon/,
+ * /greennap-cbd/, /luciano-buscemi/…), con la misma URL.
+ *
+ * Cabecera con ficha (servicios del proyecto en píldoras) y el relato en bloques:
+ *   { h } subtítulo · { p } párrafo · { img, alt } imagen · { b, h } botón a la web del cliente
+ * Datos en src/data/paginas/<slug>.json (tipo "caso").
+ */
 import Icono from './Icono.astro';
+import { EMPRESA } from '../data/empresa.js';
 import { img } from '../lib/contenido.js';
 interface Props { p: any }
 const { p } = Astro.props;
 ---
 <section class="phero">
   <div class="wrap">
-    <p class="caso__meta" data-a="aparece">Proyecto</p>
+    <p class="mb-4 font-semibold text-azul" data-a="aparece">Proyecto</p>
     <h1 class="h1" data-a="aparece" set:html={p.h1} />
-    {p.ficha.length > 0 && <ul class="caso__ficha" data-a="aparece">{p.ficha.map((f: string) => <li set:html={f} />)}</ul>}
+    {p.ficha.length > 0 && (
+      <ul class="mt-7 flex flex-wrap gap-2.5" data-a="aparece">
+        {p.ficha.map((f: string) => <li class="rounded-full bg-white px-4 py-2 text-[15px]" set:html={f} />)}
+      </ul>
+    )}
   </div>
 </section>
+
 <section class="sec">
-  <div class="wrap caso__c">
+  {/* Columna de lectura de 860 px */}
+  <div class="wrap grid max-w-[calc(860px+2*var(--margen))] gap-5">
     {p.cuerpo.map((b: any) =>
-      b.h ? <h2 class="h2 caso__h" data-r>{b.h}</h2>
-      : b.p ? <p class="caso__p" data-r set:html={b.p} />
-      : b.img ? <figure class="caso__img" data-a="foto"><img src={img(b.img)} alt={b.alt} loading="lazy" /></figure>
-      : b.b ? <p><a class="btn btn--linea" href={b.h} target="_blank" rel="noopener">{b.b} <Icono n="diagonal" t={16} /></a></p>
+      b.b ? <p><a class="btn btn--linea" href={b.h} target="_blank" rel="noopener">{b.b} <Icono n="diagonal" t={16} /></a></p>
+      : b.h ? <h2 class="h2 mt-8 text-[clamp(26px,2.4vw,40px)]" data-r>{b.h}</h2>
+      : b.p ? <p class="text-[18px] leading-[1.7] text-prosa" data-r set:html={b.p} />
+      : b.img ? <figure class="my-4 overflow-hidden rounded-l" data-a="foto"><img src={img(b.img)} alt={b.alt} loading="lazy" /></figure>
       : null)}
+
     <div class="cta-fin" data-r>
       <button class="btn btn--azul" type="button" data-accion="presupuesto">Quiero un proyecto así <Icono n="flecha" t={18} grosor={2} /></button>
-      <span>o llámanos al <a class="tel" href="tel:+34856308562">856 30 85 62</a></span>
+      <span>o llámanos al <a class="tel" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
     </div>
   </div>
 </section>
-<style>
-  .phero { background: var(--gris); padding-block: clamp(140px, 13vw, 200px) clamp(56px, 6vw, 96px); }
-  .caso__meta { color: var(--azul); font-weight: 600; margin-bottom: 16px; }
-  .caso__ficha { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
-  .caso__ficha li { background: #fff; border-radius: 999px; padding: 8px 16px; font-size: 15px; }
-  .caso__c { max-width: calc(860px + 2 * var(--margen)); display: grid; gap: 20px; }
-  .caso__h { font-size: clamp(26px, 2.4vw, 40px); margin-top: 32px; }
-  .caso__p { font-size: 18px; line-height: 1.7; color: #2b2b2e; }
-  .caso__img { margin: 16px 0; border-radius: var(--r-l); overflow: hidden; }
-</style>

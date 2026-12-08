@@ -1,29 +1,25 @@
 ---
-/** Textos legales (redactados por el DPO). La dirección postal es obligatoria aquí (LSSI). */
+/**
+ * Textos legales (redactados por el DPO). La dirección postal tiene que figurar
+ * aquí por la LSSI. Se mantienen las anclas de WordPress: #privacidad,
+ * #aviso-legal y #cookies (a las que redirigen las URL antiguas del .htaccess).
+ */
 import Base from '../../layouts/Base.astro';
 import { especial, md } from '../../lib/contenido.js';
 const p = especial('politica-de-privacidad-y-aviso-legal');
-// Mismas anclas que en WordPress: #privacidad, #aviso-legal y #cookies
 const html = md(p.cuerpo).replace('id="politica-de-privacidad"', 'id="privacidad"').replace('id="politica-de-cookies"', 'id="cookies"');
+const apartados = [['#privacidad', 'Privacidad'], ['#aviso-legal', 'Aviso legal'], ['#cookies', 'Cookies']];
 ---
 <Base title={p.seo.t} description={p.seo.d} ogTitle={p.seo.ogt || p.seo.t} ogDescription={p.seo.ogd || p.seo.d} ldCrudo={p.seo.ld}>
-  <section class="phero"><div class="wrap"><h1 class="h1 lg__h1">Política de privacidad <em>y aviso legal.</em></h1>
-    <nav class="lg__nav" aria-label="Apartados"><a class="btn btn--linea btn--s" href="#privacidad">Privacidad</a><a class="btn btn--linea btn--s" href="#aviso-legal">Aviso legal</a><a class="btn btn--linea btn--s" href="#cookies">Cookies</a></nav></div></section>
-  <section class="sec"><div class="wrap lg"><div class="prosa" set:html={html} /></div></section>
+  <section class="phero">
+    <div class="wrap">
+      <h1 class="h1 h1-pagina">Política de privacidad <em>y aviso legal.</em></h1>
+      <nav class="mt-7 flex flex-wrap gap-2.5" aria-label="Apartados">
+        {apartados.map(([h, t]) => <a class="btn btn--linea btn--s" href={h}>{t}</a>)}
+      </nav>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap max-w-[calc(860px+2*var(--margen))]"><div class="prosa prosa--legal" set:html={html} /></div>
+  </section>
 </Base>
-<style>
-  .phero { background: var(--gris); padding-block: clamp(140px, 13vw, 200px) clamp(48px, 5vw, 80px); }
-  .lg__h1 { font-size: clamp(40px, 4.6vw, 80px); line-height: 1.04; }
-  .lg__nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
-  .lg { max-width: calc(860px + 2 * var(--margen)); }
-  .prosa { font-size: 16px; line-height: 1.7; color: #2b2b2e; }
-  .prosa :global(> * + *) { margin-top: 1em; }
-  .prosa :global(h2) { font-size: clamp(26px, 2.2vw, 36px); font-weight: 600; letter-spacing: -0.02em; margin-top: 2em; scroll-margin-top: 110px; color: var(--tinta); }
-  .prosa :global(h3) { font-size: 20px; font-weight: 600; margin-top: 1.6em; color: var(--tinta); }
-  .prosa :global(table) { width: 100%; border-collapse: collapse; font-size: 15px; }
-  .prosa :global(thead) { display: none; }
-  .prosa :global(td) { padding: 12px 14px; border-bottom: 1px solid var(--linea); vertical-align: top; }
-  .prosa :global(td:first-child) { width: 34%; }
-  .prosa :global(a) { color: var(--azul); }
-  .prosa :global(ul) { padding-left: 1.2em; }
-</style>

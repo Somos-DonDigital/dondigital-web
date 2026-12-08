@@ -1,13 +1,20 @@
 ---
-// Página 404. LucusHost la sirve vía ErrorDocument en .htaccess.
+/**
+ * Página de error 404. En LucusHost la sirve la regla ErrorDocument del .htaccess.
+ */
 import Base from '../layouts/Base.astro';
+import Icono from '../components/Icono.astro';
 const B = import.meta.env.BASE_URL;
 ---
 <Base title="Página no encontrada | DonDigital" description="La página que buscas no existe o ha cambiado de dirección.">
-  <section class="sec wrap" style="padding-top:clamp(140px,14vw,200px)">
-    <p class="eb">Error 404</p>
-    <h2>Esta página no existe. <b>Pero nosotros sí.</b></h2>
-    <p style="margin-top:20px;color:var(--gris)">Puede que la dirección haya cambiado.</p>
-    <p style="margin-top:28px"><a class="btn" href={B}>Volver al inicio</a></p>
+  <section class="phero">
+    <div class="wrap">
+      <h1 class="h1 h1-pagina" data-a="aparece">Esta página no existe. <em>Pero nosotros sí.</em></h1>
+      <p class="lead mt-6" data-a="aparece">Puede que la dirección haya cambiado. Vuelve al inicio o mira todas las páginas en el mapa del sitio.</p>
+      <div class="acciones mt-8" data-a="aparece">
+        <a class="btn btn--azul" href={B}>Volver al inicio <Icono n="flecha" t={18} grosor={2} /></a>
+        <a class="btn btn--linea" href={`${B}mapa-del-sitio/`}>Mapa del sitio</a>
+      </div>
+    </div>
   </section>
 </Base>

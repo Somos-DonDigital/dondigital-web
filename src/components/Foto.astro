@@ -1,14 +1,23 @@
 ---
 /**
- * Imagen con AVIF y WebP de public/img (mismo nombre). Medidas reales para evitar CLS.
- * <Foto src="g-andalus-fundas" w={2327} h={1000} alt="…" />
+ * Imagen propia de public/img con AVIF y WebP de reserva (mismo nombre, sin extensión).
+ * Lleva ancho y alto reales para reservar el hueco y evitar saltos (CLS).
+ *   <Foto src="bombilla" w={1215} h={1215} alt="…" prioridad />
+ * prioridad: imagen principal de la página (carga inmediata y prioridad alta).
  */
-interface Props { src: string; w: number; h: number; alt: string; pos?: string; prioridad?: boolean; class?: string; datos?: Record<string, string> }
-const { src, w, h, alt, pos, prioridad = false, class: clase } = Astro.props;
+interface Props {
+  src: string;
+  w: number;
+  h: number;
+  alt: string;
+  prioridad?: boolean;
+  class?: string;
+}
+const { src, w, h, alt, prioridad = false, class: clase } = Astro.props;
 const B = import.meta.env.BASE_URL;
 ---
 <picture>
   <source type="image/avif" srcset={`${B}img/${src}.avif`} />
-  <img class={clase} src={`${B}img/${src}.webp`} width={w} height={h} alt={alt} style={pos ? `object-position:${pos}` : undefined}
+  <img class={clase} src={`${B}img/${src}.webp`} width={w} height={h} alt={alt}
     loading={prioridad ? 'eager' : 'lazy'} fetchpriority={prioridad ? 'high' : undefined} decoding="async" />
 </picture>

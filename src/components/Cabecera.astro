@@ -1,105 +1,81 @@
 ---
 /**
- * Cabecera (sistema Benalmádena):
- *  - Transparente sobre el hero; al hacer scroll se fija en blanco con desenfoque
- *    entrando deslizada (clase .cab--fija, la pone src/scripts/ui.js).
- *  - Menú a pantalla completa en azul de marca (diálogo accesible: Esc, foco atrapado).
+ * Cabecera y menú a pantalla completa.
+ *
+ *  - Arriba es transparente sobre el hero. Al hacer scroll se fija en blanco con
+ *    desenfoque y entra deslizándose (clases .cab--fija y .cab--oculta, que pone
+ *    scripts/ui.js; sus estilos están en global.css).
+ *  - El menú es un diálogo accesible en azul de marca: se cierra con Esc y atrapa
+ *    el foco (scripts/ui.js). Los enlaces entran escalonados según --i.
  */
 import Logo from './Logo.astro';
 import Icono from './Icono.astro';
 import { EMPRESA } from '../data/empresa.js';
 import { urlServicio } from '../data/servicios.js';
+
 const B = import.meta.env.BASE_URL;
+
+/** Navegación principal (cabecera y menú) */
 const menu = [
   { t: 'Servicios', h: `${B}servicios/` },
   { t: 'Blog', h: `${B}blog/` },
   { t: 'Contacto', h: `${B}#contacto` },
 ];
+
+/** Servicios del menú, por áreas. Las URL salen de data/servicios.js */
 const servicios = [
   ['Web y marca', ['Diseño web', 'Tiendas online', 'Branding y logotipo', 'Mantenimiento web']],
   ['Marketing', ['Posicionamiento SEO', 'Google Ads y Meta Ads', 'Vídeos y redes sociales']],
   ['Tecnología', ['Informática y ciberseguridad', 'Inteligencia artificial', 'Digitalización y Odoo', 'Protección de datos']],
 ] as const;
 ---
-<header class="cab" data-cab>
-  <div class="wrap cab__cont">
+<header class="cab absolute inset-x-0 top-0 z-30 text-tinta" data-cab>
+  <div class="wrap flex h-[104px] items-center justify-between gap-6 transition-[height] duration-400 ease-dd max-sm:h-20" data-cab-cont>
     <Logo />
-    <nav class="cab__nav" aria-label="Principal">
+
+    {/* Navegación de escritorio: desde 1180 px */}
+    <nav class="flex gap-[clamp(20px,2.4vw,40px)] text-[15px] font-semibold max-3xl:hidden" aria-label="Principal">
       {menu.map((m) => <a class="ul" href={m.h}>{m.t}</a>)}
     </nav>
-    <div class="cab__acc">
-      <button class="btn btn--azul btn--s cab__cta" type="button" data-accion="presupuesto">Pide presupuesto</button>
-      <button class="btn btn--linea btn--s btn--icono cab__menu" type="button" data-menu-abrir aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+
+    <div class="flex items-center gap-2.5">
+      <button class="btn btn--azul btn--s max-sm:hidden" type="button" data-accion="presupuesto">Pide presupuesto</button>
+      <button class="btn btn--linea btn--s btn--icono bg-transparent hover:border-oscuro hover:bg-oscuro hover:text-white" type="button" data-menu-abrir aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
         <Icono n="menu" />
       </button>
     </div>
   </div>
 </header>
 
-<div id="menu" class="menu" role="dialog" aria-modal="true" aria-label="Menú" hidden>
-  <div class="wrap menu__cab">
+{/* Menú a pantalla completa */}
+<div id="menu" class="menu fixed inset-0 z-60 flex min-h-dvh flex-col overflow-auto bg-azul text-white" role="dialog" aria-modal="true" aria-label="Menú" hidden>
+  <div class="wrap flex h-[104px] flex-none items-center justify-between max-lg:h-20">
     <Logo blanco />
-    <button class="menu__cerrar" type="button" data-menu-cerrar aria-label="Cerrar menú"><Icono n="cerrar" /></button>
+    <button class="grid size-12 cursor-pointer place-items-center rounded-full border border-white/35 bg-transparent text-white transition-[background-color,color,transform] duration-[250ms,250ms,400ms] ease-dd hover:rotate-90 hover:bg-white hover:text-azul" type="button" data-menu-cerrar aria-label="Cerrar menú">
+      <Icono n="cerrar" />
+    </button>
   </div>
-  <div class="wrap menu__cuerpo">
-    <nav aria-label="Menú principal" class="menu__principal d">
-      {menu.map((m, i) => <a href={m.h} style={`--i:${i}`}>{m.t}</a>)}
+
+  <div class="wrap grid flex-1 grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] items-center gap-[clamp(32px,6vw,120px)] py-[clamp(16px,4vh,56px)] max-lg:grid-cols-1 max-lg:content-center">
+    {/* Enlaces principales en grande */}
+    <nav aria-label="Menú principal" class="menu__principal d flex flex-col items-start gap-[clamp(2px,0.6vh,8px)] text-[clamp(36px,4.4vw,84px)] leading-[1.08] tracking-[-0.025em]">
+      {menu.map((m, i) => (
+        <a class="text-white/70 transition-[color,transform] duration-[250ms,400ms] ease-dd hover:translate-x-2.5 hover:text-white focus-visible:translate-x-2.5 focus-visible:text-white" href={m.h} style={`--i:${i}`}>{m.t}</a>
+      ))}
     </nav>
-    <div class="menu__servicios">
+    {/* Servicios por áreas (solo escritorio) */}
+    <div class="menu__servicios grid grid-cols-3 gap-8 max-lg:hidden">
       {servicios.map(([g, l]) => (
-        <div><p class="menu__g">{g}</p><ul>{l.map((s) => <li><a href={urlServicio(s)}>{s}</a></li>)}</ul></div>
+        <div>
+          <p class="mb-2.5 text-[15px] font-bold">{g}</p>
+          <ul>{l.map((s) => <li><a class="block py-1.5 font-medium text-white/85 hover:text-white" href={urlServicio(s)}>{s}</a></li>)}</ul>
+        </div>
       ))}
     </div>
   </div>
-  <div class="wrap menu__pie">
-    <a class="menu__tel" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a>
-    <button class="btn btn--blanco" type="button" data-accion="presupuesto">Pide presupuesto</button>
+
+  <div class="menu__pie wrap flex flex-none items-center justify-between gap-4 border-t border-white/20 pt-5 pb-7">
+    <a class="text-[20px] font-semibold tracking-[-0.01em]" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a>
+    <button class="btn btn--blanco max-lg:hidden" type="button" data-accion="presupuesto">Pide presupuesto</button>
   </div>
 </div>
-
-<style>
-  .cab { position: absolute; top: 0; left: 0; right: 0; z-index: 30; color: var(--tinta); }
-  .cab__cont { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 104px; transition: height 0.4s var(--ease); }
-  .cab__nav { display: flex; gap: clamp(20px, 2.4vw, 40px); font-size: 15px; font-weight: 600; }
-  .cab__acc { display: flex; align-items: center; gap: 10px; }
-  .cab__menu { background: transparent; }
-  .cab__menu:hover { background: var(--oscuro); color: #fff; border-color: var(--oscuro); }
-
-  :global(.cab.cab--fija) { position: fixed; top: 0; background: rgba(255, 255, 255, 0.88); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); box-shadow: 0 1px 0 var(--linea-suave); transform: translateY(0); transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s; will-change: transform; }
-  :global(.cab.cab--fija.cab--oculta) { transform: translateY(-101%); transition-duration: 0.4s; }
-  :global(.cab.cab--sin-trans) { transition: none !important; }
-  :global(.cab--fija) .cab__cont { height: 76px; }
-
-  @media (max-width: 1180px) { .cab__nav { display: none; } }
-  @media (max-width: 640px) { .cab__cta { display: none; } .cab__cont { height: 80px; } }
-
-  /* Menú a pantalla completa en azul de marca */
-  .menu { position: fixed; inset: 0; z-index: 60; background: var(--azul); color: #fff; overflow: auto; display: flex; flex-direction: column; min-height: 100dvh; }
-  .menu[hidden] { display: none; }
-  .menu__cab { display: flex; justify-content: space-between; align-items: center; height: 104px; flex: none; }
-  .menu__cerrar { width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.35); background: transparent; color: #fff; display: grid; place-items: center; cursor: pointer; transition: background 0.25s, color 0.25s, transform 0.4s var(--ease); }
-  .menu__cerrar:hover { background: #fff; color: var(--azul); transform: rotate(90deg); }
-  .menu__cuerpo { flex: 1; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 120px); align-items: center; padding-block: clamp(16px, 4vh, 56px); }
-  .menu__principal { display: flex; flex-direction: column; align-items: flex-start; gap: clamp(2px, 0.6vh, 8px); font-size: clamp(36px, 4.4vw, 84px); line-height: 1.08; letter-spacing: -0.025em; }
-  .menu__principal a { color: rgba(255, 255, 255, 0.7); transition: color 0.25s, transform 0.4s var(--ease); }
-  .menu__principal a:hover, .menu__principal a:focus-visible { color: #fff; transform: translateX(10px); }
-  .menu__servicios { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
-  .menu__g { font-size: 15px; font-weight: 700; margin-bottom: 10px; }
-  .menu__servicios li a { display: block; padding: 6px 0; font-weight: 500; color: rgba(255, 255, 255, 0.85); }
-  .menu__servicios li a:hover { color: #fff; }
-  .menu__pie { flex: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 20px 28px; border-top: 1px solid rgba(255, 255, 255, 0.2); }
-  .menu__tel { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
-
-  @keyframes menu-fondo { from { opacity: 0; } }
-  @keyframes menu-sube { from { opacity: 0; transform: translateY(28px); } }
-  .menu:not([hidden]) { animation: menu-fondo 0.35s ease-out both; }
-  .menu:not([hidden]) .menu__principal a { animation: menu-sube 0.7s cubic-bezier(0.16, 1, 0.3, 1) calc(0.12s + var(--i) * 0.05s) both; }
-  .menu:not([hidden]) .menu__servicios, .menu:not([hidden]) .menu__pie { animation: menu-fondo 0.6s ease-out 0.35s both; }
-
-  @media (max-width: 900px) {
-    .menu__cab { height: 80px; }
-    .menu__cuerpo { grid-template-columns: 1fr; align-content: center; }
-    .menu__servicios { display: none; }
-    .menu__pie .btn { display: none; }
-  }
-</style>

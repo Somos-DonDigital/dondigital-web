@@ -17,3 +17,15 @@
 - Cabecera transparente que se fija al bajar y menú a pantalla completa en azul (src/scripts/ui.js).
 - public/js/anim.js: estados iniciales de las animaciones antes de pintar (archivo propio por la CSP).
 - Nuevo destino de compilación `npm run build:previa` (como Pages, servido en la raíz).
+
+## 2026-12-08 · Migración del contenido
+- Las 108 URL de WordPress (70 páginas y 38 entradas) se generan con la misma ruta, con su title, description, Open Graph y JSON-LD originales. Redirecciones 301 en public/.htaccess e inventario en docs/URLS.md.
+
+## 2026-12-08 · Paso a Tailwind CSS v4 y limpieza
+- Tailwind CSS v4 con @tailwindcss/vite. Los tokens de marca están en @theme (global.css); los estilos propios de cada componente pasan a clases de Tailwind en su .astro y desaparecen los bloques <style>.
+- Componentes compartidos en @layer components (botones, titulares, rejillas, cajas, formularios, preguntas frecuentes). Nuevo componente Faq.astro, que sustituye tres copias del acordeón.
+- Arreglos: el botón «Ver web» de los casos (Rentmacon y demás) mostraba la URL como título; las listas de los artículos vuelven a tener viñetas; el enlace a la política de privacidad del modal apuntaba a la URL antigua; las páginas sin imagen propia para compartir apuntaban a una imagen que no existía.
+- Página 404 rehecha con el sistema actual (enlaces a inicio y mapa del sitio).
+- Fuera lo que ya no se usaba: imágenes de proyectos, mockups y Kit Digital de diseños anteriores, herramientas/mockups, iconos y servicios sin uso, carruseles y contadores de animaciones.js, src/data/especiales/inicio.json.
+- Todo el código comentado: cabecera en cada archivo y explicación de cada bloque.
+- Unificado el tamaño del h1 de las páginas interiores (clase .h1-pagina).

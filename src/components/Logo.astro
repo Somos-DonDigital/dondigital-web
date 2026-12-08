@@ -1,10 +1,19 @@
 ---
-/** Logotipo de DonDigital: azul sobre blanco o blanco sobre azul (nunca los chevrones de colores). */
-interface Props { blanco?: boolean; ancho?: number }
+/**
+ * Logotipo de DonDigital enlazado a la home.
+ * Solo dos versiones de marca: azul sobre blanco o blanco sobre azul
+ * (nunca los chevrones de colores sobre otros fondos).
+ *   <Logo />         azul (cabecera)
+ *   <Logo blanco />  blanco (menú)
+ */
+interface Props {
+  blanco?: boolean;
+  /** Ancho intrínseco, para reservar el hueco y evitar saltos (CLS) */
+  ancho?: number;
+}
 const { blanco = false, ancho = 150 } = Astro.props;
 const B = import.meta.env.BASE_URL;
 ---
-<a class="logo" href={B} aria-label="DonDigital, inicio">
-  <img src={`${B}img/${blanco ? 'logo-blanco' : 'logo-azul'}.svg`} width={ancho} height={Math.round(ancho * 0.153)} alt="DonDigital" />
+<a class="inline-flex" href={B} aria-label="DonDigital, inicio">
+  <img class="h-auto w-[clamp(124px,9vw,160px)]" src={`${B}img/${blanco ? 'logo-blanco' : 'logo-azul'}.svg`} width={ancho} height={Math.round(ancho * 0.153)} alt="DonDigital" />
 </a>
-<style>.logo { display: inline-flex; } .logo img { width: clamp(124px, 9vw, 160px); height: auto; }</style>

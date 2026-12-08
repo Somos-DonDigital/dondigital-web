@@ -1,32 +1,48 @@
 ---
 /**
- * Página de servicio, ciudad o similar, montada por secciones a partir del contenido
- * migrado (src/data/paginas/*.json). Cada sección elige su forma según lo que trae:
- *  - items  → tarjetas con título y texto
- *  - subs   → tarjetas con encabezado (y lista si la hay)
+ * Página de servicio, de ciudad o similar, montada por secciones a partir del
+ * contenido migrado de WordPress (src/data/paginas/<slug>.json, tipo "pagina").
+ *
+ * Cabecera: h1, entradilla, botones y foto (si la hay).
+ * Cada sección tiene su h2 (con párrafos de introducción al lado) y elige la forma
+ * según lo que trae:
+ *  - items  → cajas con título y texto
+ *  - subs   → cajas con encabezado y párrafos
  *  - pasos  → pasos numerados
- *  - faq    → acordeón accesible (<details>)
- * Las secciones alternan blanco y gris. Al final de cada bloque, «botón + o llámanos al…».
+ *  - faq    → preguntas frecuentes en acordeón
+ *  - imgs   → hasta tres fotos
+ *  - botones→ enlaces a otras páginas
+ * Las secciones alternan gris y blanco. Si la sección tiene cajas o pasos, se
+ * cierra con «Pide presupuesto · o llámanos al…».
  */
 import Icono from './Icono.astro';
+import Faq from './Faq.astro';
 import { EMPRESA } from '../data/empresa.js';
 import { img } from '../lib/contenido.js';
 interface Props { p: any }
 const { p } = Astro.props;
 const { hero, secciones } = p;
 const tel = `tel:${EMPRESA.telefono}`;
+/** 3 columnas si las cajas salen en múltiplos de 3 o son muchas; si no, 2 */
+const columnas = (n: number) => (n % 3 === 0 || n > 4 ? 'rejilla--3' : 'rejilla--2');
+/** Caja con título y texto (items y subs) */
+const caja = 'caja flex flex-col gap-2.5 [&_a]:font-semibold [&_a]:text-azul [&_b]:text-tinta [&_p]:text-[16px] [&_p]:leading-[1.6] [&_p]:text-tinta-2';
 ---
-<section class="phero">
-  <div class="wrap phero__g">
-    <div class="phero__txt">
-      <h1 class="h1 phero__h1" data-a="aparece" set:html={hero.h1} />
-      {hero.lead && <p class="lead phero__lead" data-a="aparece" set:html={hero.lead} />}
-      <div class="acciones" data-a="aparece">
+<section class="bg-gris">
+  <div class:list={['wrap grid items-center gap-[clamp(32px,5vw,96px)] pt-[var(--alto-hero)] pb-[clamp(64px,7vw,112px)] max-lg:grid-cols-1 max-lg:pt-[120px]', hero.img ? 'grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]' : 'grid-cols-1']}>
+    <div>
+      <h1 class="h1 h1-pagina max-w-[20ch]" data-a="aparece" set:html={hero.h1} />
+      {hero.lead && <p class="lead mt-6 max-w-[58ch]" data-a="aparece" set:html={hero.lead} />}
+      <div class="acciones mt-9" data-a="aparece">
         <button class="btn btn--azul" type="button" data-accion="presupuesto">Pide presupuesto <Icono n="flecha" t={18} grosor={2} /></button>
         <a class="btn btn--linea" href={tel}>Llámanos · {EMPRESA.telefonoVisible}</a>
       </div>
     </div>
-    {hero.img && <div class="phero__foto" data-a="foto"><img src={img(hero.img)} alt={hero.alt} fetchpriority="high" /></div>}
+    {hero.img && (
+      <div class="aspect-[4/3.4] overflow-hidden rounded-xl bg-gris-2" data-a="foto">
+        <img class="size-full object-cover" src={img(hero.img)} alt={hero.alt} fetchpriority="high" />
+      </div>
+    )}
   </div>
 </section>
 
@@ -39,9 +55,9 @@ const tel = `tel:${EMPRESA.telefono}`;
       </div>
 
       {s.items.length > 0 && (
-        <ul class:list={['rejilla', s.items.length % 3 === 0 || s.items.length > 4 ? 'rejilla--3' : 'rejilla--2', 'tarjetas']}>
+        <ul class:list={['rejilla', columnas(s.items.length)]}>
           {s.items.map((it: any) => (
-            <li class="caja tj" data-r>
+            <li class={caja} data-r>
               {it.t && <h3 class="h3" set:html={it.t} />}
               <p set:html={it.d} />
             </li>
@@ -50,9 +66,9 @@ const tel = `tel:${EMPRESA.telefono}`;
       )}
 
       {s.subs.length > 0 && (
-        <div class:list={['rejilla', s.subs.length % 3 === 0 || s.subs.length > 4 ? 'rejilla--3' : 'rejilla--2', 'tarjetas']}>
+        <div class:list={['rejilla', columnas(s.subs.length)]}>
           {s.subs.map((it: any) => (
-            <article class="caja tj" data-r>
+            <article class={caja} data-r>
               <h3 class="h3" set:html={it.t} />
               {it.ps.map((t: string) => <p set:html={t} />)}
             </article>
@@ -61,30 +77,29 @@ const tel = `tel:${EMPRESA.telefono}`;
       )}
 
       {s.pasos.length > 0 && (
-        <ol class="rejilla rejilla--4 pasos">
+        <ol class="rejilla rejilla--4">
           {s.pasos.map((it: any, k: number) => (
-            <li class="caja paso" data-r><span class="paso__n num">0{k + 1}</span><h3 class="h3" set:html={it.t} /><p set:html={it.d} /></li>
+            <li class="caja flex min-h-60 flex-col gap-3" data-r>
+              <span class="mb-auto text-[15px] font-bold text-azul tabular-nums">0{k + 1}</span>
+              <h3 class="h3" set:html={it.t} />
+              <p class="text-[15px] text-tinta-2" set:html={it.d} />
+            </li>
           ))}
         </ol>
       )}
 
-      {s.faq.length > 0 && (
-        <div class="faq">
-          {s.faq.map((f: any) => (
-            <details class="faq__i" data-r>
-              <summary><span set:html={f.q} /><Icono n="der" t={18} grosor={2} /></summary>
-              <div class="faq__a">{f.a.map((t: string) => <p set:html={t} />)}</div>
-            </details>
+      {s.faq.length > 0 && <Faq items={s.faq} />}
+
+      {s.imgs.length > 0 && (
+        <div class="mt-8 grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-4">
+          {s.imgs.slice(0, 3).map((f: any) => (
+            <figure class="aspect-[4/3] overflow-hidden rounded-l" data-a="foto"><img class="size-full object-cover" src={img(f.src)} alt={f.alt} loading="lazy" /></figure>
           ))}
         </div>
       )}
 
-      {s.imgs.length > 0 && (
-        <div class="fotos">{s.imgs.slice(0, 3).map((f: any) => <figure data-a="foto"><img src={img(f.src)} alt={f.alt} loading="lazy" /></figure>)}</div>
-      )}
-
       {s.botones.length > 0 && (
-        <div class="acciones mt">{s.botones.map((b: any) => <a class="btn btn--linea" href={b.h}>{b.t}</a>)}</div>
+        <div class="acciones mt-8">{s.botones.map((b: any) => <a class="btn btn--linea" href={b.h}>{b.t}</a>)}</div>
       )}
 
       {(s.items.length > 0 || s.subs.length > 0 || s.pasos.length > 0) && (
@@ -96,41 +111,3 @@ const tel = `tel:${EMPRESA.telefono}`;
     </div>
   </section>
 ))}
-
-<style>
-  .phero { background: var(--gris); }
-  .phero__g { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 96px); align-items: center; padding-block: clamp(140px, 13vw, 200px) clamp(64px, 7vw, 112px); }
-  .phero__g:not(:has(.phero__foto)) { grid-template-columns: minmax(0, 1fr); }
-  .phero__h1 { font-size: clamp(38px, 4.6vw, 84px); line-height: 1.04; max-width: 20ch; }
-  .phero__lead { margin-top: 24px; max-width: 58ch; }
-  .phero .acciones { margin-top: 36px; }
-  .phero__foto { border-radius: var(--r-xl); overflow: hidden; aspect-ratio: 4 / 3.4; background: var(--gris-2); }
-  .phero__foto img { width: 100%; height: 100%; object-fit: cover; }
-  @media (max-width: 900px) { .phero__g { grid-template-columns: 1fr; padding-top: 120px; } }
-
-  .tarjetas { counter-reset: none; }
-  .tj { display: flex; flex-direction: column; gap: 10px; }
-  .tj p { color: var(--tinta-2); font-size: 16px; line-height: 1.6; }
-  .tj :global(b) { color: var(--tinta); }
-  .tj :global(a) { color: var(--azul); font-weight: 600; }
-  .cabeza__lateral .lead + .lead { margin-top: 12px; }
-
-  .pasos { list-style: none; padding: 0; }
-  .paso { display: flex; flex-direction: column; gap: 12px; min-height: 240px; }
-  .paso__n { font-size: 15px; font-weight: 700; color: var(--azul); margin-bottom: auto; }
-  .paso p { color: var(--tinta-2); font-size: 15px; }
-
-  .faq { border-top: 1px solid var(--linea); max-width: 1040px; }
-  .faq__i { border-bottom: 1px solid var(--linea); }
-  .faq__i summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 24px 0; font-size: clamp(18px, 1.4vw, 22px); font-weight: 600; letter-spacing: -0.01em; }
-  .faq__i summary::-webkit-details-marker { display: none; }
-  .faq__i summary :global(svg) { flex: none; transition: transform 0.3s; color: var(--azul); }
-  .faq__i[open] summary :global(svg) { transform: rotate(90deg); }
-  .faq__a { padding: 0 0 26px; color: var(--tinta-2); max-width: 72ch; display: grid; gap: 10px; }
-  .faq__a :global(a) { color: var(--azul); font-weight: 600; }
-
-  .fotos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 32px; }
-  .fotos figure { margin: 0; border-radius: var(--r-l); overflow: hidden; aspect-ratio: 4 / 3; }
-  .fotos img { width: 100%; height: 100%; object-fit: cover; }
-  .mt { margin-top: 32px; }
-</style>

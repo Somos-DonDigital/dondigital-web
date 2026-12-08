@@ -1,16 +1,21 @@
 ---
 /**
- * Pie común (sistema Benalmádena), en azul de marca:
- *  «¿Hablamos?» con llamadas a la acción → columnas de servicios y contacto
- *  (acordeón en móvil) → sello AEPD-DPD y redes → logotipo a todo el ancho →
- *  datos legales. Queda por debajo del contenido y se descubre al llegar
- *  (sube más despacio que la página, ver animaciones.js).
+ * Pie común en azul de marca. De arriba abajo:
+ *   1. «¿Hablamos?» con presupuesto y videollamada (ancla #contacto del menú)
+ *   2. Columnas de servicios y contacto (acordeones en móvil, ver scripts/ui.js)
+ *   3. Sello AEPD-DPD y redes sociales
+ *   4. Logotipo a todo el ancho
+ *   5. Enlaces legales y datos registrales
+ * Queda por debajo del contenido y se descubre al llegar: sube más despacio que
+ * la página (data-pie, ver scripts/animaciones.js).
  */
 import Icono from './Icono.astro';
 import { EMPRESA } from '../data/empresa.js';
 import { urlServicio } from '../data/servicios.js';
 const B = import.meta.env.BASE_URL;
 const anio = new Date().getFullYear();
+
+/** Columnas de servicios (las URL salen de data/servicios.js) */
 const cols = [
   ['Web y marca', ['Diseño web', 'Tiendas online', 'Mantenimiento web', 'Branding y logotipo']],
   ['Marketing', ['Posicionamiento SEO', 'Google Ads y Meta Ads', 'Vídeos y redes sociales']],
@@ -20,101 +25,67 @@ const redes = [
   ['Instagram', 'https://www.instagram.com/somosdondigital/'],
   ['Facebook', 'https://www.facebook.com/somosdondigital/'],
 ];
+const linea = 'border-t border-white/22';
+const legales = [
+  ['Aviso legal', 'politica-de-privacidad-y-aviso-legal/#aviso-legal'],
+  ['Privacidad', 'politica-de-privacidad-y-aviso-legal/'],
+  ['Cookies', 'politica-de-privacidad-y-aviso-legal/#cookies'],
+  ['Mapa del sitio', 'mapa-del-sitio/'],
+];
 ---
-<footer class="pie sobre-azul">
+<footer class="sobre-azul relative z-0 bg-azul pt-[clamp(80px,9vw,152px)] pb-7 text-white will-change-transform" data-pie>
   <div class="wrap">
-    <!-- ¿Hablamos? -->
-    <div class="pie__habla" id="contacto">
-      <h2 class="d pie__titulo">¿Hablamos? <em>Cuéntanos tu proyecto.</em></h2>
+    {/* 1. ¿Hablamos? */}
+    <div class="flex flex-wrap items-end justify-between gap-x-16 gap-y-8 pb-[clamp(56px,6vw,96px)]" id="contacto">
+      <h2 class="d max-w-[980px] flex-[1_1_560px] text-[clamp(44px,6vw,112px)] leading-[0.98] tracking-[-0.035em]">¿Hablamos? <em>Cuéntanos tu proyecto.</em></h2>
       <div class="acciones">
         <button class="btn btn--blanco" type="button" data-accion="presupuesto">Pide presupuesto <Icono n="flecha" t={18} grosor={2} /></button>
         <button class="btn btn--cristal" type="button" data-accion="reunion">Agendar una videollamada</button>
       </div>
     </div>
 
-    <!-- Columnas: rejilla en escritorio, acordeones en móvil -->
-    <div class="pie__cols">
+    {/* 2. Columnas: rejilla en escritorio, acordeones en móvil (empiezan cerradas) */}
+    <div class={`grid grid-cols-[repeat(3,minmax(0,1fr))_minmax(0,1.2fr)] gap-8 py-[clamp(40px,4vw,64px)] text-[15px] max-xl:grid-cols-2 max-md:grid-cols-1 max-md:gap-0 ${linea}`}>
       {cols.map(([g, l]) => (
-        <details class="pie__col" open>
-          <summary>{g}<Icono n="der" t={16} grosor={2} /></summary>
-          <ul>{l.map((s) => <li><a class="ul" href={urlServicio(s)}>{s}</a></li>)}</ul>
+        <details class="group max-md:border-b max-md:border-white/22" open data-pie-col>
+          <summary class="mb-3.5 flex list-none items-center justify-between font-bold max-md:m-0 max-md:cursor-pointer max-md:py-[18px] [&::-webkit-details-marker]:hidden">
+            {g}<Icono n="der" t={16} grosor={2} class="hidden transition-transform duration-300 group-open:rotate-90 max-md:block" />
+          </summary>
+          <ul class="grid gap-2.5 text-white/82 max-md:pb-[18px]">{l.map((s) => <li><a class="ul" href={urlServicio(s)}>{s}</a></li>)}</ul>
         </details>
       ))}
-      <div class="pie__contacto">
-        <p class="pie__h">Contacto</p>
-        <a class="pie__tel" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a>
+      <div class="flex flex-col gap-2.5 text-white/82 max-xl:order-first max-xl:col-span-full max-md:mb-6">
+        <p class="mb-3.5 font-bold">Contacto</p>
+        <a class="text-[clamp(30px,2.6vw,44px)] leading-[1.05] font-semibold tracking-[-0.03em] text-white decoration-2 underline-offset-[6px] hover:underline" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a>
         <a class="ul" href={`mailto:${EMPRESA.email}`}>{EMPRESA.email}</a>
-        <p class="pie__zona">Trabajamos en toda España</p>
+        <p class="mt-1">Trabajamos en toda España</p>
       </div>
     </div>
 
-    <!-- Sello y redes -->
-    <div class="pie__sellos">
-      <div class="pie__sello">
-        <img src={`${B}img/aepd.webp`} width="296" height="296" alt="Esquema de certificación de Delegados de Protección de Datos de la AEPD (Esquema AEPD-DPD)" />
-        <p><b>Delegado de Protección de Datos certificado</b><span>Esquema AEPD-DPD</span></p>
+    {/* 3. Sello AEPD-DPD y redes */}
+    <div class={`flex flex-wrap items-center justify-between gap-6 py-7 ${linea}`}>
+      <div class="flex items-center gap-[18px]">
+        <img class="size-[84px]" src={`${B}img/aepd.webp`} width="296" height="296" alt="Esquema de certificación de Delegados de Protección de Datos de la AEPD (Esquema AEPD-DPD)" />
+        <p><b class="block font-semibold">Delegado de Protección de Datos certificado</b><span class="block text-[14px] text-white/75">Esquema AEPD-DPD</span></p>
       </div>
-      <ul class="pie__redes" aria-label="Redes sociales">
+      <ul class="flex gap-2.5" aria-label="Redes sociales">
         {redes.map(([n, u]) => <li><a class="btn btn--cristal btn--s" href={u} target="_blank" rel="noopener">{n}</a></li>)}
       </ul>
     </div>
   </div>
 
-  <!-- Logotipo a todo el ancho -->
-  <div class="wrap pie__marca">
-    <a href={B} aria-label="DonDigital, inicio"><img src={`${B}img/logo-blanco.svg`} width="1600" height="250" alt="DonDigital" loading="lazy" /></a>
+  {/* 4. Logotipo a todo el ancho */}
+  <div class="wrap pt-[clamp(32px,4vw,64px)] pb-[clamp(24px,3vw,40px)]">
+    <a href={B} aria-label="DonDigital, inicio"><img class="h-auto w-full" src={`${B}img/logo-blanco.svg`} width="1600" height="250" alt="DonDigital" loading="lazy" /></a>
   </div>
 
+  {/* 5. Legal */}
   <div class="wrap">
-    <div class="pie__legal">
-      <nav aria-label="Legal">
-        <a class="ul" href={`${B}politica-de-privacidad-y-aviso-legal/#aviso-legal`}>Aviso legal</a>
-        <a class="ul" href={`${B}politica-de-privacidad-y-aviso-legal/`}>Privacidad</a>
-        <a class="ul" href={`${B}politica-de-privacidad-y-aviso-legal/#cookies`}>Cookies</a>
-        <a class="ul" href={`${B}mapa-del-sitio/`}>Mapa del sitio</a>
+    <div class={`flex flex-wrap justify-between gap-x-8 gap-y-3 pt-[22px] text-[13px] text-white/75 ${linea}`}>
+      <nav class="flex flex-wrap gap-x-[22px] gap-y-2" aria-label="Legal">
+        {legales.map(([t, u]) => <a class="ul" href={`${B}${u}`}>{t}</a>)}
       </nav>
-      <span>© {anio} {EMPRESA.razonSocial} · CIF {EMPRESA.cif} · Registro Mercantil de Ceuta, hoja CE-3841, inscripción 1.ª</span>
+      <span>© {anio} {EMPRESA.razonSocial} · CIF {EMPRESA.cif} · {EMPRESA.registro}</span>
     </div>
   </div>
 </footer>
-
-<style>
-  .pie { position: relative; z-index: 0; background: var(--azul); color: #fff; padding-block: clamp(80px, 9vw, 152px) 28px; will-change: transform; }
-
-  .pie__habla { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px 64px; padding-bottom: clamp(56px, 6vw, 96px); }
-  .pie__titulo { flex: 1 1 560px; max-width: 980px; font-size: clamp(44px, 6vw, 112px); line-height: 0.98; letter-spacing: -0.035em; }
-
-  .pie__cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.2fr); gap: 32px; padding-block: clamp(40px, 4vw, 64px); border-top: 1px solid rgba(255, 255, 255, 0.22); font-size: 15px; }
-  .pie__col summary, .pie__h { list-style: none; font-size: 15px; font-weight: 700; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; }
-  .pie__col summary::-webkit-details-marker { display: none; }
-  .pie__col summary :global(svg) { display: none; }
-  .pie__col ul { display: grid; gap: 10px; color: rgba(255, 255, 255, 0.82); }
-  .pie__contacto { display: flex; flex-direction: column; gap: 10px; color: rgba(255, 255, 255, 0.82); }
-  .pie__tel { font-size: clamp(30px, 2.6vw, 44px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.05; color: #fff; }
-  .pie__tel:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
-  .pie__zona { margin-top: 4px; }
-
-  .pie__sellos { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; padding-block: 28px; border-top: 1px solid rgba(255, 255, 255, 0.22); }
-  .pie__sello { display: flex; align-items: center; gap: 18px; }
-  .pie__sello img { width: 84px; height: 84px; }
-  .pie__sello b { display: block; font-weight: 600; }
-  .pie__sello span { display: block; font-size: 14px; color: rgba(255, 255, 255, 0.75); }
-  .pie__redes { display: flex; gap: 10px; }
-
-  .pie__marca { padding-block: clamp(32px, 4vw, 64px) clamp(24px, 3vw, 40px); }
-  .pie__marca img { width: 100%; height: auto; }
-
-  .pie__legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, 0.22); font-size: 13px; color: rgba(255, 255, 255, 0.75); }
-  .pie__legal nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
-
-  @media (max-width: 1000px) { .pie__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pie__contacto { grid-column: 1 / -1; order: -1; } }
-  @media (max-width: 700px) {
-    .pie__cols { grid-template-columns: 1fr; gap: 0; }
-    .pie__contacto { margin-bottom: 24px; }
-    .pie__col { border-bottom: 1px solid rgba(255, 255, 255, 0.22); }
-    .pie__col summary { margin: 0; padding: 18px 0; cursor: pointer; }
-    .pie__col summary :global(svg) { display: block; transition: transform 0.3s; }
-    .pie__col[open] summary :global(svg) { transform: rotate(90deg); }
-    .pie__col ul { padding-bottom: 18px; }
-  }
-</style>

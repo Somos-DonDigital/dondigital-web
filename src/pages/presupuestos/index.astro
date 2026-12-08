@@ -1,24 +1,28 @@
 ---
-/** /presupuestos/: punto de partida a las calculadoras. */
+/**
+ * /presupuestos/: punto de partida a las calculadoras. Los servicios sin
+ * calculadora (branding) abren el modal de presupuesto con el servicio elegido.
+ */
 import Base from '../../layouts/Base.astro';
 import Icono from '../../components/Icono.astro';
+import Faq from '../../components/Faq.astro';
 import { especial } from '../../lib/contenido.js';
 const p = especial('presupuestos');
 ---
 <Base title={p.seo.t} description={p.seo.d} ogTitle={p.seo.ogt || p.seo.t} ogDescription={p.seo.ogd || p.seo.d} ogImage={p.seo.og || undefined} ldCrudo={p.seo.ld}>
   <section class="phero">
     <div class="wrap">
-      <h1 class="h1 pr__h1" data-a="aparece">Pongamos números <em>a tu proyecto digital.</em></h1>
-      <p class="lead pr__lead" data-a="aparece">Te damos una base clara para que sepas qué necesitas, cuánto implica y cómo podemos crecer contigo. No son precios cerrados, pero sí una referencia para saber si estamos en el mismo punto.</p>
+      <h1 class="h1 h1-pagina max-w-[18ch]" data-a="aparece">Pongamos números <em>a tu proyecto digital.</em></h1>
+      <p class="lead mt-6" data-a="aparece">Te damos una base clara para que sepas qué necesitas, cuánto implica y cómo podemos crecer contigo. No son precios cerrados, pero sí una referencia para saber si estamos en el mismo punto.</p>
     </div>
   </section>
   <section class="sec">
     <div class="wrap rejilla rejilla--2">
       {p.servicios.map((s: any) => (
-        <a class="caja pr__s" href={s.href || '#'} data-accion={s.href ? undefined : 'presupuesto'} data-servicio={s.href ? undefined : 'Branding y logotipo'} data-r>
-          <h2 class="h2 pr__t">{s.t}</h2>
-          {s.d.map((t: string) => <p>{t}</p>)}
-          <span class="pr__ir">{s.href ? 'Calcular presupuesto' : 'Pedir presupuesto'} <Icono n="flecha" t={18} grosor={2} /></span>
+        <a class="caja flex min-h-[300px] flex-col gap-3 transition-colors duration-300 hover:bg-azul-s" href={s.href || '#'} data-accion={s.href ? undefined : 'presupuesto'} data-servicio={s.href ? undefined : 'Branding y logotipo'} data-r>
+          <h2 class="h2 text-[clamp(28px,2.6vw,44px)]">{s.t}</h2>
+          {s.d.map((t: string) => <p class="text-tinta-2">{t}</p>)}
+          <span class="mt-auto inline-flex items-center gap-2 font-bold text-azul">{s.href ? 'Calcular presupuesto' : 'Pedir presupuesto'} <Icono n="flecha" t={18} grosor={2} /></span>
         </a>
       ))}
     </div>
@@ -26,24 +30,7 @@ const p = especial('presupuestos');
   <section class="sec sec--gris">
     <div class="wrap">
       <div class="cabeza" data-r><div class="cabeza__titulo"><h2 class="h2">Preguntas frecuentes <em>sobre los presupuestos.</em></h2></div></div>
-      <div class="faq">{p.faq.map((f: any) => <details class="faq__i" data-r><summary><span set:html={f.q} /><Icono n="der" t={18} grosor={2} /></summary><div class="faq__a">{f.a.map((t: string) => <p set:html={t} />)}</div></details>)}</div>
+      <Faq items={p.faq} />
     </div>
   </section>
 </Base>
-<style>
-  .phero { background: var(--gris); padding-block: clamp(140px, 13vw, 200px) clamp(56px, 6vw, 96px); }
-  .pr__h1 { font-size: clamp(40px, 4.8vw, 88px); line-height: 1.04; max-width: 18ch; }
-  .pr__lead { margin-top: 24px; }
-  .pr__s { display: flex; flex-direction: column; gap: 12px; min-height: 300px; transition: background 0.3s; }
-  .pr__s:hover { background: var(--azul-s); }
-  .pr__t { font-size: clamp(28px, 2.6vw, 44px); }
-  .pr__s p { color: var(--tinta-2); }
-  .pr__ir { margin-top: auto; display: inline-flex; gap: 8px; align-items: center; font-weight: 700; color: var(--azul); }
-  .faq { border-top: 1px solid var(--linea); max-width: 1040px; }
-  .faq__i { border-bottom: 1px solid var(--linea); }
-  .faq__i summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 24px 0; font-size: clamp(18px, 1.4vw, 22px); font-weight: 600; }
-  .faq__i summary::-webkit-details-marker { display: none; }
-  .faq__i summary :global(svg) { flex: none; transition: transform 0.3s; color: var(--azul); }
-  .faq__i[open] summary :global(svg) { transform: rotate(90deg); }
-  .faq__a { padding: 0 0 26px; color: var(--tinta-2); display: grid; gap: 10px; }
-</style>

@@ -3,11 +3,14 @@
  * Plantilla base de todas las páginas.
  *
  * - SEO: title, description, canonical, Open Graph y JSON-LD por página.
- * - Vista previa (GitHub Pages): añade noindex para no competir con dondigital.es.
- * - Terceros: Cookiebot primero (bloquea lo demás hasta el consentimiento) y
- *   después GTM con Consent Mode v2 en «denied» por defecto. Nuestro código no
- *   escribe cookies ni localStorage.
+ *   El JSON-LD de WordPress (Rank Math) llega en texto (ldCrudo) y se publica tal cual.
+ * - Vistas previas: noindex y sin terceros (ver astro.config.mjs).
+ * - Terceros en producción: primero el Consent Mode por defecto, después Cookiebot
+ *   (bloquea lo demás hasta el consentimiento) y por último GTM (GA4 y píxel de Meta).
+ *   Nuestro código no escribe cookies ni localStorage (ISO 27001).
  * - Tipografía servida desde el propio dominio (sin Google Fonts).
+ * - El contenido es una tarjeta blanca sobre el azul de fondo; el pie queda debajo
+ *   y se descubre al llegar al final (ver scripts/animaciones.js).
  */
 import '@fontsource-variable/inter-tight/wght.css';
 import '../styles/global.css';
@@ -20,18 +23,23 @@ interface Props {
   description: string;
   ogTitle?: string;
   ogDescription?: string;
+  /** Ruta relativa a dondigital.es o URL completa */
   ogImage?: string;
+  /** JSON-LD generado aquí (objetos) */
   jsonLd?: object[];
   /** JSON-LD tal cual venía de WordPress (Rank Math), en texto */
   ldCrudo?: string[];
-  /** Canonical distinto de la propia URL (p. ej. /blog/page/2/ → /blog/) */
+  /** Canonical distinto de la propia URL */
   canonico?: string;
+  /** Fechas de publicación y modificación de las entradas del blog */
   articulo?: { publicado?: string; modificado?: string };
 }
-const { title, description, ogTitle = title, ogDescription = description, ogImage = 'img/og-dondigital.jpg', jsonLd = [], ldCrudo = [], canonico, articulo } = Astro.props;
-const esPages = import.meta.env.ES_PAGES;
+/** Imagen para compartir cuando la página no trae la suya (la de la home de WordPress) */
+const OG_POR_DEFECTO = 'https://dondigital.es/wp-content/uploads/2026/10/dondigital-agencia-marketing-digital-web-informatica.jpg';
+const { title, description, ogTitle = title, ogDescription = description, ogImage = OG_POR_DEFECTO, jsonLd = [], ldCrudo = [], canonico, articulo } = Astro.props;
+const esPrevia = import.meta.env.ES_PAGES;
 const B = import.meta.env.BASE_URL;
-// Canonical siempre a producción, también en la vista previa
+// El canonical apunta siempre a producción, también en las vistas previas
 const canonical = new URL(canonico ?? Astro.url.pathname.replace(B, '/'), 'https://dondigital.es').href;
 ---
 <!doctype html>
@@ -42,9 +50,11 @@ const canonical = new URL(canonico ?? Astro.url.pathname.replace(B, '/'), 'https
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
-  {esPages
+  {esPrevia
     ? <meta name="robots" content="noindex, nofollow" />
     : <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />}
+
+  {/* Open Graph y tarjeta de X */}
   <meta property="og:type" content={articulo ? 'article' : 'website'} />
   <meta property="og:locale" content="es_ES" />
   <meta property="og:site_name" content={EMPRESA.nombre} />
@@ -53,34 +63,42 @@ const canonical = new URL(canonico ?? Astro.url.pathname.replace(B, '/'), 'https
   <meta property="og:url" content={canonical} />
   <meta property="og:image" content={ogImage.startsWith('http') ? ogImage : new URL(ogImage, 'https://dondigital.es/').href} />
   <meta name="twitter:card" content="summary_large_image" />
+  {articulo?.publicado && <meta property="article:published_time" content={articulo.publicado} />}
+  {articulo?.modificado && <meta property="article:modified_time" content={articulo.modificado} />}
+
   <link rel="icon" href={`${B}favicon.svg`} type="image/svg+xml" />
+  <meta name="theme-color" content="#3771CB" />
   {/* Estados iniciales de las animaciones antes de pintar (archivo propio: la CSP no permite JS en línea) */}
   <script is:inline src={`${B}js/anim.js`}></script>
-  <meta name="theme-color" content="#3771CB" />
 
-  {!esPages && (
+  {!esPrevia && (
     <>
-      {/* 1. Consent Mode por defecto (antes que cualquier etiqueta). Archivo propio: sin JS en línea. */}
+      {/* 1. Consent Mode v2: todo denegado por defecto */}
       <script is:inline src={`${B}js/consentimiento.js`}></script>
-      {/* 2. Cookiebot: bloquea scripts marcados hasta que el usuario acepta */}
+      {/* 2. Cookiebot: bloquea los scripts marcados hasta que el usuario acepta */}
       <script is:inline id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid={EMPRESA.cookiebot} data-blockingmode="auto"></script>
-      {/* 3. Google Tag Manager (GA4 y píxel se gestionan dentro de GTM) */}
+      {/* 3. Google Tag Manager (GA4 y píxel de Meta se gestionan dentro) */}
       <script is:inline src={`${B}js/gtm.js`} data-gtm={EMPRESA.gtm}></script>
     </>
   )}
 
-  {articulo?.publicado && <meta property="article:published_time" content={articulo.publicado} />}
-  {articulo?.modificado && <meta property="article:modified_time" content={articulo.modificado} />}
+  {/* Datos estructurados */}
   {jsonLd.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
   {ldCrudo.map((d) => <script type="application/ld+json" set:html={d} />)}
 </head>
 <body>
-  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  {/* Enlace para saltar al contenido con el teclado: solo se ve al recibir el foco */}
+  <a class="absolute -top-20 left-4 z-[100] rounded-full bg-oscuro px-5 py-3.5 font-bold text-white transition-[top] duration-200 focus:top-4" href="#contenido">Saltar al contenido</a>
+
   <Cabecera />
-  <main id="contenido"><slot /></main>
+
+  {/* Tarjeta blanca del contenido, redondeada por abajo sobre el azul del pie */}
+  <main id="contenido" class="relative z-[1] overflow-clip rounded-b-[var(--marco)] bg-white"><slot /></main>
+
   <Pie />
+
   <script>
-    // Interacción común y animaciones (GSAP + Lenis). Sin cookies ni localStorage.
+    // Interacción común (cabecera, menú, modales) y animaciones (GSAP + Lenis).
     import { iniciarUI } from '../scripts/ui.js';
     import { iniciarAnimaciones } from '../scripts/animaciones.js';
     iniciarUI();

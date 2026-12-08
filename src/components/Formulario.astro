@@ -1,18 +1,34 @@
 ---
 /**
  * Formulario de solicitud en la propia página (contacto y calculadoras).
- * Valida en el navegador y muestra el acuse con SweetAlert. Hasta que se conecte
- * el envío a MADOS (endpoint PHP en LucusHost) NO envía ni guarda nada.
- *  - planes: opciones del plan (radio), opcional
- *  - extras: casillas de extras, opcional
- *  - presupuesto: desplegable de presupuesto aproximado (contacto)
+ *
+ * Valida en el navegador y muestra el acuse con SweetAlert (scripts/avisos.js).
+ * Hasta que se conecte el envío a MADOS (endpoint PHP en LucusHost) NO envía
+ * ni guarda nada.
+ *
+ * Props:
+ *  - id:          prefijo de los id de los campos (único en la página)
+ *  - origen:      URL desde la que se envía (irá con el lead a MADOS)
+ *  - planes:      opciones de plan en píldoras (radio); se marca la segunda
+ *  - extras:      casillas de extras en píldoras
+ *  - presupuesto: añade el desplegable de presupuesto aproximado
+ *  - servicio:    pide «Servicio que te interesa» en vez de marca, sector y web
+ *  - boton:       texto del botón de envío
  */
+import { EMPRESA } from '../data/empresa.js';
 interface Props { id: string; origen: string; planes?: string[]; extras?: string[]; presupuesto?: boolean; servicio?: boolean; boton?: string }
 const { id, origen, planes = [], extras = [], presupuesto = false, servicio = false, boton = 'Enviar solicitud' } = Astro.props;
 const B = import.meta.env.BASE_URL;
+
+/** Píldora seleccionable (radio o casilla oculta + etiqueta visible) */
+const pildora = 'inline-flex h-11 cursor-pointer items-center rounded-full border border-linea px-[18px] text-[14px] font-semibold transition-all duration-200 peer-checked:border-azul peer-checked:bg-azul peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-azul';
+/** Grupo de píldoras con su título */
+const grupo = 'm-0 flex flex-wrap gap-2.5 border-0 p-0';
+const leyenda = 'mb-2.5 text-[14px] font-bold';
 ---
-<form class="fsol" id={id} data-formulario={origen} novalidate>
-  <div class="fsol__g">
+<form class="grid gap-[18px] rounded-xl bg-white p-[clamp(24px,3.4vw,48px)]" id={id} data-formulario={origen} novalidate>
+  {/* Datos de contacto en dos columnas (una en móvil) */}
+  <div class="grid grid-cols-2 gap-x-[18px] gap-y-4 max-md:grid-cols-1">
     <div class="campo"><label for={`${id}-n`}>Nombre*</label><input id={`${id}-n`} name="nombre" autocomplete="name" required /></div>
     <div class="campo"><label for={`${id}-e`}>Correo electrónico*</label><input id={`${id}-e`} name="email" type="email" autocomplete="email" required /></div>
     <div class="campo"><label for={`${id}-t`}>Teléfono*</label><input id={`${id}-t`} name="tel" type="tel" autocomplete="tel" required /></div>
@@ -23,36 +39,33 @@ const B = import.meta.env.BASE_URL;
     {!servicio && <div class="campo"><label for={`${id}-w`}>¿Tienes web? Pon la dirección</label><input id={`${id}-w`} name="web_actual" type="url" placeholder="https://" /></div>}
     {presupuesto && (
       <div class="campo"><label for={`${id}-p`}>Presupuesto aproximado*</label>
-        <select id={`${id}-p`} name="presupuesto" required><option value="">Selecciona</option><option>Menos de 1.000 €</option><option>1.000 € – 5.000 €</option><option>5.000 € – 10.000 €</option><option>Más de 10.000 €</option></select></div>
+        <select id={`${id}-p`} name="presupuesto" required>
+          <option value="">Selecciona</option><option>Menos de 1.000 €</option><option>1.000 € – 5.000 €</option><option>5.000 € – 10.000 €</option><option>Más de 10.000 €</option>
+        </select>
+      </div>
     )}
   </div>
+
   {planes.length > 0 && (
-    <fieldset class="fsol__op"><legend>Plan que más se parece a tu proyecto</legend>
-      {planes.map((p, i) => <label class="opc"><input type="radio" name="plan" value={p} checked={i === 1} /><span>{p}</span></label>)}
+    <fieldset class={grupo}><legend class={leyenda}>Plan que más se parece a tu proyecto</legend>
+      {planes.map((p, i) => <label class="relative"><input class="peer absolute opacity-0" type="radio" name="plan" value={p} checked={i === 1} /><span class={pildora}>{p}</span></label>)}
     </fieldset>
   )}
   {extras.length > 0 && (
-    <fieldset class="fsol__op"><legend>Extras</legend>
-      {extras.map((x) => <label class="opc"><input type="checkbox" name="extras" value={x} /><span>{x}</span></label>)}
+    <fieldset class={grupo}><legend class={leyenda}>Extras</legend>
+      {extras.map((x) => <label class="relative"><input class="peer absolute opacity-0" type="checkbox" name="extras" value={x} /><span class={pildora}>{x}</span></label>)}
     </fieldset>
   )}
+
   <div class="campo"><label for={`${id}-msg`}>Cuéntanos brevemente qué necesitas*</label><textarea id={`${id}-msg`} name="mensaje" required></textarea></div>
+
+  {/* Antispam: si un robot rellena este campo, el envío se ignora */}
   <div class="trampa" aria-hidden="true"><label>Web <input name="web" tabindex="-1" autocomplete="off" /></label></div>
+
   <label class="check"><input type="checkbox" name="privacidad" required /><span>He leído y acepto la <a href={`${B}politica-de-privacidad-y-aviso-legal/`}>política de privacidad y el aviso legal</a>.</span></label>
-  <div class="acciones"><button class="btn btn--azul" type="submit">{boton}</button><span class="fsol__tel">o llámanos al <a href="tel:+34856308562">856 30 85 62</a></span></div>
+
+  <div class="acciones">
+    <button class="btn btn--azul" type="submit">{boton}</button>
+    <span class="text-[15px] text-tinta-2">o llámanos al <a class="font-bold text-tinta" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+  </div>
 </form>
-<style>
-  .fsol { display: grid; gap: 18px; background: #fff; border-radius: var(--r-xl); padding: clamp(24px, 3.4vw, 48px); }
-  .fsol__g { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 18px; }
-  @media (max-width: 700px) { .fsol__g { grid-template-columns: 1fr; } }
-  .fsol__op { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
-  .fsol__op legend { font-size: 14px; font-weight: 700; margin-bottom: 10px; }
-  .opc { position: relative; }
-  .opc input { position: absolute; opacity: 0; }
-  .opc span { display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--linea); font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
-  .opc input:checked + span { background: var(--azul); border-color: var(--azul); color: #fff; }
-  .opc input:focus-visible + span { outline: 3px solid var(--azul); outline-offset: 2px; }
-  .fsol__tel { color: var(--tinta-2); font-size: 15px; }
-  .fsol__tel a { color: var(--tinta); font-weight: 700; }
-  [aria-invalid='true'] { border-color: #b3261e !important; }
-</style>
