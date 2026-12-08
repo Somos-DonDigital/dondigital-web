@@ -2,7 +2,7 @@
 /**
  * Home de dondigital.es
  * Sistema de la web del Puerto de Benalmádena (GSAP + Lenis, SweetAlert2, píldoras, ancho amplio).
- * Orden: hero → logos → servicios (índice) → proyectos → Kit Digital → opiniones → pie («¿Hablamos?»).
+ * Orden: hero → logos → servicios (índice) → proyectos → opiniones → pie («¿Hablamos?»).
  * Title, description y JSON-LD mantienen los de la web actual (inventario del 27/11/2026).
  */
 import Base from '../layouts/Base.astro';
@@ -182,22 +182,6 @@ const B = import.meta.env.BASE_URL;
     </div>
   </section>
 
-  <!-- KIT DIGITAL -->
-  <section class="sec" id="kit" aria-labelledby="t-kit">
-    <div class="wrap">
-      <div class="kit sobre-azul" data-r>
-        <div class="kit__txt">
-          <h2 id="t-kit" class="h2">Somos agentes digitalizadores. <em>Usa tu bono con nosotros.</em></h2>
-          <div class="kit__ue"><img src={`${B}img/kd-ue.webp`} width="1000" height="77" alt="Financiado por la Unión Europea, NextGenerationEU, Gobierno de España, Red.es y Plan de Recuperación" loading="lazy" /></div>
-        </div>
-        <div class="kit__opc">
-          <button type="button" class="kit__op" data-accion="presupuesto" data-servicio="Kit Digital"><b>Ya tengo el bono</b><span>Firmamos el acuerdo, hacemos el proyecto y lo justificamos. No adelantas lo que cubre el bono.</span><Icono n="diagonal" /></button>
-          <button type="button" class="kit__op" data-accion="presupuesto" data-servicio="Kit Digital"><b>Todavía no lo he pedido</b><span>Comprobamos si puedes pedirlo y te avisamos cuando se abra el plazo.</span><Icono n="diagonal" /></button>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- OPINIONES (texto real de Google) -->
   <section class="sec" id="opiniones" aria-labelledby="t-op">
     <div class="wrap">
@@ -301,17 +285,4 @@ const B = import.meta.env.BASE_URL;
     .fila__img { display: none; }
   }
 
-  /* Kit Digital: bloque azul propio */
-  .kit { background: var(--azul); color: #fff; border-radius: var(--r-xl); padding: clamp(32px, 5vw, 88px); display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 96px); align-items: center; }
-  .kit__ue { margin-top: clamp(28px, 3vw, 44px); background: #fff; border-radius: 999px; padding: 14px 24px; display: inline-flex; max-width: 100%; }
-  .kit__ue img { width: min(440px, 100%); }
-  .kit__opc { display: grid; gap: 12px; }
-  .kit__op { position: relative; display: grid; gap: 8px; text-align: left; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.25); border-radius: var(--r-m); padding: 26px 72px 26px 28px; color: #fff; cursor: pointer; transition: background 0.3s, color 0.3s; }
-  .kit__op b { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
-  .kit__op span { color: rgba(255, 255, 255, 0.82); font-size: 15px; line-height: 1.55; }
-  .kit__op :global(svg) { position: absolute; right: 26px; top: 28px; transition: transform 0.4s var(--ease); }
-  .kit__op:hover { background: #fff; color: var(--azul); }
-  .kit__op:hover span { color: var(--tinta-2); }
-  .kit__op:hover :global(svg) { transform: rotate(45deg); }
-  @media (max-width: 900px) { .kit { grid-template-columns: 1fr; } }
 </style>
