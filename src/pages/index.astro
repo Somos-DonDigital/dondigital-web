@@ -55,13 +55,13 @@ const jsonLd = [
 ];
 
 const servicios = [
-  { img: 'mk-arcoiris-tienda-portatil', w: 1410, h: 1000, t: 'Diseño web', e: 'y tiendas online', subs: ['Diseño web', 'Tiendas online', 'Mantenimiento web'], s: 'Diseño web' },
-  { img: 'g-rentmacon-obra', w: 1501, h: 1000, t: 'SEO', e: 'y publicidad', subs: ['Posicionamiento SEO', 'Google Ads', 'Meta Ads'], s: 'Posicionamiento SEO' },
-  { img: 'g-andalus-fundas', w: 2327, h: 1000, t: 'Branding', e: 'y logotipo', subs: ['Logotipo', 'Identidad visual', 'Papelería'], s: 'Branding y logotipo' },
-  { img: 'mk-fpc-camiseta', w: 897, h: 1000, t: 'Vídeo', e: 'y redes sociales', subs: ['Reels', 'Gestión de redes', 'Producción audiovisual'], s: 'Vídeos y redes sociales' },
-  { img: 'ciberseguridad', w: 1200, h: 800, t: 'Informática', e: 'y ciberseguridad', subs: ['Mantenimiento', 'Copias de seguridad', 'Soporte por tickets'], s: 'Informática y ciberseguridad' },
-  { img: 'tienda-ia', w: 1536, h: 1024, t: 'Inteligencia', e: 'artificial', subs: ['Asistentes con IA', 'Automatización', 'Formación'], s: 'Inteligencia artificial' },
-  { img: 'equipo', w: 1536, h: 1024, t: 'Protección', e: 'de datos', subs: ['DPD certificado', 'Documentación RGPD', 'Desde 475 € al año'], s: 'Protección de datos (DPO)' },
+  { t: 'Diseño web', e: 'y tiendas online', subs: ['Diseño web', 'Tiendas online', 'Mantenimiento web'], s: 'Diseño web' },
+  { t: 'SEO', e: 'y publicidad', subs: ['Posicionamiento SEO', 'Google Ads', 'Meta Ads'], s: 'Posicionamiento SEO' },
+  { t: 'Branding', e: 'y logotipo', subs: ['Logotipo', 'Identidad visual', 'Papelería'], s: 'Branding y logotipo' },
+  { t: 'Vídeo', e: 'y redes sociales', subs: ['Reels', 'Gestión de redes', 'Producción audiovisual'], s: 'Vídeos y redes sociales' },
+  { t: 'Informática', e: 'y ciberseguridad', subs: ['Mantenimiento', 'Copias de seguridad', 'Soporte por tickets'], s: 'Informática y ciberseguridad' },
+  { t: 'Inteligencia', e: 'artificial', subs: ['Asistentes con IA', 'Automatización', 'Formación'], s: 'Inteligencia artificial' },
+  { t: 'Protección', e: 'de datos', subs: ['DPD certificado', 'Documentación RGPD', 'Desde 475 € al año'], s: 'Protección de datos (DPO)' },
 ];
 
 const proyectos = [
@@ -122,7 +122,7 @@ const B = import.meta.env.BASE_URL;
     </div>
   </section>
 
-  <!-- SERVICIOS: índice numerado; al pasar el ratón aparece el trabajo -->
+  <!-- SERVICIOS: índice numerado; al pasar el ratón la fila se tiñe de azul -->
   <section class="sec" id="servicios" aria-labelledby="t-serv">
     <div class="wrap">
       <div class="cabeza" data-r>
@@ -141,7 +141,6 @@ const B = import.meta.env.BASE_URL;
               <span class="fila__t d">{m.t} <em>{m.e}</em></span>
               <span class="fila__subs">{m.subs.join(' · ')}</span>
               <span class="fila__flecha"><Icono n="diagonal" /></span>
-              <span class="fila__img" aria-hidden="true"><Foto src={m.img} w={m.w} h={m.h} alt="" /></span>
             </button>
           </li>
         ))}
@@ -261,28 +260,27 @@ const B = import.meta.env.BASE_URL;
   .colab__pista li { flex: 0 0 auto; height: 84px; display: flex; align-items: center; }
   .colab__pista img { height: calc(44px * var(--e)); width: auto; filter: grayscale(1); opacity: 0.65; }
 
-  /* Servicios: índice numerado. Al pasar el ratón, la fila se tiñe y aparece el trabajo */
+  /* Servicios: índice numerado. Al pasar el ratón la fila se tiñe de azul y el texto pasa a blanco */
   .indice { border-top: 1px solid var(--linea); }
   .indice li { border-bottom: 1px solid var(--linea); }
-  .fila { position: relative; width: 100%; display: grid; grid-template-columns: 72px minmax(0, 1.4fr) minmax(0, 1fr) 56px; align-items: center; gap: 24px; padding: clamp(22px, 2.4vw, 36px) 0; background: none; border: 0; text-align: left; cursor: pointer; color: var(--tinta); transition: padding 0.5s var(--ease); }
-  .fila__n { font-size: 14px; font-weight: 700; color: var(--azul); }
+  .fila { position: relative; isolation: isolate; width: 100%; display: grid; grid-template-columns: 72px minmax(0, 1.4fr) minmax(0, 1fr) 56px; align-items: center; gap: 24px; padding: clamp(22px, 2.4vw, 36px) 0; background: none; border: 0; text-align: left; cursor: pointer; color: var(--tinta); transition: color 0.35s, padding 0.5s var(--ease); }
+  .fila::before { content: ''; position: absolute; z-index: -1; inset: 0 calc(-1 * clamp(16px, 2vw, 32px)); background: var(--azul); border-radius: var(--r-m); transform: scaleY(0); transform-origin: 50% 100%; transition: transform 0.5s var(--ease); }
+  .fila__n { font-size: 14px; font-weight: 700; color: var(--azul); transition: color 0.35s; }
   .fila__t { font-size: clamp(30px, 3.4vw, 60px); line-height: 1.02; transition: transform 0.5s var(--ease); }
-  .fila__subs { font-size: 15px; color: var(--tinta-2); }
+  .fila__t em { transition: color 0.35s; }
+  .fila__subs { font-size: 15px; color: var(--tinta-2); transition: color 0.35s; }
   .fila__flecha { justify-self: end; width: 56px; height: 56px; border-radius: 50%; border: 1px solid var(--linea); display: grid; place-items: center; transition: transform 0.4s var(--ease), background 0.3s, color 0.3s, border-color 0.3s; }
-  .fila__img { position: absolute; z-index: 2; right: 18%; top: 50%; width: clamp(220px, 20vw, 340px); aspect-ratio: 4 / 3; border-radius: var(--r-l); overflow: hidden; pointer-events: none; opacity: 0; transform: translate(0, -50%) rotate(-4deg) scale(0.85); transition: opacity 0.35s, transform 0.6s var(--ease); box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.45); }
-  .fila__img :global(img) { width: 100%; height: 100%; object-fit: cover; }
   @media (hover: hover) {
+    .fila:hover { color: #fff; }
+    .fila:hover::before { transform: scaleY(1); }
+    .fila:hover .fila__n, .fila:hover .fila__t em, .fila:hover .fila__subs { color: rgba(255, 255, 255, 0.8); }
     .fila:hover .fila__t { transform: translateX(14px); }
-    .fila:hover .fila__flecha { background: var(--azul); border-color: var(--azul); color: #fff; transform: rotate(45deg); }
-    .fila:hover .fila__img { opacity: 1; transform: translate(0, -50%) rotate(-4deg) scale(1); }
-    .fila:hover .fila__subs { opacity: 0; }
-    .fila__subs { transition: opacity 0.3s; }
+    .fila:hover .fila__flecha { background: #fff; border-color: #fff; color: var(--azul); transform: rotate(45deg); }
   }
   @media (max-width: 900px) {
     .fila { grid-template-columns: 40px minmax(0, 1fr) 44px; gap: 6px 14px; }
     .fila__subs { grid-column: 2; grid-row: 2; font-size: 14px; }
     .fila__flecha { grid-column: 3; grid-row: 1 / 3; width: 44px; height: 44px; }
-    .fila__img { display: none; }
   }
 
 </style>
