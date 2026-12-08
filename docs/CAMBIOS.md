@@ -79,3 +79,7 @@
 ## Burbujas de la cabecera propias de cada página
 - ajustes.py (CHIPS y CHIPS_CIUDAD): pregunta del cliente, respuesta, ventaja y, solo con dato real, una cifra (N.º 1 Rentmacon, AEPD-DPD, partner ThreatDown y LastPass, agentes digitalizadores). Ya no hay dos páginas con las mismas.
 - Pendiente: foto propia para cada página (ahora varias comparten foto o no tienen).
+
+## Home: sección partner ThreatDown
+- Nueva sección azul entre servicios y opiniones: partners de ThreatDown (y LastPass), con botón «Proteger mi empresa» a /ciberseguridad-para-empresas/ y «o llámanos».
+- El logo oficial se pone dejando el archivo en public/img/partners/threatdown.svg; mientras no esté, sale el nombre en texto.
