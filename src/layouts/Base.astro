@@ -49,6 +49,8 @@ const canonical = new URL(Astro.url.pathname.replace(B, '/'), 'https://dondigita
   <meta property="og:image" content={ogImage.startsWith('http') ? ogImage : new URL(ogImage, 'https://dondigital.es/').href} />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href={`${B}favicon.svg`} type="image/svg+xml" />
+  {/* Estados iniciales de las animaciones antes de pintar (archivo propio: la CSP no permite JS en línea) */}
+  <script is:inline src={`${B}js/anim.js`}></script>
   <meta name="theme-color" content="#3771CB" />
 
   {!esPages && (
@@ -69,5 +71,12 @@ const canonical = new URL(Astro.url.pathname.replace(B, '/'), 'https://dondigita
   <Cabecera />
   <main id="contenido"><slot /></main>
   <Pie />
+  <script>
+    // Interacción común y animaciones (GSAP + Lenis). Sin cookies ni localStorage.
+    import { iniciarUI } from '../scripts/ui.js';
+    import { iniciarAnimaciones } from '../scripts/animaciones.js';
+    iniciarUI();
+    iniciarAnimaciones();
+  </script>
 </body>
 </html>

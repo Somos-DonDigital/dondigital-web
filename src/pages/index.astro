@@ -1,19 +1,13 @@
 ---
 /**
  * Home de dondigital.es
- * Orden: hero → logos → proyectos → servicios → IA → cómo trabajamos → Kit Digital → DPO → opiniones.
+ * Sistema de la web del Puerto de Benalmádena (GSAP + Lenis, SweetAlert2, píldoras, ancho amplio).
+ * Orden: hero → cinta → servicios → cifras → proyectos → cómo trabajamos → Kit Digital y DPO → opiniones → pie («¿Hablamos?»).
  * Title, description y JSON-LD mantienen los de la web actual (inventario del 27/11/2026).
  */
 import Base from '../layouts/Base.astro';
-import Hero from '../components/Hero.astro';
-import Logos from '../components/Logos.astro';
-import Proyectos from '../components/Proyectos.astro';
-import Servicios from '../components/Servicios.astro';
-import IA from '../components/IA.astro';
-import Proceso from '../components/Proceso.astro';
-import KitDigital from '../components/KitDigital.astro';
-import DPO from '../components/DPO.astro';
-import Opiniones from '../components/Opiniones.astro';
+import Icono from '../components/Icono.astro';
+import Foto from '../components/Foto.astro';
 import { EMPRESA } from '../data/empresa.js';
 
 const title = 'Agencia de marketing digital, web e informática | DonDigital';
@@ -59,20 +53,364 @@ const jsonLd = [
     publisher: { '@id': 'https://dondigital.es/#organization' },
   },
 ];
+
+const servicios = [
+  { img: 'mk-arcoiris-tienda-portatil', w: 1410, h: 1000, alt: 'Tienda online de Creaciones Arcoíris en un portátil', eb: 'Diseño web y tiendas online', t: 'Webs que <em>venden.</em>', s: 'Diseño web', grande: true, pos: '50% 60%' },
+  { img: 'g-rentmacon-obra', w: 1501, h: 1000, alt: 'Maquinaria de Rentmacon en obra', eb: 'SEO y publicidad', t: 'Primeros <em>en Google</em>', s: 'Posicionamiento SEO' },
+  { img: 'g-andalus-fundas', w: 2327, h: 1000, alt: 'Fundas de gafas con la identidad de Óptica Andalus', eb: 'Branding', t: 'Marcas <em>con carácter</em>', s: 'Branding y logotipo', pos: '20% 50%' },
+  { img: 'ciberseguridad', w: 1200, h: 800, alt: 'Pantalla con un candado de seguridad', eb: 'Informática', t: 'Tu empresa, <em>siempre en marcha</em>', s: 'Informática y ciberseguridad' },
+  { img: 'tienda-ia', w: 1536, h: 1024, alt: 'Comercio atendiendo pedidos con ayuda de la IA', eb: 'Inteligencia artificial', t: 'La IA, <em>a trabajar</em>', s: 'Inteligencia artificial' },
+  { img: 'equipo', w: 1536, h: 1024, alt: 'Equipo de trabajo revisando documentación', eb: 'Protección de datos', t: 'Cumple <em>el RGPD</em>', s: 'Protección de datos (DPO)' },
+];
+
+const proyectos = [
+  { img: 'mk-arcoiris-tienda-portatil', w: 1410, h: 1000, alt: 'Tienda online de Creaciones Arcoíris', tipo: 'Tienda online', t: 'Creaciones Arcoíris', d: 'Tienda online de accesorios hechos a mano, con catálogo y pago integrado.' },
+  { img: 'mk-rentmacon-web-movil', w: 709, h: 1000, alt: 'Web de Rentmacon en un móvil', tipo: 'Marca, web y SEO', t: 'Rentmacon', d: 'Primeros en Google en alquiler de maquinaria en su zona.' },
+  { img: 'g-andalus-fundas', w: 2327, h: 1000, alt: 'Identidad de Óptica Andalus en fundas de gafas', tipo: 'Identidad visual', t: 'Óptica Andalus', d: 'Logotipo, isotipo, paleta y todas sus aplicaciones.', pos: '22% 50%' },
+  { img: 'mk-greennap-web-portatil', w: 1469, h: 1000, alt: 'Tienda online de Greennap en un portátil', tipo: 'Tienda online y SEO', t: 'Greennap', d: 'Tienda online con mantenimiento, posicionamiento y mejoras continuas.' },
+  { img: 'mk-ameller-tarjetas', w: 1514, h: 1000, alt: 'Tarjetas de visita de Ameller', tipo: 'Logotipo', t: 'Ameller', d: 'Una marca con carácter propio.' },
+  { img: 'mk-fpc-camiseta', w: 897, h: 1000, alt: 'Camiseta con la identidad de la Federación de Pádel de Ceuta', tipo: 'Identidad visual', t: 'Federación de Pádel de Ceuta', d: 'Identidad corporativa y sus aplicaciones.' },
+];
+
+const pasos = [
+  ['Nos cuentas qué necesitas', 'Por el formulario o por teléfono.'],
+  ['Videollamada de 15 minutos', 'Conocemos tu negocio y lo que quieres conseguir.'],
+  ['Te presentamos la propuesta', 'Por videollamada, con tus dudas resueltas en el momento.'],
+  ['Empezamos', 'Y seguimos a tu lado cuando está terminado.'],
+];
+
+const opiniones = [
+  { t: 'Se han encargado de todo: definir el nombre de la empresa, el logotipo, todo el material publicitario, la página web y las redes sociales.', a: 'Rentmacon Ibérica', s: 'Marca, web, redes e informática' },
+  { t: 'Hoy podemos decir que contamos con una marca sólida y una presencia digital que transmite la confianza y cercanía que queremos dar a nuestros clientes.', a: 'Témesis Abogados', s: 'Marca, web y redes sociales' },
+  { t: 'Gabriel lleva el mantenimiento de mi ordenador, también me hace revisiones periódicas y controla la seguridad.', a: 'Eloisa Corona', s: 'Mantenimiento informático' },
+];
+
+const cinta = ['Diseño web', 'Posicionamiento SEO', 'Branding', 'Informática', 'Inteligencia artificial', 'Protección de datos'];
+const logos = [
+  ['puerto-benalmadena-muro', 400, 400, 'Puerto Deportivo de Benalmádena', 1.45], ['optica-andalus', 4893, 1488, 'Óptica Andalus', 1], ['ameller', 1632, 350, 'Ameller', 0.85],
+  ['fpc', 1472, 358, 'Federación de Pádel de Ceuta', 0.95], ['rentmacon', 670, 68, 'Rentmacon', 0.5], ['greennap', 1004, 616, 'Greennap', 1.55], ['dialectia', 340, 92, 'Dialectia', 0.95],
+] as const;
+const B = import.meta.env.BASE_URL;
 ---
 <Base {title} {description} {ogTitle} {ogDescription} {ogImage} {jsonLd}>
-  <Hero />
-  <Logos />
-  <Proyectos />
-  <Servicios />
-  <IA />
-  <Proceso />
-  <KitDigital />
-  <DPO />
-  <Opiniones />
+
+  <!-- HERO: fondo gris claro de la primera web de DonDigital con la bombilla (isotipo en azul) -->
+  <section class="hero" aria-labelledby="t-hero">
+    <div class="hero__foto"><Foto src="bombilla" w={1215} h={1215} alt="Mano sosteniendo una bombilla con el isotipo de DonDigital" prioridad class="hero__img" /></div>
+    <div class="wrap hero__cont">
+      <p class="eb" data-a="aparece">Agencia de marketing digital e informática</p>
+      <h1 id="t-hero" class="h1"><span class="ln"><span data-a="linea">Impulsamos la transformación</span></span><span class="ln"><span data-a="linea">digital <em>de tu empresa.</em></span></span></h1>
+      <div class="hero__pie">
+        <div class="hero__texto" data-a="aparece">
+          <p>Diseño web, marketing, informática e inteligencia artificial con un solo equipo y un único interlocutor.</p>
+          <div class="acciones">
+            <button class="btn btn--azul" type="button" data-accion="presupuesto">Pide presupuesto <Icono n="flecha" t={18} grosor={2} /></button>
+            <a class="btn btn--linea" href="#servicios">Qué hacemos</a>
+          </div>
+        </div>
+        <a class="hero__nota solo-escritorio" href="#opiniones" data-a="aparece">
+          <span class="hero__n">5,0</span>
+          <span><span class="estrellas" aria-hidden="true">★★★★★</span><span class="hero__t">49 opiniones en Google</span></span>
+          <Icono n="diagonal" />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CINTA -->
+  <div class="cinta" aria-hidden="true">
+    <div class="cinta__pista d" data-a="cinta" data-dur="40">
+      {[...cinta, ...cinta, ...cinta, ...cinta].map((t, i) => <>{i % 2 ? <em>{t}</em> : <span>{t}</span>}<span class="cinta__sep">✦</span></>)}
+    </div>
+  </div>
+
+  <!-- SERVICIOS -->
+  <section class="sec" id="servicios" aria-labelledby="t-serv">
+    <div class="wrap">
+      <div class="cabeza" data-r>
+        <div class="cabeza__titulo">
+          <p class="eb">Servicios</p>
+          <h2 id="t-serv" class="h2">Todo lo que tu empresa necesita. <em>Con un solo equipo.</em></h2>
+        </div>
+        <div class="cabeza__lateral">
+          <p class="lead">Web, marca, posicionamiento, equipos, IA y protección de datos. Elige uno o combínalos.</p>
+          <button class="lnk" type="button" data-accion="presupuesto" style="background:none;border:0;border-bottom:2px solid var(--azul);cursor:pointer;padding:0 0 3px">Pide tu propuesta a medida</button>
+        </div>
+      </div>
+      <div class="planes">
+        {servicios.map((m) => (
+          <button type="button" class:list={['plan zoom', { 'plan--grande': m.grande }]} data-accion="presupuesto" data-servicio={m.s} data-a="foto">
+            <Foto src={m.img} w={m.w} h={m.h} alt={m.alt} pos={m.pos} />
+            <span class="plan__t">
+              <span>
+                <span class="eb eb--blanco">{m.eb}</span>
+                <span class="d plan__titulo" set:html={m.t} />
+              </span>
+              <span class="plan__flecha"><Icono n="diagonal" /></span>
+            </span>
+          </button>
+        ))}
+      </div>
+      <div class="cta-fin" data-r>
+        <button class="btn btn--azul" type="button" data-accion="presupuesto">Pide presupuesto <Icono n="flecha" t={18} grosor={2} /></button>
+        <span>o llámanos al <a class="tel" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CIFRAS -->
+  <section class="cifras sec--gris" aria-label="DonDigital en cifras">
+    <div class="wrap rejilla rejilla--3">
+      <div class="caja" data-r><span class="d num cifras__n" data-cuenta="5" data-dec="1">5,0</span><span class="cifras__e">Valoración media en Google</span></div>
+      <div class="caja" data-r><span class="d num cifras__n" data-cuenta="49">49</span><span class="cifras__e">Opiniones de clientes</span></div>
+      <div class="caja" data-r><span class="d num cifras__n" data-cuenta="12">12</span><span class="cifras__e">Servicios con un único interlocutor</span></div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section class="sec sec--gris" id="proyectos" aria-labelledby="t-proy">
+    <div class="wrap">
+      <div class="carrusel" data-carrusel>
+        <div class="carrusel__cab" data-r>
+          <div>
+            <p class="eb">Proyectos</p>
+            <h2 id="t-proy" class="h2">Así trabajamos. <em>Proyectos reales.</em></h2>
+          </div>
+          <div class="carrusel__flechas">
+            <button type="button" class="carrusel__btn" data-dir="-1" aria-label="Anterior"><Icono n="izq" grosor={2} /></button>
+            <button type="button" class="carrusel__btn" data-dir="1" aria-label="Siguiente"><Icono n="der" grosor={2} /></button>
+          </div>
+        </div>
+        <div class="carrusel__pista" role="region" aria-label="Proyectos" tabindex="0">
+          {proyectos.map((p) => (
+            <article class="tarjeta zoom proy" data-r>
+              <div class="tarjeta__foto"><Foto src={p.img} w={p.w} h={p.h} alt={p.alt} pos={p.pos} /></div>
+              <div class="tarjeta__cuerpo">
+                <p class="eb">{p.tipo}</p>
+                <h3 class="h3">{p.t}</h3>
+                <p class="tarjeta__texto">{p.d}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO TRABAJAMOS -->
+  <section class="sec" aria-labelledby="t-como">
+    <div class="wrap">
+      <div class="cabeza" data-r>
+        <div class="cabeza__titulo">
+          <p class="eb">Cómo trabajamos</p>
+          <h2 id="t-como" class="h2">Un solo equipo. <em>Un solo contacto.</em></h2>
+        </div>
+        <div class="cabeza__lateral"><p class="lead">Si buscas un proveedor, hay muchos. Si buscas un socio digital que conozca tu empresa de principio a fin, hablemos.</p></div>
+      </div>
+      <ol class="pasos rejilla rejilla--4">
+        {pasos.map(([t, d], i) => (
+          <li class="caja paso" data-r><span class="paso__n num">0{i + 1}</span><h3 class="h3">{t}</h3><p>{d}</p></li>
+        ))}
+      </ol>
+      <div class="cta-fin" data-r>
+        <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una videollamada <Icono n="flecha" t={18} grosor={2} /></button>
+        <span>o llámanos al <a class="tel" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- KIT DIGITAL Y DPO -->
+  <section class="sec sec--gris" id="kit" aria-labelledby="t-kit">
+    <div class="wrap">
+      <div class="cabeza" data-r>
+        <div class="cabeza__titulo">
+          <p class="eb">Ayudas y cumplimiento</p>
+          <h2 id="t-kit" class="h2">Aprovecha tu bono. <em>Cumple la ley sin complicaciones.</em></h2>
+        </div>
+      </div>
+      <div class="rejilla rejilla--2 ofertas">
+        <article class="oferta" data-r>
+          <div class="oferta__foto" data-a="foto"><Foto src="kit-digital" w={1536} h={1024} alt="Comerciante usando el ordenador en su tienda" /></div>
+          <div class="oferta__cuerpo">
+            <p class="eb">Kit Digital</p>
+            <h3 class="d oferta__t">Somos agentes digitalizadores. <em>Usa tu bono con nosotros.</em></h3>
+            <ul class="lista">
+              <li><Icono n="check" t={18} grosor={2.2} /><span><b>¿Ya tienes el bono?</b> Firmamos el acuerdo, hacemos el proyecto y lo justificamos. No adelantas lo que cubre el bono.</span></li>
+              <li><Icono n="check" t={18} grosor={2.2} /><span><b>¿Aún no lo has pedido?</b> Comprobamos si puedes pedirlo y te avisamos cuando se abra el plazo.</span></li>
+            </ul>
+            <img class="oferta__ue" src={`${B}img/kd-ue.webp`} width="1000" height="77" alt="Financiado por la Unión Europea, NextGenerationEU, Gobierno de España, Red.es y Plan de Recuperación" loading="lazy" />
+            <div class="acciones"><button class="btn btn--azul" type="button" data-accion="presupuesto" data-servicio="Kit Digital">Consultar mi bono</button></div>
+          </div>
+        </article>
+        <article class="oferta oferta--azul sobre-azul" data-r>
+          <div class="oferta__cuerpo">
+            <p class="eb">Protección de datos</p>
+            <h3 class="d oferta__t">Contrata tu DPO. <em>Cumple el RGPD sin preocuparte.</em></h3>
+            <p class="oferta__precio"><small>Desde</small><span class="d num">475 €</span><small>al año</small></p>
+            <ul class="lista">
+              <li><Icono n="check" t={18} grosor={2.2} /><span>DPD certificado (Esquema AEPD-DPD), nombrado ante la AEPD</span></li>
+              <li><Icono n="check" t={18} grosor={2.2} /><span>Toda la documentación para tu negocio y tu web</span></li>
+              <li><Icono n="check" t={18} grosor={2.2} /><span>Formación inicial y notas cada dos meses</span></li>
+            </ul>
+            <div class="acciones"><button class="btn btn--blanco" type="button" data-accion="presupuesto" data-servicio="Protección de datos (DPO)">Quiero contratar un DPO</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPINIONES (texto real de Google) -->
+  <section class="sec" id="opiniones" aria-labelledby="t-op">
+    <div class="wrap">
+      <div class="cabeza" data-r>
+        <div class="cabeza__titulo">
+          <p class="eb">Opiniones</p>
+          <h2 id="t-op" class="h2">Lo que dicen <em>nuestros clientes.</em></h2>
+        </div>
+        <div class="cabeza__lateral nota">
+          <span class="d nota__n">5,0</span>
+          <span><span class="estrellas" aria-hidden="true">★★★★★</span><span class="nota__t">49 opiniones en Google</span></span>
+        </div>
+      </div>
+      <div class="rejilla rejilla--3">
+        {opiniones.map((o) => (
+          <figure class="caja op" data-r>
+            <span class="estrellas" aria-hidden="true">★★★★★</span>
+            <blockquote>«{o.t}»</blockquote>
+            <figcaption><b>{o.a}</b><span>{o.s}</span></figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGOS -->
+  <section class="logos" aria-labelledby="t-logos">
+    <p class="eb wrap" id="t-logos" data-r>Empresas e instituciones que confían en DonDigital</p>
+    <div class="colab" data-r>
+      <ul class="colab__pista" data-a="cinta" data-dur="44">
+        {[...logos, ...logos].map(([f, w, h, n, e], i) => (
+          <li aria-hidden={i >= logos.length ? 'true' : undefined}><img src={`${B}img/logos/${f}.svg`} width={w} height={h} alt={i < logos.length ? n : ''} loading="lazy" style={`--e:${e}`} /></li>
+        ))}
+      </ul>
+    </div>
+  </section>
 </Base>
 
-<script>
-  // Interacción de la home (carruseles, cinta de logos, chat, cabecera). Sin cookies ni localStorage.
-  import '../scripts/home.js';
-</script>
+<style>
+  /* Hero */
+  .hero { position: relative; min-height: min(960px, 100svh); display: flex; flex-direction: column; justify-content: flex-end; background: #efefef; overflow: hidden; }
+  .hero__foto { position: absolute; right: max(0px, calc((100vw - var(--ancho)) / 2)); bottom: 0; width: min(56vw, 940px); height: 100%; display: flex; align-items: flex-end; justify-content: flex-end; }
+  .hero :global(.hero__img) { width: 100%; height: auto; max-height: 100%; object-fit: contain; object-position: bottom right; transform-origin: 70% 100%;
+    -webkit-mask-image: radial-gradient(80% 75% at 58% 62%, #000 62%, transparent 100%); mask-image: radial-gradient(80% 75% at 58% 62%, #000 62%, transparent 100%); }
+  .hero__cont { position: relative; z-index: 2; padding-top: 180px; padding-bottom: clamp(40px, 5vw, 72px); }
+  .hero .h1 { max-width: 15ch; }
+  .hero__pie { display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: flex-end; justify-content: space-between; margin-top: clamp(28px, 3vw, 44px); }
+  .hero__texto { flex: 1 1 420px; max-width: 580px; }
+  .hero__texto p { margin-bottom: 32px; font-size: clamp(17px, 1.3vw, 20px); line-height: 1.6; max-width: 44ch; color: var(--tinta-2); }
+  .hero__nota { display: flex; align-items: center; gap: 18px; background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-radius: 20px; padding: 16px 22px; transition: background 0.3s; }
+  .hero__nota:hover { background: #fff; }
+  .hero__n { font-size: 40px; font-weight: 600; letter-spacing: -0.04em; line-height: 1; }
+  .hero__t { display: block; font-size: 14px; color: var(--tinta-2); }
+  .estrellas { color: #f4b400; letter-spacing: 0.1em; font-size: 15px; }
+  @media (max-width: 900px) {
+    .hero { min-height: 0; }
+    .hero__foto { position: relative; width: 100%; height: auto; order: 2; right: auto; }
+    .hero :global(.hero__img) { max-height: 420px; margin-inline: auto; }
+    .hero__cont { padding-top: 120px; padding-bottom: 0; }
+  }
+
+  /* Cinta */
+  .cinta { background: var(--gris); color: var(--tinta); border-bottom: 1px solid var(--linea-suave); overflow: hidden; white-space: nowrap; height: 88px; display: flex; align-items: center; }
+  .cinta__pista { display: inline-flex; align-items: center; gap: 44px; font-size: clamp(28px, 2.6vw, 42px); padding-right: 44px; }
+  .cinta__pista em { font-style: normal; color: var(--tinta-2); }
+  .cinta__sep { font-size: 16px; color: var(--azul); }
+
+  /* Servicios: panorámica a todo el ancho y cinco tarjetas */
+  .planes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+  .plan { position: relative; aspect-ratio: 3 / 4; border: 0; padding: 0; cursor: pointer; text-align: left; font: inherit; border-radius: var(--r-xl); overflow: hidden; color: #fff; display: flex; align-items: flex-end; background: var(--oscuro); }
+  .plan--grande { grid-column: 1 / -1; aspect-ratio: auto; height: clamp(420px, 38vw, 720px); }
+  .plan :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .plan::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.74) 100%); }
+  .plan__t { position: relative; z-index: 1; width: 100%; padding: clamp(20px, 2vw, 32px); display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
+  .plan__t .eb { display: block; margin: 0 0 10px; }
+  .plan__titulo { display: block; font-size: clamp(21px, 1.7vw, 28px); line-height: 1.1; }
+  .plan__titulo :global(em) { color: rgba(255, 255, 255, 0.72); }
+  .plan--grande .plan__t { padding: clamp(28px, 3.4vw, 56px); }
+  .plan--grande .plan__titulo { font-size: clamp(44px, 5.6vw, 104px); }
+  .plan__flecha { flex: 0 0 48px; height: 48px; border-radius: 50%; background: #fff; color: var(--tinta); display: flex; align-items: center; justify-content: center; transition: transform 0.3s, background 0.3s, color 0.3s; }
+  .plan--grande .plan__flecha { flex-basis: 64px; height: 64px; }
+  .plan:hover .plan__flecha { transform: rotate(45deg); background: var(--azul); color: #fff; }
+  @media (max-width: 1200px) and (min-width: 901px) { .plan__flecha { display: none; } }
+  @media (max-width: 900px) {
+    .planes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .plan { border-radius: 22px; }
+    .plan--grande { height: 420px; }
+    .plan__t { padding: 16px; } .plan__titulo { font-size: 21px; }
+    .plan__t .eb { font-size: 10px; margin-bottom: 6px; }
+    .plan__flecha { display: none; }
+    .plan--grande .plan__titulo { font-size: 40px; }
+    .plan:last-child { grid-column: 1 / -1; aspect-ratio: 16 / 10; }
+  }
+
+  /* Cifras */
+  .cifras { padding-block: clamp(56px, 6vw, 96px) 0; }
+  .cifras__n { display: block; font-size: clamp(60px, 6.4vw, 104px); line-height: 0.9; color: var(--azul); }
+  .cifras__e { display: block; margin-top: 14px; font-size: 16px; font-weight: 600; color: var(--tinta-2); }
+  @media (max-width: 900px) { .cifras .caja { display: flex; align-items: baseline; gap: 14px; padding: 22px 24px; } .cifras__n { font-size: 52px; } .cifras__e { margin-top: 0; } }
+
+  /* Proyectos: carrusel */
+  .carrusel__cab { display: flex; flex-wrap: wrap; gap: 28px; justify-content: space-between; align-items: flex-end; margin-bottom: clamp(36px, 3.5vw, 48px); }
+  .carrusel__flechas { display: flex; gap: 10px; }
+  .carrusel__btn { width: 56px; height: 56px; border-radius: 50%; border: 0; background: var(--oscuro); color: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: opacity 0.3s, transform 0.3s, background 0.3s; }
+  .carrusel__btn:hover { transform: scale(1.06); background: var(--azul); }
+  .carrusel__btn:disabled { opacity: 0.25; cursor: default; transform: none; background: var(--oscuro); }
+  .carrusel__pista { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 3 * 24px) / 3.28); gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 12px; margin: -12px; }
+  .carrusel__pista::-webkit-scrollbar { display: none; }
+  .carrusel__pista > :global(*) { scroll-snap-align: start; }
+  .proy .tarjeta__foto { aspect-ratio: 4 / 5; }
+  @media (max-width: 1100px) { .carrusel__pista { grid-auto-columns: calc((100% - 2 * 24px) / 2.3); } }
+  @media (max-width: 700px) { .carrusel__pista { grid-auto-columns: 82%; gap: 16px; } }
+
+  /* Cómo trabajamos */
+  .paso { display: flex; flex-direction: column; gap: 12px; min-height: 260px; }
+  .paso__n { font-size: 15px; font-weight: 700; color: var(--azul); margin-bottom: auto; }
+  .paso p { color: var(--tinta-2); font-size: 15px; }
+
+  /* Kit Digital y DPO */
+  .ofertas { gap: 16px; }
+  .oferta { background: #fff; border-radius: var(--r-xl); overflow: hidden; display: flex; flex-direction: column; }
+  .oferta--azul { background: var(--azul); color: #fff; }
+  .oferta__foto { aspect-ratio: 16 / 8; overflow: hidden; }
+  .oferta__foto :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .oferta__cuerpo { padding: clamp(28px, 3.4vw, 56px); display: flex; flex-direction: column; gap: 22px; flex: 1; }
+  .oferta__cuerpo .eb { margin: 0; }
+  .oferta__t { font-size: clamp(26px, 2.4vw, 40px); line-height: 1.08; }
+  .oferta__precio { display: flex; align-items: baseline; gap: 12px; }
+  .oferta__precio span { font-size: clamp(64px, 7vw, 120px); line-height: 0.9; letter-spacing: -0.05em; }
+  .oferta__precio small { font-size: 16px; opacity: 0.85; }
+  .lista { display: grid; gap: 14px; }
+  .lista li { display: flex; gap: 12px; align-items: flex-start; line-height: 1.55; }
+  .lista :global(svg) { margin-top: 4px; color: var(--azul); }
+  .oferta--azul .lista :global(svg) { color: #fff; }
+  .oferta--azul .lista li { padding-bottom: 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.25); }
+  .oferta__ue { width: min(440px, 100%); }
+  .oferta .acciones { margin-top: auto; }
+
+  /* Opiniones */
+  .nota { display: flex; align-items: center; gap: 18px; }
+  .nota__n { font-size: clamp(64px, 6vw, 96px); line-height: 0.9; letter-spacing: -0.05em; }
+  .nota__t { display: block; color: var(--tinta-2); font-size: 15px; }
+  .op { margin: 0; display: flex; flex-direction: column; gap: 18px; }
+  .op blockquote { margin: 0; font-size: clamp(18px, 1.35vw, 21px); line-height: 1.5; letter-spacing: -0.01em; }
+  .op figcaption { margin-top: auto; padding-top: 8px; font-size: 15px; }
+  .op figcaption span { display: block; color: var(--tinta-2); font-size: 14px; }
+
+  /* Logos: marquesina */
+  .logos { padding-block: 0 clamp(72px, 8vw, 128px); }
+  .logos > .eb { margin-bottom: 36px; }
+  .colab { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+  .colab__pista { display: flex; align-items: center; gap: clamp(56px, 6vw, 112px); width: max-content; padding-right: clamp(56px, 6vw, 112px); }
+  .colab__pista li { flex: 0 0 auto; height: 84px; display: flex; align-items: center; }
+  .colab__pista img { height: calc(44px * var(--e)); width: auto; filter: grayscale(1); opacity: 0.65; }
+</style>

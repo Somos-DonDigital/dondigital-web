@@ -11,6 +11,8 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
 const esPages = process.env.DESTINO === 'pages';
+// Vista previa como artefacto de Claude: como Pages (noindex, sin terceros) pero servida en la raíz
+const esPrevia = esPages || process.env.DESTINO === 'previa';
 
 export default defineConfig({
   site: esPages ? 'https://somos-dondigital.github.io' : 'https://dondigital.es',
@@ -19,9 +21,9 @@ export default defineConfig({
   build: { format: 'directory', inlineStylesheets: 'auto' },
   compressHTML: true,
   // El sitemap solo se genera para producción; la vista previa no debe indexarse.
-  integrations: esPages ? [] : [sitemap({ filter: (u) => !u.endsWith('/404/') })],
+  integrations: esPrevia ? [] : [sitemap({ filter: (u) => !u.endsWith('/404/') })],
   vite: {
-    define: { 'import.meta.env.ES_PAGES': JSON.stringify(esPages) },
+    define: { 'import.meta.env.ES_PAGES': JSON.stringify(esPrevia) },
     // Todos los scripts como archivo externo: la CSP no permite JS en línea.
     build: { assetsInlineLimit: 0 },
   },

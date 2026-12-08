@@ -1,34 +1,69 @@
 ---
-const B = import.meta.env.BASE_URL; // «/» en producción, «/dondigital-web/» en GitHub Pages
-// Pie común a todas las páginas.
+/**
+ * Pie común (sistema Benalmádena): queda por debajo del contenido y se descubre al
+ * llegar (sube más despacio que la página, ver animaciones.js). Azul de marca con
+ * el logotipo en blanco.
+ */
+import Logo from './Logo.astro';
+import Icono from './Icono.astro';
+import { EMPRESA } from '../data/empresa.js';
+const B = import.meta.env.BASE_URL;
+const cols = [
+  ['Web y marca', ['Diseño web', 'Tiendas online', 'Mantenimiento web', 'Branding y logotipo']],
+  ['Marketing', ['Posicionamiento SEO', 'Redes sociales', 'Google Ads y Meta Ads', 'Vídeos para redes']],
+  ['Tecnología', ['Mantenimiento informático', 'Ciberseguridad', 'Digitalización y Odoo', 'Inteligencia artificial', 'Protección de datos']],
+] as const;
 ---
-<!-- ============ PIE ============ -->
-<footer>
-  <img class="agua" src={`${B}img/isotipo-blanco.svg`} width="862" height="471" loading="lazy" alt="" aria-hidden="true">
+<footer class="pie sobre-azul">
   <div class="wrap">
-    <div class="habla" id="hablamos">
-      <h2>¿Hablamos?</h2>
-      <div class="bajo">
-        <div>
-          <p>Si buscas un proveedor, hay muchos. Si buscas un socio digital, hablemos.</p>
-          <p>Tanto si estás empezando como si quieres dar un salto de nivel, te ayudamos a ordenar ideas y a definir el mejor camino.</p>
+    <div class="pie__habla" id="contacto">
+      <h2 class="pie__titulo d">¿Hablamos?</h2>
+      <div class="pie__lado">
+        <p>Si buscas un proveedor, hay muchos. Si buscas un socio digital, hablemos.</p>
+        <div class="acciones">
+          <button class="btn btn--blanco" type="button" data-accion="presupuesto">Pide presupuesto <Icono n="flecha" t={18} grosor={2} /></button>
+          <button class="btn btn--cristal" type="button" data-accion="reunion">Agendar una videollamada</button>
         </div>
-        <div class="cta"><a class="btn blanco" href="#hablamos">Pedir presupuesto</a><a class="btn borde-blanco" href="#hablamos">Agendar una reunión</a></div>
       </div>
     </div>
-    <div class="cols">
-      <div class="marca">
-        <div><img class="logo" src={`${B}img/logo-blanco.svg`} width="150" height="23" alt="DonDigital"><p>Agencia de informática y marketing digital. Trabajamos en toda España.</p></div>
-        <div class="sello"><img src={`${B}img/aepd.webp`} alt="Esquema de certificación AEPD-DPD" width="72" height="72"><span>Delegado de Protección<br>de Datos certificado</span></div>
+
+    <div class="pie__cols">
+      <div class="pie__marca">
+        <Logo blanco />
+        <p>Agencia de marketing digital e informática. Trabajamos en toda España.</p>
+        <div class="pie__sello"><img src={`${B}img/aepd.webp`} width="56" height="56" alt="Esquema de certificación AEPD-DPD" /><span>Delegado de Protección<br />de Datos certificado</span></div>
       </div>
-      <nav aria-label="Web y marca"><h4>Web y marca</h4><a href="#"><span>01</span>Diseño web</a><a href="#"><span>02</span>Tiendas online</a><a href="#"><span>03</span>Mantenimiento web</a><a href="#"><span>04</span>Branding y logotipo</a></nav>
-      <nav aria-label="Marketing"><h4>Marketing</h4><a href="#"><span>05</span>Posicionamiento SEO</a><a href="#"><span>06</span>Redes sociales</a><a href="#"><span>07</span>Google Ads y Meta Ads</a><a href="#"><span>08</span>Vídeos para redes</a></nav>
-      <nav aria-label="Tecnología"><h4>Tecnología</h4><a href="#"><span>09</span>Mantenimiento informático</a><a href="#"><span>10</span>Ciberseguridad</a><a href="#"><span>11</span>Digitalización y Odoo</a><a href="#"><span>12</span>Delegado de Protección de Datos</a></nav>
-      <div class="fcont"><h4>Contacto</h4><a href="tel:+34856308562">856 30 85 62 · WhatsApp</a><a href="mailto:marketing@dondigital.es">marketing@dondigital.es</a><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">LinkedIn</a></div>
+      {cols.map(([g, l]) => (
+        <nav aria-label={g}><p class="pie__h">{g}</p>{l.map((s) => <a class="ul" href={`${B}#servicios`}>{s}</a>)}</nav>
+      ))}
+      <div class="pie__cont">
+        <p class="pie__h">Contacto</p>
+        <a class="ul" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible} · WhatsApp</a>
+        <a class="ul" href={`mailto:${EMPRESA.email}`}>{EMPRESA.email}</a>
+        <a class="ul" href="https://www.facebook.com/somosdondigital/" target="_blank" rel="noopener">Facebook</a>
+        <a class="ul" href="https://www.instagram.com/somosdondigital/" target="_blank" rel="noopener">Instagram</a>
+      </div>
     </div>
-    <div class="legal">
-      <span>DonDigital Sistemas, S.L. · NIF: B27597251 · C/ Real, 72, bajo, 51001 Ceuta · Registro Mercantil de Ceuta, hoja CE-3841, inscripción 1.ª</span>
-      <span><a href="#">Privacidad y aviso legal</a> · <a href="#">Cookies</a> · <a href="#">Mapa del sitio</a> · <a href="#">¿Cuál es mi IP?</a></span>
+
+    <div class="pie__legal">
+      <span>{EMPRESA.razonSocial} · NIF: {EMPRESA.cif} · C/ Real, 72, bajo, 51001 Ceuta · Registro Mercantil de Ceuta, hoja CE-3841, inscripción 1.ª</span>
+      <span><a class="ul" href={`${B}politica-de-privacidad/`}>Privacidad y aviso legal</a> · <a class="ul" href={`${B}politica-de-cookies/`}>Cookies</a> · <a class="ul" href={`${B}mapa-del-sitio/`}>Mapa del sitio</a></span>
     </div>
   </div>
 </footer>
+
+<style>
+  .pie { position: relative; z-index: 0; background: var(--azul); color: #fff; padding-block: clamp(80px, 9vw, 160px) 32px; will-change: transform; }
+  .pie__habla { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px 64px; padding-bottom: clamp(56px, 6vw, 96px); border-bottom: 1px solid rgba(255, 255, 255, 0.22); }
+  .pie__titulo { font-size: clamp(64px, 10vw, 180px); line-height: 0.9; letter-spacing: -0.04em; }
+  .pie__lado { flex: 0 1 520px; display: grid; gap: 28px; }
+  .pie__lado p { font-size: clamp(18px, 1.4vw, 22px); line-height: 1.45; color: rgba(255, 255, 255, 0.85); }
+  .pie__cols { display: grid; grid-template-columns: 1.5fr repeat(4, minmax(0, 1fr)); gap: 40px 32px; padding-block: clamp(48px, 5vw, 80px); font-size: 15px; }
+  .pie__cols nav, .pie__cont { display: flex; flex-direction: column; gap: 10px; color: rgba(255, 255, 255, 0.85); }
+  .pie__h { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #fff; margin-bottom: 8px; }
+  .pie__marca p { margin-top: 18px; max-width: 30ch; color: rgba(255, 255, 255, 0.85); }
+  .pie__sello { display: flex; align-items: center; gap: 12px; margin-top: 24px; font-size: 13px; line-height: 1.4; }
+  .pie__sello img { border-radius: 50%; background: #fff; }
+  .pie__legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, 0.22); font-size: 13px; color: rgba(255, 255, 255, 0.75); }
+  @media (max-width: 1100px) { .pie__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pie__marca { grid-column: 1 / -1; } }
+</style>
