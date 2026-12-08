@@ -93,3 +93,4 @@
 - Formulario.astro: variante «equipos» (nombre, empresa, correo, teléfono, número de equipos en píldoras y mensaje opcional). Como el resto, aún no envía nada hasta conectar MADOS.
 - Home: la sección de ThreatDown lleva el formulario a la derecha, la píldora con el logo y el enlace «Todo sobre ThreatDown».
 - Menú (escritorio y móvil): la píldora de ThreatDown lleva a /threatdown/. Ciberseguridad e informática enlazan a ella en «relacionados».
+- ThreatDown: «Partner oficial» más grande y en seminegrita para equilibrar con el logo (home y menú). Textos con palabras clave de búsqueda: «antivirus para empresas», «Malwarebytes para empresas», «ransomware», «Windows, Mac y servidores»; fuera copias y formación. Title y H1 de /threatdown/ por «antivirus para empresas ThreatDown».
