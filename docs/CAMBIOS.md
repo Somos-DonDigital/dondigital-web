@@ -70,3 +70,8 @@
 ## Caso con nombre largo y cabecera fija
 - Caso destacado: si el dato es un nombre (más de 6 letras) va más pequeño y no invade el texto. «ApascideCeuta» → «Apascide Ceuta».
 - Cabecera fija casi opaca (96 %) para que no se transparente el contenido al hacer scroll.
+
+## Tarjetas de planes más anchas y cabecera fija sólida
+- Un solo plan (DPO, ecommerce a medida): tarjeta a todo el ancho en horizontal, con lo que incluye en dos columnas.
+- Tres planes: por debajo de 1100 px pasan a carril deslizable (.carril--planes) en vez de encogerse.
+- Cabecera fija en blanco sólido (sin transparencia).

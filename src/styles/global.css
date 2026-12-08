@@ -273,8 +273,8 @@
 
 /* Cabecera fija en blanco al hacer scroll; entra deslizándose desde arriba */
 .cab.cab--fija {
-  position: fixed; top: 0; background: rgb(255 255 255 / 0.96);
-  backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px);
+  /* Blanco sólido: con transparencia se leía el contenido que pasa por debajo */
+  position: fixed; top: 0; background: #fff;
   box-shadow: 0 1px 0 var(--color-linea-suave); transform: translateY(0);
   transition: transform 0.55s var(--ease-salida), background-color 0.3s; will-change: transform;
 }
@@ -358,11 +358,21 @@
    en horizontal con imán, dejando ver el borde de la siguiente. Va fuera de las
    capas para ganar a las utilidades de rejilla (grid, grid-cols-*). */
 @media (max-width: 900px) {
-  .carril {
+  .carril:not(.carril--planes) {
     display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
     margin-inline: calc(var(--margen) * -1); padding-inline: var(--margen);
     scroll-padding-inline: var(--margen); scrollbar-width: none; overscroll-behavior-x: contain;
   }
   .carril::-webkit-scrollbar { display: none; }
-  .carril > * { flex: 0 0 min(86%, 420px); scroll-snap-align: start; }
+  .carril:not(.carril--planes) > * { flex: 0 0 min(86%, 420px); scroll-snap-align: start; }
+}
+/* Planes: pasan a carril antes (1100 px) para que las tarjetas no queden estrechas */
+@media (max-width: 1100px) {
+  .carril--planes {
+    display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
+    margin-inline: calc(var(--margen) * -1); padding-inline: var(--margen);
+    scroll-padding-inline: var(--margen); scrollbar-width: none; overscroll-behavior-x: contain;
+  }
+  .carril--planes::-webkit-scrollbar { display: none; }
+  .carril--planes > * { flex: 0 0 min(86%, 440px); scroll-snap-align: start; }
 }

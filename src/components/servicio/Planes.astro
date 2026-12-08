@@ -6,12 +6,40 @@
  * boton (texto del botón; sin él, la tarjeta no lleva botón).
  * El botón abre el modal de presupuesto con el plan escrito en el servicio.
  * gris: la sección es gris (las tarjetas normales pasan a blanco).
+ * Un solo plan: tarjeta a todo el ancho, en horizontal (datos a la izquierda y
+ * lo que incluye a la derecha, en dos columnas), para que no quede estrecha y alta.
+ * Varios planes: en tres columnas; por debajo de 1100 px pasan a carril
+ * deslizable (.carril--planes) para que cada tarjeta mantenga su ancho.
  */
 import Icono from '../Icono.astro';
 interface Props { planes: any[]; gris?: boolean; servicio?: string }
 const { planes, gris = false, servicio = '' } = Astro.props;
 ---
-<div class:list={['carril grid items-stretch gap-4', planes.length === 2 ? 'grid-cols-2' : 'grid-cols-3']}>
+{planes.length === 1 ? (() => { const x = planes[0]; return (
+  <article class:list={['grid grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)] gap-x-[clamp(32px,5vw,96px)] gap-y-6 rounded-xl p-[clamp(28px,3.4vw,56px)] max-lg:grid-cols-1', x.dest ? 'bg-azul text-white' : gris ? 'bg-white' : 'bg-gris']} data-r>
+    <div class="flex flex-col gap-3.5">
+      <div class="flex items-center justify-between gap-3">
+        <h3 class="h3">{x.n}</h3>
+        {x.badge && <span class="rounded-full bg-white px-3 py-1.5 text-[13px] font-bold text-azul">{x.badge}</span>}
+      </div>
+      <p class="my-1">
+        {x.antes ? <s class:list={['mr-2 text-[18px]', x.dest ? 'text-white/70' : 'text-tinta-2']}>{x.antes}</s> : <small class:list={['block text-[13px]', x.dest ? 'text-white/75' : 'text-tinta-2']}>{x.desde ? 'Desde' : 'Precio'}</small>}
+        <span class="d text-[clamp(40px,3.6vw,60px)] leading-none tracking-[-0.04em] tabular-nums">{x.precio}</span>
+        {x.cuota && <small class:list={['mt-1 block text-[13px]', x.dest ? 'text-white/75' : 'text-tinta-2']}>{x.cuota}</small>}
+      </p>
+      {x.d && <p class:list={['text-[16px]', x.dest ? 'text-white/82' : 'text-tinta-2']}>{x.d}</p>}
+      {x.boton && <div class="mt-auto pt-4 max-lg:order-last max-lg:pt-0"><button class:list={['btn', x.dest ? 'btn--blanco' : 'btn--azul']} type="button" data-accion="presupuesto" data-servicio={servicio}>{x.boton}</button></div>}
+    </div>
+    <div class:list={['border-l pl-[clamp(32px,5vw,96px)] max-lg:border-l-0 max-lg:border-t max-lg:pt-6 max-lg:pl-0', x.dest ? 'border-white/30' : 'border-linea']}>
+      {x.lbl && <p class="mb-4 text-[15px] font-bold">{x.lbl}</p>}
+      <ul class="grid grid-cols-2 gap-x-8 gap-y-3 text-[15px] max-sm:grid-cols-1">
+        {x.items.map((i: string) => <li class="flex items-start gap-2.5"><Icono n="check" t={16} grosor={2.2} class:list={['mt-1 flex-none', x.dest ? 'text-white' : 'text-azul']} /><span set:html={i} /></li>)}
+      </ul>
+      {x.para && <p class:list={['mt-5 text-[14px]', x.dest ? 'text-white/75' : 'text-tinta-2']}>{x.para}</p>}
+    </div>
+  </article>
+); })() : (
+<div class:list={['carril carril--planes grid items-stretch gap-4', planes.length === 2 ? 'grid-cols-2' : 'grid-cols-3']}>
   {planes.map((x) => (
     <article class:list={['flex flex-col gap-3.5 rounded-xl p-[clamp(28px,2.6vw,40px)]', x.dest ? 'bg-azul text-white' : gris ? 'bg-white' : 'bg-gris']} data-r>
       <div class="flex flex-wrap items-center justify-between gap-3">
@@ -37,3 +65,4 @@ const { planes, gris = false, servicio = '' } = Astro.props;
     </article>
   ))}
 </div>
+)}
