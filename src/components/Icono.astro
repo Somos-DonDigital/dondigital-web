@@ -6,7 +6,7 @@
  * n: nombre del icono · t: tamaño en px · grosor: grosor del trazo
  */
 interface Props {
-  n: 'flecha' | 'diagonal' | 'menu' | 'cerrar' | 'der' | 'check';
+  n: 'flecha' | 'diagonal' | 'menu' | 'cerrar' | 'der' | 'check' | 'abajo';
   t?: number;
   grosor?: number;
   class?: string;
@@ -21,6 +21,7 @@ const P = {
   cerrar: '<path d="M6 6l12 12M18 6 6 18"/>',       // aspa
   der: '<path d="M5 12h14M13 6l6 6-6 6"/>',         // flecha de los acordeones (gira 90° al abrir)
   check: '<path d="m5 12 5 5 9-10"/>',              // marca de lista
+  abajo: '<path d="m6 9 6 6 6-6"/>',                // flecha de los desplegables de la cabecera
 };
 ---
 <svg class={clase} width={t} height={t} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width={grosor} stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={P[n]} />

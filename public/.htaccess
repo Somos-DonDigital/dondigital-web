@@ -26,6 +26,8 @@ RewriteRule ^politica-de-cookies/?$ /politica-de-privacidad-y-aviso-legal/#cooki
 RewriteRule ^calculadora-redes-sociales/?$ /presupuesto-gestion-redes-sociales/ [L,R=301]
 RewriteRule ^calculadora-tienda-online/?$ /presupuesto-de-tienda-online/ [L,R=301]
 RewriteRule ^feed/?$ / [L,R=301]
+# Página de servicios eliminada (dic. 2026): todos los servicios están en el megamenú
+RewriteRule ^servicios/?$ /#servicios [L,R=301,NE]
 # Paginación del blog: ahora todas las entradas están en /blog/
 RewriteRule ^blog/page/[0-9]+/?$ /blog/ [L,R=301]
 # Sitemaps de Rank Math → sitemap de Astro (Search Console tiene dados de alta los antiguos)

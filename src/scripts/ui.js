@@ -40,7 +40,7 @@ function cabecera() {
 function menu() {
   const m = document.getElementById('menu'), abrir = document.querySelector('[data-menu-abrir]');
   if (!m || !abrir) return;
-  const focables = () => [...m.querySelectorAll('a, button')];
+  const focables = () => [...m.querySelectorAll('a, button, summary')];
   const cerrar = () => {
     m.hidden = true;
     document.documentElement.style.overflow = '';
@@ -66,6 +66,65 @@ function menu() {
   m.querySelectorAll('a, [data-accion]').forEach((a) => a.addEventListener('click', () => { if (!m.hidden) cerrar(); }));
 }
 
+/**
+ * Desplegables de la cabecera (escritorio): se abren al pasar el ratón (con un
+ * pequeño retardo al salir, para poder bajar al panel) o al pulsar el botón; se
+ * cierran con Esc, pulsando fuera o al abrir otro. Con uno abierto, la cabecera
+ * lleva .cab--dd (fondo blanco). Las tarjetas destacadas del megamenú rotan
+ * mientras está abierto y se paran al pasar el ratón por encima.
+ */
+function desplegables() {
+  const cab = document.querySelector('[data-cab]');
+  const dds = [...document.querySelectorAll('[data-dd]')];
+  if (!cab || !dds.length) return;
+  const raton = matchMedia('(hover: hover)').matches;
+  let abierto = null, temporizador = 0;
+
+  const cerrar = (dd = abierto) => {
+    if (!dd) return;
+    dd.querySelector('button').setAttribute('aria-expanded', 'false');
+    dd.querySelector('.dd').hidden = true;
+    if (abierto === dd) abierto = null;
+    if (!abierto) cab.classList.remove('cab--dd');
+  };
+  const abrir = (dd) => {
+    clearTimeout(temporizador);
+    if (abierto === dd) return;
+    cerrar();
+    dd.querySelector('button').setAttribute('aria-expanded', 'true');
+    dd.querySelector('.dd').hidden = false;
+    cab.classList.add('cab--dd');
+    abierto = dd;
+  };
+
+  dds.forEach((dd) => {
+    dd.querySelector('button').addEventListener('click', () => (abierto === dd ? cerrar(dd) : abrir(dd)));
+    if (!raton) return;
+    dd.addEventListener('mouseenter', () => abrir(dd));
+    dd.addEventListener('mouseleave', () => { temporizador = setTimeout(() => cerrar(dd), 180); });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && abierto) { const b = abierto.querySelector('button'); cerrar(); b.focus(); }
+  });
+  document.addEventListener('click', (e) => { if (abierto && !abierto.contains(e.target)) cerrar(); });
+  // Al salir con el tabulador del desplegable, se cierra
+  document.addEventListener('focusin', (e) => { if (abierto && !abierto.contains(e.target)) cerrar(); });
+
+  // Rotación de las tarjetas destacadas
+  const caja = document.querySelector('[data-destacados]');
+  if (!caja) return;
+  const tarjetas = [...caja.querySelectorAll('.dd__dest')], puntos = [...caja.querySelectorAll('.dd__punto')];
+  let i = 0, pausa = false;
+  caja.addEventListener('mouseenter', () => (pausa = true));
+  caja.addEventListener('mouseleave', () => (pausa = false));
+  setInterval(() => {
+    if (pausa || caja.closest('.dd').hidden || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    tarjetas[i].removeAttribute('data-activo'); tarjetas[i].tabIndex = -1; puntos[i]?.removeAttribute('data-activo');
+    i = (i + 1) % tarjetas.length;
+    tarjetas[i].setAttribute('data-activo', ''); tarjetas[i].removeAttribute('tabindex'); puntos[i]?.setAttribute('data-activo', '');
+  }, 4000);
+}
+
 /** Pie: en móvil las columnas de servicios empiezan cerradas (acordeón) */
 function acordeonesPie() {
   if (!matchMedia('(max-width: 700px)').matches) return;
@@ -75,6 +134,7 @@ function acordeonesPie() {
 export function iniciarUI() {
   cabecera();
   menu();
+  desplegables();
   acordeonesPie();
   enlazarAcciones();
   enlazarFormularios();

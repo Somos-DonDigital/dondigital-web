@@ -107,7 +107,6 @@ Inventario rastreado en directo (sitemaps de Rank Math + enlaces internos). Toda
 - `/seo-local-google-maps/`
 - `/servicios-informaticos/`
 - `/servicios-informaticos/ceuta/`
-- `/servicios/`
 - `/servicios/diseno-web/`
 - `/servicios/diseno-web/barbate/`
 - `/servicios/diseno-web/cadiz/`
@@ -135,6 +134,7 @@ Inventario rastreado en directo (sitemaps de Rank Math + enlaces internos). Toda
 - `RewriteRule ^calculadora-redes-sociales/?$ /presupuesto-gestion-redes-sociales/ [L,R=301]`
 - `RewriteRule ^calculadora-tienda-online/?$ /presupuesto-de-tienda-online/ [L,R=301]`
 - `RewriteRule ^feed/?$ / [L,R=301]`
+- `RewriteRule ^servicios/?$ /#servicios [L,R=301,NE]` (página eliminada; los servicios están en el megamenú)
 - `RewriteRule ^blog/page/[0-9]+/?$ /blog/ [L,R=301]`
 - `RewriteRule ^(sitemap_index|page-sitemap|post-sitemap|local-sitemap)\.xml$ /sitemap-index.xml [L,R=301]`
 

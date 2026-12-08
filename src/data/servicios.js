@@ -48,5 +48,5 @@ const ALIAS = {
   'Protección de datos (DPO)': '/delegado-proteccion-datos/',
 };
 
-/** URL de un servicio por su nombre; si no existe, la página general de servicios */
-export const urlServicio = (n) => SERVICIOS.find((s) => s.n === n)?.u ?? ALIAS[n] ?? '/servicios/';
+/** URL de un servicio por su nombre; si no existe, la sección de servicios de la home (ya no hay página /servicios/) */
+export const urlServicio = (n) => SERVICIOS.find((s) => s.n === n)?.u ?? ALIAS[n] ?? '/#servicios';

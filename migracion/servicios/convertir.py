@@ -90,6 +90,8 @@ def ids_secciones(p):
 
 
 for u, p in x.items():
+    if u == '/servicios/':
+        continue  # página eliminada: todos los servicios están en el megamenú (301 a /#servicios)
     archivo = os.path.join(DATOS, (u.strip('/').replace('/', '__') or 'inicio') + '.json')
     seo = json.load(open(archivo))['seo']
 

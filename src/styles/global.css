@@ -286,8 +286,23 @@
 @keyframes menu-fondo { from { opacity: 0; } }
 @keyframes menu-sube { from { opacity: 0; transform: translateY(28px); } }
 .menu:not([hidden]) { animation: menu-fondo 0.35s ease-out both; }
-.menu:not([hidden]) .menu__principal a { animation: menu-sube 0.7s var(--ease-salida) calc(0.12s + var(--i) * 0.05s) both; }
-.menu:not([hidden]) :is(.menu__servicios, .menu__pie) { animation: menu-fondo 0.6s ease-out 0.35s both; }
+.menu:not([hidden]) .menu__principal > * { animation: menu-sube 0.7s var(--ease-salida) calc(0.12s + var(--i, 0) * 0.05s) both; }
+.menu:not([hidden]) .menu__pie { animation: menu-fondo 0.6s ease-out 0.35s both; }
+
+/* Desplegables de la cabecera (escritorio). Con uno abierto, la cabecera pasa
+   a blanco (.cab--dd) para que el panel y la barra se lean como una pieza.
+   .dd--mega ocupa todo el ancho bajo la cabecera; .dd--peq cuelga de su botón. */
+.cab.cab--dd { background: #fff; transition: background-color 0.2s; }
+.dd { position: absolute; top: 100%; z-index: 40; background: #fff; color: var(--color-tinta); }
+.dd:not([hidden]) { animation: dd-entra 0.28s var(--ease-salida) both; }
+@keyframes dd-entra { from { opacity: 0; transform: translateY(-8px); } }
+.dd--mega { left: 0; right: 0; border-top: 1px solid var(--color-linea-suave); border-radius: 0 0 var(--radius-xl) var(--radius-xl); box-shadow: 0 30px 60px -20px rgb(0 0 0 / 0.18); }
+.dd--peq { left: -12px; margin-top: 10px; padding: 10px; border-radius: var(--radius-l); box-shadow: 0 20px 50px -12px rgb(0 0 0 / 0.2), 0 0 0 1px var(--color-linea-suave); }
+/* Tarjetas destacadas del megamenú: una visible y las demás en fundido */
+.dd__dest { opacity: 0; visibility: hidden; transition: opacity 0.5s, visibility 0s 0.5s; }
+.dd__dest[data-activo] { opacity: 1; visibility: visible; transition: opacity 0.5s; }
+.dd__punto { width: 6px; height: 6px; border-radius: 999px; background: rgb(255 255 255 / 0.4); transition: width 0.4s var(--ease-salida), background-color 0.4s; }
+.dd__punto[data-activo] { width: 22px; background: #fff; }
 
 /* 6. CONTENIDO GENERADO ===================================================== */
 

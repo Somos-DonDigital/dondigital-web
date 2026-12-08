@@ -1,47 +1,124 @@
 ---
 /**
- * Cabecera y menú a pantalla completa.
+ * Cabecera, megamenú de escritorio y menú a pantalla completa.
  *
  *  - Arriba es transparente sobre el hero. Al hacer scroll se fija en blanco con
  *    desenfoque y entra deslizándose (clases .cab--fija y .cab--oculta, que pone
  *    scripts/ui.js; sus estilos están en global.css).
- *  - El menú es un diálogo accesible en azul de marca: se cierra con Esc y atrapa
- *    el foco (scripts/ui.js). Los enlaces entran escalonados según --i.
+ *  - Escritorio (desde 1180 px): la misma estructura que la web en WordPress.
+ *    «Servicios» abre un megamenú a todo el ancho con todos los servicios por
+ *    áreas, una tarjeta destacada que va rotando, teléfono y WhatsApp, y la
+ *    franja «Dónde trabajamos». Proyectos, Kit Digital, Agencia y Herramientas
+ *    abren desplegables pequeños. Se abren al pasar el ratón o al pulsar, y se
+ *    cierran con Esc o pulsando fuera (scripts/ui.js, función desplegables).
+ *  - Móvil y tableta: menú a pantalla completa en azul de marca, con los
+ *    servicios en acordeones por área. Es un diálogo accesible: se cierra con
+ *    Esc y atrapa el foco (scripts/ui.js). Los enlaces entran escalonados (--i).
  */
 import Logo from './Logo.astro';
 import Icono from './Icono.astro';
 import { EMPRESA } from '../data/empresa.js';
 import { AREAS } from '../data/servicios.js';
+import { DESTACADOS, ZONAS, DESPLEGABLES } from '../data/navegacion.js';
 
 const B = import.meta.env.BASE_URL;
+/** Enlace interno con la base del sitio; los externos se dejan igual */
+const url = (u: string) => (u.startsWith('http') ? u : B + u.replace(/^\//, ''));
+/** Atributos de los enlaces que salen de la web */
+const ext = (u: string) => (u.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {});
 
-/** Navegación principal (cabecera y menú) */
-const menu = [
-  { t: 'Servicios', h: `${B}servicios/` },
-  { t: 'Blog', h: `${B}blog/` },
-  { t: 'Contacto', h: `${B}#contacto` },
-];
-
+/** Botón de la barra de escritorio que abre un desplegable */
+const boton = 'inline-flex cursor-pointer items-center gap-1 bg-transparent py-2 text-[15px] font-semibold text-current transition-opacity hover:opacity-62 aria-expanded:opacity-100';
+/** Enlace con nombre y descripción dentro de los desplegables */
+const item = 'group block rounded-[14px] px-3 py-2.5 transition-colors hover:bg-gris';
 ---
 <header class="cab absolute inset-x-0 top-0 z-30 text-tinta" data-cab>
   <div class="wrap flex h-[104px] items-center justify-between gap-6 transition-[height] duration-400 ease-dd max-sm:h-20" data-cab-cont>
     <Logo />
 
     {/* Navegación de escritorio: desde 1180 px */}
-    <nav class="flex gap-[clamp(20px,2.4vw,40px)] text-[15px] font-semibold max-3xl:hidden" aria-label="Principal">
-      {menu.map((m) => <a class="ul" href={m.h}>{m.t}</a>)}
+    <nav class="flex items-center gap-[clamp(18px,2vw,34px)] max-3xl:hidden" aria-label="Principal">
+
+      {/* Servicios: megamenú a todo el ancho (el panel se coloca respecto a la cabecera) */}
+      <div data-dd>
+        <button class={boton} type="button" aria-expanded="false" aria-controls="dd-servicios">Servicios <Icono n="abajo" t={16} grosor={2} class="transition-transform duration-300 in-aria-expanded:rotate-180" /></button>
+        <div id="dd-servicios" class="dd dd--mega" hidden>
+          <div class="wrap">
+            <div class="grid grid-cols-[minmax(0,3fr)_minmax(260px,1fr)] gap-[clamp(24px,3vw,56px)] py-8">
+              <div class="grid grid-cols-3 gap-6">
+                {AREAS.map((a) => (
+                  <div>
+                    <p class="mb-2 px-3 text-[13px] font-semibold text-tinta-2">{a.area}</p>
+                    <ul>{a.servicios.map((x) => (
+                      <li><a class={item} href={url(x.u)}><span class="block text-[15px] font-semibold group-hover:text-azul">{x.n}</span><span class="block text-[13px] leading-[1.35] text-tinta-2">{x.d}</span></a></li>
+                    ))}</ul>
+                  </div>
+                ))}
+              </div>
+              {/* Tarjeta destacada (rota cada pocos segundos) y contacto directo */}
+              <div class="flex flex-col gap-4">
+                <div class="relative min-h-[250px] overflow-hidden rounded-xl bg-azul text-white" data-destacados>
+                  {DESTACADOS.map((x, i) => (
+                    <a class="dd__dest absolute inset-0 flex flex-col justify-end gap-2 p-7" href={url(x.u)} data-activo={i === 0 ? '' : undefined} tabindex={i === 0 ? undefined : -1}>
+                      <b class="text-[24px] leading-[1.1] font-semibold tracking-[-0.02em]">{x.t}</b>
+                      <span class="text-[14px] text-white/80">{x.d}</span>
+                      <span class="mt-3 inline-flex items-center gap-1.5 text-[14px] font-semibold">{x.b} <Icono n="flecha" t={16} grosor={2} /></span>
+                    </a>
+                  ))}
+                  {/* Puntos: cuál de las tarjetas se ve */}
+                  <div class="absolute top-7 left-7 flex gap-1.5" aria-hidden="true" data-puntos>
+                    {DESTACADOS.map((_, i) => <span class="dd__punto" data-activo={i === 0 ? '' : undefined} />)}
+                  </div>
+                </div>
+                <div class="px-1">
+                  <p class="text-[13px] text-tinta-2">¿Prefieres hablar con nosotros?</p>
+                  <a class="mt-1 block text-[22px] font-semibold tracking-[-0.01em] hover:text-azul" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a>
+                  <a class="text-[14px] font-semibold text-azul hover:underline" href={EMPRESA.whatsapp} target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+                </div>
+              </div>
+            </div>
+            {/* Dónde trabajamos */}
+            <div class="flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-linea py-5 text-[14px]">
+              <span class="text-tinta-2">Dónde trabajamos</span>
+              {ZONAS.map((z) => <a class="font-medium hover:text-azul" href={url(z.u)}>{z.n}</a>)}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Desplegables pequeños (el panel se coloca respecto a su botón) */}
+      {DESPLEGABLES.map((d, k) => (
+        <div class="relative" data-dd>
+          <button class={boton} type="button" aria-expanded="false" aria-controls={`dd-${k}`}>{d.t} <Icono n="abajo" t={16} grosor={2} class="transition-transform duration-300 in-aria-expanded:rotate-180" /></button>
+          <div id={`dd-${k}`} class:list={['dd dd--peq', d.cols === 2 ? 'w-[580px]' : 'w-[340px]']} hidden>
+            <ul class:list={['grid gap-0.5', d.cols === 2 && 'grid-cols-2']}>
+              {d.items.map((x) => (
+                <li><a class={item} href={url(x.u)} {...ext(x.u)}><span class="block text-[15px] font-semibold group-hover:text-azul">{x.n}</span><span class="block text-[13px] leading-[1.35] text-tinta-2">{x.d}</span></a></li>
+              ))}
+            </ul>
+            {d.zonas && (
+              <div class="mt-2 border-t border-linea px-3 pt-3">
+                <p class="mb-1.5 text-[13px] text-tinta-2">Agencia de marketing en</p>
+                <p class="flex flex-wrap gap-x-3 gap-y-1 text-[14px]">{ZONAS.map((z) => <a class="font-medium hover:text-azul" href={url(z.u)}>{z.n}</a>)}</p>
+              </div>
+            )}
+          </div>
+        </div>
+      ))}
+
+      <a class="ul text-[15px] font-semibold" href={url('/blog/')}>Blog</a>
     </nav>
 
     <div class="flex items-center gap-2.5">
       <button class="btn btn--azul btn--s max-sm:hidden" type="button" data-accion="presupuesto">Pide presupuesto</button>
-      <button class="btn btn--linea btn--s btn--icono bg-transparent hover:border-oscuro hover:bg-oscuro hover:text-white" type="button" data-menu-abrir aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+      <button class="btn btn--linea btn--s btn--icono bg-transparent hover:border-oscuro hover:bg-oscuro hover:text-white 3xl:hidden" type="button" data-menu-abrir aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
         <Icono n="menu" />
       </button>
     </div>
   </div>
 </header>
 
-{/* Menú a pantalla completa */}
+{/* Menú a pantalla completa (móvil y tableta) */}
 <div id="menu" class="menu fixed inset-0 z-60 flex min-h-dvh flex-col overflow-auto bg-azul text-white" role="dialog" aria-modal="true" aria-label="Menú" hidden>
   <div class="wrap flex h-[104px] flex-none items-center justify-between max-lg:h-20">
     <Logo blanco />
@@ -50,28 +127,38 @@ const menu = [
     </button>
   </div>
 
-  <div class="wrap grid flex-1 grid-cols-[minmax(0,0.75fr)_minmax(0,1.5fr)] items-center gap-[clamp(32px,5vw,96px)] py-[clamp(16px,4vh,56px)] max-lg:grid-cols-1 max-lg:content-center">
-    {/* Enlaces principales en grande */}
-    <nav aria-label="Menú principal" class="menu__principal d flex flex-col items-start gap-[clamp(2px,0.6vh,8px)] text-[clamp(36px,4.4vw,84px)] leading-[1.08] tracking-[-0.025em]">
-      {menu.map((m, i) => (
-        <a class="text-white/70 transition-[color,transform] duration-[250ms,400ms] ease-dd hover:translate-x-2.5 hover:text-white focus-visible:translate-x-2.5 focus-visible:text-white" href={m.h} style={`--i:${i}`}>{m.t}</a>
+  <div class="wrap grid flex-1 grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] content-start gap-x-[clamp(32px,5vw,96px)] gap-y-10 py-[clamp(16px,4vh,48px)] max-lg:grid-cols-1">
+    {/* Servicios por áreas, en acordeones */}
+    <nav aria-label="Servicios" class="menu__principal">
+      <p class="mb-2 text-[14px] text-white/60" style="--i:0">Servicios</p>
+      {AREAS.map((a, i) => (
+        <details class="group border-b border-white/20" style={`--i:${i + 1}`}>
+          <summary class="d flex cursor-pointer list-none items-center justify-between py-3 text-[clamp(28px,4vw,44px)] leading-[1.1] tracking-[-0.025em] [&::-webkit-details-marker]:hidden">
+            {a.area}<Icono n="abajo" t={24} grosor={1.8} class="flex-none transition-transform duration-300 group-open:rotate-180" />
+          </summary>
+          <ul class="grid gap-x-6 pb-4 sm:grid-cols-2">{a.servicios.map((x) => (
+            <li><a class="group/s block py-2" href={url(x.u)}><span class="block font-semibold text-white/90 group-hover/s:text-white">{x.n}</span><span class="block text-[13px] leading-[1.35] text-white/60">{x.d}</span></a></li>
+          ))}</ul>
+        </details>
       ))}
     </nav>
-    {/* Todos los servicios por áreas (solo escritorio), de data/servicios.js */}
-    <div class="menu__servicios grid grid-cols-3 gap-8 max-lg:hidden">
-      {AREAS.map((a) => (
-        <div>
-          <p class="mb-2.5 text-[15px] font-bold">{a.area}</p>
-          <ul>{a.servicios.map((x) => (
-            <li><a class="group block py-1.5" href={x.u}><span class="block font-medium text-white/90 group-hover:text-white">{x.n}</span><span class="block text-[13px] leading-[1.35] text-white/60">{x.d}</span></a></li>
-          ))}</ul>
+
+    {/* Resto de la navegación */}
+    <nav aria-label="Menú principal" class="menu__principal grid content-start gap-7 text-[15px]">
+      {DESPLEGABLES.map((d, i) => (
+        <div style={`--i:${i + 4}`}>
+          <p class="mb-1.5 text-[14px] text-white/60">{d.t}</p>
+          <ul class:list={['grid gap-x-6', d.cols === 2 && 'grid-cols-2 max-xs:grid-cols-1']}>
+            {d.items.map((x) => <li><a class="block py-1 font-semibold text-white/90 hover:text-white" href={url(x.u)} {...ext(x.u)}>{x.n}</a></li>)}
+          </ul>
         </div>
       ))}
-    </div>
+      <a class="d text-[28px] tracking-[-0.02em] text-white/90 hover:text-white" href={url('/blog/')} style="--i:8">Blog</a>
+    </nav>
   </div>
 
   <div class="menu__pie wrap flex flex-none items-center justify-between gap-4 border-t border-white/20 pt-5 pb-7">
     <a class="text-[20px] font-semibold tracking-[-0.01em]" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a>
-    <button class="btn btn--blanco max-lg:hidden" type="button" data-accion="presupuesto">Pide presupuesto</button>
+    <button class="btn btn--blanco" type="button" data-accion="presupuesto">Pide presupuesto</button>
   </div>
 </div>

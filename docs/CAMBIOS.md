@@ -44,3 +44,8 @@
 - Móvil: el hero enseña la cifra y la ventaja sobre la foto (más pequeñas) y pasa a cuadrado en pantallas estrechas.
 - Móvil: planes y opiniones se deslizan en horizontal (clase `.carril`) en vez de apilarse.
 - Móvil: en los pasos, el número va junto al título para ahorrar alto.
+
+## Megamenú y fuera la página /servicios/
+- Cabecera de escritorio con la estructura de la web en WordPress: Servicios (megamenú con todos los servicios por áreas, tarjeta destacada que rota, teléfono, WhatsApp y «Dónde trabajamos»), Proyectos, Kit Digital, Agencia, Herramientas y Blog. Datos en src/data/navegacion.js.
+- Móvil y tableta: menú a pantalla completa con los servicios en acordeones por área y el resto de secciones.
+- La página /servicios/ desaparece: 301 a /#servicios en .htaccess. El convertidor de migración la salta.
