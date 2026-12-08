@@ -101,3 +101,4 @@
 - Home DPO simplificado: «¿Tu empresa cumple la ley de protección de datos? Si no, la AEPD puede sancionarte.», una frase, un enlace; tarjeta «Delegado de Protección de Datos» con 3 puntos. Sin «externo».
 - Home DPO: composición centrada distinta a ThreatDown (sello AEPD-DPD grande en círculo azul, titular centrado y barra blanca horizontal con precio, 3 puntos y botón).
 - Pie: solo los sellos (AEPD-DPD sin texto), en un grupo preparado para poner el distintivo ENS al lado. Home DPO: marca del Esquema original en naranja, sin fondo.
+- Home servicios: tres categorías como la web actual (Web y marca, Marketing, Tecnología), 9 servicios con icono y enlace, sin mayúsculas, «Protección de datos (DPO)», efecto azul al pasar. Menú: DPO sin «externo».

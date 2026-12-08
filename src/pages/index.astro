@@ -2,7 +2,7 @@
 /**
  * Home de dondigital.es
  *
- * Orden: hero con la bombilla → logos de clientes → servicios (índice numerado)
+ * Orden: hero con la bombilla → logos de clientes → servicios (tres categorías, como la web actual)
  * → opiniones → pie («¿Hablamos?»).
  * Title, description y JSON-LD mantienen los de la web en WordPress. La imagen
  * para compartir es la de por defecto de Base.astro (la misma que tenía la home).
@@ -13,7 +13,6 @@ import Foto from '../components/Foto.astro';
 import Opiniones from '../components/Opiniones.astro';
 import Formulario from '../components/Formulario.astro';
 import { EMPRESA } from '../data/empresa.js';
-import { urlServicio } from '../data/servicios.js';
 
 /* --- SEO ------------------------------------------------------------------ */
 const title = 'Agencia de marketing digital, web e informática | DonDigital';
@@ -61,16 +60,12 @@ const jsonLd = [
 
 /* --- Contenido ------------------------------------------------------------ */
 
-/** Índice de servicios: t (negro) + e (gris), subservicios y servicio de destino */
-const servicios = [
-  { t: 'Diseño web', e: 'y tiendas online', subs: ['Diseño web', 'Tiendas online', 'Mantenimiento web'], s: 'Diseño web' },
-  { t: 'SEO', e: 'y publicidad', subs: ['Posicionamiento SEO', 'Google Ads', 'Meta Ads'], s: 'Posicionamiento SEO' },
-  { t: 'Branding', e: 'y logotipo', subs: ['Logotipo', 'Identidad visual', 'Papelería'], s: 'Branding y logotipo' },
-  { t: 'Vídeo', e: 'y redes sociales', subs: ['Reels', 'Gestión de redes', 'Producción audiovisual'], s: 'Vídeos y redes sociales' },
-  { t: 'Informática', e: 'y ciberseguridad', subs: ['Mantenimiento', 'Copias de seguridad', 'Soporte por tickets'], s: 'Informática y ciberseguridad' },
-  { t: 'Inteligencia', e: 'artificial', subs: ['Asistentes con IA', 'Automatización', 'Formación'], s: 'Inteligencia artificial' },
-  { t: 'Protección', e: 'de datos', subs: ['DPD certificado', 'Documentación RGPD', 'Desde 475 € al año'], s: 'Protección de datos (DPO)' },
-];
+/** Servicios por categorías, como en la web actual: [nombre, icono, URL, nuevo] */
+const categorias = [
+  { c: 'Web y marca', l: [['Página web profesional', 'web', '/servicios/diseno-web/'], ['Tienda online', 'tienda', '/diseno-tienda-online/'], ['Branding y logotipo', 'marca', '/branding-e-identidad-de-marca/']] },
+  { c: 'Marketing', l: [['Vídeos y redes sociales', 'video', '/gestion-de-redes-sociales/'], ['Posicionamiento SEO', 'lupa', '/posicionamiento-seo/'], ['Mantenimiento web', 'ciclo', '/mantenimiento-web/']] },
+  { c: 'Tecnología', l: [['Inteligencia artificial', 'ia', '/inteligencia-artificial-para-empresas/', true], ['Informática y ciberseguridad', 'monitor', '/servicios-informaticos/'], ['Protección de datos (DPO)', 'escudo', '/delegado-proteccion-datos/']] },
+] as const;
 
 /** Logos de clientes: [archivo, ancho, alto, nombre, escala visual para igualar su peso] */
 const logos = [
@@ -136,27 +131,29 @@ const mascaraCinta = '[mask-image:linear-gradient(90deg,transparent,#000_6%,#000
   <section class="sec" id="servicios" aria-labelledby="t-serv">
     <div class="wrap">
       <div class="cabeza" data-r>
-        <div class="cabeza__titulo"><h2 id="t-serv" class="h2">Todo lo que tu empresa necesita. <em>Con un solo equipo.</em></h2></div>
-        <div class="cabeza__lateral"><p class="lead">Elige un servicio o combínalos. Te preparamos una propuesta a medida.</p></div>
+        <div class="cabeza__titulo"><h2 id="t-serv" class="h2">Diseño web, marketing digital, <em>informática e IA para empresas.</em></h2></div>
+        <div class="cabeza__lateral"><p class="lead">Elige el servicio y te preparamos la propuesta.</p></div>
       </div>
-      <ul class="border-t border-linea">
-        {servicios.map((m, i) => (
-          <li class="border-b border-linea" data-r>
-            <a class="group relative isolate grid w-full grid-cols-[72px_minmax(0,1.4fr)_minmax(0,1fr)_56px] items-center gap-6 py-[clamp(22px,2.4vw,36px)] text-tinta transition-colors duration-350 hover:text-white max-lg:grid-cols-[40px_minmax(0,1fr)_44px] max-lg:gap-x-3.5 max-lg:gap-y-1.5
-                before:absolute before:inset-y-0 before:-inset-x-[clamp(16px,2vw,32px)] before:-z-1 before:origin-bottom before:scale-y-0 before:rounded-m before:bg-azul before:transition-transform before:duration-500 before:ease-dd before:content-[''] hover:before:scale-y-100"
-              href={urlServicio(m.s)}>
-              <span class="text-[14px] font-bold text-azul tabular-nums transition-colors duration-350 group-hover:text-white/80">0{i + 1}</span>
-              <span class="d text-[clamp(30px,3.4vw,60px)] leading-[1.02] transition-transform duration-500 ease-dd group-hover:translate-x-3.5">
-                {m.t} <em class="transition-colors duration-350 group-hover:text-white/80">{m.e}</em>
-              </span>
-              <span class="text-[15px] text-tinta-2 transition-colors duration-350 group-hover:text-white/80 max-lg:col-start-2 max-lg:row-start-2 max-lg:text-[14px]">{m.subs.join(' · ')}</span>
-              <span class="grid size-14 place-items-center justify-self-end rounded-full border border-linea transition-[transform,background-color,color,border-color] duration-[400ms,300ms,300ms,300ms] ease-dd group-hover:rotate-45 group-hover:border-white group-hover:bg-white group-hover:text-azul max-lg:col-start-3 max-lg:row-span-2 max-lg:row-start-1 max-lg:size-11">
-                <Icono n="diagonal" />
-              </span>
-            </a>
-          </li>
+      <div class="grid grid-cols-3 gap-x-[clamp(32px,4vw,72px)] gap-y-12 max-lg:grid-cols-1">
+        {categorias.map(({ c, l }) => (
+          <div data-r>
+            <h3 class="border-b border-tinta pb-4 text-[16px] font-semibold text-tinta-2">{c}</h3>
+            <ul>
+              {l.map(([n, ic, u, nuevo]) => (
+                <li class="border-b border-linea">
+                  <a class="group relative isolate flex items-center gap-4 py-[clamp(20px,1.8vw,26px)] text-tinta transition-colors duration-300 hover:text-white
+                      before:absolute before:inset-y-0 before:-inset-x-4 before:-z-1 before:origin-bottom before:scale-y-0 before:rounded-m before:bg-azul before:transition-transform before:duration-400 before:ease-dd before:content-[''] hover:before:scale-y-100"
+                    href={`${B}${u.slice(1)}`}>
+                    <Icono n={ic} t={26} grosor={1.6} class="flex-none text-azul transition-colors duration-300 group-hover:text-white" />
+                    <span class="flex-1 text-[clamp(19px,1.6vw,24px)] leading-tight tracking-[-0.01em]">{n}{nuevo && <small class="ml-2.5 rounded-full bg-azul/10 px-2.5 py-0.5 align-middle text-[12px] font-semibold text-azul transition-colors group-hover:bg-white group-hover:text-azul">Nuevo</small>}</span>
+                    <Icono n="flecha" t={20} grosor={1.8} class="flex-none text-azul transition-[color,transform] duration-300 group-hover:translate-x-1 group-hover:text-white" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
         ))}
-      </ul>
+      </div>
       <div class="cta-fin" data-r>
         <button class="btn btn--azul" type="button" data-accion="presupuesto">Pide presupuesto <Icono n="flecha" t={18} grosor={2} /></button>
         <span>o llámanos al <a class="tel" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>

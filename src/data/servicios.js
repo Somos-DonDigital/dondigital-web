@@ -32,7 +32,7 @@ export const AREAS = [
       { n: 'Ciberseguridad', d: 'Protección de equipos, datos y copias', u: '/ciberseguridad-para-empresas/' },
       { n: 'Inteligencia artificial', d: 'Automatiza tareas con IA', u: '/inteligencia-artificial-para-empresas/' },
       { n: 'Digitalización de empresas', d: 'Procesos, CRM y automatización', u: '/digitalizacion-de-empresas/' },
-      { n: 'Delegado de Protección de Datos', d: 'DPO externo y cumplimiento del RGPD', u: '/delegado-proteccion-datos/' },
+      { n: 'Delegado de Protección de Datos', d: 'DPO certificado y cumplimiento del RGPD', u: '/delegado-proteccion-datos/' },
     ],
   },
 ];
