@@ -8,6 +8,7 @@ export const EMPRESA = {
   cif: 'B27597251',
   registro: 'Registro Mercantil de Ceuta, hoja CE-3841, inscripción 1.ª',
   localidad: 'Ceuta',
+  direccion: 'C/ Real, 72 (antes 76), bajo, 51001 Ceuta',
   web: 'https://dondigital.es/',
   telefono: '+34856308562',          // para enlaces tel: y JSON-LD
   telefonoVisible: '856 30 85 62',   // como se muestra en la web

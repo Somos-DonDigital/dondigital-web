@@ -1,91 +1,96 @@
 ---
 /**
- * Pie común en azul de marca. De arriba abajo:
- *   1. «¿Hablamos? →» y «Si buscas un proveedor, hay muchos…», como la web actual (ancla #contacto)
- *   2. Columnas con todos los servicios (data/servicios.js) y contacto
- *      (acordeones en móvil, ver scripts/ui.js)
- *   3. Sellos (AEPD-DPD y ENS) y redes sociales
- *   4. Logotipo a todo el ancho
- *   5. Enlaces legales y datos registrales
+ * Pie común en azul de marca, con la misma estructura que la web actual:
+ *   1. «¿Hablamos? →», texto y botones (ancla #contacto)
+ *   2. Nuestros servicios: 12 enlaces numerados en tres columnas
+ *   3. Contacto, redes y enlaces legales
+ *   4. Datos registrales y sellos (AEPD-DPD; hueco para el distintivo ENS)
+ *   5. Logotipo de DonDigital a todo el ancho
  * Queda por debajo del contenido y se descubre al llegar: sube más despacio que
  * la página (data-pie, ver scripts/animaciones.js).
  */
-import Icono from './Icono.astro';
 import { EMPRESA } from '../data/empresa.js';
-import { AREAS } from '../data/servicios.js';
 const B = import.meta.env.BASE_URL;
 const anio = new Date().getFullYear();
 
+/** Servicios del pie, en el orden de la web actual */
+const servicios = [
+  ['Diseño web', 'servicios/diseno-web/'], ['Tiendas online', 'diseno-tienda-online/'], ['Mantenimiento web', 'mantenimiento-web/'], ['Branding y logotipo', 'branding-e-identidad-de-marca/'],
+  ['Posicionamiento SEO', 'posicionamiento-seo/'], ['Redes sociales', 'gestion-de-redes-sociales/'], ['Google Ads y Meta Ads', 'gestion-de-campana/'], ['Vídeos para redes', 'produccion-audiovisual/'],
+  ['Mantenimiento informático', 'servicios-informaticos/'], ['Ciberseguridad', 'ciberseguridad-para-empresas/'], ['Digitalización de empresas', 'digitalizacion-de-empresas/'], ['Delegado de Protección de Datos', 'delegado-proteccion-datos/'],
+];
+const columnas = [servicios.slice(0, 4), servicios.slice(4, 8), servicios.slice(8)];
 const redes = [
   ['Instagram', 'https://www.instagram.com/somosdondigital/'],
   ['Facebook', 'https://www.facebook.com/somosdondigital/'],
+  ['LinkedIn', 'https://es.linkedin.com/company/somosdondigital'],
 ];
-const linea = 'border-t border-white/22';
-const legales = [
-  ['Aviso legal', 'politica-de-privacidad-y-aviso-legal/#aviso-legal'],
-  ['Privacidad', 'politica-de-privacidad-y-aviso-legal/'],
-  ['Cookies', 'politica-de-privacidad-y-aviso-legal/#cookies'],
-  ['Mapa del sitio', 'mapa-del-sitio/'],
-];
+const linea = 'border-t border-white/60';
+const enlace = 'underline-offset-4 hover:underline';
 ---
-<footer class="sobre-azul relative z-0 bg-azul pt-[clamp(80px,9vw,152px)] pb-7 text-white will-change-transform" data-pie>
-  <div class="wrap">
+<footer class="sobre-azul relative z-0 bg-azul pt-[clamp(72px,7vw,120px)] pb-7 text-white will-change-transform" data-pie>
+  <div class="wrap text-[16px]">
     {/* 1. ¿Hablamos? */}
-    <div class="flex flex-wrap items-center gap-x-5 gap-y-4 pb-[clamp(56px,6vw,96px)]" id="contacto">
-      <h2 class="m-0">
-        <button class="group flex items-center gap-5 text-left text-[clamp(40px,5.556vw,80px)] leading-none font-normal tracking-[-0.03em] text-white" type="button" data-accion="presupuesto">
-          ¿Hablamos?
-          <svg class="h-[clamp(32px,3.472vw,50px)] w-auto flex-none pt-0 transition-transform duration-400 ease-dd group-hover:translate-x-2.5 mt-[clamp(10px,1.18vw,17px)]" viewBox="0 0 55 48" fill="currentColor" aria-hidden="true"><path d="M30.81 47.49L26.73 43.48L43.48 26.6599H0V20.8301H43.48L26.73 4.08008L30.81 0L54.48 23.74L30.81 47.49Z"/></svg>
-        </button>
-      </h2>
-      <p class="pt-[clamp(8px,0.833vw,12px)] text-[clamp(18px,1.736vw,25px)] leading-[1.15]">Si buscas un proveedor, hay muchos.<br />Si buscas un socio digital, <button class="underline decoration-1 underline-offset-[0.15em] hover:decoration-2" type="button" data-accion="presupuesto">hablemos</button>.</p>
-    </div>
-
-    {/* 2. Columnas: rejilla en escritorio, acordeones en móvil (empiezan cerradas) */}
-    <div class={`grid grid-cols-[repeat(3,minmax(0,1fr))_minmax(0,1.2fr)] gap-8 py-[clamp(40px,4vw,64px)] text-[15px] max-xl:grid-cols-2 max-md:grid-cols-1 max-md:gap-0 ${linea}`}>
-      {AREAS.map(({ area: g, u, servicios }) => {
-        // La página del área va delante si no está ya entre sus servicios (Marketing digital)
-        const l = servicios.some((x) => x.u === u) ? servicios : [{ n: g, u }, ...servicios];
-        return (
-        <details class="group max-md:border-b max-md:border-white/22" open data-pie-col>
-          <summary class="mb-3.5 flex list-none items-center justify-between font-bold max-md:m-0 max-md:cursor-pointer max-md:py-[18px] [&::-webkit-details-marker]:hidden">
-            {g}<Icono n="der" t={16} grosor={2} class="hidden transition-transform duration-300 group-open:rotate-90 max-md:block" />
-          </summary>
-          <ul class="grid gap-2.5 text-white/82 max-md:pb-[18px]">{l.map((x) => <li><a class="ul" href={x.u}>{x.n}</a></li>)}</ul>
-        </details>
-      );})}
-      <div class="flex flex-col gap-2.5 text-white/82 max-xl:order-first max-xl:col-span-full max-md:mb-6">
-        <p class="mb-3.5 font-bold">Contacto</p>
-        <a class="text-[clamp(30px,2.6vw,44px)] leading-[1.05] font-semibold tracking-[-0.03em] text-white decoration-2 underline-offset-[6px] hover:underline" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a>
-        <a class="ul" href={`mailto:${EMPRESA.email}`}>{EMPRESA.email}</a>
-        <p class="mt-1">Trabajamos en toda España</p>
+    <div id="contacto">
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-4">
+        <h2 class="m-0">
+          <button class="group flex items-center gap-5 text-left text-[clamp(40px,5.556vw,80px)] leading-none font-normal tracking-[-0.03em] text-white" type="button" data-accion="presupuesto">
+            ¿Hablamos?
+            <svg class="mt-[clamp(10px,1.18vw,17px)] h-[clamp(32px,3.472vw,50px)] w-auto flex-none transition-transform duration-400 ease-dd group-hover:translate-x-2.5" viewBox="0 0 55 48" fill="currentColor" aria-hidden="true"><path d="M30.81 47.49L26.73 43.48L43.48 26.6599H0V20.8301H43.48L26.73 4.08008L30.81 0L54.48 23.74L30.81 47.49Z"/></svg>
+          </button>
+        </h2>
+        <p class="pt-[clamp(8px,0.833vw,12px)] text-[clamp(18px,1.736vw,25px)] leading-[1.15]">Si buscas un proveedor, hay muchos.<br />Si buscas un socio digital, <button class="underline decoration-1 underline-offset-[0.15em] hover:decoration-2" type="button" data-accion="presupuesto">hablemos</button>.</p>
+      </div>
+      <p class="mt-[clamp(20px,2vw,28px)] max-w-[1180px] text-[clamp(18px,1.736vw,25px)] leading-[1.2]">Tanto si estás empezando como si buscas dar un salto de nivel, podemos ayudarte a ordenar ideas, detectar oportunidades y definir el mejor camino para tu proyecto.</p>
+      <div class="mt-[clamp(24px,2.6vw,36px)] flex flex-wrap gap-3">
+        <button class="btn btn--blanco btn--s !px-6 !text-[16px] !text-azul !font-normal" type="button" data-accion="reunion">Agendar una reunión</button>
+        <button class="btn btn--blanco btn--s !px-6 !text-[16px] !text-azul !font-normal" type="button" data-accion="presupuesto">Pedir presupuesto</button>
       </div>
     </div>
 
-    {/* 3. Sellos y redes */}
-    <div class={`flex flex-wrap items-center justify-between gap-6 py-7 ${linea}`}>
-      {/* Sellos juntos: AEPD-DPD y, cuando llegue la declaración firmada, el distintivo ENS (img/ens.webp) */}
+    {/* 2. Nuestros servicios */}
+    <nav class="mt-[clamp(32px,3vw,44px)]" aria-label="Nuestros servicios">
+      <p class="border-b border-white/60 pb-1">Nuestros servicios</p>
+      <div class="grid grid-cols-3 gap-x-8 gap-y-2.5 py-6 max-md:grid-cols-1">
+        {columnas.map((col, c) => (
+          <ul class={`grid gap-2.5 ${c === 2 ? 'text-right max-md:text-left' : ''}`}>
+            {col.map(([n, u], i) => <li><a class={enlace} href={`${B}${u}`}>{String(c * 4 + i + 1).padStart(2, '0')}. {n}</a></li>)}
+          </ul>
+        ))}
+      </div>
+    </nav>
+
+    {/* 3. Contacto, redes y legales */}
+    <div class={`grid grid-cols-3 gap-8 pt-6 max-md:grid-cols-1 max-md:gap-6 ${linea}`}>
+      <div>
+        <p class="text-[13px]">©{anio} Desarrollado por DonDigital</p>
+        <dl class="mt-4 grid grid-cols-[36px_1fr] gap-y-1">
+          <dt>T:</dt><dd><a class={enlace} href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a> · <a class="underline underline-offset-4" href={EMPRESA.whatsapp} target="_blank" rel="noopener">WhatsApp</a></dd>
+          <dt>M:</dt><dd><a class={enlace} href={`mailto:${EMPRESA.email}`}>{EMPRESA.email}</a></dd>
+        </dl>
+      </div>
+      <div class="grid content-start gap-4">
+        <p>{redes.map(([n, u], i) => <>{i > 0 && ', '}<a class="underline underline-offset-4" href={u} target="_blank" rel="noopener">{n}</a></>)}</p>
+        <a class={enlace} href={`${B}politica-de-privacidad-y-aviso-legal/`}>Política de privacidad y aviso legal</a>
+      </div>
+      <div class="grid content-start justify-items-end gap-1.5 max-md:justify-items-start">
+        <a class={enlace} href={`${B}politica-de-privacidad-y-aviso-legal/#cookies`}>Política de cookies</a>
+        <a class={enlace} href={`${B}mapa-del-sitio/`}>Mapa del sitio</a>
+        <a class={enlace} href="https://ver-cual-es-mi-ip.com/" target="_blank" rel="noopener">¿Cuál es mi IP?</a>
+      </div>
+    </div>
+
+    {/* 4. Datos registrales y sellos (el distintivo ENS va junto al AEPD-DPD cuando tengamos la declaración firmada) */}
+    <div class="mt-[clamp(28px,3vw,44px)] flex flex-wrap items-center justify-between gap-6">
+      <p class="text-[13px]">{EMPRESA.razonSocial} · NIF: {EMPRESA.cif} · {EMPRESA.direccion} · {EMPRESA.registro}</p>
       <ul class="flex items-center gap-[clamp(20px,2.4vw,32px)]" aria-label="Certificaciones">
-        <li><img class="size-[clamp(84px,7vw,100px)]" src={`${B}img/aepd.webp`} width="296" height="296" alt="Delegado de Protección de Datos certificado por el Esquema AEPD-DPD" loading="lazy" /></li>
-      </ul>
-      <ul class="flex gap-2.5" aria-label="Redes sociales">
-        {redes.map(([n, u]) => <li><a class="btn btn--cristal btn--s" href={u} target="_blank" rel="noopener">{n}</a></li>)}
+        <li><img class="size-[clamp(84px,7.6vw,110px)]" src={`${B}img/aepd.webp`} width="296" height="296" alt="Delegado de Protección de Datos certificado por el Esquema AEPD-DPD" loading="lazy" /></li>
       </ul>
     </div>
   </div>
 
-  {/* 4. Logotipo a todo el ancho */}
-  <div class="wrap pt-[clamp(32px,4vw,64px)] pb-[clamp(24px,3vw,40px)]">
+  {/* 5. Logotipo a todo el ancho */}
+  <div class="wrap pt-[clamp(40px,5vw,80px)] pb-[clamp(8px,1vw,16px)]">
     <a href={B} aria-label="DonDigital, inicio"><img class="h-auto w-full" src={`${B}img/logo-blanco.svg`} width="1600" height="250" alt="DonDigital" loading="lazy" /></a>
-  </div>
-
-  {/* 5. Legal */}
-  <div class="wrap">
-    <div class={`flex flex-wrap justify-between gap-x-8 gap-y-3 pt-[22px] text-[13px] text-white/75 ${linea}`}>
-      <nav class="flex flex-wrap gap-x-[22px] gap-y-2" aria-label="Legal">
-        {legales.map(([t, u]) => <a class="ul" href={`${B}${u}`}>{t}</a>)}
-      </nav>
-      <span>© {anio} {EMPRESA.razonSocial} · CIF {EMPRESA.cif} · {EMPRESA.registro}</span>
-    </div>
   </div>
 </footer>
