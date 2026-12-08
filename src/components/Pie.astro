@@ -41,14 +41,17 @@ const legales = [
 
     {/* 2. Columnas: rejilla en escritorio, acordeones en móvil (empiezan cerradas) */}
     <div class={`grid grid-cols-[repeat(3,minmax(0,1fr))_minmax(0,1.2fr)] gap-8 py-[clamp(40px,4vw,64px)] text-[15px] max-xl:grid-cols-2 max-md:grid-cols-1 max-md:gap-0 ${linea}`}>
-      {AREAS.map(({ area: g, servicios: l }) => (
+      {AREAS.map(({ area: g, u, servicios }) => {
+        // La página del área va delante si no está ya entre sus servicios (Marketing digital)
+        const l = servicios.some((x) => x.u === u) ? servicios : [{ n: g, u }, ...servicios];
+        return (
         <details class="group max-md:border-b max-md:border-white/22" open data-pie-col>
           <summary class="mb-3.5 flex list-none items-center justify-between font-bold max-md:m-0 max-md:cursor-pointer max-md:py-[18px] [&::-webkit-details-marker]:hidden">
             {g}<Icono n="der" t={16} grosor={2} class="hidden transition-transform duration-300 group-open:rotate-90 max-md:block" />
           </summary>
           <ul class="grid gap-2.5 text-white/82 max-md:pb-[18px]">{l.map((x) => <li><a class="ul" href={x.u}>{x.n}</a></li>)}</ul>
         </details>
-      ))}
+      );})}
       <div class="flex flex-col gap-2.5 text-white/82 max-xl:order-first max-xl:col-span-full max-md:mb-6">
         <p class="mb-3.5 font-bold">Contacto</p>
         <a class="text-[clamp(30px,2.6vw,44px)] leading-[1.05] font-semibold tracking-[-0.03em] text-white decoration-2 underline-offset-[6px] hover:underline" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a>

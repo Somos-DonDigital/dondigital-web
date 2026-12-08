@@ -5,7 +5,7 @@
  */
 export const AREAS = [
   {
-    area: 'Web y marca',
+    area: 'Diseño y web', u: '/servicios/diseno-web/',
     servicios: [
       { n: 'Diseño web', d: 'Webs a medida que traen clientes', u: '/servicios/diseno-web/' },
       { n: 'Diseño web WordPress', d: 'Fáciles de gestionar por tu equipo', u: '/diseno-web-wordpress/' },
@@ -17,9 +17,8 @@ export const AREAS = [
     ],
   },
   {
-    area: 'Marketing',
+    area: 'Marketing digital', u: '/marketing-digital/',
     servicios: [
-      { n: 'Marketing digital', d: 'Qué hacemos y cómo trabajamos', u: '/marketing-digital/' },
       { n: 'Posicionamiento SEO', d: 'Aparece en Google donde te buscan', u: '/posicionamiento-seo/' },
       { n: 'Redes sociales', d: 'Grabamos, editamos y publicamos', u: '/gestion-de-redes-sociales/' },
       { n: 'Google Ads y Meta Ads', d: 'Campañas medidas por resultados', u: '/gestion-de-campana/' },
@@ -27,7 +26,7 @@ export const AREAS = [
     ],
   },
   {
-    area: 'Tecnología',
+    area: 'Informática y empresa', u: '/servicios-informaticos/',
     servicios: [
       { n: 'Mantenimiento informático', d: 'Soporte para equipos, redes y usuarios', u: '/servicios-informaticos/' },
       { n: 'Ciberseguridad', d: 'Protección de equipos, datos y copias', u: '/ciberseguridad-para-empresas/' },

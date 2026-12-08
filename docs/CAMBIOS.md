@@ -62,3 +62,7 @@
 - Fuera: «puedes venir a vernos» (no hay oficina), «sin sistemas de tickets» (tenemos centro de soporte), «precios desde publicados», «cuánto cuesta» donde no hay precio.
 - Bloques «por qué»: seis motivos propios de cada servicio (y versión por ciudad); sin «5,0 en Google», que ya va en las opiniones.
 - DPO: precio como «desde 475 € al año», nunca como precio cerrado (etiqueta «Desde» en la tarjeta).
+
+## Áreas de servicios como en la web actual
+- Diseño y web, Marketing digital, Informática y empresa (antes Web y marca, Marketing, Tecnología). Cada área enlaza a su página (data/servicios.js, campo u).
+- Marketing digital deja de ser un servicio de la lista y pasa a ser el título de su área, como en WordPress. En el pie y en el menú móvil sale primero en su lista.

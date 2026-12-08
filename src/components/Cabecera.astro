@@ -7,7 +7,8 @@
  *    scripts/ui.js; sus estilos están en global.css).
  *  - Escritorio (desde 1180 px): la misma estructura que la web en WordPress.
  *    «Servicios» abre un megamenú a todo el ancho con todos los servicios por
- *    áreas, una tarjeta destacada que va rotando, teléfono y WhatsApp, y la
+ *    áreas (Diseño y web, Marketing digital, Informática y empresa; el título
+ *    de cada área enlaza a su página), una tarjeta destacada que va rotando, teléfono y WhatsApp, y la
  *    franja «Dónde trabajamos». Proyectos, Kit Digital, Agencia y Herramientas
  *    abren desplegables pequeños. Se abren al pasar el ratón o al pulsar, y se
  *    cierran con Esc o pulsando fuera (scripts/ui.js, función desplegables).
@@ -25,6 +26,8 @@ const B = import.meta.env.BASE_URL;
 /** Enlace interno con la base del sitio; los externos se dejan igual */
 const url = (u: string) => (u.startsWith('http') ? u : B + u.replace(/^\//, ''));
 /** Atributos de los enlaces que salen de la web */
+/** Servicios de un área con la página del área delante si no está ya en la lista (p. ej. Marketing digital) */
+const conArea = (a: any) => (a.servicios.some((x: any) => x.u === a.u) ? a.servicios : [{ n: a.area, d: 'Qué hacemos y cómo trabajamos', u: a.u }, ...a.servicios]);
 const ext = (u: string) => (u.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {});
 
 /** Botón de la barra de escritorio que abre un desplegable */
@@ -48,7 +51,7 @@ const item = 'group block rounded-[14px] px-3 py-2.5 transition-colors hover:bg-
               <div class="grid grid-cols-3 gap-6">
                 {AREAS.map((a) => (
                   <div>
-                    <p class="mb-2 px-3 text-[13px] font-semibold text-tinta-2">{a.area}</p>
+                    <a class="mb-2 ml-3 inline-block border-b border-current pb-0.5 text-[13px] font-semibold text-tinta-2 transition-colors hover:text-azul" href={url(a.u)}>{a.area}</a>
                     <ul>{a.servicios.map((x) => (
                       <li><a class={item} href={url(x.u)}><span class="block text-[15px] font-semibold group-hover:text-azul">{x.n}</span><span class="block text-[13px] leading-[1.35] text-tinta-2">{x.d}</span></a></li>
                     ))}</ul>
@@ -136,7 +139,7 @@ const item = 'group block rounded-[14px] px-3 py-2.5 transition-colors hover:bg-
           <summary class="d flex cursor-pointer list-none items-center justify-between py-3 text-[clamp(28px,4vw,44px)] leading-[1.1] tracking-[-0.025em] [&::-webkit-details-marker]:hidden">
             {a.area}<Icono n="abajo" t={24} grosor={1.8} class="flex-none transition-transform duration-300 group-open:rotate-180" />
           </summary>
-          <ul class="grid gap-x-6 pb-4 sm:grid-cols-2">{a.servicios.map((x) => (
+          <ul class="grid gap-x-6 pb-4 sm:grid-cols-2">{conArea(a).map((x) => (
             <li><a class="group/s block py-2" href={url(x.u)}><span class="block font-semibold text-white/90 group-hover/s:text-white">{x.n}</span><span class="block text-[13px] leading-[1.35] text-white/60">{x.d}</span></a></li>
           ))}</ul>
         </details>
