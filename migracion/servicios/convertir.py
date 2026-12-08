@@ -55,6 +55,23 @@ CORRECCIONES = {
     '/servicios/diseno-web/estepona/': [('Tu web en Barbate', 'Tu web en Estepona')],
 }
 
+# Motivos propios de la página de mantenimiento (los de la web anterior eran
+# genéricos y no hablaban de mantenimiento)
+PORQUE = {
+    '/mantenimiento-web/': [
+        {'t': 'Sabemos qué tocar', 'd': 'Diseñamos webs a diario: actualizamos sin romper el diseño ni la maquetación.'},
+        {'t': 'Probamos antes de actualizar', 'd': 'Cada actualización de WordPress, tema y plugins se prueba antes de aplicarla.'},
+        {'t': 'Copias fuera de tu servidor', 'd': 'Si algo falla, restauramos tu web desde la última copia sana.'},
+        {'t': 'Informe cada mes', 'd': 'Sabes qué se ha hecho en tu web y en qué estado está.'},
+        {'t': 'Sin permanencia', 'd': 'Es un servicio mensual: te quedas porque funciona.'},
+        {'t': '5,0 en Google', 'd': '49 opiniones de clientes que ya han trabajado con nosotros.'},
+    ],
+}
+
+# Ya no trabajamos con Odoo (dic. 2026): el motivo «Odoo en nuestro día a día»
+# del bloque genérico se cambia por este
+SIN_ODOO = {'t': 'Todo en el mismo equipo', 'd': 'Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor.'}
+
 # Ids de sección fijos de la página de Black Friday (enlaces del propio texto)
 IDS_BF = ['planes', 'tiendas', 'redes', 'mantenimiento', 'mas', 'condiciones']
 
@@ -114,6 +131,10 @@ for u, p in x.items():
             if b['tipo'] == 'planes' and not b['planes']:
                 b['planes'] = MANTENIMIENTO
                 s['ctaHref'] = '/mantenimiento-wordpress/' if 'wordpress' in u else '/mantenimiento-web/'
+            if b['tipo'] == 'porque':
+                if u in PORQUE:
+                    b['items'] = PORQUE[u]
+                b['items'] = [SIN_ODOO if 'Odoo' in i['t'] else i for i in b['items']]
             if b['tipo'] == 'faq':
                 for f in b['items']:
                     f['q'] = sin_mas(f['q'])

@@ -49,3 +49,8 @@
 - Cabecera de escritorio con la estructura de la web en WordPress: Servicios (megamenú con todos los servicios por áreas, tarjeta destacada que rota, teléfono, WhatsApp y «Dónde trabajamos»), Proyectos, Kit Digital, Agencia, Herramientas y Blog. Datos en src/data/navegacion.js.
 - Móvil y tableta: menú a pantalla completa con los servicios en acordeones por área y el resto de secciones.
 - La página /servicios/ desaparece: 301 a /#servicios en .htaccess. El convertidor de migración la salta.
+
+## Bloques en azul más limpios, motivos de mantenimiento y fuera Odoo de «por qué»
+- Bloques de motivos en azul: línea fina blanca, título en peso normal y texto más grande.
+- /mantenimiento-web/: seis motivos propios del servicio (convertir.py, PORQUE).
+- Ya no trabajamos con Odoo: el motivo «Odoo en nuestro día a día» pasa a «Todo en el mismo equipo» en las 10 páginas que lo tenían (convertir.py, SIN_ODOO). Quedan otras menciones a Odoo pendientes de decidir.
