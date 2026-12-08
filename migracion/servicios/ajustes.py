@@ -54,6 +54,8 @@ REEMPLAZOS = [
     (r'DPO externo: <em>475 € al año', 'DPO externo: <em>desde 475 € al año'),
     (r'Hablas con personas, no con departamentos ni sistemas de tickets interminables\.', 'Siempre el mismo equipo, por teléfono, WhatsApp o videollamada.'),
     (r'Somos de Ceuta: puedes venir a vernos o lo hablamos por videollamada\.', 'Hablamos por teléfono, WhatsApp o videollamada, cuando te venga bien.'),
+    # Nombres de clientes bien escritos
+    (r'^ApascideCeuta$', 'Apascide Ceuta'),
     # Odoo
     (r'Digitalización y Odoo', 'Digitalización de empresas'),
     (r'Digitalización con Odoo', 'Digitalización de empresas'),

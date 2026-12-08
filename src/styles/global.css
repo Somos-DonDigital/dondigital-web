@@ -273,7 +273,7 @@
 
 /* Cabecera fija en blanco al hacer scroll; entra deslizándose desde arriba */
 .cab.cab--fija {
-  position: fixed; top: 0; background: rgb(255 255 255 / 0.88);
+  position: fixed; top: 0; background: rgb(255 255 255 / 0.96);
   backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px);
   box-shadow: 0 1px 0 var(--color-linea-suave); transform: translateY(0);
   transition: transform 0.55s var(--ease-salida), background-color 0.3s; will-change: transform;

@@ -66,3 +66,7 @@
 ## Áreas de servicios como en la web actual
 - Diseño y web, Marketing digital, Informática y empresa (antes Web y marca, Marketing, Tecnología). Cada área enlaza a su página (data/servicios.js, campo u).
 - Marketing digital deja de ser un servicio de la lista y pasa a ser el título de su área, como en WordPress. En el pie y en el menú móvil sale primero en su lista.
+
+## Caso con nombre largo y cabecera fija
+- Caso destacado: si el dato es un nombre (más de 6 letras) va más pequeño y no invade el texto. «ApascideCeuta» → «Apascide Ceuta».
+- Cabecera fija casi opaca (96 %) para que no se transparente el contenido al hacer scroll.
