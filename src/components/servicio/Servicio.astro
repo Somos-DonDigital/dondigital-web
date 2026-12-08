@@ -48,7 +48,7 @@ const SERVICIO_POR_URL: [RegExp, string][] = [
   [/posicionamiento-seo/, 'Posicionamiento SEO'],
   [/campana|publicidad/, 'Google Ads y Meta Ads'],
   [/redes-sociales|audiovisual/, 'Vídeos y redes sociales'],
-  [/informaticos|ciberseguridad/, 'Informática y ciberseguridad'],
+  [/informaticos|ciberseguridad|threatdown/, 'Informática y ciberseguridad'],
   [/inteligencia-artificial/, 'Inteligencia artificial'],
   [/digitalizacion/, 'Digitalización de empresas'],
   [/proteccion-datos/, 'Protección de datos (DPO)'],
@@ -114,4 +114,4 @@ const esFaq = (s: any) => tiene(s, 'faq');
   );
 })}
 
-<Contacto h2={p.contacto.h2} p={p.contacto.p} origen={p.u} />
+<Contacto h2={p.contacto.h2} p={p.contacto.p} origen={p.u} formulario={p.contacto.formulario} />

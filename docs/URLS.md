@@ -141,3 +141,6 @@ Inventario rastreado en directo (sitemaps de Rank Math + enlaces internos). Toda
 ## Pendiente
 
 - Revisar en WordPress → Rank Math → Redirecciones si hay redirecciones que no estén enlazadas en ningún sitio (no se pueden descubrir desde fuera) y añadirlas al .htaccess.
+
+## Páginas nuevas (sin equivalente en WordPress)
+- `/threatdown/` (dic. 2026): antivirus ThreatDown, partner oficial. Datos en src/data/paginas/threatdown.json (no la genera convertir.py).

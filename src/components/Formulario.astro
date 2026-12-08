@@ -14,11 +14,15 @@
  *  - presupuesto: añade el desplegable de presupuesto aproximado
  *  - servicio:    pide «Servicio que te interesa» en vez de marca, sector y web
  *  - corto:       solo nombre, correo, teléfono y mensaje (páginas de servicio)
+ *  - equipos:     captación de antivirus (ThreatDown): nombre, empresa, correo,
+ *                 teléfono, número de equipos en píldoras y mensaje opcional
  *  - boton:       texto del botón de envío
  */
 import { EMPRESA } from '../data/empresa.js';
-interface Props { id: string; origen: string; planes?: string[]; extras?: string[]; presupuesto?: boolean; servicio?: boolean; corto?: boolean; boton?: string }
-const { id, origen, planes = [], extras = [], presupuesto = false, servicio = false, corto = false, boton = 'Enviar solicitud' } = Astro.props;
+interface Props { id: string; origen: string; planes?: string[]; extras?: string[]; presupuesto?: boolean; servicio?: boolean; corto?: boolean; equipos?: boolean; boton?: string }
+const { id, origen, planes = [], extras = [], presupuesto = false, servicio = false, corto = false, equipos = false, boton = 'Enviar solicitud' } = Astro.props;
+/** Tramos de equipos para el formulario de antivirus */
+const TRAMOS = ['1 a 5', '6 a 25', '26 a 100', 'Más de 100'];
 const B = import.meta.env.BASE_URL;
 
 /** Píldora seleccionable (radio o casilla oculta + etiqueta visible) */
@@ -31,13 +35,14 @@ const leyenda = 'mb-2.5 text-[14px] font-bold';
   {/* Datos de contacto en dos columnas (una en móvil) */}
   <div class="grid grid-cols-2 gap-x-[18px] gap-y-4 max-md:grid-cols-1">
     <div class:list={['campo', corto && 'col-span-full']}><label for={`${id}-n`}>Nombre*</label><input id={`${id}-n`} name="nombre" autocomplete="name" required /></div>
+    {equipos && <div class="campo"><label for={`${id}-em`}>Empresa*</label><input id={`${id}-em`} name="marca" autocomplete="organization" required /></div>}
     <div class="campo"><label for={`${id}-e`}>Correo electrónico*</label><input id={`${id}-e`} name="email" type="email" autocomplete="email" required /></div>
     <div class="campo"><label for={`${id}-t`}>Teléfono*</label><input id={`${id}-t`} name="tel" type="tel" autocomplete="tel" required /></div>
-    {corto ? null : servicio
+    {corto || equipos ? null : servicio
       ? <div class="campo"><label for={`${id}-s`}>Servicio que te interesa*</label><input id={`${id}-s`} name="servicio" required /></div>
       : <div class="campo"><label for={`${id}-m`}>Nombre de tu marca*</label><input id={`${id}-m`} name="marca" autocomplete="organization" required /></div>}
-    {!servicio && !corto && <div class="campo"><label for={`${id}-sec`}>Sector*</label><input id={`${id}-sec`} name="sector" required /></div>}
-    {!servicio && !corto && <div class="campo"><label for={`${id}-w`}>¿Tienes web? Pon la dirección</label><input id={`${id}-w`} name="web_actual" type="url" placeholder="https://" /></div>}
+    {!servicio && !corto && !equipos && <div class="campo"><label for={`${id}-sec`}>Sector*</label><input id={`${id}-sec`} name="sector" required /></div>}
+    {!servicio && !corto && !equipos && <div class="campo"><label for={`${id}-w`}>¿Tienes web? Pon la dirección</label><input id={`${id}-w`} name="web_actual" type="url" placeholder="https://" /></div>}
     {presupuesto && (
       <div class="campo"><label for={`${id}-p`}>Presupuesto aproximado*</label>
         <select id={`${id}-p`} name="presupuesto" required>
@@ -46,6 +51,12 @@ const leyenda = 'mb-2.5 text-[14px] font-bold';
       </div>
     )}
   </div>
+
+  {equipos && (
+    <fieldset class={grupo}><legend class={leyenda}>¿Cuántos equipos tiene tu empresa?*</legend>
+      {TRAMOS.map((t, i) => <label class="relative"><input class="peer absolute opacity-0" type="radio" name="equipos" value={t} required checked={i === 1} /><span class={pildora}>{t}</span></label>)}
+    </fieldset>
+  )}
 
   {planes.length > 0 && (
     <fieldset class={grupo}><legend class={leyenda}>Plan que más se parece a tu proyecto</legend>
@@ -58,7 +69,9 @@ const leyenda = 'mb-2.5 text-[14px] font-bold';
     </fieldset>
   )}
 
-  <div class="campo"><label for={`${id}-msg`}>Cuéntanos brevemente qué necesitas*</label><textarea id={`${id}-msg`} name="mensaje" required></textarea></div>
+  {equipos
+    ? <div class="campo"><label for={`${id}-msg`}>¿Algo más que debamos saber?</label><textarea id={`${id}-msg`} name="mensaje" placeholder="Qué antivirus usáis ahora, si habéis tenido algún problema…"></textarea></div>
+    : <div class="campo"><label for={`${id}-msg`}>Cuéntanos brevemente qué necesitas*</label><textarea id={`${id}-msg`} name="mensaje" required></textarea></div>}
 
   {/* Antispam: si un robot rellena este campo, el envío se ignora */}
   <div class="trampa" aria-hidden="true"><label>Web <input name="web" tabindex="-1" autocomplete="off" /></label></div>

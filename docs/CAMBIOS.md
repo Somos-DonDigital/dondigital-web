@@ -87,3 +87,9 @@
 - Caja del logo de ThreatDown: logo recortado al contenido y textos pegados al logo (antes quedaba mucho aire).
 - Sección ThreatDown sin LastPass (el tercer punto pasa a «Formación a tu equipo contra el phishing»).
 - Menú: píldora «Partner oficial + logo ThreatDown» en la franja inferior del megamenú y bajo los servicios del menú móvil; enlaza a ciberseguridad.
+
+## Página /threatdown/ y captación en la home
+- Nueva página /threatdown/ (src/data/paginas/threatdown.json, plantilla de servicio): qué incluye, cuatro pasos, por qué con DonDigital, opiniones, preguntas y formulario de equipos. Schema Service + FAQPage.
+- Formulario.astro: variante «equipos» (nombre, empresa, correo, teléfono, número de equipos en píldoras y mensaje opcional). Como el resto, aún no envía nada hasta conectar MADOS.
+- Home: la sección de ThreatDown lleva el formulario a la derecha, la píldora con el logo y el enlace «Todo sobre ThreatDown».
+- Menú (escritorio y móvil): la píldora de ThreatDown lleva a /threatdown/. Ciberseguridad e informática enlazan a ella en «relacionados».

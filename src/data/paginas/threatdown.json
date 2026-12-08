@@ -1,0 +1,223 @@
+{
+ "u": "/threatdown/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Antivirus ThreatDown para empresas · Partner oficial | DonDigital",
+  "d": "Somos partners oficiales de ThreatDown by Malwarebytes. Instalamos y gestionamos el antivirus en todos los equipos de tu empresa. Pide presupuesto.",
+  "ogt": "Antivirus ThreatDown para empresas · Partner oficial | DonDigital",
+  "ogd": "Somos partners oficiales de ThreatDown by Malwarebytes. Instalamos y gestionamos el antivirus en todos los equipos de tu empresa. Pide presupuesto.",
+  "og": "",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/threatdown/#service\",\"name\":\"Antivirus ThreatDown para empresas\",\"serviceType\":\"Antivirus gestionado\",\"url\":\"https://dondigital.es/threatdown/\",\"description\":\"Partner oficial de ThreatDown by Malwarebytes: licencias, instalación y gestión del antivirus en los equipos de tu empresa.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/threatdown/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué es ThreatDown?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Es la línea de seguridad para empresas de Malwarebytes. Protege los ordenadores y servidores contra malware y ransomware, y se gestiona desde una consola central.\"}},{\"@type\":\"Question\",\"name\":\"¿Por qué contratarlo con un partner?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Porque nos encargamos de todo: la licencia, la instalación en cada equipo y la gestión del día a día. Tú no tienes que tocar nada.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende del número de equipos. Tras la videollamada te presentamos la propuesta en directo con el precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Sirve para Windows y Mac?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Protege equipos Windows y Mac, y también servidores.\"}},{\"@type\":\"Question\",\"name\":\"¿Y si ya tengo otro antivirus?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lo quitamos y dejamos ThreatDown funcionando en remoto, sin que tu equipo deje de trabajar.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Antivirus ThreatDown para empresas, de la mano de un partner oficial.",
+  "lead": "Protegemos los ordenadores y servidores de tu empresa con ThreatDown by Malwarebytes. Nos encargamos de la licencia, la instalación y la gestión, para que tú solo trabajes.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#planes"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "id": "planes",
+   "fondo": "gris",
+   "h2": "Todo lo que incluye <em>el antivirus gestionado.</em>",
+   "intro": [
+    "No te vendemos una licencia y desaparecemos: lo dejamos funcionando y lo cuidamos."
+   ],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Licencias ThreatDown",
+       "d": "Las gestionamos nosotros como partners, con las renovaciones al día.",
+       "ia": false
+      },
+      {
+       "t": "Instalación en remoto",
+       "d": "En todos tus ordenadores y servidores, sin parar a tu equipo.",
+       "ia": false
+      },
+      {
+       "t": "Protección contra ransomware",
+       "d": "Frena el malware y el secuestro de archivos antes de que haga daño.",
+       "ia": false
+      },
+      {
+       "t": "Gestión centralizada",
+       "d": "Vemos el estado de todos tus equipos desde una misma consola.",
+       "ia": false
+      },
+      {
+       "t": "Windows, Mac y servidores",
+       "d": "Un mismo antivirus para todo el parque informático.",
+       "ia": false
+      },
+      {
+       "t": "Soporte de DonDigital",
+       "d": "Si algo salta, nos ocupamos nosotros. Por teléfono, WhatsApp o ticket.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Tu empresa protegida <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Nos cuentas cuántos equipos tenéis y qué usáis ahora."
+      },
+      {
+       "t": "Propuesta en directo",
+       "d": "Te la presentamos con el número de licencias y el precio cerrado."
+      },
+      {
+       "t": "Instalación",
+       "d": "Quitamos el antivirus anterior y dejamos ThreatDown funcionando en remoto."
+      },
+      {
+       "t": "Gestión continua",
+       "d": "Vigilamos los avisos y mantenemos la protección al día."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Por qué contratar ThreatDown <em>con DonDigital.</em>",
+   "intro": [
+    "Somos tu departamento informático: el antivirus es una pieza más de la seguridad de tu empresa."
+   ],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Partner oficial",
+       "d": "Licencias de ThreatDown by Malwarebytes directamente a través de nosotros."
+      },
+      {
+       "t": "Sin tocar nada",
+       "d": "Instalación, configuración y gestión corren de nuestra cuenta."
+      },
+      {
+       "t": "Copias que funcionan",
+       "d": "Combinamos el antivirus con copias fuera de la oficina."
+      },
+      {
+       "t": "Formación contra el phishing",
+       "d": "Tu equipo aprende a reconocer un correo fraudulento."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada y sabes en qué punto está."
+      },
+      {
+       "t": "Presupuesto cerrado",
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que nos preguntan <em>sobre ThreatDown.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es ThreatDown?",
+       "a": [
+        "Es la línea de seguridad para empresas de Malwarebytes. Protege los ordenadores y servidores contra malware y ransomware, y se gestiona desde una consola central."
+       ]
+      },
+      {
+       "q": "¿Por qué contratarlo con un partner?",
+       "a": [
+        "Porque nos encargamos de todo: la licencia, la instalación en cada equipo y la gestión del día a día. Tú no tienes que tocar nada."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta?",
+       "a": [
+        "Depende del número de equipos. Tras la videollamada te presentamos la propuesta en directo con el precio cerrado."
+       ]
+      },
+      {
+       "q": "¿Sirve para Windows y Mac?",
+       "a": [
+        "Sí. Protege equipos Windows y Mac, y también servidores."
+       ]
+      },
+      {
+       "q": "¿Y si ya tengo otro antivirus?",
+       "a": [
+        "Lo quitamos y dejamos ThreatDown funcionando en remoto, sin que tu equipo deje de trabajar."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad para empresas",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Mantenimiento informático",
+       "h": "/servicios-informaticos/"
+      },
+      {
+       "t": "Delegado de Protección de Datos",
+       "h": "/delegado-proteccion-datos/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "¿Cuántos equipos quieres proteger? <em>Te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa.",
+  "formulario": "equipos"
+ }
+}

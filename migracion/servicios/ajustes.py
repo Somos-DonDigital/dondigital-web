@@ -438,6 +438,12 @@ def ajustar(u, p):
                 if b['tipo'] == 'planes':
                     for x in b['planes']:
                         x['desde'], x['cuota'] = True, 'al año'
+    # Enlace interno a la página de ThreatDown desde ciberseguridad e informática
+    if u in ('/ciberseguridad-para-empresas/', '/servicios-informaticos/'):
+        for s in p['secciones']:
+            for b in s['bloques']:
+                if b['tipo'] == 'rel' and not any(i['h'] == '/threatdown/' for i in b['items']):
+                    b['items'].insert(0, {'t': 'Antivirus ThreatDown', 'h': '/threatdown/'})
     ch = chips_de(u)
     if ch:
         p['hero']['chips'] = ch
