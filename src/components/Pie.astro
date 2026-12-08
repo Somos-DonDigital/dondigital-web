@@ -43,7 +43,7 @@ const redes = [
         <p class="pie__h">Contacto</p>
         <a class="pie__tel" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a>
         <a class="ul" href={`mailto:${EMPRESA.email}`}>{EMPRESA.email}</a>
-        <address>C/ Real, 72, bajo · 51001 Ceuta<br />Trabajamos en toda España</address>
+        <p class="pie__zona">Trabajamos en toda España</p>
       </div>
     </div>
 
@@ -91,7 +91,7 @@ const redes = [
   .pie__contacto { display: flex; flex-direction: column; gap: 10px; color: rgba(255, 255, 255, 0.82); }
   .pie__tel { font-size: clamp(30px, 2.6vw, 44px); font-weight: 600; letter-spacing: -0.03em; line-height: 1.05; color: #fff; }
   .pie__tel:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
-  .pie__contacto address { font-style: normal; line-height: 1.55; margin-top: 4px; }
+  .pie__zona { margin-top: 4px; }
 
   .pie__sellos { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; padding-block: 28px; border-top: 1px solid rgba(255, 255, 255, 0.22); }
   .pie__sello { display: flex; align-items: center; gap: 18px; }
