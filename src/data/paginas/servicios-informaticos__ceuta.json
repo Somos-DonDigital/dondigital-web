@@ -8,7 +8,7 @@
   "ogd": "Empresa de informática en Ceuta: mantenimiento de ordenadores, servidores y NAS, copias de seguridad, antivirus ThreatDown y soporte remoto y en persona.",
   "og": "",
   "ld": [
-   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/servicios-informaticos/ceuta/#service\",\"name\":\"Mantenimiento informático en Ceuta\",\"serviceType\":\"Mantenimiento informático\",\"url\":\"https://dondigital.es/servicios-informaticos/ceuta/\",\"description\":\"Mantenimiento informático para empresas de Ceuta: equipos, copias de seguridad, antivirus y soporte remoto y presencial.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Ceuta\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/servicios-informaticos/ceuta/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Sois una empresa de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. DonDigital es una empresa de Ceuta que trabaja en digital, sin oficina abierta al público. Puedes llamarnos al 856 30 85 62 o escribirnos por WhatsApp.\"}},{\"@type\":\"Question\",\"name\":\"¿Venís a nuestra oficina en Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Resolvemos en remoto todo lo que se puede y, cuando hace falta, vamos en persona a tu negocio en Ceuta.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta el mantenimiento informático para empresas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende del número de equipos, servidores y del soporte que necesites. Tras revisar tu situación te enviamos la propuesta por escrito con una cuota cerrada.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué antivirus usáis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ThreatDown (de Malwarebytes), un antivirus profesional que gestionamos de forma centralizada en todos tus equipos.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacéis copias de seguridad fuera de la oficina?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Configuramos copias automáticas en tu NAS o servidor y una copia fuera de la oficina, y comprobamos que se pueden recuperar.\"}}]}]}"
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/servicios-informaticos/ceuta/#service\",\"name\":\"Mantenimiento informático en Ceuta\",\"serviceType\":\"Mantenimiento informático\",\"url\":\"https://dondigital.es/servicios-informaticos/ceuta/\",\"description\":\"Mantenimiento informático para empresas de Ceuta: equipos, copias de seguridad, antivirus y soporte remoto y presencial.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Ceuta\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/servicios-informaticos/ceuta/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Sois una empresa de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. DonDigital es una empresa de Ceuta que trabaja en digital, sin oficina abierta al público. Puedes llamarnos al 856 30 85 62 o escribirnos por WhatsApp.\"}},{\"@type\":\"Question\",\"name\":\"¿Venís a nuestra oficina en Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Resolvemos en remoto todo lo que se puede y, cuando hace falta, vamos en persona a tu negocio en Ceuta.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta el mantenimiento informático para empresas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende del número de equipos, servidores y del soporte que necesites. Tras revisar tu situación te presentamos la propuesta en directo con una cuota cerrada.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué antivirus usáis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ThreatDown (de Malwarebytes), un antivirus profesional que gestionamos de forma centralizada en todos tus equipos.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacéis copias de seguridad fuera de la oficina?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Configuramos copias automáticas en tu NAS o servidor y una copia fuera de la oficina, y comprobamos que se pueden recuperar.\"}}]}]}"
   ]
  },
  "hero": {
@@ -162,7 +162,7 @@
        "d": "Antivirus, correo seguro y formación contra el fraude."
       },
       {
-       "t": "Digitalización y Odoo",
+       "t": "Digitalización de empresas",
        "d": "Procesos, facturación y gestión de tu empresa en digital."
       }
      ]
@@ -184,7 +184,7 @@
       },
       {
        "t": "Revisión y propuesta",
-       "d": "Revisamos tu situación y te enviamos la propuesta con precio cerrado."
+       "d": "Revisamos tu situación y te presentamos la propuesta con precio cerrado."
       },
       {
        "t": "Puesta a punto",
@@ -210,28 +210,28 @@
      "tipo": "porque",
      "items": [
       {
-       "t": "Estamos en Ceuta",
-       "d": "Trabajamos en remoto y vamos a tu oficina cuando hace falta."
+       "t": "Presupuesto cerrado",
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada y sabes en qué punto está."
       },
       {
        "t": "Prevención antes que avería",
-       "d": "Revisiones periódicas para que los problemas no lleguen."
+       "d": "Una revisión mensual de cada equipo para que no falle."
       },
       {
-       "t": "Copias que funcionan",
-       "d": "Comprobamos que tus datos se pueden recuperar."
+       "t": "Visible en Ceuta",
+       "d": "Preparado para salir cuando te buscan en Ceuta y en Google Maps."
       },
       {
-       "t": "Antivirus profesional",
-       "d": "ThreatDown gestionado en todos tus equipos."
+       "t": "Ciberseguridad de verdad",
+       "d": "Antivirus ThreatDown gestionado y contraseñas con LastPass."
       },
       {
-       "t": "Trato cercano y directo",
-       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-      },
-      {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
       }
      ]
     }
@@ -272,7 +272,7 @@
       {
        "q": "¿Cuánto cuesta el mantenimiento informático para empresas?",
        "a": [
-        "Depende del número de equipos, servidores y del soporte que necesites. Tras revisar tu situación te enviamos la propuesta por escrito con una cuota cerrada."
+        "Depende del número de equipos, servidores y del soporte que necesites. Tras revisar tu situación te presentamos la propuesta en directo con una cuota cerrada."
        ]
       },
       {

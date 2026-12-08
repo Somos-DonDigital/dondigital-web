@@ -32,7 +32,7 @@ export const AREAS = [
       { n: 'Mantenimiento informático', d: 'Soporte para equipos, redes y usuarios', u: '/servicios-informaticos/' },
       { n: 'Ciberseguridad', d: 'Protección de equipos, datos y copias', u: '/ciberseguridad-para-empresas/' },
       { n: 'Inteligencia artificial', d: 'Automatiza tareas con IA', u: '/inteligencia-artificial-para-empresas/' },
-      { n: 'Digitalización y Odoo', d: 'ERP y CRM en un solo sitio', u: '/digitalizacion-de-empresas/' },
+      { n: 'Digitalización de empresas', d: 'Procesos, CRM y automatización', u: '/digitalizacion-de-empresas/' },
       { n: 'Delegado de Protección de Datos', d: 'DPO externo y cumplimiento del RGPD', u: '/delegado-proteccion-datos/' },
     ],
   },

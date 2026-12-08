@@ -2,7 +2,7 @@
 /**
  * Planes con precio en tres tarjetas; el destacado («El más elegido») va en azul.
  * Cada plan: n (nombre), badge, antes (precio tachado), precio, d (descripción),
- * cuota («cuota mensual»), lbl («Incluye:»), items (lista), para (a quién va),
+ * desde (la etiqueta dice «Desde» en vez de «Precio»), cuota («cuota mensual»), lbl («Incluye:»), items (lista), para (a quién va),
  * boton (texto del botón; sin él, la tarjeta no lleva botón).
  * El botón abre el modal de presupuesto con el plan escrito en el servicio.
  * gris: la sección es gris (las tarjetas normales pasan a blanco).
@@ -19,7 +19,7 @@ const { planes, gris = false, servicio = '' } = Astro.props;
         {x.badge && <span class="rounded-full bg-white px-3 py-1.5 text-[13px] font-bold text-azul">{x.badge}</span>}
       </div>
       <p class="my-1">
-        {x.antes ? <s class:list={['mr-2 text-[18px]', x.dest ? 'text-white/70' : 'text-tinta-2']}>{x.antes}</s> : <small class:list={['block text-[13px]', x.dest ? 'text-white/75' : 'text-tinta-2']}>Precio</small>}
+        {x.antes ? <s class:list={['mr-2 text-[18px]', x.dest ? 'text-white/70' : 'text-tinta-2']}>{x.antes}</s> : <small class:list={['block text-[13px]', x.dest ? 'text-white/75' : 'text-tinta-2']}>{x.desde ? 'Desde' : 'Precio'}</small>}
         <span class="d text-[clamp(40px,3.6vw,60px)] leading-none tracking-[-0.04em] tabular-nums">{x.precio}</span>
         {x.cuota && <small class:list={['mt-1 block text-[13px]', x.dest ? 'text-white/75' : 'text-tinta-2']}>{x.cuota}</small>}
       </p>

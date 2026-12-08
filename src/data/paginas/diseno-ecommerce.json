@@ -3,17 +3,17 @@
  "tipo": "servicio",
  "seo": {
   "t": "Agencia ecommerce: desarrollo de ecommerce a medida | DonDigital",
-  "d": "Agencia ecommerce: desarrollamos tu ecommerce a medida, conectado con Odoo o tu programa de gestión, venta a empresas y varios idiomas.",
+  "d": "Agencia ecommerce: desarrollamos tu ecommerce a medida, conectado con tu programa de gestión, venta a empresas y varios idiomas.",
   "ogt": "Agencia ecommerce: desarrollo de ecommerce a medida | DonDigital",
-  "ogd": "Agencia ecommerce: desarrollamos tu ecommerce a medida, conectado con Odoo o tu programa de gestión, venta a empresas y varios idiomas.",
+  "ogd": "Agencia ecommerce: desarrollamos tu ecommerce a medida, conectado con tu programa de gestión, venta a empresas y varios idiomas.",
   "og": "https://dondigital.es/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp",
   "ld": [
-   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/diseno-ecommerce/#service\",\"name\":\"Desarrollo de ecommerce a medida\",\"serviceType\":\"Desarrollo de ecommerce\",\"url\":\"https://dondigital.es/diseno-ecommerce/\",\"description\":\"Agencia ecommerce: desarrollo de ecommerce a medida en WooCommerce, conectado con Odoo o tu ERP, B2B, varios idiomas y migraciones.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/diseno-ecommerce/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué hace una agencia ecommerce?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Diseña, desarrolla y pone en marcha tu tienda en internet, y la conecta con los sistemas de tu empresa. En DonDigital además nos ocupamos del SEO, la publicidad y el mantenimiento, con un solo equipo.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta un ecommerce a medida?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende del alcance: conexiones con otros programas, número de productos, idiomas o venta a profesionales. Tras la videollamada te enviamos una propuesta por escrito con precio cerrado y plazo. Si solo necesitas una tienda para vender tu catálogo, tienes los planes de diseño de tienda online.\"}},{\"@type\":\"Question\",\"name\":\"¿Con qué plataforma desarrolláis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Con WordPress y WooCommerce, la plataforma de comercio electrónico más usada. Es tuya, sin cuotas por venta, y se puede ampliar y conectar con otros sistemas.\"}},{\"@type\":\"Question\",\"name\":\"¿Podéis conectar la tienda con Odoo o mi programa de gestión?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Conectamos productos, stock, pedidos y clientes entre tu tienda y Odoo u otro programa de gestión, para que no tengas que pasar datos a mano. También implantamos Odoo si aún no lo usas.\"}},{\"@type\":\"Question\",\"name\":\"¿Podéis hacer una tienda para vender a empresas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí: zona privada para clientes profesionales, precios para cada cliente o grupo, pedidos mínimos y pedidos repetidos en pocos clics. Puede convivir con la venta a particulares en el mismo ecommerce.\"}},{\"@type\":\"Question\",\"name\":\"¿Podéis pasar mi tienda desde otra plataforma?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Pasamos productos y contenidos a WooCommerce y dejamos las redirecciones hechas para no perder el posicionamiento que ya tienes en Google.\"}},{\"@type\":\"Question\",\"name\":\"¿Quién mantiene el ecommerce después?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Puedes hacerlo tú o dejarlo en nuestras manos con el mantenimiento web mensual: actualizaciones, copias y seguridad.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas fuera de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia.\"}}]}]}"
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/diseno-ecommerce/#service\",\"name\":\"Desarrollo de ecommerce a medida\",\"serviceType\":\"Desarrollo de ecommerce\",\"url\":\"https://dondigital.es/diseno-ecommerce/\",\"description\":\"Agencia ecommerce: desarrollo de ecommerce a medida en WooCommerce, conectado con tu ERP, B2B, varios idiomas y migraciones.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/diseno-ecommerce/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué hace una agencia ecommerce?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Diseña, desarrolla y pone en marcha tu tienda en internet, y la conecta con los sistemas de tu empresa. En DonDigital además nos ocupamos del SEO, la publicidad y el mantenimiento, con un solo equipo.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta un ecommerce a medida?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende del alcance: conexiones con otros programas, número de productos, idiomas o venta a profesionales. Tras la videollamada te presentamos la propuesta en directo con precio cerrado y plazo. Si solo necesitas una tienda para vender tu catálogo, tienes los planes de diseño de tienda online.\"}},{\"@type\":\"Question\",\"name\":\"¿Con qué plataforma desarrolláis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Con WordPress y WooCommerce, la plataforma de comercio electrónico más usada. Es tuya, sin cuotas por venta, y se puede ampliar y conectar con otros sistemas.\"}},{\"@type\":\"Question\",\"name\":\"¿Podéis conectar la tienda con mi programa de gestión?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Conectamos productos, stock, pedidos y clientes entre tu tienda y tu programa de gestión, para que no tengas que pasar datos a mano.\"}},{\"@type\":\"Question\",\"name\":\"¿Podéis hacer una tienda para vender a empresas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí: zona privada para clientes profesionales, precios para cada cliente o grupo, pedidos mínimos y pedidos repetidos en pocos clics. Puede convivir con la venta a particulares en el mismo ecommerce.\"}},{\"@type\":\"Question\",\"name\":\"¿Podéis pasar mi tienda desde otra plataforma?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Pasamos productos y contenidos a WooCommerce y dejamos las redirecciones hechas para no perder el posicionamiento que ya tienes en Google.\"}},{\"@type\":\"Question\",\"name\":\"¿Quién mantiene el ecommerce después?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Puedes hacerlo tú o dejarlo en nuestras manos con el mantenimiento web mensual: actualizaciones, copias y seguridad.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas fuera de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia.\"}}]}]}"
   ]
  },
  "hero": {
   "h1": "Agencia ecommerce: desarrollamos tu ecommerce a medida, conectado con tu negocio.",
-  "lead": "Para empresas que necesitan más que una tienda: conexión con tu programa de gestión (como Odoo), venta a otras empresas, varios idiomas o cambiar de plataforma. Lo diseñamos, lo desarrollamos y lo dejamos funcionando.",
+  "lead": "Para empresas que necesitan más que una tienda: conexión con tu programa de gestión, venta a otras empresas, varios idiomas o cambiar de plataforma. Lo diseñamos, lo desarrollamos y lo dejamos funcionando.",
   "botones": [
    {
     "t": "Te llamamos",
@@ -62,7 +62,7 @@
    "fondo": "gris",
    "h2": "Lo que una tienda de plantilla no resuelve, <em>lo desarrollamos.</em>",
    "intro": [
-    "Cada proyecto empieza con un análisis de tu negocio y termina con una propuesta por escrito: alcance, precio cerrado y plazo."
+    "Cada proyecto empieza con un análisis de tu negocio y termina con una propuesta que te presentamos en directo: alcance, precio cerrado y plazo."
    ],
    "bloques": [
     {
@@ -70,7 +70,7 @@
      "items": [
       {
        "t": "Conectado con tu programa de gestión",
-       "d": "Productos, stock, pedidos y facturas al día entre tu tienda y Odoo u otro programa de gestión. Sin pasar datos a mano."
+       "d": "Productos, stock, pedidos y facturas al día entre tu tienda y tu programa de gestión. Sin pasar datos a mano."
       },
       {
        "t": "Venta a empresas",
@@ -93,7 +93,7 @@
    "fondo": "",
    "h2": "Tu ecommerce a medida, <em>con precio cerrado antes de empezar.</em>",
    "intro": [
-    "El precio final depende de las conexiones con otros programas, el número de productos y los idiomas. Tras la videollamada te enviamos la propuesta por escrito con el precio y el plazo."
+    "El precio final depende de las conexiones con otros programas, el número de productos y los idiomas. Tras la videollamada te presentamos la propuesta en directo con el precio y el plazo."
    ],
    "bloques": [
     {
@@ -107,10 +107,10 @@
        "d": "Diseñado y desarrollado para tu negocio, conectado con los sistemas que ya usas.",
        "lbl": "Incluye:",
        "items": [
-        "Análisis y propuesta técnica por escrito",
+        "Análisis y propuesta técnica",
         "Diseño a medida de tu ecommerce",
         "Desarrollo en WordPress y WooCommerce",
-        "Conexión con Odoo o tu programa de gestión, según el proyecto",
+        "Conexión con tu programa de gestión, según el proyecto",
         "Pagos, envíos e impuestos configurados",
         "SEO inicial y analítica",
         "Formación para gestionarlo"
@@ -137,7 +137,7 @@
      "items": [
       {
        "t": "Llevas el stock en otro programa",
-       "d": "Llevas el inventario o la facturación en Odoo u otro programa de gestión y no quieres actualizar dos sitios."
+       "d": "Llevas el inventario o la facturación en un programa de gestión y no quieres actualizar dos sitios."
       },
       {
        "t": "Vendes a profesionales",
@@ -213,7 +213,7 @@
        "d": "Nos cuentas qué vendes, a quién y con qué sistemas trabajas."
       },
       {
-       "t": "Propuesta por escrito",
+       "t": "Propuesta en directo",
        "d": "El alcance, las integraciones, el precio cerrado y el plazo."
       },
       {
@@ -319,27 +319,27 @@
      "items": [
       {
        "t": "Presupuesto cerrado",
-       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "Pensado para vender",
+       "d": "Cada categoría y ficha de producto está pensada para convertir visitas en pedidos."
       },
       {
        "t": "Conectado con tu negocio",
-       "d": "Integramos tu ecommerce con Odoo y tus sistemas para que no tengas que hacer nada dos veces."
+       "d": "Stock, pedidos y facturas al día entre la tienda y tu programa de gestión."
+      },
+      {
+       "t": "Programamos lo que falte",
+       "d": "Si tu catálogo o tu forma de vender necesita algo que no existe, lo desarrollamos."
       },
       {
        "t": "Ecommerce y marketing juntos",
        "d": "Tu ecommerce nace preparado para Google, Meta Ads y Google Ads."
       },
       {
-       "t": "Trato cercano y directo",
-       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-      },
-      {
        "t": "Seguimos después",
        "d": "Mantenimiento mensual, válido para WooCommerce."
-      },
-      {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
       }
      ]
     }
@@ -374,7 +374,7 @@
       {
        "q": "¿Cuánto cuesta un ecommerce a medida?",
        "a": [
-        "Depende del alcance: conexiones con otros programas, número de productos, idiomas o venta a profesionales. Tras la videollamada te enviamos una propuesta por escrito con precio cerrado y plazo. Si solo necesitas una tienda para vender tu catálogo, tienes los <a href=\"/diseno-tienda-online/\">planes de diseño de tienda online</a>."
+        "Depende del alcance: conexiones con otros programas, número de productos, idiomas o venta a profesionales. Tras la videollamada te presentamos la propuesta en directo con precio cerrado y plazo. Si solo necesitas una tienda para vender tu catálogo, tienes los <a href=\"/diseno-tienda-online/\">planes de diseño de tienda online</a>."
        ]
       },
       {
@@ -384,9 +384,9 @@
        ]
       },
       {
-       "q": "¿Podéis conectar la tienda con Odoo o mi programa de gestión?",
+       "q": "¿Podéis conectar la tienda con mi programa de gestión?",
        "a": [
-        "Sí. Conectamos productos, stock, pedidos y clientes entre tu tienda y Odoo u otro programa de gestión, para que no tengas que pasar datos a mano. También implantamos <a href=\"/digitalizacion-de-empresas/\">Odoo</a> si aún no lo usas."
+        "Sí. Conectamos productos, stock, pedidos y clientes entre tu tienda y tu programa de gestión, para que no tengas que pasar datos a mano."
        ]
       },
       {
@@ -423,7 +423,7 @@
        "h": "/diseno-tienda-online/"
       },
       {
-       "t": "Odoo y digitalización",
+       "t": "Digitalización",
        "h": "/digitalizacion-de-empresas/"
       },
       {

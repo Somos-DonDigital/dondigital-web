@@ -8,7 +8,7 @@
   "ogd": "Agencia de posicionamiento SEO para empresas: auditoría, SEO técnico, SEO local, contenidos y enlaces. Te llamamos.",
   "og": "https://dondigital.es/wp-content/uploads/2026/11/posicionamiento-seo-emprendedora-1024x397.webp",
   "ld": [
-   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/posicionamiento-seo/#service\",\"name\":\"Posicionamiento SEO para empresas\",\"serviceType\":\"Posicionamiento SEO\",\"url\":\"https://dondigital.es/posicionamiento-seo/\",\"description\":\"Auditoría SEO, SEO técnico, SEO local, contenidos y enlaces para empresas.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/posicionamiento-seo/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué diferencia hay entre SEO, GEO y AEO?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"El SEO trabaja tu posición en Google. El GEO busca que los asistentes de IA, como ChatGPT o Gemini, citen tu empresa. El AEO prepara tu contenido para dar respuestas directas a preguntas concretas. Se complementan.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto tarda el SEO en dar resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Entre 3 y 6 meses para ver mejoras claras, según la competencia y el punto de partida.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta el SEO?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de tu web, tu sector y tu zona. Tras la auditoría te enviamos la propuesta con precio cerrado al mes.\"}},{\"@type\":\"Question\",\"name\":\"¿Garantizáis el primer puesto?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Nadie puede garantizarlo de forma honesta. Sí nos comprometemos con un plan, un trabajo mensual y datos reales de evolución.\"}},{\"@type\":\"Question\",\"name\":\"¿Puedo aparecer en ChatGPT?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí, si tu web y tu marca son una fuente fiable sobre tu tema. Trabajamos contenido, datos estructurados y presencia externa para conseguirlo.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacéis SEO local?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Ficha de Google, reseñas, directorios y páginas por ciudad.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué incluye el informe mensual?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Posiciones, clics e impresiones de Search Console, contactos generados y el trabajo hecho.\"}},{\"@type\":\"Question\",\"name\":\"¿Hay permanencia?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí, de 6 meses, porque es el tiempo mínimo para que el SEO dé resultados medibles.\"}}]}]}"
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/posicionamiento-seo/#service\",\"name\":\"Posicionamiento SEO para empresas\",\"serviceType\":\"Posicionamiento SEO\",\"url\":\"https://dondigital.es/posicionamiento-seo/\",\"description\":\"Auditoría SEO, SEO técnico, SEO local, contenidos y enlaces para empresas.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/posicionamiento-seo/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué diferencia hay entre SEO, GEO y AEO?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"El SEO trabaja tu posición en Google. El GEO busca que los asistentes de IA, como ChatGPT o Gemini, citen tu empresa. El AEO prepara tu contenido para dar respuestas directas a preguntas concretas. Se complementan.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto tarda el SEO en dar resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Entre 3 y 6 meses para ver mejoras claras, según la competencia y el punto de partida.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta el SEO?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de tu web, tu sector y tu zona. Tras la auditoría te presentamos la propuesta con precio cerrado al mes.\"}},{\"@type\":\"Question\",\"name\":\"¿Garantizáis el primer puesto?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Nadie puede garantizarlo de forma honesta. Sí nos comprometemos con un plan, un trabajo mensual y datos reales de evolución.\"}},{\"@type\":\"Question\",\"name\":\"¿Puedo aparecer en ChatGPT?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí, si tu web y tu marca son una fuente fiable sobre tu tema. Trabajamos contenido, datos estructurados y presencia externa para conseguirlo.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacéis SEO local?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Ficha de Google, reseñas, directorios y páginas por ciudad.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué incluye el informe mensual?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Posiciones, clics e impresiones de Search Console, contactos generados y el trabajo hecho.\"}},{\"@type\":\"Question\",\"name\":\"¿Hay permanencia?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí, de 6 meses, porque es el tiempo mínimo para que el SEO dé resultados medibles.\"}}]}]}"
   ]
  },
  "hero": {
@@ -236,28 +236,28 @@
      "tipo": "porque",
      "items": [
       {
-       "t": "Presupuesto cerrado por escrito",
-       "d": "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
+       "t": "Presupuesto cerrado",
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
       },
       {
-       "t": "Partners de ThreatDown y LastPass",
-       "d": "Seguridad y gestión de contraseñas con fabricantes de referencia."
+       "t": "Palabras clave reales",
+       "d": "Las búsquedas que hacen tus clientes, no las que suenan bien."
       },
       {
-       "t": "Delegado de Protección de Datos certificado",
-       "d": "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
+       "t": "También en la IA",
+       "d": "Trabajamos para que ChatGPT, Gemini y las respuestas de Google te citen."
       },
       {
-       "t": "Agentes digitalizadores del Kit Digital",
-       "d": "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
+       "t": "SEO con medición",
+       "d": "Sabes cuántos contactos te llegan desde Google cada mes."
       },
       {
-       "t": "Todo en el mismo equipo",
-       "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+       "t": "Web y SEO juntos",
+       "d": "Aplicamos los cambios en tu web sin esperar a otro proveedor."
       },
       {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+       "t": "Sin atajos",
+       "d": "Nada de técnicas que hoy suben y mañana penalizan."
       }
      ]
     }
@@ -298,7 +298,7 @@
       {
        "q": "¿Cuánto cuesta el SEO?",
        "a": [
-        "Depende de tu web, tu sector y tu zona. Tras la auditoría te enviamos la propuesta con precio cerrado al mes."
+        "Depende de tu web, tu sector y tu zona. Tras la auditoría te presentamos la propuesta con precio cerrado al mes."
        ]
       },
       {

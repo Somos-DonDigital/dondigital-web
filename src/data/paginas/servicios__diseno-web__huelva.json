@@ -52,7 +52,7 @@
     "tipo": "check",
     "quien": "",
     "b": "",
-    "texto": "Propuesta cerrada por escrito",
+    "texto": "Propuesta con precio cerrado",
     "pos": "bottom:10%;right:5%"
    }
   ]
@@ -188,7 +188,7 @@
        "d": "Nos cuentas tu negocio y qué quieres conseguir con la web."
       },
       {
-       "t": "Propuesta por escrito",
+       "t": "Propuesta en directo",
        "d": "El plan, las páginas que lleva, el precio cerrado y el plazo."
       },
       {
@@ -294,27 +294,27 @@
      "items": [
       {
        "t": "Presupuesto cerrado",
-       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
       },
       {
-       "t": "SEO local desde el primer día",
-       "d": "Tu web preparada para aparecer cuando te buscan en Huelva."
+       "t": "Es tuya",
+       "d": "Sin cuotas de plataforma: la web y los contenidos son de tu empresa."
       },
       {
-       "t": "Todo en el mismo equipo",
-       "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+       "t": "Pensada para que te contacten",
+       "d": "Llamada, WhatsApp y formulario a mano en cada página, también en el móvil."
       },
       {
-       "t": "Trato cercano y directo",
-       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+       "t": "Visible en Huelva",
+       "d": "Preparado para salir cuando te buscan en Huelva y en Google Maps."
+      },
+      {
+       "t": "La gestionas tú",
+       "d": "Cambias textos, fotos y entradas del blog desde un panel sencillo."
       },
       {
        "t": "Seguimos después",
-       "d": "Mantenimiento web mensual."
-      },
-      {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+       "d": "Mantenimiento mensual para que siga rápida, segura y al día."
       }
      ]
     }

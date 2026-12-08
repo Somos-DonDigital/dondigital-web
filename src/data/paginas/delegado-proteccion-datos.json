@@ -8,7 +8,7 @@
   "ogd": "Delegado de Protección de Datos (DPO) certificado AEPD-DPD: documentación RGPD y formación.",
   "og": "https://dondigital.es/wp-content/uploads/2026/11/delegado-proteccion-datos-externo-1024x397.webp",
   "ld": [
-   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/delegado-proteccion-datos/#service\",\"name\":\"Delegado de Protección de Datos (DPO) externo\",\"serviceType\":\"Delegado de Protección de Datos\",\"url\":\"https://dondigital.es/delegado-proteccion-datos/\",\"description\":\"Servicio de Delegado de Protección de Datos certificado: nombramiento, documentación RGPD, formación y notas informativas.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/delegado-proteccion-datos/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué es un Delegado de Protección de Datos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La persona que supervisa que tu empresa cumple el RGPD, asesora y sirve de contacto con la AEPD y con las personas cuyos datos tratas.\"}},{\"@type\":\"Question\",\"name\":\"¿Estoy obligado a tener DPO?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de tu actividad. El artículo 34 de la LOPDGDD enumera los casos en España. Te lo confirmamos en la primera llamada.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta un DPO externo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Nuestro servicio cuesta 475 € al año. Incluye el nombramiento, la documentación, la formación inicial, las notas cada dos meses y la marca del Esquema AEPD-DPD.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué pasa si no cumplo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La AEPD puede sancionar con multas de hasta 20 millones de euros o el 4 % de la facturación anual.\"}},{\"@type\":\"Question\",\"name\":\"¿Incluye los textos legales de la web?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí: aviso legal, privacidad y cookies. El banner de consentimiento se presupuesta aparte.\"}},{\"@type\":\"Question\",\"name\":\"¿Puedo usar ChatGPT con datos de clientes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Con cuidado: hace falta saber qué datos se introducen y dónde se guardan. Te ayudamos a definir una política de uso de IA.\"}},{\"@type\":\"Question\",\"name\":\"¿El DPD está certificado?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí, por el Esquema de certificación AEPD-DPD.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas de toda España?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Todo el servicio se presta a distancia.\"}}]}]}"
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/delegado-proteccion-datos/#service\",\"name\":\"Delegado de Protección de Datos (DPO) externo\",\"serviceType\":\"Delegado de Protección de Datos\",\"url\":\"https://dondigital.es/delegado-proteccion-datos/\",\"description\":\"Servicio de Delegado de Protección de Datos certificado: nombramiento, documentación RGPD, formación y notas informativas.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/delegado-proteccion-datos/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué es un Delegado de Protección de Datos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La persona que supervisa que tu empresa cumple el RGPD, asesora y sirve de contacto con la AEPD y con las personas cuyos datos tratas.\"}},{\"@type\":\"Question\",\"name\":\"¿Estoy obligado a tener DPO?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de tu actividad. El artículo 34 de la LOPDGDD enumera los casos en España. Te lo confirmamos en la primera llamada.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta un DPO externo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Nuestro servicio cuesta desde 475 € al año. Incluye el nombramiento, la documentación, la formación inicial, las notas cada dos meses y la marca del Esquema AEPD-DPD.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué pasa si no cumplo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La AEPD puede sancionar con multas de hasta 20 millones de euros o el 4 % de la facturación anual.\"}},{\"@type\":\"Question\",\"name\":\"¿Incluye los textos legales de la web?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí: aviso legal, privacidad y cookies. El banner de consentimiento se presupuesta aparte.\"}},{\"@type\":\"Question\",\"name\":\"¿Puedo usar ChatGPT con datos de clientes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Con cuidado: hace falta saber qué datos se introducen y dónde se guardan. Te ayudamos a definir una política de uso de IA.\"}},{\"@type\":\"Question\",\"name\":\"¿El DPD está certificado?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí, por el Esquema de certificación AEPD-DPD.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas de toda España?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Todo el servicio se presta a distancia.\"}}]}]}"
   ]
  },
  "hero": {
@@ -45,7 +45,7 @@
     "tipo": "check",
     "quien": "",
     "b": "",
-    "texto": "475 € al año",
+    "texto": "Desde 475 € al año",
     "pos": "bottom:10%;right:5%"
    }
   ]
@@ -98,9 +98,9 @@
   },
   {
    "fondo": "",
-   "h2": "Cuánto cuesta un DPO externo: <em>475 € al año.</em>",
+   "h2": "Cuánto cuesta un DPO externo: <em>desde 475 € al año.</em>",
    "intro": [
-    "Un precio cerrado al año, sin sorpresas. Te enviamos la propuesta para tu empresa antes de empezar."
+    "Un precio al año, sin sorpresas. Te presentamos la propuesta para tu empresa antes de empezar."
    ],
    "bloques": [
     {
@@ -122,7 +122,9 @@
        ],
        "para": "",
        "boton": "Quiero contratar un DPO",
-       "dest": true
+       "dest": true,
+       "desde": true,
+       "cuota": "al año"
       }
      ]
     }
@@ -240,8 +242,8 @@
        "d": "Vemos tu actividad y si estás obligado."
       },
       {
-       "t": "Propuesta por escrito",
-       "d": "Precio cerrado al año y plazos."
+       "t": "Propuesta en directo",
+       "d": "Precio al año y plazos."
       },
       {
        "t": "Nombramiento y documentación",
@@ -267,28 +269,28 @@
      "tipo": "porque",
      "items": [
       {
-       "t": "Presupuesto cerrado por escrito",
-       "d": "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
+       "t": "DPD certificado",
+       "d": "Certificación del Esquema AEPD-DPD: un delegado acreditado para tu empresa."
       },
       {
-       "t": "Partners de ThreatDown y LastPass",
-       "d": "Seguridad y gestión de contraseñas con fabricantes de referencia."
+       "t": "Nombramiento ante la AEPD",
+       "d": "Nos encargamos de comunicar el nombramiento."
       },
       {
-       "t": "Delegado de Protección de Datos certificado",
-       "d": "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
+       "t": "Documentación al día",
+       "d": "Registro de actividades, contratos, cláusulas y textos legales de la web."
       },
       {
-       "t": "Agentes digitalizadores del Kit Digital",
-       "d": "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
+       "t": "Formación para tu equipo",
+       "d": "Qué hacer y qué no con los datos, también con la IA."
       },
       {
-       "t": "Todo en el mismo equipo",
-       "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+       "t": "Te acompañamos",
+       "d": "Ante la AEPD y ante las personas que ejercen sus derechos."
       },
       {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+       "t": "Informática y web en el mismo equipo",
+       "d": "Lo que pide el RGPD lo aplicamos también en tus equipos y tu web."
       }
      ]
     }
@@ -329,7 +331,7 @@
       {
        "q": "¿Cuánto cuesta un DPO externo?",
        "a": [
-        "Nuestro servicio cuesta 475 € al año. Incluye el nombramiento, la documentación, la formación inicial, las notas cada dos meses y la marca del Esquema AEPD-DPD."
+        "Nuestro servicio cuesta desde 475 € al año. Incluye el nombramiento, la documentación, la formación inicial, las notas cada dos meses y la marca del Esquema AEPD-DPD."
        ]
       },
       {
@@ -390,7 +392,7 @@
   }
  ],
  "contacto": {
-  "h2": "Contrata tu DPO <em>y te enviamos la propuesta.</em>",
+  "h2": "Contrata tu DPO <em>y te presentamos la propuesta.</em>",
   "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
  }
 }

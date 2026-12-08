@@ -52,7 +52,7 @@
     "tipo": "check",
     "quien": "",
     "b": "",
-    "texto": "Propuesta cerrada por escrito",
+    "texto": "Propuesta con precio cerrado",
     "pos": "bottom:10%;right:5%"
    }
   ]
@@ -62,7 +62,7 @@
    "fondo": "gris",
    "h2": "Tu web en WordPress: <em>tres planes, precio cerrado.</em>",
    "intro": [
-    "Elige el punto de partida de tu empresa. Antes de empezar te enviamos la propuesta por escrito con el precio y el plazo."
+    "Elige el punto de partida de tu empresa. Antes de empezar te presentamos la propuesta en directo con el precio y el plazo."
    ],
    "bloques": [
     {
@@ -233,7 +233,7 @@
        "d": "Nos cuentas tu negocio y qué quieres conseguir con la web."
       },
       {
-       "t": "Propuesta por escrito",
+       "t": "Propuesta en directo",
        "d": "El plan, las páginas que lleva, el precio cerrado y el plazo de entrega."
       },
       {
@@ -355,7 +355,7 @@
       },
       {
        "t": "Presupuesto cerrado",
-       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
       },
       {
        "t": "5,0 en Google",

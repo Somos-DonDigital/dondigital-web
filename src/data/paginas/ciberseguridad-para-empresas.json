@@ -8,7 +8,7 @@
   "ogd": "Ciberseguridad para pymes: auditoría, antivirus ThreatDown gestionado, copias fuera de la oficina y formación antifraude. Te llamamos.",
   "og": "",
   "ld": [
-   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/ciberseguridad-para-empresas/#service\",\"name\":\"Ciberseguridad para empresas\",\"serviceType\":\"Ciberseguridad\",\"url\":\"https://dondigital.es/ciberseguridad-para-empresas/\",\"description\":\"Auditoría de seguridad, antivirus gestionado, copias de seguridad, correo protegido y formación para empresas.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/ciberseguridad-para-empresas/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta la ciberseguridad para una pyme?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende del número de equipos y de lo que haya que proteger. Tras la auditoría te enviamos la propuesta por escrito con el precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo protejo mi empresa de un ransomware?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Con copias de seguridad automáticas guardadas fuera de la oficina, un antivirus profesional gestionado, los equipos actualizados y una plantilla que sepa reconocer un correo fraudulento.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué antivirus usáis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ThreatDown (de Malwarebytes), gestionado de forma centralizada para que todos tus equipos estén protegidos y actualizados.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué hago si ya he sufrido un ataque?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Llámanos al 856 30 85 62. Aislamos los equipos afectados, valoramos el daño y recuperamos desde las copias si las hay.\"}},{\"@type\":\"Question\",\"name\":\"¿La ciberseguridad tiene que ver con el RGPD?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí: el RGPD obliga a proteger los datos personales que tratas. Te ayudamos con nuestro servicio de Delegado de Protección de Datos.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas fuera de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia.\"}}]}]}"
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/ciberseguridad-para-empresas/#service\",\"name\":\"Ciberseguridad para empresas\",\"serviceType\":\"Ciberseguridad\",\"url\":\"https://dondigital.es/ciberseguridad-para-empresas/\",\"description\":\"Auditoría de seguridad, antivirus gestionado, copias de seguridad, correo protegido y formación para empresas.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/ciberseguridad-para-empresas/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta la ciberseguridad para una pyme?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende del número de equipos y de lo que haya que proteger. Tras la auditoría te presentamos la propuesta en directo con el precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo protejo mi empresa de un ransomware?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Con copias de seguridad automáticas guardadas fuera de la oficina, un antivirus profesional gestionado, los equipos actualizados y una plantilla que sepa reconocer un correo fraudulento.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué antivirus usáis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ThreatDown (de Malwarebytes), gestionado de forma centralizada para que todos tus equipos estén protegidos y actualizados.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué hago si ya he sufrido un ataque?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Llámanos al 856 30 85 62. Aislamos los equipos afectados, valoramos el daño y recuperamos desde las copias si las hay.\"}},{\"@type\":\"Question\",\"name\":\"¿La ciberseguridad tiene que ver con el RGPD?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí: el RGPD obliga a proteger los datos personales que tratas. Te ayudamos con nuestro servicio de Delegado de Protección de Datos.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas fuera de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia.\"}}]}]}"
   ]
  },
  "hero": {
@@ -176,27 +176,27 @@
      "items": [
       {
        "t": "Presupuesto cerrado",
-       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
       },
       {
-       "t": "Herramientas profesionales",
-       "d": "Antivirus ThreatDown gestionado de forma centralizada."
+       "t": "Partners de ThreatDown y LastPass",
+       "d": "Protección de equipos y contraseñas con fabricantes de referencia."
+      },
+      {
+       "t": "Gestión centralizada",
+       "d": "Antivirus ThreatDown gestionado desde un mismo panel en todos tus equipos."
       },
       {
        "t": "Copias que funcionan",
-       "d": "Comprobamos que puedes recuperar tus datos."
+       "d": "Comprobamos que tus datos se pueden recuperar."
       },
       {
-       "t": "RGPD incluido en la conversación",
-       "d": "Seguridad y protección de datos van de la mano."
+       "t": "RGPD incluido",
+       "d": "Seguridad y protección de datos van de la mano, con nuestro DPD certificado."
       },
       {
-       "t": "Trato cercano y directo",
-       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-      },
-      {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+       "t": "Trato directo",
+       "d": "Siempre el mismo equipo, por teléfono, WhatsApp o videollamada."
       }
      ]
     }
@@ -225,7 +225,7 @@
       {
        "q": "¿Cuánto cuesta la ciberseguridad para una pyme?",
        "a": [
-        "Depende del número de equipos y de lo que haya que proteger. Tras la auditoría te enviamos la propuesta por escrito con el precio cerrado."
+        "Depende del número de equipos y de lo que haya que proteger. Tras la auditoría te presentamos la propuesta en directo con el precio cerrado."
        ]
       },
       {

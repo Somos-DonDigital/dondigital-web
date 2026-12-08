@@ -135,28 +135,28 @@
      "tipo": "porque",
      "items": [
       {
-       "t": "Presupuesto cerrado",
-       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
-      },
-      {
        "t": "Agentes digitalizadores",
-       "d": "Adheridos al programa Kit Digital."
+       "d": "Adheridos al programa Kit Digital del Gobierno."
       },
       {
        "t": "Justificación incluida",
-       "d": "Nos encargamos del papeleo."
+       "d": "Nos encargamos del papeleo y de justificar la ayuda."
+      },
+      {
+       "t": "Te avisamos",
+       "d": "Si no hay convocatoria abierta, te avisamos cuando la haya."
+      },
+      {
+       "t": "Soluciones que sirven",
+       "d": "Web, tienda, redes o ciberseguridad pensadas para tu negocio, no para cumplir."
+      },
+      {
+       "t": "Presupuesto cerrado",
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
       },
       {
        "t": "Todo en el mismo equipo",
        "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
-      },
-      {
-       "t": "Trato cercano y directo",
-       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-      },
-      {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
       }
      ]
     }
@@ -228,7 +228,7 @@
        "h": "/ciberseguridad-para-empresas/"
       },
       {
-       "t": "Digitalización y Odoo",
+       "t": "Digitalización de empresas",
        "h": "/digitalizacion-de-empresas/"
       }
      ]

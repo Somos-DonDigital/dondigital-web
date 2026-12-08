@@ -3,12 +3,12 @@
  "tipo": "servicio",
  "seo": {
   "t": "Agencia de marketing digital en Ceuta | DonDigital",
-  "d": "Agencia de marketing digital en Ceuta: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado por escrito. Te llamamos.",
+  "d": "Agencia de marketing digital en Ceuta: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado. Te llamamos.",
   "ogt": "Agencia de marketing digital en Ceuta | DonDigital",
-  "ogd": "Agencia de marketing digital en Ceuta: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado por escrito. Te llamamos.",
+  "ogd": "Agencia de marketing digital en Ceuta: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado. Te llamamos.",
   "og": "",
   "ld": [
-   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/agencia-marketing-digital-ceuta/#service\",\"name\":\"Agencia de marketing digital en Ceuta\",\"serviceType\":\"Agencia de marketing digital\",\"url\":\"https://dondigital.es/agencia-marketing-digital-ceuta/\",\"description\":\"Diseño web, SEO, redes sociales y publicidad para empresas en Ceuta.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Ceuta\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/agencia-marketing-digital-ceuta/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Sois una empresa de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. DonDigital es una empresa de Ceuta que trabaja en digital, sin oficina abierta al público. Puedes llamarnos al 856 30 85 62 o escribirnos por WhatsApp.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta una agencia de marketing digital en Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito, con precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacéis publicidad en Google y en redes sociales para negocios de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Montamos y gestionamos campañas de Google Ads y Meta Ads (Facebook e Instagram) segmentadas por Ceuta o por toda España, y medimos cada llamada, WhatsApp y formulario para saber qué funciona.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis solo con empresas de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Somos de Ceuta, pero la mayoría de nuestros clientes están en la península: trabajamos con empresas de toda España por teléfono, WhatsApp y videollamada.\"}},{\"@type\":\"Question\",\"name\":\"¿En cuánto tiempo se ven resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La publicidad en Google y en redes da contactos desde las primeras semanas. El SEO local y Google Maps suelen tardar entre 3 y 6 meses en dar resultados estables, según la competencia de tu sector.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué servicios ofrecéis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización con Odoo y el servicio de Delegado de Protección de Datos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo empezamos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te enviamos la propuesta por escrito con el precio cerrado.\"}}]}]}"
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/agencia-marketing-digital-ceuta/#service\",\"name\":\"Agencia de marketing digital en Ceuta\",\"serviceType\":\"Agencia de marketing digital\",\"url\":\"https://dondigital.es/agencia-marketing-digital-ceuta/\",\"description\":\"Diseño web, SEO, redes sociales y publicidad para empresas en Ceuta.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Ceuta\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/agencia-marketing-digital-ceuta/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Sois una empresa de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. DonDigital es una empresa de Ceuta que trabaja en digital, sin oficina abierta al público. Puedes llamarnos al 856 30 85 62 o escribirnos por WhatsApp.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta una agencia de marketing digital en Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de los canales y del volumen de trabajo. Te lo presupuestamos, con precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacéis publicidad en Google y en redes sociales para negocios de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Montamos y gestionamos campañas de Google Ads y Meta Ads (Facebook e Instagram) segmentadas por Ceuta o por toda España, y medimos cada llamada, WhatsApp y formulario para saber qué funciona.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis solo con empresas de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Somos de Ceuta, pero la mayoría de nuestros clientes están en la península: trabajamos con empresas de toda España por teléfono, WhatsApp y videollamada.\"}},{\"@type\":\"Question\",\"name\":\"¿En cuánto tiempo se ven resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La publicidad en Google y en redes da contactos desde las primeras semanas. El SEO local y Google Maps suelen tardar entre 3 y 6 meses en dar resultados estables, según la competencia de tu sector.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué servicios ofrecéis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización de procesos y el servicio de Delegado de Protección de Datos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo empezamos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te presentamos la propuesta en directo con el precio cerrado.\"}}]}]}"
   ]
  },
  "hero": {
@@ -33,7 +33,7 @@
    "fondo": "gris",
    "h2": "Web, marketing e informática <em>con un solo equipo.</em>",
    "intro": [
-    "Elige un servicio para ver qué incluye y cuánto cuesta. Somos una empresa de Ceuta y trabajamos en digital: hablamos por teléfono o por videollamada, como prefieras."
+    "Elige un servicio para ver qué incluye. Somos una empresa de Ceuta y trabajamos en digital: hablamos por teléfono o por videollamada, como prefieras."
    ],
    "bloques": [
     {
@@ -90,7 +90,7 @@
        "href": "/ciberseguridad-para-empresas/"
       },
       {
-       "t": "Digitalización y Odoo",
+       "t": "Digitalización de empresas",
        "d": "CRM, facturación e inventario en digital.",
        "href": "/digitalizacion-de-empresas/"
       },
@@ -159,7 +159,7 @@
       },
       {
        "t": "Te preparamos una propuesta",
-       "d": "Qué haremos, en qué plazo y cuánto cuesta. Por escrito."
+       "d": "Qué haremos, en qué plazo y cuánto cuesta, antes de empezar."
       },
       {
        "t": "Nos ponemos a trabajar",
@@ -185,28 +185,28 @@
      "tipo": "porque",
      "items": [
       {
-       "t": "Somos de Ceuta",
-       "d": "Conocemos la ciudad y sus negocios. Hablamos por teléfono, WhatsApp o videollamada, cuando te venga bien."
+       "t": "Presupuesto cerrado",
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "Estrategia para tu negocio",
+       "d": "Cada plan se diseña para tu sector y tus clientes, sin fórmulas genéricas."
+      },
+      {
+       "t": "Medición real",
+       "d": "Sabes qué canal te trae clientes y cuánto te cuesta cada uno."
+      },
+      {
+       "t": "Visible en Ceuta",
+       "d": "Preparado para salir cuando te buscan en Ceuta y en Google Maps."
+      },
+      {
+       "t": "Vídeo propio",
+       "d": "Grabamos y editamos el contenido de tus redes y tus anuncios."
       },
       {
        "t": "Todo en el mismo equipo",
        "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
-      },
-      {
-       "t": "Precios claros",
-       "d": "Precios desde publicados y propuesta por escrito."
-      },
-      {
-       "t": "Trato cercano y directo",
-       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-      },
-      {
-       "t": "Agentes digitalizadores",
-       "d": "Adheridos al programa Kit Digital."
-      },
-      {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
       }
      ]
     }
@@ -241,7 +241,7 @@
       {
        "q": "¿Cuánto cuesta una agencia de marketing digital en Ceuta?",
        "a": [
-        "Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito, con precio cerrado."
+        "Depende de los canales y del volumen de trabajo. Te lo presupuestamos, con precio cerrado."
        ]
       },
       {
@@ -265,13 +265,13 @@
       {
        "q": "¿Qué servicios ofrecéis?",
        "a": [
-        "Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización con Odoo y el servicio de Delegado de Protección de Datos."
+        "Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización de procesos y el servicio de Delegado de Protección de Datos."
        ]
       },
       {
        "q": "¿Cómo empezamos?",
        "a": [
-        "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te enviamos la propuesta por escrito con el precio cerrado."
+        "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te presentamos la propuesta en directo con el precio cerrado."
        ]
       }
      ]

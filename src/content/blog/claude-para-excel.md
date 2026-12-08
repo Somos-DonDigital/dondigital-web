@@ -38,9 +38,9 @@ Hazlo con nosotros
 - **Limpiar datos:** duplicados, formatos de fecha distintos o nombres mal escritos.
 - **Montar una previsión** sencilla con distintos escenarios.
 
-¿Sigues gestionando pedidos y facturas en Excel? Un ERP como Odoo centraliza ventas, facturación y CRM en un solo sitio.
+¿Sigues gestionando pedidos y facturas en Excel? Un programa de gestión reúne ventas, facturación y clientes en un solo sitio, sin copiar datos de una hoja a otra.
 
-Digitalización con Odoo →
+[Digitalización de empresas →](/digitalizacion-de-empresas/)
 ## Lo que debes comprobar siempre {#cuidado}
 - **Totales y cifras clave:** compruébalos a mano o con una segunda fórmula.
 - **Supuestos ocultos:** pregunta qué ha supuesto la IA cuando faltaban datos.

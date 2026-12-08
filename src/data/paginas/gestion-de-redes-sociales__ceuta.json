@@ -97,7 +97,7 @@
    "fondo": "gris",
    "h2": "Cuánto cuesta la gestión de redes sociales: <em>tres planes al mes.</em>",
    "intro": [
-    "Sin permanencias enrevesadas ni sorpresas: eliges el volumen de contenido y las redes, y te lo dejamos por escrito."
+    "Sin permanencias enrevesadas ni sorpresas: eliges el volumen de contenido y las redes, y lo dejamos cerrado antes de empezar."
    ],
    "bloques": [
     {
@@ -230,7 +230,7 @@
        "d": "Nos cuentas tu negocio, tu cliente y tus objetivos."
       },
       {
-       "t": "Propuesta por escrito",
+       "t": "Propuesta en directo",
        "d": "Redes, volumen de publicaciones y precio cerrado al mes."
       },
       {
@@ -257,28 +257,28 @@
      "tipo": "porque",
      "items": [
       {
-       "t": "Cerca de ti",
-       "d": "Somos de Ceuta: puedes venir a vernos o lo hablamos por videollamada."
+       "t": "Presupuesto cerrado",
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
       },
       {
-       "t": "Contenido con estrategia",
-       "d": "Cada pieza tiene un objetivo."
+       "t": "Contenido con objetivo",
+       "d": "Cada publicación busca algo: que te conozcan, te escriban o te compren."
       },
       {
        "t": "Vídeo propio",
-       "d": "Guion, grabación y edición cuando lo necesitas."
+       "d": "Grabamos en tu negocio, editamos y publicamos por ti."
       },
       {
-       "t": "Redes y publicidad juntas",
-       "d": "Conectamos tus redes con campañas en Meta Ads y Google Ads."
+       "t": "Visible en Ceuta",
+       "d": "Preparado para salir cuando te buscan en Ceuta y en Google Maps."
       },
       {
-       "t": "Trato cercano y directo",
-       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+       "t": "Sin permanencias enrevesadas",
+       "d": "Eliges el volumen de contenido y las redes que quieres."
       },
       {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+       "t": "Trato directo",
+       "d": "Siempre el mismo equipo, por teléfono, WhatsApp o videollamada."
       }
      ]
     }

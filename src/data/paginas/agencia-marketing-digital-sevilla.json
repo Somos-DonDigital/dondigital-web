@@ -3,12 +3,12 @@
  "tipo": "servicio",
  "seo": {
   "t": "Agencia de marketing digital en Sevilla | DonDigital",
-  "d": "Agencia de marketing digital en Sevilla: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado por escrito. Te llamamos.",
+  "d": "Agencia de marketing digital en Sevilla: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado. Te llamamos.",
   "ogt": "Agencia de marketing digital en Sevilla | DonDigital",
-  "ogd": "Agencia de marketing digital en Sevilla: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado por escrito. Te llamamos.",
+  "ogd": "Agencia de marketing digital en Sevilla: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado. Te llamamos.",
   "og": "",
   "ld": [
-   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/agencia-marketing-digital-sevilla/#service\",\"name\":\"Agencia de marketing digital en Sevilla\",\"serviceType\":\"Agencia de marketing digital\",\"url\":\"https://dondigital.es/agencia-marketing-digital-sevilla/\",\"description\":\"Diseño web, SEO, redes sociales y publicidad para empresas en Sevilla.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Sevilla\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/agencia-marketing-digital-sevilla/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas de Sevilla?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Llevamos proyectos web y de mantenimiento para profesionales de Sevilla, todo a distancia por videollamada, teléfono y email.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué servicios ofrecéis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización con Odoo y el servicio de Delegado de Protección de Datos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo empezamos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te enviamos la propuesta por escrito con el precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta el marketing digital para una empresa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito.\"}}]}]}"
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/agencia-marketing-digital-sevilla/#service\",\"name\":\"Agencia de marketing digital en Sevilla\",\"serviceType\":\"Agencia de marketing digital\",\"url\":\"https://dondigital.es/agencia-marketing-digital-sevilla/\",\"description\":\"Diseño web, SEO, redes sociales y publicidad para empresas en Sevilla.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Sevilla\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/agencia-marketing-digital-sevilla/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas de Sevilla?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Llevamos proyectos web y de mantenimiento para profesionales de Sevilla, todo a distancia por videollamada, teléfono y email.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué servicios ofrecéis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización de procesos y el servicio de Delegado de Protección de Datos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo empezamos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te presentamos la propuesta en directo con el precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta el marketing digital para una empresa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de los canales y del volumen de trabajo. Te lo presupuestamos.\"}}]}]}"
   ]
  },
  "hero": {
@@ -33,7 +33,7 @@
    "fondo": "gris",
    "h2": "Web, marketing e informática <em>con un solo equipo.</em>",
    "intro": [
-    "Elige un servicio para ver qué incluye y cuánto cuesta. Trabajamos con empresas y profesionales de Sevilla a distancia."
+    "Elige un servicio para ver qué incluye. Trabajamos con empresas y profesionales de Sevilla a distancia."
    ],
    "bloques": [
     {
@@ -90,7 +90,7 @@
        "href": "/ciberseguridad-para-empresas/"
       },
       {
-       "t": "Digitalización y Odoo",
+       "t": "Digitalización de empresas",
        "d": "CRM, facturación e inventario en digital.",
        "href": "/digitalizacion-de-empresas/"
       },
@@ -154,7 +154,7 @@
       },
       {
        "t": "Te preparamos una propuesta",
-       "d": "Qué haremos, en qué plazo y cuánto cuesta. Por escrito."
+       "d": "Qué haremos, en qué plazo y cuánto cuesta, antes de empezar."
       },
       {
        "t": "Nos ponemos a trabajar",
@@ -181,27 +181,27 @@
      "items": [
       {
        "t": "Presupuesto cerrado",
-       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "Estrategia para tu negocio",
+       "d": "Cada plan se diseña para tu sector y tus clientes, sin fórmulas genéricas."
+      },
+      {
+       "t": "Medición real",
+       "d": "Sabes qué canal te trae clientes y cuánto te cuesta cada uno."
+      },
+      {
+       "t": "Visible en Sevilla",
+       "d": "Preparado para salir cuando te buscan en Sevilla y en Google Maps."
+      },
+      {
+       "t": "Vídeo propio",
+       "d": "Grabamos y editamos el contenido de tus redes y tus anuncios."
       },
       {
        "t": "Todo en el mismo equipo",
        "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
-      },
-      {
-       "t": "Precios claros",
-       "d": "Precios desde publicados y propuesta por escrito."
-      },
-      {
-       "t": "Trato cercano y directo",
-       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-      },
-      {
-       "t": "Agentes digitalizadores",
-       "d": "Adheridos al programa Kit Digital."
-      },
-      {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
       }
      ]
     }
@@ -236,19 +236,19 @@
       {
        "q": "¿Qué servicios ofrecéis?",
        "a": [
-        "Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización con Odoo y el servicio de Delegado de Protección de Datos."
+        "Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización de procesos y el servicio de Delegado de Protección de Datos."
        ]
       },
       {
        "q": "¿Cómo empezamos?",
        "a": [
-        "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te enviamos la propuesta por escrito con el precio cerrado."
+        "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te presentamos la propuesta en directo con el precio cerrado."
        ]
       },
       {
        "q": "¿Cuánto cuesta el marketing digital para una empresa?",
        "a": [
-        "Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito."
+        "Depende de los canales y del volumen de trabajo. Te lo presupuestamos."
        ]
       }
      ]

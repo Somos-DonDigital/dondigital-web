@@ -54,3 +54,11 @@
 - Bloques de motivos en azul: línea fina blanca, título en peso normal y texto más grande.
 - /mantenimiento-web/: seis motivos propios del servicio (convertir.py, PORQUE).
 - Ya no trabajamos con Odoo: el motivo «Odoo en nuestro día a día» pasa a «Todo en el mismo equipo» en las 10 páginas que lo tenían (convertir.py, SIN_ODOO). Quedan otras menciones a Odoo pendientes de decidir.
+
+## Textos de servicios: sin Odoo, propuesta en directo y motivos por servicio
+- migracion/servicios/ajustes.py: todos los ajustes de contenido (lo usa convertir.py; también se puede lanzar solo).
+- Odoo fuera de toda la web: textos, SEO, JSON-LD, menú, formulario y blog. /digitalizacion-de-empresas/ reescrita (misma URL).
+- «Te enviamos la propuesta por escrito» → «te presentamos la propuesta en directo».
+- Fuera: «puedes venir a vernos» (no hay oficina), «sin sistemas de tickets» (tenemos centro de soporte), «precios desde publicados», «cuánto cuesta» donde no hay precio.
+- Bloques «por qué»: seis motivos propios de cada servicio (y versión por ciudad); sin «5,0 en Google», que ya va en las opiniones.
+- DPO: precio como «desde 475 € al año», nunca como precio cerrado (etiqueta «Desde» en la tarjeta).

@@ -219,7 +219,7 @@
      "tipo": "otros",
      "items": [
       "CAT · mantenimiento informático",
-      "Electrodomésticos Barbate · Odoo y equipos",
+      "Electrodomésticos Barbate · Facturación y equipos",
       "Despacho Buscemi · informática, web y redes"
      ]
     }
@@ -237,28 +237,28 @@
      "tipo": "porque",
      "items": [
       {
-       "t": "Presupuesto cerrado por escrito",
-       "d": "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
+       "t": "Presupuesto cerrado",
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
       },
       {
-       "t": "Partners de ThreatDown y LastPass",
-       "d": "Seguridad y gestión de contraseñas con fabricantes de referencia."
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada y sabes en qué punto está."
       },
       {
-       "t": "Delegado de Protección de Datos certificado",
-       "d": "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
+       "t": "Prevención antes que avería",
+       "d": "Una revisión mensual de cada equipo para que no falle."
       },
       {
-       "t": "Agentes digitalizadores del Kit Digital",
-       "d": "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
+       "t": "Copias que funcionan",
+       "d": "Copias fuera de la oficina y pruebas de que se pueden recuperar."
       },
       {
-       "t": "Todo en el mismo equipo",
-       "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+       "t": "Ciberseguridad de verdad",
+       "d": "Antivirus ThreatDown gestionado y contraseñas con LastPass."
       },
       {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
       }
      ]
     }
@@ -346,7 +346,7 @@
        "h": "/delegado-proteccion-datos/"
       },
       {
-       "t": "Digitalización con Odoo",
+       "t": "Digitalización de empresas",
        "h": "/digitalizacion-de-empresas/"
       },
       {

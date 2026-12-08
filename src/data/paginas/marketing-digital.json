@@ -8,7 +8,7 @@
   "ogd": "Agencia de marketing digital: SEO, Google Ads y Meta Ads, redes sociales, vídeo y email marketing. Te llamamos.",
   "og": "",
   "ld": [
-   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/marketing-digital/#service\",\"name\":\"Marketing digital para empresas\",\"serviceType\":\"Marketing digital\",\"url\":\"https://dondigital.es/marketing-digital/\",\"description\":\"Estrategia de marketing digital: SEO, publicidad online, redes sociales, vídeo y email marketing.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/marketing-digital/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué incluye un servicio de marketing digital?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lo que tu negocio necesite: posicionamiento SEO, publicidad en Google y Meta, redes sociales, vídeo, email marketing y medición. Empezamos con una auditoría y te proponemos un plan.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta el marketing digital para una empresa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito tras una videollamada de 15 minutos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto tarda en dar resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La publicidad puede traer contactos desde las primeras semanas; el SEO y las redes son trabajo de meses. Te enseñamos el avance con datos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo medís los resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Con Google Analytics, Tag Manager y el píxel de Meta: contactos, llamadas, WhatsApp y ventas, y el coste de cada uno.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con pequeñas empresas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con autónomos, pymes y empresas medianas de distintos sectores.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas fuera de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia.\"}}]}]}"
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/marketing-digital/#service\",\"name\":\"Marketing digital para empresas\",\"serviceType\":\"Marketing digital\",\"url\":\"https://dondigital.es/marketing-digital/\",\"description\":\"Estrategia de marketing digital: SEO, publicidad online, redes sociales, vídeo y email marketing.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/marketing-digital/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué incluye un servicio de marketing digital?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lo que tu negocio necesite: posicionamiento SEO, publicidad en Google y Meta, redes sociales, vídeo, email marketing y medición. Empezamos con una auditoría y te proponemos un plan.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta el marketing digital para una empresa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de los canales y del volumen de trabajo. Te lo presupuestamos tras una videollamada de 15 minutos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto tarda en dar resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La publicidad puede traer contactos desde las primeras semanas; el SEO y las redes son trabajo de meses. Te enseñamos el avance con datos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo medís los resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Con Google Analytics, Tag Manager y el píxel de Meta: contactos, llamadas, WhatsApp y ventas, y el coste de cada uno.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con pequeñas empresas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con autónomos, pymes y empresas medianas de distintos sectores.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas fuera de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia.\"}}]}]}"
   ]
  },
  "hero": {
@@ -137,27 +137,27 @@
      "items": [
       {
        "t": "Presupuesto cerrado",
-       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
       },
       {
-       "t": "Estrategia sin fórmulas genéricas",
-       "d": "Cada plan se diseña para tu negocio y tu sector."
+       "t": "Estrategia para tu negocio",
+       "d": "Cada plan se diseña para tu sector y tus clientes, sin fórmulas genéricas."
       },
       {
        "t": "Medición real",
-       "d": "Sabes qué trae clientes y qué no."
+       "d": "Sabes qué canal te trae clientes y cuánto te cuesta cada uno."
+      },
+      {
+       "t": "Informes claros",
+       "d": "Qué ha funcionado, qué cambiamos y por qué."
+      },
+      {
+       "t": "Vídeo propio",
+       "d": "Grabamos y editamos el contenido de tus redes y tus anuncios."
       },
       {
        "t": "Todo en el mismo equipo",
        "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
-      },
-      {
-       "t": "Trato cercano y directo",
-       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-      },
-      {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
       }
      ]
     }
@@ -192,7 +192,7 @@
       {
        "q": "¿Cuánto cuesta el marketing digital para una empresa?",
        "a": [
-        "Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito tras una videollamada de 15 minutos."
+        "Depende de los canales y del volumen de trabajo. Te lo presupuestamos tras una videollamada de 15 minutos."
        ]
       },
       {

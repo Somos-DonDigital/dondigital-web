@@ -18,7 +18,7 @@ import { EMPRESA } from '../data/empresa.js';
 export const swal = Swal.mixin({ confirmButtonText: 'Entendido', cancelButtonText: 'Cancelar', showCloseButton: true, closeButtonAriaLabel: 'Cerrar' });
 
 /** Opciones del desplegable «¿Qué necesitas?» */
-const SERVICIOS = ['Diseño web', 'Tienda online', 'Mantenimiento web', 'Branding y logotipo', 'Posicionamiento SEO', 'Google Ads y Meta Ads', 'Vídeos y redes sociales', 'Informática y ciberseguridad', 'Inteligencia artificial', 'Digitalización y Odoo', 'Protección de datos (DPO)', 'Kit Digital', 'Otro'];
+const SERVICIOS = ['Diseño web', 'Tienda online', 'Mantenimiento web', 'Branding y logotipo', 'Posicionamiento SEO', 'Google Ads y Meta Ads', 'Vídeos y redes sociales', 'Informática y ciberseguridad', 'Inteligencia artificial', 'Digitalización de empresas', 'Protección de datos (DPO)', 'Kit Digital', 'Otro'];
 const B = import.meta.env.BASE_URL;
 /** Aviso que se muestra en el acuse mientras no se envía de verdad */
 const AVISO_PREVIA = '<p style="margin-top:14px;font-size:13px">Vista previa: el envío real se activará al conectar el formulario con MADOS.</p>';

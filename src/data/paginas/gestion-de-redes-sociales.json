@@ -8,7 +8,7 @@
   "ogd": "Gestión de redes sociales y grabación de vídeos para redes sociales en tu negocio: editamos y publicamos.",
   "og": "https://dondigital.es/wp-content/uploads/2026/06/encabezado_Servicio_Produccion_Audiovisual_DonDigital-1024x683.webp",
   "ld": [
-   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/gestion-de-redes-sociales/#service\",\"name\":\"Gestión de redes sociales para empresas\",\"serviceType\":\"Gestión de redes sociales\",\"url\":\"https://dondigital.es/gestion-de-redes-sociales/\",\"description\":\"Community manager para empresas: estrategia, contenido, publicaciones y gestión de comunidad.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/gestion-de-redes-sociales/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta la gestión de redes sociales?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende del número de vídeos, las redes y la frecuencia de grabación. Te enviamos la propuesta con precio cerrado tras la videollamada. Tienes rangos de mercado en nuestra guía de precios de gestión de redes.\"}},{\"@type\":\"Question\",\"name\":\"¿Tengo que salir yo en los vídeos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No es obligatorio. Podemos grabar el producto, el espacio o a tu equipo.\"}},{\"@type\":\"Question\",\"name\":\"¿Grabáis fuera de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí, en cualquier parte de España. El desplazamiento se presupuesta aparte.\"}},{\"@type\":\"Question\",\"name\":\"¿Respondéis los comentarios y mensajes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No entra en los planes. Si lo necesitas, se presupuesta aparte.\"}},{\"@type\":\"Question\",\"name\":\"¿Incluye publicidad?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La gestión de campañas y la inversión en anuncios van aparte. Los vídeos sí sirven para tus anuncios.\"}},{\"@type\":\"Question\",\"name\":\"¿En qué redes publicáis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Instagram y TikTok en los planes Esencial y Crecimiento; hasta 3 redes en el Avanzado.\"}},{\"@type\":\"Question\",\"name\":\"¿Quién hace los guiones?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Nosotros preparamos las ideas y los temas; lo revisamos contigo antes de grabar.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuándo se ven resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La constancia es lo que funciona: a partir del segundo o tercer mes se nota en alcance y mensajes.\"}}]}]}"
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/gestion-de-redes-sociales/#service\",\"name\":\"Gestión de redes sociales para empresas\",\"serviceType\":\"Gestión de redes sociales\",\"url\":\"https://dondigital.es/gestion-de-redes-sociales/\",\"description\":\"Community manager para empresas: estrategia, contenido, publicaciones y gestión de comunidad.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/gestion-de-redes-sociales/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta la gestión de redes sociales?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende del número de vídeos, las redes y la frecuencia de grabación. Tras la videollamada te presentamos la propuesta con precio cerrado. Tienes rangos de mercado en nuestra guía de precios de gestión de redes.\"}},{\"@type\":\"Question\",\"name\":\"¿Tengo que salir yo en los vídeos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No es obligatorio. Podemos grabar el producto, el espacio o a tu equipo.\"}},{\"@type\":\"Question\",\"name\":\"¿Grabáis fuera de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí, en cualquier parte de España. El desplazamiento se presupuesta aparte.\"}},{\"@type\":\"Question\",\"name\":\"¿Respondéis los comentarios y mensajes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No entra en los planes. Si lo necesitas, se presupuesta aparte.\"}},{\"@type\":\"Question\",\"name\":\"¿Incluye publicidad?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La gestión de campañas y la inversión en anuncios van aparte. Los vídeos sí sirven para tus anuncios.\"}},{\"@type\":\"Question\",\"name\":\"¿En qué redes publicáis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Instagram y TikTok en los planes Esencial y Crecimiento; hasta 3 redes en el Avanzado.\"}},{\"@type\":\"Question\",\"name\":\"¿Quién hace los guiones?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Nosotros preparamos las ideas y los temas; lo revisamos contigo antes de grabar.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuándo se ven resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La constancia es lo que funciona: a partir del segundo o tercer mes se nota en alcance y mensajes.\"}}]}]}"
   ]
  },
  "hero": {
@@ -107,7 +107,7 @@
    "fondo": "",
    "h2": "Elige tu <em>punto de partida.</em>",
    "intro": [
-    "Tres planes con grabación incluida. Te enviamos la propuesta con precio cerrado tras la videollamada."
+    "Tres planes con grabación incluida. Tras la videollamada te presentamos la propuesta con precio cerrado."
    ],
    "bloques": [
     {
@@ -281,28 +281,28 @@
      "tipo": "porque",
      "items": [
       {
-       "t": "Presupuesto cerrado por escrito",
-       "d": "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
+       "t": "Presupuesto cerrado",
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
       },
       {
-       "t": "Partners de ThreatDown y LastPass",
-       "d": "Seguridad y gestión de contraseñas con fabricantes de referencia."
+       "t": "Contenido con objetivo",
+       "d": "Cada publicación busca algo: que te conozcan, te escriban o te compren."
       },
       {
-       "t": "Delegado de Protección de Datos certificado",
-       "d": "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
+       "t": "Vídeo propio",
+       "d": "Grabamos en tu negocio, editamos y publicamos por ti."
       },
       {
-       "t": "Agentes digitalizadores del Kit Digital",
-       "d": "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
+       "t": "Redes y publicidad juntas",
+       "d": "Conectamos tus redes con campañas en Meta Ads y Google Ads."
       },
       {
-       "t": "Todo en el mismo equipo",
-       "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+       "t": "Sin permanencias enrevesadas",
+       "d": "Eliges el volumen de contenido y las redes que quieres."
       },
       {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+       "t": "Trato directo",
+       "d": "Siempre el mismo equipo, por teléfono, WhatsApp o videollamada."
       }
      ]
     }
@@ -331,7 +331,7 @@
       {
        "q": "¿Cuánto cuesta la gestión de redes sociales?",
        "a": [
-        "Depende del número de vídeos, las redes y la frecuencia de grabación. Te enviamos la propuesta con precio cerrado tras la videollamada. Tienes rangos de mercado en nuestra guía de precios de gestión de redes."
+        "Depende del número de vídeos, las redes y la frecuencia de grabación. Tras la videollamada te presentamos la propuesta con precio cerrado. Tienes rangos de mercado en nuestra guía de precios de gestión de redes."
        ]
       },
       {

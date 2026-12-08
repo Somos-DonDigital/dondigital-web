@@ -97,7 +97,7 @@
    "fondo": "gris",
    "h2": "Cuánto cuesta una tienda online: <em>tres planes, precio cerrado.</em>",
    "intro": [
-    "Elige el punto de partida de tu negocio. Antes de empezar te enviamos la propuesta por escrito con el precio y el plazo."
+    "Elige el punto de partida de tu negocio. Antes de empezar te presentamos la propuesta en directo con el precio y el plazo."
    ],
    "bloques": [
     {
@@ -256,7 +256,7 @@
        "d": "Nos cuentas qué vendes, a quién y cómo lo envías."
       },
       {
-       "t": "Propuesta por escrito",
+       "t": "Propuesta en directo",
        "d": "El plan, los productos que cargamos, el precio cerrado y el plazo."
       },
       {
@@ -362,27 +362,27 @@
      "items": [
       {
        "t": "Presupuesto cerrado",
-       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
       },
       {
-       "t": "Diseño orientado a ventas",
+       "t": "Pensado para vender",
        "d": "Cada categoría y ficha de producto está pensada para convertir visitas en pedidos."
       },
       {
-       "t": "Ecommerce y marketing juntos",
-       "d": "Tu tienda nace preparada para Google, Meta Ads y Google Ads."
+       "t": "Conectado con tu negocio",
+       "d": "Stock, pedidos y facturas al día entre la tienda y tu programa de gestión."
       },
       {
-       "t": "Trato cercano y directo",
-       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+       "t": "Visible en Estepona",
+       "d": "Preparado para salir cuando te buscan en Estepona y en Google Maps."
+      },
+      {
+       "t": "Ecommerce y marketing juntos",
+       "d": "Tu ecommerce nace preparado para Google, Meta Ads y Google Ads."
       },
       {
        "t": "Seguimos después",
        "d": "Mantenimiento mensual, válido para WooCommerce."
-      },
-      {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
       }
      ]
     }

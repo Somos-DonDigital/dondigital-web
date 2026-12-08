@@ -2,18 +2,18 @@
  "u": "/digitalizacion-de-empresas/",
  "tipo": "servicio",
  "seo": {
-  "t": "Digitalización de empresas: Odoo, procesos y automatización | DonDigital",
-  "d": "Digitalización de empresas con Odoo (CRM, facturación, inventario), automatización y documentos en la nube.",
-  "ogt": "Digitalización de empresas: Odoo, procesos y automatización | DonDigital",
-  "ogd": "Digitalización de empresas con Odoo (CRM, facturación, inventario), automatización y documentos en la nube.",
+  "t": "Digitalización de empresas: procesos, automatización y software a medida | DonDigital",
+  "d": "Digitalizamos los procesos de tu empresa: CRM, facturación, documentos en la nube, automatización y programas a medida, con formación para tu equipo.",
+  "ogt": "Digitalización de empresas: procesos, automatización y software a medida | DonDigital",
+  "ogd": "Digitalizamos los procesos de tu empresa: CRM, facturación, documentos en la nube, automatización y programas a medida, con formación para tu equipo.",
   "og": "",
   "ld": [
-   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/digitalizacion-de-empresas/#service\",\"name\":\"Digitalización de empresas\",\"serviceType\":\"Digitalización de empresas\",\"url\":\"https://dondigital.es/digitalizacion-de-empresas/\",\"description\":\"Diagnóstico, implantación de Odoo, automatización de procesos y formación para empresas.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/digitalizacion-de-empresas/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué es la digitalización de una empresa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Es llevar a herramientas digitales los procesos del día a día: ventas, facturación, inventario, documentos y comunicación, para trabajar más rápido y con menos errores.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué es Odoo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Un programa de gestión (ERP) que reúne CRM, ventas, facturación, inventario y más en una sola herramienta. Lo implantamos y personalizamos para tu empresa.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta digitalizar una empresa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de los procesos y de la herramienta. Tras el diagnóstico te enviamos la propuesta por escrito con el precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Puedo usar el Kit Digital?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Somos agentes digitalizadores adheridos. Ahora mismo no hay convocatoria abierta; déjanos tus datos y te avisamos. Más información en Kit Digital.\"}},{\"@type\":\"Question\",\"name\":\"¿Formáis a mi equipo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. La formación es parte del proyecto: si nadie usa la herramienta, no sirve.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas fuera de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia.\"}}]}]}"
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/digitalizacion-de-empresas/#service\",\"name\":\"Digitalización de empresas\",\"serviceType\":\"Digitalización de empresas\",\"url\":\"https://dondigital.es/digitalizacion-de-empresas/\",\"description\":\"Análisis de procesos, herramientas de gestión, automatización, programación a medida y formación para empresas.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/digitalizacion-de-empresas/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué es la digitalización de una empresa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Es llevar a herramientas digitales los procesos del día a día: ventas, facturación, inventario, documentos y comunicación, para trabajar más rápido y con menos errores.\"}},{\"@type\":\"Question\",\"name\":\"¿Con qué programas trabajáis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Con el que mejor encaje con tu empresa y con lo que ya usáis. Si no existe uno que encaje, lo programamos a medida.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta digitalizar una empresa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de los procesos y de la herramienta. Tras el diagnóstico te presentamos la propuesta en directo con el precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Puedo usar el Kit Digital?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Somos agentes digitalizadores adheridos. Ahora mismo no hay convocatoria abierta; déjanos tus datos y te avisamos. Más información en Kit Digital.\"}},{\"@type\":\"Question\",\"name\":\"¿Formáis a mi equipo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. La formación es parte del proyecto: si nadie usa la herramienta, no sirve.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas fuera de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia.\"}}]}]}"
   ]
  },
  "hero": {
-  "h1": "Digitalización de empresas: procesos, Odoo y automatización que te ahorran tiempo.",
-  "lead": "Ordenamos cómo trabaja tu empresa y lo llevamos a herramientas digitales: CRM, facturación, inventario y documentos, con formación para tu equipo.",
+  "h1": "Digitalización de empresas: menos papeles y más tiempo para vender.",
+  "lead": "Vemos cómo trabaja tu empresa, elegimos la herramienta que encaja o la programamos a medida, y formamos a tu equipo para que la use desde el primer día.",
   "botones": [
    {
     "t": "Te llamamos",
@@ -40,19 +40,24 @@
      "tipo": "checks",
      "items": [
       {
-       "t": "Diagnóstico",
-       "d": "Analizamos tus procesos y detectamos qué automatizar primero.",
+       "t": "Análisis de procesos",
+       "d": "Vemos cómo trabajáis y empezamos por lo que más tiempo os quita.",
        "ia": false
       },
       {
-       "t": "Odoo",
-       "d": "Implantación y personalización de Odoo: CRM, ventas, facturación, inventario e informes.",
+       "t": "Herramientas que encajan",
+       "d": "CRM, facturación, inventario o reservas con el programa que mejor se adapta a tu empresa.",
+       "ia": false
+      },
+      {
+       "t": "Programación a medida",
+       "d": "Si la herramienta que necesitas no existe, la desarrollamos.",
        "ia": false
       },
       {
        "t": "Automatización",
-       "d": "Tareas repetitivas que se hacen solas: avisos, correos, documentos.",
-       "ia": false
+       "d": "Avisos, correos, documentos y tareas repetitivas que se hacen solos.",
+       "ia": true
       },
       {
        "t": "Documentos en la nube",
@@ -60,13 +65,8 @@
        "ia": false
       },
       {
-       "t": "Formación",
-       "d": "Tu equipo aprende a usar las herramientas desde el primer día.",
-       "ia": false
-      },
-      {
-       "t": "Soporte continuo",
-       "d": "Seguimos contigo para ajustar lo que haga falta.",
+       "t": "Formación y soporte",
+       "d": "Tu equipo aprende a usarlo y seguimos contigo para ajustar lo que haga falta.",
        "ia": false
       }
      ]
@@ -120,7 +120,7 @@
       },
       {
        "t": "Diagnóstico y propuesta",
-       "d": "Te proponemos qué digitalizar, con qué herramienta, plazo y precio."
+       "d": "Te presentamos en directo qué digitalizar, con qué herramienta, en qué plazo y por cuánto."
       },
       {
        "t": "Implantación",
@@ -147,27 +147,27 @@
      "items": [
       {
        "t": "Presupuesto cerrado",
-       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
-      },
-      {
-       "t": "Todo en el mismo equipo",
-       "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
       },
       {
        "t": "Primero el proceso",
        "d": "Herramientas que se adaptan a cómo trabajas, no al revés."
       },
       {
-       "t": "Todo en el mismo equipo",
-       "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+       "t": "Programamos lo que no existe",
+       "d": "Si no hay una herramienta que encaje, la desarrollamos a medida."
       },
       {
-       "t": "Trato cercano y directo",
-       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+       "t": "Tus datos, migrados",
+       "d": "Pasamos clientes, productos y facturas al sistema nuevo."
       },
       {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+       "t": "Tu equipo, formado",
+       "d": "Formación desde el primer día: si nadie usa la herramienta, no sirve."
+      },
+      {
+       "t": "Datos protegidos",
+       "d": "Delegado de Protección de Datos certificado y partners de ThreatDown y LastPass."
       }
      ]
     }
@@ -200,15 +200,15 @@
        ]
       },
       {
-       "q": "¿Qué es Odoo?",
+       "q": "¿Con qué programas trabajáis?",
        "a": [
-        "Un programa de gestión (ERP) que reúne CRM, ventas, facturación, inventario y más en una sola herramienta. Lo implantamos y personalizamos para tu empresa."
+        "Con el que mejor encaje con tu empresa y con lo que ya usáis. Si no existe uno que encaje, lo programamos a medida."
        ]
       },
       {
        "q": "¿Cuánto cuesta digitalizar una empresa?",
        "a": [
-        "Depende de los procesos y de la herramienta. Tras el diagnóstico te enviamos la propuesta por escrito con el precio cerrado."
+        "Depende de los procesos y de la herramienta. Tras el diagnóstico te presentamos la propuesta en directo con el precio cerrado."
        ]
       },
       {

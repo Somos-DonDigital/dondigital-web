@@ -8,7 +8,7 @@
   "ogd": "Campañas de Google Ads, Meta Ads y LinkedIn Ads para conseguir clientes, con medición de conversiones. Te llamamos.",
   "og": "https://dondigital.es/wp-content/uploads/2026/11/publicidad-negocio-local-1024x397.webp",
   "ld": [
-   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/gestion-de-campana/#service\",\"name\":\"Gestión de campañas en Google Ads y Meta Ads\",\"serviceType\":\"Publicidad online\",\"url\":\"https://dondigital.es/gestion-de-campana/\",\"description\":\"Gestión de campañas de Google Ads, Meta Ads y LinkedIn Ads con medición de conversiones.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/gestion-de-campana/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Cuánto hay que invertir en anuncios?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de tu sector y tu zona. Te recomendamos una inversión de partida en la videollamada. Lo explicamos en nuestra guía sobre cuánto cuesta la publicidad en redes sociales.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cobráis por gestionar las campañas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Una cuota de gestión cerrada que te damos por escrito. La inversión en anuncios la pagas tú directamente a la plataforma.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué es mejor, Google o redes sociales?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Google capta a quien ya te busca; las redes llegan a quien aún no te conoce. Muchos negocios combinan las dos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuándo se ven resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"En Google, a menudo desde la primera semana. En Meta, tras dos o tres semanas de aprendizaje.\"}},{\"@type\":\"Question\",\"name\":\"¿La cuenta es mía?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí, siempre. Si un día dejas de trabajar con nosotros, la cuenta y los datos se quedan contigo.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacéis los anuncios?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí: textos, imágenes y vídeos. Si tienes vídeos de redes, los aprovechamos.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas de toda España?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Todo se gestiona a distancia, con informes mensuales.\"}}]}]}"
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/gestion-de-campana/#service\",\"name\":\"Gestión de campañas en Google Ads y Meta Ads\",\"serviceType\":\"Publicidad online\",\"url\":\"https://dondigital.es/gestion-de-campana/\",\"description\":\"Gestión de campañas de Google Ads, Meta Ads y LinkedIn Ads con medición de conversiones.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/gestion-de-campana/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Cuánto hay que invertir en anuncios?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de tu sector y tu zona. Te recomendamos una inversión de partida en la videollamada. Lo explicamos en nuestra guía sobre cuánto cuesta la publicidad en redes sociales.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cobráis por gestionar las campañas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Una cuota de gestión cerrada que acordamos antes de empezar. La inversión en anuncios la pagas tú directamente a la plataforma.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué es mejor, Google o redes sociales?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Google capta a quien ya te busca; las redes llegan a quien aún no te conoce. Muchos negocios combinan las dos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuándo se ven resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"En Google, a menudo desde la primera semana. En Meta, tras dos o tres semanas de aprendizaje.\"}},{\"@type\":\"Question\",\"name\":\"¿La cuenta es mía?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí, siempre. Si un día dejas de trabajar con nosotros, la cuenta y los datos se quedan contigo.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacéis los anuncios?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí: textos, imágenes y vídeos. Si tienes vídeos de redes, los aprovechamos.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas de toda España?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Todo se gestiona a distancia, con informes mensuales.\"}}]}]}"
   ]
  },
  "hero": {
@@ -88,7 +88,7 @@
       },
       {
        "t": "Contactos al CRM",
-       "d": "Cada contacto entra en Odoo con la campaña que lo trajo.",
+       "d": "Cada contacto entra en tu CRM con la campaña que lo trajo.",
        "ia": true
       },
       {
@@ -241,28 +241,28 @@
      "tipo": "porque",
      "items": [
       {
-       "t": "Presupuesto cerrado por escrito",
-       "d": "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
+       "t": "Cuota de gestión cerrada",
+       "d": "Sabes lo que pagas por la gestión antes de empezar."
       },
       {
-       "t": "Partners de ThreatDown y LastPass",
-       "d": "Seguridad y gestión de contraseñas con fabricantes de referencia."
+       "t": "Tu inversión es tuya",
+       "d": "Pagas los anuncios directamente a Google o Meta, sin recargos ocultos."
       },
       {
-       "t": "Delegado de Protección de Datos certificado",
-       "d": "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
+       "t": "Medición desde el primer día",
+       "d": "Formularios, llamadas y WhatsApp medidos en Google y Meta."
       },
       {
-       "t": "Agentes digitalizadores del Kit Digital",
-       "d": "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
+       "t": "Revisión cada semana",
+       "d": "Ajustamos pujas, anuncios y públicos según los resultados."
       },
       {
-       "t": "Todo en el mismo equipo",
-       "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+       "t": "Web y anuncios en el mismo equipo",
+       "d": "Si la página no convierte, la mejoramos nosotros."
       },
       {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+       "t": "Vídeo propio",
+       "d": "Grabamos y editamos las piezas de tus campañas."
       }
      ]
     }
@@ -297,7 +297,7 @@
       {
        "q": "¿Cuánto cobráis por gestionar las campañas?",
        "a": [
-        "Una cuota de gestión cerrada que te damos por escrito. La inversión en anuncios la pagas tú directamente a la plataforma."
+        "Una cuota de gestión cerrada que acordamos antes de empezar. La inversión en anuncios la pagas tú directamente a la plataforma."
        ]
       },
       {

@@ -250,27 +250,27 @@
      "items": [
       {
        "t": "Presupuesto cerrado",
-       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
       },
       {
        "t": "WordPress y WooCommerce",
        "d": "Todos los planes sirven para webs y tiendas online en WordPress."
       },
       {
-       "t": "Informe mensual",
-       "d": "Sabes exactamente qué hemos hecho cada mes."
+       "t": "Probamos antes de actualizar",
+       "d": "Cada actualización de WordPress, tema y plugins se prueba antes de aplicarla."
+      },
+      {
+       "t": "Informe cada mes",
+       "d": "Sabes qué se ha hecho en tu web y en qué estado está."
       },
       {
        "t": "Un único proveedor",
        "d": "Hosting, web y mantenimiento en las mismas manos."
       },
       {
-       "t": "Trato cercano y directo",
-       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-      },
-      {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+       "t": "Sin permanencia",
+       "d": "Es un servicio mensual: te quedas porque funciona."
       }
      ]
     }

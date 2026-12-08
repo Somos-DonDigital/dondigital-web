@@ -90,7 +90,7 @@ Hazlo con nosotros
 Dos tiendas con el mismo diseño pueden tener presupuestos muy distintos. Esto es lo que más pesa en la cifra final.
 1. 01**Número de productos** Cada referencia hay que cargarla, fotografiarla y describirla. Pasar de 20 a 200 productos multiplica el trabajo, aunque el diseño sea el mismo.
 2. 02**Variaciones** Tallas, colores o acabados con stock y precio propios complican la carga y la gestión del inventario.
-3. 03**Integraciones con ERP** Conectar la tienda con un ERP como Odoo, con tu programa de facturación o con un almacén sincroniza stock y pedidos, pero requiere desarrollo y pruebas.
+3. 03**Integraciones con ERP** Conectar la tienda con un ERP, con tu programa de facturación o con un almacén sincroniza stock y pedidos, pero requiere desarrollo y pruebas.
 4. 04**Envíos** Tarifas por zona, peso o volumen, recogida en tienda o conexión con transportistas añaden configuración y, a veces, extensiones de pago.
 5. 05**Idiomas y mercados** Vender fuera de España implica traducciones, monedas, impuestos y envíos internacionales. Cada idioma es casi una tienda más que mantener.
 6. 06**Funciones especiales** Suscripciones, venta a profesionales con precios distintos, reservas o productos personalizables suben el coste de desarrollo.

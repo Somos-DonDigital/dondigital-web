@@ -8,7 +8,7 @@
   "ogd": "Posicionamiento SEO en Ceuta: SEO local, Google Maps, SEO técnico y contenidos para aparecer en Google. Te llamamos.",
   "og": "",
   "ld": [
-   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/posicionamiento-seo/ceuta/#service\",\"name\":\"Posicionamiento SEO en Ceuta\",\"serviceType\":\"Posicionamiento SEO\",\"url\":\"https://dondigital.es/posicionamiento-seo/ceuta/\",\"description\":\"SEO local, técnico y de contenidos para empresas en Ceuta.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Ceuta\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/posicionamiento-seo/ceuta/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Sois una empresa de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. DonDigital es una empresa de Ceuta que trabaja en digital, sin oficina abierta al público. Puedes llamarnos al 856 30 85 62 o escribirnos por WhatsApp.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta el posicionamiento SEO en Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de la competencia de tu sector, del estado de tu web y de lo que quieras posicionar. Tras una auditoría te enviamos la propuesta por escrito con el precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo salgo en Google Maps en Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Con un Perfil de Empresa en Google completo y verificado, las categorías correctas, fotos, reseñas reales y una web que confirme tu dirección y tus servicios. Lo trabajamos dentro del SEO local.\"}},{\"@type\":\"Question\",\"name\":\"¿Garantizáis el primer puesto en Google?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Nadie puede garantizar posiciones en Google, y desconfía de quien lo haga. Lo que sí garantizamos es el trabajo, la transparencia y los informes mensuales.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto tarda el SEO en dar resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"El SEO es trabajo de meses. Los cambios técnicos y la ficha de Google se notan antes; posicionar búsquedas competidas lleva tiempo y constancia.\"}}]}]}"
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/posicionamiento-seo/ceuta/#service\",\"name\":\"Posicionamiento SEO en Ceuta\",\"serviceType\":\"Posicionamiento SEO\",\"url\":\"https://dondigital.es/posicionamiento-seo/ceuta/\",\"description\":\"SEO local, técnico y de contenidos para empresas en Ceuta.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Ceuta\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/posicionamiento-seo/ceuta/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Sois una empresa de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. DonDigital es una empresa de Ceuta que trabaja en digital, sin oficina abierta al público. Puedes llamarnos al 856 30 85 62 o escribirnos por WhatsApp.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta el posicionamiento SEO en Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de la competencia de tu sector, del estado de tu web y de lo que quieras posicionar. Tras una auditoría te presentamos la propuesta en directo con el precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo salgo en Google Maps en Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Con un Perfil de Empresa en Google completo y verificado, las categorías correctas, fotos, reseñas reales y una web que confirme tu dirección y tus servicios. Lo trabajamos dentro del SEO local.\"}},{\"@type\":\"Question\",\"name\":\"¿Garantizáis el primer puesto en Google?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Nadie puede garantizar posiciones en Google, y desconfía de quien lo haga. Lo que sí garantizamos es el trabajo, la transparencia y los informes mensuales.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto tarda el SEO en dar resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"El SEO es trabajo de meses. Los cambios técnicos y la ficha de Google se notan antes; posicionar búsquedas competidas lleva tiempo y constancia.\"}}]}]}"
   ]
  },
  "hero": {
@@ -184,7 +184,7 @@
       },
       {
        "t": "Auditoría y propuesta",
-       "d": "Analizamos tu web y competencia y te enviamos el plan con precio cerrado."
+       "d": "Analizamos tu web y competencia y te presentamos el plan con precio cerrado."
       },
       {
        "t": "Trabajo técnico y contenidos",
@@ -210,28 +210,28 @@
      "tipo": "porque",
      "items": [
       {
-       "t": "Cerca de ti",
-       "d": "Somos de Ceuta: puedes venir a vernos o lo hablamos por videollamada."
+       "t": "Presupuesto cerrado",
+       "d": "Te presentamos la propuesta en directo, con precio y plazo, antes de empezar."
       },
       {
-       "t": "SEO con medición",
-       "d": "Sabes cuántos contactos llegan desde Google."
+       "t": "Palabras clave reales",
+       "d": "Las búsquedas que hacen tus clientes, no las que suenan bien."
+      },
+      {
+       "t": "También en la IA",
+       "d": "Trabajamos para que ChatGPT, Gemini y las respuestas de Google te citen."
+      },
+      {
+       "t": "Visible en Ceuta",
+       "d": "Preparado para salir cuando te buscan en Ceuta y en Google Maps."
       },
       {
        "t": "Web y SEO juntos",
-       "d": "Sin esperar a otro proveedor para aplicar los cambios."
+       "d": "Aplicamos los cambios en tu web sin esperar a otro proveedor."
       },
       {
        "t": "Sin atajos",
        "d": "Nada de técnicas que hoy suben y mañana penalizan."
-      },
-      {
-       "t": "Trato cercano y directo",
-       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-      },
-      {
-       "t": "5,0 en Google",
-       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
       }
      ]
     }
@@ -266,7 +266,7 @@
       {
        "q": "¿Cuánto cuesta el posicionamiento SEO en Ceuta?",
        "a": [
-        "Depende de la competencia de tu sector, del estado de tu web y de lo que quieras posicionar. Tras una auditoría te enviamos la propuesta por escrito con el precio cerrado."
+        "Depende de la competencia de tu sector, del estado de tu web y de lo que quieras posicionar. Tras una auditoría te presentamos la propuesta en directo con el precio cerrado."
        ]
       },
       {
