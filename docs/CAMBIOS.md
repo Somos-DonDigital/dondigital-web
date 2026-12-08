@@ -94,3 +94,6 @@
 - Home: la sección de ThreatDown lleva el formulario a la derecha, la píldora con el logo y el enlace «Todo sobre ThreatDown».
 - Menú (escritorio y móvil): la píldora de ThreatDown lleva a /threatdown/. Ciberseguridad e informática enlazan a ella en «relacionados».
 - ThreatDown: «Partner oficial» más grande y en seminegrita para equilibrar con el logo (home y menú). Textos con palabras clave de búsqueda: «antivirus para empresas», «Malwarebytes para empresas», «ransomware», «Windows, Mac y servidores»; fuera copias y formación. Title y H1 de /threatdown/ por «antivirus para empresas ThreatDown».
+
+## Home: sección DPO
+- Entre ThreatDown y opiniones, fondo gris: texto con palabras clave (DPO externo, RGPD, AEPD) y tarjeta azul «Servicio DPO · Desde 475 € al año» con el sello AEPD-DPD, lo que incluye y el botón «Quiero contratar un DPO» (abre el modal con el servicio marcado) + «o llámanos». Enlace a /delegado-proteccion-datos/.
