@@ -31,16 +31,14 @@ const legales = [
 <footer class="sobre-azul relative z-0 bg-azul pt-[clamp(80px,9vw,152px)] pb-7 text-white will-change-transform" data-pie>
   <div class="wrap">
     {/* 1. ¿Hablamos? */}
-    <div class="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-[clamp(32px,4vw,72px)] gap-y-8 pb-[clamp(56px,6vw,96px)] max-lg:grid-cols-1" id="contacto">
+    <div class="flex flex-wrap items-center gap-x-5 gap-y-4 pb-[clamp(56px,6vw,96px)]" id="contacto">
       <h2 class="m-0">
-        <button class="group flex items-center gap-[clamp(16px,2.4vw,40px)] text-left text-[clamp(56px,6.6vw,140px)] leading-none font-normal tracking-[-0.04em] text-white" type="button" data-accion="presupuesto">
+        <button class="group flex items-center gap-5 text-left text-[clamp(40px,5.556vw,80px)] leading-none font-normal tracking-[-0.03em] text-white" type="button" data-accion="presupuesto">
           ¿Hablamos?
-          <svg class="h-[0.72em] w-[0.72em] flex-none transition-transform duration-400 ease-dd group-hover:translate-x-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M14 5l7 7-7 7"/></svg>
+          <svg class="h-[clamp(32px,3.472vw,50px)] w-auto flex-none pt-0 transition-transform duration-400 ease-dd group-hover:translate-x-2.5 mt-[clamp(10px,1.18vw,17px)]" viewBox="0 0 55 48" fill="currentColor" aria-hidden="true"><path d="M30.81 47.49L26.73 43.48L43.48 26.6599H0V20.8301H43.48L26.73 4.08008L30.81 0L54.48 23.74L30.81 47.49Z"/></svg>
         </button>
       </h2>
-      <div>
-        <p class="text-[clamp(19px,1.8vw,30px)] leading-[1.3] tracking-[-0.01em]">Si buscas un proveedor, hay muchos.<br />Si buscas un socio digital, <button class="underline decoration-1 underline-offset-[0.15em] hover:decoration-2" type="button" data-accion="presupuesto">hablemos</button>.</p>
-      </div>
+      <p class="pt-[clamp(8px,0.833vw,12px)] text-[clamp(18px,1.736vw,25px)] leading-[1.15]">Si buscas un proveedor, hay muchos.<br />Si buscas un socio digital, <button class="underline decoration-1 underline-offset-[0.15em] hover:decoration-2" type="button" data-accion="presupuesto">hablemos</button>.</p>
     </div>
 
     {/* 2. Columnas: rejilla en escritorio, acordeones en móvil (empiezan cerradas) */}
