@@ -31,28 +31,21 @@
     "tipo": "cliente",
     "quien": "Cliente",
     "b": "",
-    "texto": "¿Me haréis la web a medida o con plantilla?",
+    "texto": "Busco quien me haga la web en Huelva.",
     "pos": "top:12%;left:4%"
    },
    {
     "tipo": "respuesta",
     "quien": "DonDigital",
     "b": "",
-    "texto": "A medida. Te enseñamos el diseño antes de programarlo.",
+    "texto": "Te la diseñamos desde cero y la ves antes de publicarla.",
     "pos": "top:44%;left:10%"
-   },
-   {
-    "tipo": "nota",
-    "quien": "",
-    "b": "5,0",
-    "texto": "49 opiniones en Google",
-    "pos": "top:9%;right:4%"
    },
    {
     "tipo": "check",
     "quien": "",
     "b": "",
-    "texto": "Propuesta con precio cerrado",
+    "texto": "Preparada para salir en Huelva",
     "pos": "bottom:10%;right:5%"
    }
   ]

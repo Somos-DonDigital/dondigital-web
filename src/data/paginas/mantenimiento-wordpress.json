@@ -31,28 +31,21 @@
     "tipo": "cliente",
     "quien": "Cliente",
     "b": "",
-    "texto": "Mi web va lenta y no sé si está actualizada.",
+    "texto": "Me da miedo actualizar los plugins.",
     "pos": "top:12%;left:4%"
    },
    {
     "tipo": "respuesta",
     "quien": "DonDigital",
     "b": "",
-    "texto": "La revisamos y te mandamos un informe cada mes.",
+    "texto": "Lo probamos antes para que no se rompa nada.",
     "pos": "top:44%;left:10%"
-   },
-   {
-    "tipo": "nota",
-    "quien": "",
-    "b": "5,0",
-    "texto": "49 opiniones en Google",
-    "pos": "top:9%;right:4%"
    },
    {
     "tipo": "check",
     "quien": "",
     "b": "",
-    "texto": "Copias de seguridad periódicas",
+    "texto": "WordPress y WooCommerce",
     "pos": "bottom:10%;right:5%"
    }
   ]

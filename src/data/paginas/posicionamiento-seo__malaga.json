@@ -31,14 +31,14 @@
     "tipo": "cliente",
     "quien": "Cliente",
     "b": "",
-    "texto": "¿Me recomendará ChatGPT si le preguntan por mi sector?",
+    "texto": "Mi competencia en Málaga sale antes que yo.",
     "pos": "top:12%;left:4%"
    },
    {
     "tipo": "respuesta",
     "quien": "DonDigital",
     "b": "",
-    "texto": "Trabajamos para que te cite. Lo medimos cada mes.",
+    "texto": "Vemos qué hacen bien y lo superamos.",
     "pos": "top:44%;left:10%"
    },
    {

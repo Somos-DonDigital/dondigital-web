@@ -31,28 +31,21 @@
     "tipo": "cliente",
     "quien": "Cliente",
     "b": "",
-    "texto": "¿Me haréis la web a medida o con plantilla?",
+    "texto": "En Estepona me buscan en Google y no salgo.",
     "pos": "top:12%;left:4%"
    },
    {
     "tipo": "respuesta",
     "quien": "DonDigital",
     "b": "",
-    "texto": "A medida. Te enseñamos el diseño antes de programarlo.",
+    "texto": "Hacemos tu web pensando en lo que busca tu cliente.",
     "pos": "top:44%;left:10%"
-   },
-   {
-    "tipo": "nota",
-    "quien": "",
-    "b": "5,0",
-    "texto": "49 opiniones en Google",
-    "pos": "top:9%;right:4%"
    },
    {
     "tipo": "check",
     "quien": "",
     "b": "",
-    "texto": "Propuesta con precio cerrado",
+    "texto": "SEO local en Estepona",
     "pos": "bottom:10%;right:5%"
    }
   ]

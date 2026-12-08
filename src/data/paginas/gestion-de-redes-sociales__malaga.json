@@ -31,22 +31,15 @@
     "tipo": "cliente",
     "quien": "Cliente",
     "b": "",
-    "texto": "No tengo tiempo para grabar ni para publicar.",
+    "texto": "Publico cuando me acuerdo y no funciona.",
     "pos": "top:12%;left:4%"
    },
    {
     "tipo": "respuesta",
     "quien": "DonDigital",
     "b": "",
-    "texto": "Grabamos un día y publicamos durante semanas.",
+    "texto": "Te llevamos las redes con un plan para Málaga.",
     "pos": "top:44%;left:10%"
-   },
-   {
-    "tipo": "nota",
-    "quien": "",
-    "b": "5,0",
-    "texto": "49 opiniones en Google",
-    "pos": "top:9%;right:4%"
    },
    {
     "tipo": "check",

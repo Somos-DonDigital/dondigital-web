@@ -17,6 +17,7 @@ Qué cambia:
      Sin «5,0 en Google»: todas las páginas llevan justo después las opiniones.
   5. La página /digitalizacion-de-empresas/ se reescribe sin Odoo.
   6. DPO: el precio va como «desde 475 € al año», no como precio cerrado.
+  7. Burbujas de la cabecera propias de cada página (también por ciudad).
 """
 import json, os, re, glob
 
@@ -345,6 +346,88 @@ def digitalizacion(p):
 
 
 # ---------------------------------------------------------------------------
+# 7. Burbujas de la cabecera (chips) propias de cada página: la pregunta de un
+# cliente de ese servicio, nuestra respuesta, una ventaja y, solo si hay un
+# dato real que dar, una cifra. Antes muchas páginas compartían las mismas.
+# ---------------------------------------------------------------------------
+def chips(cliente, respuesta, check, nota=None):
+    c = [
+        {'tipo': 'cliente', 'quien': 'Cliente', 'b': '', 'texto': cliente, 'pos': 'top:12%;left:4%'},
+        {'tipo': 'respuesta', 'quien': 'DonDigital', 'b': '', 'texto': respuesta, 'pos': 'top:44%;left:10%'},
+    ]
+    if nota:
+        c.append({'tipo': 'nota', 'quien': '', 'b': nota[0], 'texto': nota[1], 'pos': 'top:9%;right:4%'})
+    c.append({'tipo': 'check', 'quien': '', 'b': '', 'texto': check, 'pos': 'bottom:10%;right:5%'})
+    return c
+
+RENTMACON = ('N.º 1', 'Rentmacon en Google')
+
+CHIPS = {
+    '/servicios/diseno-web/': chips('Tengo web, pero no me entra ningún contacto.', 'La rehacemos para que te llamen y te escriban.', 'Llamada y WhatsApp en cada página'),
+    '/diseno-web-wordpress/': chips('Quiero poder cambiar los textos yo mismo.', 'En WordPress lo haces desde un panel sencillo.', 'Formación para gestionarla'),
+    '/diseno-tienda-online/': chips('¿Puedo cobrar con tarjeta y Bizum?', 'Sí. Pagos y envíos listos desde el primer día.', 'Sin comisiones por venta'),
+    '/diseno-ecommerce/': chips('Mi tienda no se entiende con mi programa de gestión.', 'Las conectamos para que stock y pedidos vayan solos.', 'Desarrollo a medida'),
+    '/mantenimiento-web/': chips('Mi web va lenta y no sé si está actualizada.', 'La revisamos y te mandamos un informe cada mes.', 'Copias de seguridad periódicas'),
+    '/mantenimiento-wordpress/': chips('Me da miedo actualizar los plugins.', 'Lo probamos antes para que no se rompa nada.', 'WordPress y WooCommerce'),
+    '/branding-e-identidad-de-marca/': chips('Mi logo no se parece a lo que hacemos hoy.', 'Lo replanteamos y te damos un manual para usarlo bien.', 'Manual de marca incluido'),
+    '/posicionamiento-seo/': chips('¿Me recomendará ChatGPT si le preguntan por mi sector?', 'Trabajamos para que te cite. Lo medimos cada mes.', 'Informe mensual con datos reales', RENTMACON),
+    '/gestion-de-redes-sociales/': chips('No tengo tiempo para grabar ni para publicar.', 'Grabamos un día y publicamos durante semanas.', 'Grabación en tu negocio'),
+    '/produccion-audiovisual/': chips('Necesito un vídeo para presentar mi empresa.', 'Guion, grabación y edición. Tú solo apruebas.', 'Formatos para cada red'),
+    '/gestion-de-campana/': chips('Invierto en anuncios y no sé si funcionan.', 'Medimos cada contacto y te lo enseñamos en un informe.', 'La cuenta es tuya'),
+    '/agencia-publicidad-ceuta/': chips('Quiero que me conozcan en Ceuta.', 'Anuncios en Google e Instagram para tu zona.', 'Medimos cada llamada'),
+    '/marketing-digital/': chips('Hago de todo y no sé qué me trae clientes.', 'Medimos cada canal y te lo explicamos claro.', 'Un plan para tu negocio'),
+    '/servicios-informaticos/': chips('Se nos ha caído el correo y no podemos trabajar.', 'Nos conectamos en remoto y lo resolvemos.', 'Soporte por teléfono y ticket'),
+    '/servicios-informaticos/ceuta/': chips('Necesito un informático en Ceuta para mi empresa.', 'Te atendemos en remoto y vamos cuando hace falta.', 'Mantenimiento preventivo mensual'),
+    '/ciberseguridad-para-empresas/': chips('Nos ha llegado un correo raro pidiendo la contraseña.', 'No lo abras. Lo revisamos y protegemos tu correo.', 'Formación contra el phishing', ('Partner', 'ThreatDown y LastPass')),
+    '/delegado-proteccion-datos/': chips('¿Estoy obligado a tener un DPO?', 'Te lo decimos en la primera llamada, con la norma delante.', 'Desde 475 € al año', ('AEPD-DPD', 'Delegado certificado')),
+    '/inteligencia-artificial-para-empresas/': chips('Perdemos horas contestando siempre lo mismo.', 'Un asistente con IA lo responde por vosotros.', 'Conectado con lo que ya usáis'),
+    '/digitalizacion-de-empresas/': chips('Seguimos con papeles y hojas de Excel.', 'Lo pasamos a una herramienta que encaje contigo.', 'Formación para tu equipo'),
+    '/kit-digital/': chips('¿Me corresponde el Kit Digital?', 'Lo revisamos y, si hay convocatoria, lo tramitamos.', 'Justificación incluida', ('Agentes', 'digitalizadores adheridos')),
+    '/agente-digitalizador/': chips('Tengo el bono y no sé en qué usarlo.', 'Te proponemos la solución que más te sirve.', 'Nos ocupamos del papeleo'),
+}
+
+# Páginas por ciudad: plantillas que se alternan para que dos ciudades
+# seguidas no digan lo mismo
+CHIPS_CIUDAD = {
+    '/servicios/diseno-web/': [
+        lambda c: chips(f'Busco quien me haga la web en {c}.', 'Te la diseñamos desde cero y la ves antes de publicarla.', f'Preparada para salir en {c}'),
+        lambda c: chips(f'En {c} me buscan en Google y no salgo.', 'Hacemos tu web pensando en lo que busca tu cliente.', f'SEO local en {c}'),
+        lambda c: chips(f'Mi web se ve mal en el móvil y en {c} todos me miran ahí.', 'La diseñamos primero para el móvil.', 'Rápida y clara en el móvil'),
+    ],
+    '/diseno-ecommerce/': [
+        lambda c: chips(f'Vendo en {c} y quiero vender en toda España.', 'Preparamos tu ecommerce para crecer.', 'Envíos e impuestos configurados'),
+        lambda c: chips(f'Mi tienda de {c} no se entiende con mi almacén.', 'Conectamos stock, pedidos y facturas.', 'Desarrollo a medida'),
+    ],
+    '/posicionamiento-seo/': [
+        lambda c: chips(f'Quiero salir el primero cuando buscan en {c}.', f'Trabajamos tu web y tu ficha de Google en {c}.', f'SEO local en {c}', RENTMACON),
+        lambda c: chips(f'Mi competencia en {c} sale antes que yo.', 'Vemos qué hacen bien y lo superamos.', 'Informe mensual con datos reales', RENTMACON),
+    ],
+    '/gestion-de-redes-sociales/': [
+        lambda c: chips(f'En {c} me conocen, pero mis redes no lo reflejan.', 'Grabamos en tu negocio y publicamos por ti.', 'Calendario de publicaciones'),
+        lambda c: chips('Publico cuando me acuerdo y no funciona.', f'Te llevamos las redes con un plan para {c}.', 'Grabación en tu negocio'),
+    ],
+    '/agencia-marketing-digital-': [
+        lambda c: chips(f'Busco una agencia de marketing en {c}.', 'Web, SEO, redes y publicidad con un solo equipo.', 'Medimos cada contacto'),
+        lambda c: chips(f'Quiero más clientes en {c} sin tirar el dinero.', 'Empezamos por lo que más te va a traer.', 'Un plan para tu negocio'),
+    ],
+}
+
+
+def chips_de(u):
+    """Burbujas de una URL, o None para dejar las que tiene."""
+    if u in CHIPS:
+        return CHIPS[u]
+    c = ciudad_de(u)
+    for pre, plantillas in CHIPS_CIUDAD.items():
+        if u.startswith(pre) and c:
+            orden = ['ceuta', 'cadiz', 'sevilla', 'malaga', 'estepona', 'cordoba', 'huelva', 'barbate']
+            clave = u.rstrip('/').split('/')[-1].split('-')[-1]
+            i = orden.index(clave) if clave in orden else 0
+            return plantillas[i % len(plantillas)](c)
+    return None
+
+
+# ---------------------------------------------------------------------------
 def ajustar(u, p):
     """Aplica todos los ajustes a una página (dict con seo, hero, secciones…)."""
     if u == '/digitalizacion-de-empresas/':
@@ -355,6 +438,9 @@ def ajustar(u, p):
                 if b['tipo'] == 'planes':
                     for x in b['planes']:
                         x['desde'], x['cuota'] = True, 'al año'
+    ch = chips_de(u)
+    if ch:
+        p['hero']['chips'] = ch
     nuevo = porque_de(u)
     for s in p['secciones']:
         for b in s['bloques']:

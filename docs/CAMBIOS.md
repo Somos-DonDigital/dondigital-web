@@ -75,3 +75,7 @@
 - Un solo plan (DPO, ecommerce a medida): tarjeta a todo el ancho en horizontal, con lo que incluye en dos columnas.
 - Tres planes: por debajo de 1100 px pasan a carril deslizable (.carril--planes) en vez de encogerse.
 - Cabecera fija en blanco sólido (sin transparencia).
+
+## Burbujas de la cabecera propias de cada página
+- ajustes.py (CHIPS y CHIPS_CIUDAD): pregunta del cliente, respuesta, ventaja y, solo con dato real, una cifra (N.º 1 Rentmacon, AEPD-DPD, partner ThreatDown y LastPass, agentes digitalizadores). Ya no hay dos páginas con las mismas.
+- Pendiente: foto propia para cada página (ahora varias comparten foto o no tienen).

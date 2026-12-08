@@ -31,28 +31,21 @@
     "tipo": "cliente",
     "quien": "Cliente",
     "b": "",
-    "texto": "Se nos ha caído el correo y no podemos trabajar.",
+    "texto": "Necesito un informático en Ceuta para mi empresa.",
     "pos": "top:12%;left:4%"
    },
    {
     "tipo": "respuesta",
     "quien": "DonDigital",
     "b": "",
-    "texto": "Nos conectamos en remoto y lo resolvemos.",
+    "texto": "Te atendemos en remoto y vamos cuando hace falta.",
     "pos": "top:44%;left:10%"
-   },
-   {
-    "tipo": "nota",
-    "quien": "",
-    "b": "5,0",
-    "texto": "49 opiniones en Google",
-    "pos": "top:9%;right:4%"
    },
    {
     "tipo": "check",
     "quien": "",
     "b": "",
-    "texto": "Soporte por teléfono y ticket",
+    "texto": "Mantenimiento preventivo mensual",
     "pos": "bottom:10%;right:5%"
    }
   ]

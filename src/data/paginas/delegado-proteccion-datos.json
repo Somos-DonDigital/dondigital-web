@@ -42,6 +42,13 @@
     "pos": "top:44%;left:10%"
    },
    {
+    "tipo": "nota",
+    "quien": "",
+    "b": "AEPD-DPD",
+    "texto": "Delegado certificado",
+    "pos": "top:9%;right:4%"
+   },
+   {
     "tipo": "check",
     "quien": "",
     "b": "",

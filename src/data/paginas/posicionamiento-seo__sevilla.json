@@ -31,14 +31,14 @@
     "tipo": "cliente",
     "quien": "Cliente",
     "b": "",
-    "texto": "¿Me recomendará ChatGPT si le preguntan por mi sector?",
+    "texto": "Quiero salir el primero cuando buscan en Sevilla.",
     "pos": "top:12%;left:4%"
    },
    {
     "tipo": "respuesta",
     "quien": "DonDigital",
     "b": "",
-    "texto": "Trabajamos para que te cite. Lo medimos cada mes.",
+    "texto": "Trabajamos tu web y tu ficha de Google en Sevilla.",
     "pos": "top:44%;left:10%"
    },
    {
@@ -52,7 +52,7 @@
     "tipo": "check",
     "quien": "",
     "b": "",
-    "texto": "Informe mensual con datos reales",
+    "texto": "SEO local en Sevilla",
     "pos": "bottom:10%;right:5%"
    }
   ]

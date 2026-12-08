@@ -38,21 +38,14 @@
     "tipo": "respuesta",
     "quien": "DonDigital",
     "b": "",
-    "texto": "Sí. Y el pedido llega solo a tu facturación.",
+    "texto": "Sí. Pagos y envíos listos desde el primer día.",
     "pos": "top:44%;left:10%"
-   },
-   {
-    "tipo": "nota",
-    "quien": "",
-    "b": "5,0",
-    "texto": "49 opiniones en Google",
-    "pos": "top:9%;right:4%"
    },
    {
     "tipo": "check",
     "quien": "",
     "b": "",
-    "texto": "Formación incluida",
+    "texto": "Sin comisiones por venta",
     "pos": "bottom:10%;right:5%"
    }
   ]

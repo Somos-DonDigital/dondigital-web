@@ -26,7 +26,29 @@
   ],
   "img": "",
   "alt": "",
-  "chips": []
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "Perdemos horas contestando siempre lo mismo.",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Un asistente con IA lo responde por vosotros.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Conectado con lo que ya usáis",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {

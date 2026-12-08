@@ -26,7 +26,29 @@
   ],
   "img": "",
   "alt": "",
-  "chips": []
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "Tengo el bono y no sé en qué usarlo.",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Te proponemos la solución que más te sirve.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Nos ocupamos del papeleo",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {

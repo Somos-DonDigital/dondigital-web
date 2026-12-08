@@ -31,28 +31,28 @@
     "tipo": "cliente",
     "quien": "Cliente",
     "b": "",
-    "texto": "Se nos ha caído el correo y no podemos trabajar.",
+    "texto": "Nos ha llegado un correo raro pidiendo la contraseña.",
     "pos": "top:12%;left:4%"
    },
    {
     "tipo": "respuesta",
     "quien": "DonDigital",
     "b": "",
-    "texto": "Nos conectamos en remoto y lo resolvemos.",
+    "texto": "No lo abras. Lo revisamos y protegemos tu correo.",
     "pos": "top:44%;left:10%"
    },
    {
     "tipo": "nota",
     "quien": "",
-    "b": "5,0",
-    "texto": "49 opiniones en Google",
+    "b": "Partner",
+    "texto": "ThreatDown y LastPass",
     "pos": "top:9%;right:4%"
    },
    {
     "tipo": "check",
     "quien": "",
     "b": "",
-    "texto": "Soporte por teléfono y ticket",
+    "texto": "Formación contra el phishing",
     "pos": "bottom:10%;right:5%"
    }
   ]

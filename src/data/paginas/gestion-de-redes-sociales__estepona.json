@@ -31,28 +31,21 @@
     "tipo": "cliente",
     "quien": "Cliente",
     "b": "",
-    "texto": "No tengo tiempo para grabar ni para publicar.",
+    "texto": "En Estepona me conocen, pero mis redes no lo reflejan.",
     "pos": "top:12%;left:4%"
    },
    {
     "tipo": "respuesta",
     "quien": "DonDigital",
     "b": "",
-    "texto": "Grabamos un día y publicamos durante semanas.",
+    "texto": "Grabamos en tu negocio y publicamos por ti.",
     "pos": "top:44%;left:10%"
-   },
-   {
-    "tipo": "nota",
-    "quien": "",
-    "b": "5,0",
-    "texto": "49 opiniones en Google",
-    "pos": "top:9%;right:4%"
    },
    {
     "tipo": "check",
     "quien": "",
     "b": "",
-    "texto": "Grabación en tu negocio",
+    "texto": "Calendario de publicaciones",
     "pos": "bottom:10%;right:5%"
    }
   ]
