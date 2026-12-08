@@ -65,12 +65,11 @@ const servicios = [
 ];
 
 const proyectos = [
-  { img: 'mk-arcoiris-tienda-portatil', w: 1410, h: 1000, alt: 'Tienda online de Creaciones Arcoíris', tipo: 'Tienda online', t: 'Creaciones Arcoíris', d: 'Tienda online de accesorios hechos a mano, con catálogo y pago integrado.' },
-  { img: 'mk-rentmacon-web-movil', w: 709, h: 1000, alt: 'Web de Rentmacon en un móvil', tipo: 'Marca, web y SEO', t: 'Rentmacon', d: 'Primeros en Google en alquiler de maquinaria en su zona.' },
-  { img: 'g-andalus-fundas', w: 2327, h: 1000, alt: 'Identidad de Óptica Andalus en fundas de gafas', tipo: 'Identidad visual', t: 'Óptica Andalus', d: 'Logotipo, isotipo, paleta y todas sus aplicaciones.', pos: '22% 50%' },
-  { img: 'mk-greennap-web-portatil', w: 1469, h: 1000, alt: 'Tienda online de Greennap en un portátil', tipo: 'Tienda online y SEO', t: 'Greennap', d: 'Tienda online con mantenimiento, posicionamiento y mejoras continuas.' },
-  { img: 'mk-ameller-tarjetas', w: 1514, h: 1000, alt: 'Tarjetas de visita de Ameller', tipo: 'Logotipo', t: 'Ameller', d: 'Una marca con carácter propio.' },
-  { img: 'mk-fpc-camiseta', w: 897, h: 1000, alt: 'Camiseta con la identidad de la Federación de Pádel de Ceuta', tipo: 'Identidad visual', t: 'Federación de Pádel de Ceuta', d: 'Identidad corporativa y sus aplicaciones.' },
+  { img: 'py-arcoiris', alt: 'Tienda online de Creaciones Arcoíris en portátil y móvil', tipo: 'Tienda online', t: 'Creaciones Arcoíris', d: 'Tienda online de accesorios hechos a mano, con catálogo y pago integrado.' },
+  { img: 'py-rentmacon', alt: 'Web de Rentmacon en portátil y móvil', tipo: 'Marca, web y SEO', t: 'Rentmacon', d: 'Primeros en Google en alquiler de maquinaria en su zona.' },
+  { img: 'py-andalus', alt: 'Papelería con la identidad de Óptica Andalus', tipo: 'Identidad visual', t: 'Óptica Andalus', d: 'Logotipo, isotipo, paleta y todas sus aplicaciones.' },
+  { img: 'py-greennap', alt: 'Tienda online de Greennap en portátil y móvil', tipo: 'Tienda online y SEO', t: 'Greennap', d: 'Tienda online con mantenimiento, posicionamiento y mejoras continuas.' },
+  { img: 'py-ameller', alt: 'Papelería con el logotipo de Ameller', tipo: 'Logotipo', t: 'Ameller', d: 'Una marca con carácter propio.' },
 ];
 
 
@@ -168,7 +167,7 @@ const B = import.meta.env.BASE_URL;
         <div class="carrusel__pista" role="region" aria-label="Proyectos" tabindex="0">
           {proyectos.map((p) => (
             <article class="tarjeta zoom proy" data-r>
-              <div class="tarjeta__foto"><Foto src={p.img} w={p.w} h={p.h} alt={p.alt} pos={p.pos} /></div>
+              <div class="tarjeta__foto"><Foto src={p.img} w={1600} h={1200} alt={p.alt} /></div>
               <div class="tarjeta__cuerpo">
                 <p class="proy__tipo">{p.tipo}</p>
                 <h3 class="h3">{p.t}</h3>
@@ -235,10 +234,10 @@ const B = import.meta.env.BASE_URL;
   .carrusel__btn { width: 56px; height: 56px; border-radius: 50%; border: 0; background: var(--oscuro); color: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: opacity 0.3s, transform 0.3s, background 0.3s; }
   .carrusel__btn:hover { transform: scale(1.06); background: var(--azul); }
   .carrusel__btn:disabled { opacity: 0.25; cursor: default; transform: none; background: var(--oscuro); }
-  .carrusel__pista { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 3 * 24px) / 3.28); gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 12px; margin: -12px; }
+  .carrusel__pista { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 2 * 24px) / 2.4); gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 12px; margin: -12px; }
   .carrusel__pista::-webkit-scrollbar { display: none; }
   .carrusel__pista > :global(*) { scroll-snap-align: start; }
-  .proy .tarjeta__foto { aspect-ratio: 4 / 5; }
+  .proy .tarjeta__foto { aspect-ratio: 4 / 3; }
   @media (max-width: 1100px) { .carrusel__pista { grid-auto-columns: calc((100% - 2 * 24px) / 2.3); } }
   @media (max-width: 700px) { .carrusel__pista { grid-auto-columns: 82%; gap: 16px; } }
 
