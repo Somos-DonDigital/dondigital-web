@@ -56,4 +56,10 @@ function carruseles() {
   });
 }
 
-export function iniciarUI() { cabecera(); menu(); carruseles(); enlazarAcciones(); }
+/* Pie: en móvil las columnas empiezan cerradas (acordeón) */
+function acordeonesPie() {
+  if (!matchMedia('(max-width: 700px)').matches) return;
+  document.querySelectorAll('.pie__col').forEach((d) => (d.open = false));
+}
+
+export function iniciarUI() { cabecera(); menu(); carruseles(); acordeonesPie(); enlazarAcciones(); }
