@@ -1,0 +1,410 @@
+{
+ "u": "/servicios/diseno-web/huelva/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Diseño web en Huelva para empresas y autónomos | DonDigital",
+  "d": "Diseño web en Huelva: webs a medida, adaptadas al móvil y preparadas para Google. Te llamamos.",
+  "ogt": "Diseño web en Huelva para empresas y autónomos | DonDigital",
+  "ogd": "Diseño web en Huelva: webs a medida, adaptadas al móvil y preparadas para Google. Te llamamos.",
+  "og": "https://dondigital.es/wp-content/uploads/2026/10/proyecto-rentmacon-dondigital.webp",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/servicios/diseno-web/huelva/#service\",\"name\":\"Diseño web en Huelva\",\"serviceType\":\"Diseño de páginas web\",\"url\":\"https://dondigital.es/servicios/diseno-web/huelva/\",\"description\":\"Diseño de páginas web a medida para empresas en Huelva.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/servicios/diseno-web/huelva/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas de Huelva sin estar allí?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Todo el proyecto se lleva por videollamada, teléfono y email, y revisas la web antes de publicarla.\"}},{\"@type\":\"Question\",\"name\":\"¿Podéis posicionar mi web en Huelva?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos el SEO local para que aparezcas cuando buscan tu servicio en Huelva. Mira nuestro servicio de posicionamiento SEO.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta una página web profesional?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tenemos tres planes: Esencial (hasta 4 páginas), Crecimiento (hasta 6 páginas, blog y correo corporativo) y Avanzado (hasta 8 páginas y formación).\"}},{\"@type\":\"Question\",\"name\":\"¿Qué tengo que aportar para empezar?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Los textos, las fotos y tu logotipo. Si no tienes textos, los redactamos nosotros.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacéis rediseños sin perder el posicionamiento?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Conservamos lo que posiciona y redirigimos las direcciones antiguas con redirecciones 301.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Diseño web en Huelva para empresas que quieren crecer en internet.",
+  "lead": "Diseñamos páginas web para empresas de Huelva y su provincia, con reuniones por videollamada y precios cerrados.",
+  "img": "",
+  "alt": ""
+ },
+ "secciones": [
+  {
+   "h2": "Cuánto cuesta una página web en Huelva: <em>tres planes, precio cerrado.</em>",
+   "intro": [
+    "Trabajamos con empresas de Huelva a distancia: la primera reunión es una videollamada de 15 minutos y todo el proyecto se lleva online.",
+    "Esencial",
+    "Precio<b>A medida</b>",
+    "Una web clara y profesional para presentar tu empresa y generar confianza.",
+    "Incluye:",
+    "Para empresas que necesitan una presencia online sólida y profesional.",
+    "Quiero el plan Esencial",
+    "Crecimiento",
+    "El más elegido",
+    "Precio<b>A medida</b>",
+    "Una web más completa para explicar tus servicios y captar oportunidades.",
+    "Todo lo del Esencial, más:",
+    "Para empresas que quieren que su web capte clientes.",
+    "Quiero el plan Crecimiento",
+    "Avanzado",
+    "Precio<b>A medida</b>",
+    "Una web preparada para posicionar tu marca y escalar.",
+    "Todo lo del Crecimiento, más:",
+    "Para empresas que usan su web como centro de su estrategia digital.",
+    "Quiero el plan Avanzado",
+    "Se presupuesta aparte"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "Hasta 4 páginas (inicio, servicios, sobre nosotros, contacto)"
+    },
+    {
+     "t": "",
+     "d": "Diseño responsive, adaptado a móvil y tablet"
+    },
+    {
+     "t": "",
+     "d": "Estructura orientada a conversión"
+    },
+    {
+     "t": "",
+     "d": "Formulario de contacto"
+    },
+    {
+     "t": "",
+     "d": "SEO básico inicial"
+    },
+    {
+     "t": "",
+     "d": "Configuración básica de analítica"
+    },
+    {
+     "t": "",
+     "d": "Hasta 6 páginas"
+    },
+    {
+     "t": "",
+     "d": "Arquitectura de contenidos para explicar tus servicios"
+    },
+    {
+     "t": "",
+     "d": "Optimización UX/UI orientada a conversión"
+    },
+    {
+     "t": "",
+     "d": "Formularios personalizados"
+    },
+    {
+     "t": "",
+     "d": "Blog o sección de contenidos"
+    },
+    {
+     "t": "",
+     "d": "1 correo corporativo"
+    },
+    {
+     "t": "",
+     "d": "Ajustes SEO on-page iniciales"
+    },
+    {
+     "t": "",
+     "d": "Hasta 8 páginas o estructura más compleja"
+    },
+    {
+     "t": "",
+     "d": "Definición estratégica de la arquitectura web"
+    },
+    {
+     "t": "",
+     "d": "Experiencia de usuario (UX) avanzada"
+    },
+    {
+     "t": "",
+     "d": "Diseño UI más personalizado"
+    },
+    {
+     "t": "",
+     "d": "Estructura SEO más completa"
+    },
+    {
+     "t": "",
+     "d": "Varios correos corporativos"
+    },
+    {
+     "t": "",
+     "d": "Formación básica para gestionar los contenidos"
+    },
+    {
+     "t": "",
+     "d": "Soporte inicial tras la publicación"
+    },
+    {
+     "t": "",
+     "d": "Redacción de textos"
+    },
+    {
+     "t": "",
+     "d": "Páginas extra"
+    },
+    {
+     "t": "",
+     "d": "Blog, reservas online o e-learning"
+    },
+    {
+     "t": "",
+     "d": "Logotipo e identidad visual"
+    },
+    {
+     "t": "",
+     "d": "Tienda online"
+    },
+    {
+     "t": "",
+     "d": "Hosting y dominio"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Webs que hemos hecho <em>para otras empresas.</em>",
+   "intro": [
+    "Webs corporativas y tiendas online para empresas de toda España.",
+    "Quiero una web así"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "<a href=\"/rentmacon/\">01.RentmaconAlquiler de maquinaria de construcciónNaming, branding, diseño web y desarrollo, SEO</a>"
+    },
+    {
+     "t": "",
+     "d": "<a href=\"/greennap-cbd/\">02.GreennapTienda online de CBDBranding, packaging, diseño web y desarrollo, SEO</a>"
+    },
+    {
+     "t": "",
+     "d": "<a href=\"/joyeria-natalia/\">03.Joyería NataliaJoyeríaDiseño web y desarrollo, SEO</a>"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu web en Huelva, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [
+    {
+     "t": "Videollamada de 15 minutos",
+     "d": "Nos cuentas tu negocio y qué quieres conseguir con la web."
+    },
+    {
+     "t": "Propuesta por escrito",
+     "d": "El plan, las páginas que lleva, el precio cerrado y el plazo."
+    },
+    {
+     "t": "Diseño y revisiones",
+     "d": "Con tus textos y fotos diseñamos la web. Tú la revisas."
+    },
+    {
+     "t": "Publicación",
+     "d": "La publicamos, la damos de alta en Google y dejamos configurada la analítica."
+    }
+   ],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Y cuando esté publicada, <em>la mantenemos por ti.</em>",
+   "intro": [
+    "Una web sin mantenimiento falla poco a poco: plugins sin actualizar, caídas que nadie ve y sin copia a la que volver. Con el mantenimiento nos encargamos nosotros.",
+    "Esencial",
+    "Precio<b>A medida</b> cuota mensual",
+    "Tu web al día y protegida.",
+    "Crecimiento",
+    "El más elegido",
+    "Precio<b>A medida</b> cuota mensual",
+    "Tu web rápida y en forma.",
+    "Avanzado",
+    "Precio<b>A medida</b> cuota mensual",
+    "Tu web evoluciona y convierte.",
+    "Las horas de implementación no son acumulables. *Firewall y antimalware incluidos con el hosting de DonDigital.",
+    "Ver mantenimiento web"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "Actualización de WordPress, tema y plugins"
+    },
+    {
+     "t": "",
+     "d": "Copia de seguridad"
+    },
+    {
+     "t": "",
+     "d": "Firewall y antimalware (Imunify360)*"
+    },
+    {
+     "t": "",
+     "d": "Monitoreo de seguridad y caídas"
+    },
+    {
+     "t": "",
+     "d": "Informe mensual"
+    },
+    {
+     "t": "",
+     "d": "Todo lo del Esencial"
+    },
+    {
+     "t": "",
+     "d": "1 hora de implementación al mes"
+    },
+    {
+     "t": "",
+     "d": "Optimización de velocidad y base de datos"
+    },
+    {
+     "t": "",
+     "d": "Revisión de malware y enlaces rotos"
+    },
+    {
+     "t": "",
+     "d": "Soporte prioritario"
+    },
+    {
+     "t": "",
+     "d": "Todo lo del Crecimiento"
+    },
+    {
+     "t": "",
+     "d": "Nuevas páginas o secciones (hasta 4 h/mes)"
+    },
+    {
+     "t": "",
+     "d": "Pop-ups y email marketing"
+    },
+    {
+     "t": "",
+     "d": "Pasarelas de pago (Stripe y PayPal)"
+    },
+    {
+     "t": "",
+     "d": "Intermediación con hosting, tema y plugins"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu agencia de diseño web en Huelva, todo en uno",
+   "intro": [
+    "No solo diseñamos webs. Nos convertimos en tu equipo digital y nos encargamos de que tu presencia en internet funcione."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Presupuesto cerrado",
+     "ps": [
+      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+     ]
+    },
+    {
+     "t": "SEO local desde el primer día",
+     "ps": [
+      "Tu web preparada para aparecer cuando te buscan en Huelva."
+     ]
+    },
+    {
+     "t": "Todo en el mismo equipo",
+     "ps": [
+      "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+     ]
+    },
+    {
+     "t": "Trato cercano y directo",
+     "ps": [
+      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+     ]
+    },
+    {
+     "t": "Seguimos después",
+     "ps": [
+      "Mantenimiento web mensual."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre diseño web en Huelva.</em>",
+   "intro": [
+    "Guía: cuánto cuesta una página web en 2026"
+   ],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Trabajáis con empresas de Huelva sin estar allí?",
+     "a": [
+      "Sí. Todo el proyecto se lleva por videollamada, teléfono y email, y revisas la web antes de publicarla."
+     ]
+    },
+    {
+     "q": "¿Podéis posicionar mi web en Huelva?",
+     "a": [
+      "Sí. Trabajamos el SEO local para que aparezcas cuando buscan tu servicio en Huelva. Mira nuestro servicio de <a href=\"/posicionamiento-seo/\">posicionamiento SEO</a>."
+     ]
+    },
+    {
+     "q": "¿Cuánto cuesta una página web profesional?",
+     "a": [
+      "Tenemos tres planes: Esencial (hasta 4 páginas), Crecimiento (hasta 6 páginas, blog y correo corporativo) y Avanzado (hasta 8 páginas y formación)."
+     ]
+    },
+    {
+     "q": "¿Qué tengo que aportar para empezar?",
+     "a": [
+      "Los textos, las fotos y tu logotipo. Si no tienes textos, los redactamos nosotros."
+     ]
+    },
+    {
+     "q": "¿Hacéis rediseños sin perder el posicionamiento?",
+     "a": [
+      "Sí. Conservamos lo que posiciona y redirigimos las direcciones antiguas con redirecciones 301.",
+      "Diseño web en",
+      "Ceuta",
+      "Córdoba",
+      "Sevilla",
+      "Huelva",
+      "Barbate",
+      "Cádiz",
+      "Málaga",
+      "Estepona",
+      "Toda España"
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Diseño web",
+    "Posicionamiento SEO",
+    "Tiendas online",
+    "Mantenimiento web",
+    "Diseño web en Huelva"
+   ]
+  }
+ ]
+}

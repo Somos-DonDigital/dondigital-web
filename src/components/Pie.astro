@@ -8,6 +8,7 @@
  */
 import Icono from './Icono.astro';
 import { EMPRESA } from '../data/empresa.js';
+import { urlServicio } from '../data/servicios.js';
 const B = import.meta.env.BASE_URL;
 const anio = new Date().getFullYear();
 const cols = [
@@ -36,7 +37,7 @@ const redes = [
       {cols.map(([g, l]) => (
         <details class="pie__col" open>
           <summary>{g}<Icono n="der" t={16} grosor={2} /></summary>
-          <ul>{l.map((s) => <li><a class="ul" href={`${B}#servicios`}>{s}</a></li>)}</ul>
+          <ul>{l.map((s) => <li><a class="ul" href={urlServicio(s)}>{s}</a></li>)}</ul>
         </details>
       ))}
       <div class="pie__contacto">
@@ -67,9 +68,9 @@ const redes = [
   <div class="wrap">
     <div class="pie__legal">
       <nav aria-label="Legal">
-        <a class="ul" href={`${B}aviso-legal/`}>Aviso legal</a>
-        <a class="ul" href={`${B}politica-de-privacidad/`}>Privacidad</a>
-        <a class="ul" href={`${B}politica-de-cookies/`}>Cookies</a>
+        <a class="ul" href={`${B}politica-de-privacidad-y-aviso-legal/#aviso-legal`}>Aviso legal</a>
+        <a class="ul" href={`${B}politica-de-privacidad-y-aviso-legal/`}>Privacidad</a>
+        <a class="ul" href={`${B}politica-de-privacidad-y-aviso-legal/#cookies`}>Cookies</a>
         <a class="ul" href={`${B}mapa-del-sitio/`}>Mapa del sitio</a>
       </nav>
       <span>© {anio} {EMPRESA.razonSocial} · CIF {EMPRESA.cif} · Registro Mercantil de Ceuta, hoja CE-3841, inscripción 1.ª</span>

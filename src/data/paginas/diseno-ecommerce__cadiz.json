@@ -1,0 +1,477 @@
+{
+ "u": "/diseno-ecommerce/cadiz/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Diseño de tiendas online en Cádiz para empresas | DonDigital",
+  "d": "Tiendas online en Cádiz: WooCommerce con pagos, envíos, recogida en tienda y SEO. Te llamamos.",
+  "ogt": "Diseño de tiendas online en Cádiz para empresas | DonDigital",
+  "ogd": "Tiendas online en Cádiz: WooCommerce con pagos, envíos, recogida en tienda y SEO. Te llamamos.",
+  "og": "https://dondigital.es/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/diseno-ecommerce/cadiz/#service\",\"name\":\"Diseño de tiendas online en Cádiz\",\"serviceType\":\"Diseño de tiendas online\",\"url\":\"https://dondigital.es/diseno-ecommerce/cadiz/\",\"description\":\"Tiendas online a medida en WooCommerce para negocios en Cádiz.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Cádiz\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/diseno-ecommerce/cadiz/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Trabajáis en toda la provincia de Cádiz?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con negocios de Cádiz capital, Jerez, El Puerto, Chiclana, Vejer, Barbate y el resto de la provincia, a distancia o por videollamada.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta una tienda online en Cádiz?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tenemos tres planes: Esencial (hasta 10 productos), Crecimiento (hasta 25 productos) y Avanzado (hasta 50 productos).\"}},{\"@type\":\"Question\",\"name\":\"¿Puedo ofrecer recogida en tienda?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Configuramos recogida en tienda, envío a domicilio o reparto local, con sus precios y condiciones.\"}},{\"@type\":\"Question\",\"name\":\"¿Con qué plataforma hacéis las tiendas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Con WordPress y WooCommerce. La tienda es tuya y podrás gestionar productos, precios y stock.\"}},{\"@type\":\"Question\",\"name\":\"¿Quién mantiene la tienda después?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Puedes hacerlo tú o dejarlo en nuestras manos con el mantenimiento web mensual.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Diseño de tiendas online en Cádiz para negocios que quieren vender todos los días.",
+  "lead": "Diseñamos tu tienda online a medida en WooCommerce, optimizada para Google y pensada para vender. Trabajamos con negocios de toda la provincia de Cádiz, incluida Barbate, donde ya llevamos la gestión digital de empresas locales. La primera reunión es una videollamada de 15 minutos.",
+  "img": "",
+  "alt": ""
+ },
+ "secciones": [
+  {
+   "h2": "Vende en Cádiz <em>y en toda España.</em>",
+   "intro": [
+    "En la provincia de Cádiz mucho negocio depende de la temporada: tu presencia en internet tiene que estar lista antes del verano y seguir trayendo clientes el resto del año."
+   ],
+   "items": [
+    {
+     "t": "Pensada para tu cliente",
+     "d": "Diseñamos la tienda según cómo compra tu cliente: hostelería, alojamientos turísticos, comercio, náutica y empresas de servicios no venden igual."
+    },
+    {
+     "t": "Recogida en tienda y envío local",
+     "d": "Configuramos envío a domicilio, recogida en tienda o reparto en tu zona, según cómo trabajes."
+    },
+    {
+     "t": "Pagos con tarjeta y Bizum",
+     "d": "Los métodos de pago que ofrezca tu banco o pasarela, listos desde el primer día."
+    },
+    {
+     "t": "Visible en Google",
+     "d": "SEO básico desde el inicio para que te encuentren cuando buscan tus productos en Cádiz."
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Cuánto cuesta una tienda online: <em>tres planes, precio cerrado.</em>",
+   "intro": [
+    "Elige el punto de partida de tu negocio. Antes de empezar te enviamos la propuesta por escrito con el precio y el plazo.",
+    "Esencial",
+    "Precio<b>A medida</b>",
+    "Una tienda online clara y profesional para empezar a vender con una base sólida.",
+    "Incluye:",
+    "Para marcas que quieren empezar a vender online de forma sencilla y profesional.",
+    "Quiero el plan Esencial",
+    "Crecimiento",
+    "El más elegido",
+    "Precio<b>A medida</b>",
+    "Una tienda más completa, optimizada para mejorar la experiencia y facilitar la compra.",
+    "Todo lo del Esencial, más:",
+    "Para negocios que buscan vender de forma constante.",
+    "Quiero el plan Crecimiento",
+    "Avanzado",
+    "Precio<b>A medida</b>",
+    "Una tienda preparada para escalar, con una experiencia de compra más trabajada.",
+    "Todo lo del Crecimiento, más:",
+    "Para empresas que usan su tienda como centro de su estrategia digital.",
+    "Quiero el plan Avanzado",
+    "Se presupuesta aparte"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "Diseño de tienda online"
+    },
+    {
+     "t": "",
+     "d": "Hasta 10 productos cargados"
+    },
+    {
+     "t": "",
+     "d": "Inicio, tienda, producto, contacto y legales"
+    },
+    {
+     "t": "",
+     "d": "Diseño responsive"
+    },
+    {
+     "t": "",
+     "d": "Métodos de pago y envío básicos"
+    },
+    {
+     "t": "",
+     "d": "SEO básico inicial"
+    },
+    {
+     "t": "",
+     "d": "Formulario de contacto"
+    },
+    {
+     "t": "",
+     "d": "Hasta 25 productos cargados"
+    },
+    {
+     "t": "",
+     "d": "Categorías optimizadas"
+    },
+    {
+     "t": "",
+     "d": "Diseño UX/UI orientado a conversión"
+    },
+    {
+     "t": "",
+     "d": "Filtros de producto"
+    },
+    {
+     "t": "",
+     "d": "Emails transaccionales"
+    },
+    {
+     "t": "",
+     "d": "Analítica básica"
+    },
+    {
+     "t": "",
+     "d": "Fichas de producto optimizadas"
+    },
+    {
+     "t": "",
+     "d": "Cupones y descuentos"
+    },
+    {
+     "t": "",
+     "d": "Hasta 50 productos cargados"
+    },
+    {
+     "t": "",
+     "d": "Arquitectura avanzada de categorías"
+    },
+    {
+     "t": "",
+     "d": "UX avanzada para aumentar la conversión"
+    },
+    {
+     "t": "",
+     "d": "Newsletter, CRM básico y automatizaciones simples"
+    },
+    {
+     "t": "",
+     "d": "Envíos e impuestos avanzados"
+    },
+    {
+     "t": "",
+     "d": "Diseño más personalizado de páginas clave"
+    },
+    {
+     "t": "",
+     "d": "Formación para gestionar productos"
+    },
+    {
+     "t": "",
+     "d": "Soporte inicial tras la publicación"
+    },
+    {
+     "t": "",
+     "d": "Más productos cargados"
+    },
+    {
+     "t": "",
+     "d": "Redacción de textos y fichas"
+    },
+    {
+     "t": "",
+     "d": "Fotografía de producto"
+    },
+    {
+     "t": "",
+     "d": "Logotipo e identidad visual"
+    },
+    {
+     "t": "",
+     "d": "Hosting y dominio"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Una tienda pensada para tu producto, <em>no un catálogo más.</em>",
+   "intro": [
+    "Diseñamos tu tienda desde la estrategia: qué vende, cómo lo encuentra Google y por qué tu cliente te compra a ti."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Tienda a medida",
+     "ps": [
+      "Diseñada desde cero según tu producto y tu cliente. Autogestionable: actualizas productos, precios y stock tú mismo."
+     ]
+    },
+    {
+     "t": "Tienda con SEO",
+     "ps": [
+      "SEO on-page desde el inicio y fichas de producto preparadas para aparecer en Google."
+     ]
+    },
+    {
+     "t": "Rediseño de tienda",
+     "ps": [
+      "Si tu tienda existe pero no vende, la rediseñamos a nivel visual, técnico y comercial sin perder posicionamiento."
+     ]
+    },
+    {
+     "t": "Tienda con el Kit Digital",
+     "ps": [
+      "Somos agentes digitalizadores: tu tienda con la ayuda del Kit Digital cuando haya convocatoria."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tiendas y webs <em>que hemos hecho.</em>",
+   "intro": [
+    "Proyectos de comercio electrónico y webs corporativas para empresas de toda España.",
+    "Quiero una tienda así"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "<a href=\"/greennap-cbd/\">01.GreennapTienda online de CBDBranding, packaging, diseño web y desarrollo, SEO</a>"
+    },
+    {
+     "t": "",
+     "d": "<a href=\"/joyeria-natalia/\">02.Joyería NataliaJoyeríaDiseño web y desarrollo, SEO</a>"
+    },
+    {
+     "t": "",
+     "d": "<a href=\"/rentmacon/\">03.RentmaconAlquiler de maquinaria de construcciónNaming, branding, diseño web y desarrollo, SEO</a>"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu tienda, en cuatro pasos. <em>Tú solo apruebas.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [
+    {
+     "t": "Videollamada de 15 minutos",
+     "d": "Nos cuentas qué vendes, a quién y cómo lo envías."
+    },
+    {
+     "t": "Propuesta por escrito",
+     "d": "El plan, los productos que cargamos, el precio cerrado y el plazo."
+    },
+    {
+     "t": "Diseño y carga",
+     "d": "Diseñamos la tienda, cargamos los productos y configuramos pagos y envíos."
+    },
+    {
+     "t": "Publicación",
+     "d": "La publicamos, la damos de alta en Google y dejamos la analítica configurada."
+    }
+   ],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Y cuando esté vendiendo, <em>la mantenemos por ti.</em>",
+   "intro": [
+    "Una tienda sin mantenimiento es un riesgo: plugins sin actualizar, pagos que fallan y sin copia a la que volver. Todos los planes son válidos para WooCommerce.",
+    "Esencial",
+    "Precio<b>A medida</b> cuota mensual",
+    "Tu web al día y protegida.",
+    "Crecimiento",
+    "El más elegido",
+    "Precio<b>A medida</b> cuota mensual",
+    "Tu web rápida y en forma.",
+    "Avanzado",
+    "Precio<b>A medida</b> cuota mensual",
+    "Tu web evoluciona y convierte.",
+    "Las horas de implementación no son acumulables. *Firewall y antimalware incluidos con el hosting de DonDigital.",
+    "Ver mantenimiento web"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "Actualización de WordPress, tema y plugins"
+    },
+    {
+     "t": "",
+     "d": "Copia de seguridad"
+    },
+    {
+     "t": "",
+     "d": "Firewall y antimalware (Imunify360)*"
+    },
+    {
+     "t": "",
+     "d": "Monitoreo de seguridad y caídas"
+    },
+    {
+     "t": "",
+     "d": "Informe mensual"
+    },
+    {
+     "t": "",
+     "d": "Todo lo del Esencial"
+    },
+    {
+     "t": "",
+     "d": "1 hora de implementación al mes"
+    },
+    {
+     "t": "",
+     "d": "Optimización de velocidad y base de datos"
+    },
+    {
+     "t": "",
+     "d": "Revisión de malware y enlaces rotos"
+    },
+    {
+     "t": "",
+     "d": "Soporte prioritario"
+    },
+    {
+     "t": "",
+     "d": "Todo lo del Crecimiento"
+    },
+    {
+     "t": "",
+     "d": "Nuevas páginas o secciones (hasta 4 h/mes)"
+    },
+    {
+     "t": "",
+     "d": "Pop-ups y email marketing"
+    },
+    {
+     "t": "",
+     "d": "Pasarelas de pago (Stripe y PayPal)"
+    },
+    {
+     "t": "",
+     "d": "Intermediación con hosting, tema y plugins"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu agencia de ecommerce en Cádiz, todo en uno",
+   "intro": [
+    "No solo diseñamos tiendas online: diseño, SEO, publicidad y redes con el mismo equipo para que tu tienda venda."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Presupuesto cerrado",
+     "ps": [
+      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+     ]
+    },
+    {
+     "t": "Diseño orientado a ventas",
+     "ps": [
+      "Cada categoría y ficha de producto está pensada para convertir visitas en pedidos."
+     ]
+    },
+    {
+     "t": "Ecommerce y marketing juntos",
+     "ps": [
+      "Tu tienda nace preparada para Google, Meta Ads y Google Ads."
+     ]
+    },
+    {
+     "t": "Trato cercano y directo",
+     "ps": [
+      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+     ]
+    },
+    {
+     "t": "Seguimos después",
+     "ps": [
+      "Mantenimiento mensual, válido para WooCommerce."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre tiendas online en Cádiz.</em>",
+   "intro": [
+    "Guía: cuánto cuesta una tienda online"
+   ],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Trabajáis en toda la provincia de Cádiz?",
+     "a": [
+      "Sí. Trabajamos con negocios de Cádiz capital, Jerez, El Puerto, Chiclana, Vejer, Barbate y el resto de la provincia, a distancia o por videollamada."
+     ]
+    },
+    {
+     "q": "¿Cuánto cuesta una tienda online en Cádiz?",
+     "a": [
+      "Tenemos tres planes: Esencial (hasta 10 productos), Crecimiento (hasta 25 productos) y Avanzado (hasta 50 productos)."
+     ]
+    },
+    {
+     "q": "¿Puedo ofrecer recogida en tienda?",
+     "a": [
+      "Sí. Configuramos recogida en tienda, envío a domicilio o reparto local, con sus precios y condiciones."
+     ]
+    },
+    {
+     "q": "¿Con qué plataforma hacéis las tiendas?",
+     "a": [
+      "Con WordPress y WooCommerce. La tienda es tuya y podrás gestionar productos, precios y stock."
+     ]
+    },
+    {
+     "q": "¿Quién mantiene la tienda después?",
+     "a": [
+      "Puedes hacerlo tú o dejarlo en nuestras manos con el <a href=\"/mantenimiento-web/\">mantenimiento web</a> mensual.",
+      "Tiendas online en",
+      "Ceuta",
+      "Sevilla",
+      "Cádiz",
+      "Málaga",
+      "Estepona",
+      "Toda España"
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Agencia de marketing digital en Cádiz",
+    "SEO en Cádiz",
+    "Diseño web en Cádiz",
+    "Mantenimiento web",
+    "Tienda online en Cádiz"
+   ]
+  }
+ ]
+}

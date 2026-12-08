@@ -22,12 +22,17 @@ interface Props {
   ogDescription?: string;
   ogImage?: string;
   jsonLd?: object[];
+  /** JSON-LD tal cual venía de WordPress (Rank Math), en texto */
+  ldCrudo?: string[];
+  /** Canonical distinto de la propia URL (p. ej. /blog/page/2/ → /blog/) */
+  canonico?: string;
+  articulo?: { publicado?: string; modificado?: string };
 }
-const { title, description, ogTitle = title, ogDescription = description, ogImage = 'img/og-dondigital.jpg', jsonLd = [] } = Astro.props;
+const { title, description, ogTitle = title, ogDescription = description, ogImage = 'img/og-dondigital.jpg', jsonLd = [], ldCrudo = [], canonico, articulo } = Astro.props;
 const esPages = import.meta.env.ES_PAGES;
 const B = import.meta.env.BASE_URL;
 // Canonical siempre a producción, también en la vista previa
-const canonical = new URL(Astro.url.pathname.replace(B, '/'), 'https://dondigital.es').href;
+const canonical = new URL(canonico ?? Astro.url.pathname.replace(B, '/'), 'https://dondigital.es').href;
 ---
 <!doctype html>
 <html lang="es">
@@ -40,7 +45,7 @@ const canonical = new URL(Astro.url.pathname.replace(B, '/'), 'https://dondigita
   {esPages
     ? <meta name="robots" content="noindex, nofollow" />
     : <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />}
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content={articulo ? 'article' : 'website'} />
   <meta property="og:locale" content="es_ES" />
   <meta property="og:site_name" content={EMPRESA.nombre} />
   <meta property="og:title" content={ogTitle} />
@@ -64,7 +69,10 @@ const canonical = new URL(Astro.url.pathname.replace(B, '/'), 'https://dondigita
     </>
   )}
 
+  {articulo?.publicado && <meta property="article:published_time" content={articulo.publicado} />}
+  {articulo?.modificado && <meta property="article:modified_time" content={articulo.modificado} />}
   {jsonLd.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
+  {ldCrudo.map((d) => <script type="application/ld+json" set:html={d} />)}
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>

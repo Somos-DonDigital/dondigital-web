@@ -1,0 +1,38 @@
+---
+/** /contacto/: texto de la web anterior, formulario y vías directas. */
+import Base from '../../layouts/Base.astro';
+import Formulario from '../../components/Formulario.astro';
+import { especial } from '../../lib/contenido.js';
+import { EMPRESA } from '../../data/empresa.js';
+const p = especial('contacto');
+---
+<Base title={p.seo.t} description={p.seo.d} ogTitle={p.seo.ogt || p.seo.t} ogDescription={p.seo.ogd || p.seo.d} ogImage={p.seo.og || undefined} ldCrudo={p.seo.ld}>
+  <section class="sec sec--gris ct">
+    <div class="wrap ct__g">
+      <div>
+        <h1 class="h1 ct__h1" data-a="aparece">Hablemos del proyecto <em>que quieres construir.</em></h1>
+        {p.parrafos.slice(0, 2).map((t: string) => <p class="lead ct__p" data-a="aparece" set:html={t} />)}
+        <ul class="ct__vias" data-a="aparece">
+          <li><span>Teléfono</span><a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></li>
+          <li><span>WhatsApp</span><a href="https://wa.me/34856308562?text=Hola%2C%20os%20escribo%20desde%20la%20web%20de%20DonDigital." target="_blank" rel="noopener">Escríbenos por WhatsApp</a></li>
+          <li><span>Correo</span><a href={`mailto:${EMPRESA.email}`}>{EMPRESA.email}</a></li>
+          <li><span>Horario</span><b>L–J 9:30–18:00 · V 9:30–13:00</b></li>
+        </ul>
+      </div>
+      <div data-a="aparece" id="formulario">
+        <Formulario id="f-contacto" origen="/contacto/" presupuesto servicio boton="Enviar" />
+      </div>
+    </div>
+  </section>
+</Base>
+<style>
+  .ct { padding-top: clamp(140px, 13vw, 200px); }
+  .ct__g { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(32px, 5vw, 96px); align-items: start; }
+  .ct__h1 { font-size: clamp(40px, 4.6vw, 84px); line-height: 1.04; }
+  .ct__p { margin-top: 22px; }
+  .ct__vias { margin-top: 40px; border-top: 1px solid var(--linea); }
+  .ct__vias li { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--linea); font-size: 16px; }
+  .ct__vias span { color: var(--tinta-2); }
+  .ct__vias a { font-weight: 600; color: var(--azul); }
+  @media (max-width: 960px) { .ct__g { grid-template-columns: 1fr; } }
+</style>

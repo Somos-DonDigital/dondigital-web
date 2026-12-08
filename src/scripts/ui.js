@@ -3,7 +3,7 @@
  * completa (diálogo accesible), carruseles y acciones de los modales.
  * Nada se guarda en el navegador.
  */
-import { enlazarAcciones } from './avisos.js';
+import { enlazarAcciones, enlazarFormularios } from './avisos.js';
 
 /* Cabecera: transparente arriba; pasado el límite se fija en blanco entrando desde arriba */
 function cabecera() {
@@ -62,4 +62,4 @@ function acordeonesPie() {
   document.querySelectorAll('.pie__col').forEach((d) => (d.open = false));
 }
 
-export function iniciarUI() { cabecera(); menu(); carruseles(); acordeonesPie(); enlazarAcciones(); }
+export function iniciarUI() { cabecera(); menu(); carruseles(); acordeonesPie(); enlazarAcciones(); enlazarFormularios(); }

@@ -1,7 +1,143 @@
-# Inventario de URL (pendiente de completar)
+# URLs de dondigital.es (migración WordPress → Astro)
 
-Regla: **mismas URL que en WordPress**. Redirección 301 solo donde ya existía o donde una página desaparece.
+Inventario rastreado en directo (sitemaps de Rank Math + enlaces internos). Todas se generan con la misma ruta en Astro.
 
-| URL actual | Estado en Astro | Nota |
-|---|---|---|
-| `/` | Hecha | Title, description, OG y JSON-LD copiados de la web actual (05/12/2026). |
+## URLs activas (119)
+
+- `/`
+- `/agencia-marketing-digital-cadiz/`
+- `/agencia-marketing-digital-ceuta/`
+- `/agencia-marketing-digital-estepona/`
+- `/agencia-marketing-digital-malaga/`
+- `/agencia-marketing-digital-sevilla/`
+- `/agencia-publicidad-ceuta/`
+- `/agente-digitalizador/`
+- `/analizar-competencia-con-ia/`
+- `/antimalwares/`
+- `/aparecer-en-chatgpt-y-claude/`
+- `/atencion-al-cliente-con-ia/`
+- `/author/dondigital/`
+- `/aviso-legal/`
+- `/black-friday/`
+- `/blog-para-abogados/`
+- `/blog/`
+- `/blog/page/2/`
+- `/branding-e-identidad-de-marca/`
+- `/calculadora-diseno-web/`
+- `/calculadora-redes-sociales/`
+- `/calculadora-tienda-online/`
+- `/category/blog/`
+- `/ciberseguridad-para-empresas/`
+- `/claude-code-para-no-programadores/`
+- `/claude-en-chrome/`
+- `/claude-en-slack/`
+- `/claude-para-excel/`
+- `/claude-para-instagram/`
+- `/conectores-de-claude/`
+- `/contacto/`
+- `/cuanto-cuesta-el-seo/`
+- `/cuanto-cuesta-la-publicidad-en-redes-sociales/`
+- `/cuanto-cuesta-mantener-una-tienda-online/`
+- `/cuanto-cuesta-un-dpo-externo/`
+- `/cuanto-cuesta-un-video-para-redes-sociales/`
+- `/cuanto-cuesta-una-pagina-web/`
+- `/cuanto-cuesta-una-tienda-online/`
+- `/cuanto-tarda-el-seo/`
+- `/cuanto-tarda-en-hacerse-una-pagina-web/`
+- `/delegado-proteccion-datos/`
+- `/dialectia/`
+- `/digitalizacion-de-empresas/`
+- `/diseno-ecommerce/`
+- `/diseno-ecommerce/cadiz/`
+- `/diseno-ecommerce/ceuta/`
+- `/diseno-ecommerce/estepona/`
+- `/diseno-ecommerce/malaga/`
+- `/diseno-ecommerce/sevilla/`
+- `/diseno-tienda-online/`
+- `/diseno-web-wordpress/`
+- `/diseno-web/`
+- `/errores-ia-empresa/`
+- `/es-obligatorio-delegado-proteccion-datos/`
+- `/feed/`
+- `/gestion-de-campana/`
+- `/gestion-de-redes-sociales/`
+- `/gestion-de-redes-sociales/cadiz/`
+- `/gestion-de-redes-sociales/ceuta/`
+- `/gestion-de-redes-sociales/estepona/`
+- `/gestion-de-redes-sociales/malaga/`
+- `/gestion-de-redes-sociales/sevilla/`
+- `/greennap-cbd/`
+- `/guiones-de-video-con-ia/`
+- `/ia-y-proteccion-de-datos/`
+- `/inteligencia-artificial-para-empresas/`
+- `/joyeria-natalia/`
+- `/kit-digital-2026/`
+- `/kit-digital/`
+- `/la-ia-y-las-agencias-de-marketing/`
+- `/lucia-hoyos/`
+- `/luciano-buscemi/`
+- `/mantenimiento-web/`
+- `/mantenimiento-wordpress/`
+- `/mapa-del-sitio/`
+- `/marketing-digital/`
+- `/mejores-herramientas-de-ia/`
+- `/multas-rgpd-pymes/`
+- `/obimasa/`
+- `/plugins-de-claude/`
+- `/politica-de-cookies/`
+- `/politica-de-privacidad-y-aviso-legal/`
+- `/politica-de-privacidad/`
+- `/posicionamiento-seo/`
+- `/posicionamiento-seo/cadiz/`
+- `/posicionamiento-seo/ceuta/`
+- `/posicionamiento-seo/estepona/`
+- `/posicionamiento-seo/malaga/`
+- `/posicionamiento-seo/sevilla/`
+- `/precio-gestion-redes-sociales/`
+- `/precio-mantenimiento-web/`
+- `/presupuesto-de-tienda-online/`
+- `/presupuesto-gestion-redes-sociales/`
+- `/presupuestos/`
+- `/produccion-audiovisual/`
+- `/prompts-para-negocios/`
+- `/proyectos-de-claude/`
+- `/rentmacon/`
+- `/responder-presupuestos-con-ia/`
+- `/ricardo-corzo/`
+- `/seo-local-google-maps/`
+- `/servicios-informaticos/`
+- `/servicios-informaticos/ceuta/`
+- `/servicios/`
+- `/servicios/diseno-web/`
+- `/servicios/diseno-web/barbate/`
+- `/servicios/diseno-web/cadiz/`
+- `/servicios/diseno-web/ceuta/`
+- `/servicios/diseno-web/cordoba/`
+- `/servicios/diseno-web/estepona/`
+- `/servicios/diseno-web/huelva/`
+- `/servicios/diseno-web/malaga/`
+- `/servicios/diseno-web/sevilla/`
+- `/shopify-o-woocommerce/`
+- `/skills-de-claude/`
+- `/soporte-it/`
+- `/tareas-programadas-con-ia/`
+- `/textos-web-con-ia-google/`
+- `/web-wordpress-hackeada/`
+
+## Redirecciones 301 (public/.htaccess)
+
+- `RewriteRule ^ https://dondigital.es%{REQUEST_URI} [L,R=301]`
+- `RewriteRule ^soporte-it/?$ /servicios-informaticos/ [L,R=301]`
+- `RewriteRule ^diseno-web/?$ /servicios/diseno-web/ [L,R=301]`
+- `RewriteRule ^aviso-legal/?$ /politica-de-privacidad-y-aviso-legal/#aviso-legal [L,R=301,NE]`
+- `RewriteRule ^politica-de-privacidad/?$ /politica-de-privacidad-y-aviso-legal/ [L,R=301]`
+- `RewriteRule ^politica-de-cookies/?$ /politica-de-privacidad-y-aviso-legal/#cookies [L,R=301,NE]`
+- `RewriteRule ^calculadora-redes-sociales/?$ /presupuesto-gestion-redes-sociales/ [L,R=301]`
+- `RewriteRule ^calculadora-tienda-online/?$ /presupuesto-de-tienda-online/ [L,R=301]`
+- `RewriteRule ^feed/?$ / [L,R=301]`
+- `RewriteRule ^blog/page/[0-9]+/?$ /blog/ [L,R=301]`
+- `RewriteRule ^(sitemap_index|page-sitemap|post-sitemap|local-sitemap)\.xml$ /sitemap-index.xml [L,R=301]`
+
+## Pendiente
+
+- Revisar en WordPress → Rank Math → Redirecciones si hay redirecciones que no estén enlazadas en ningún sitio (no se pueden descubrir desde fuera) y añadirlas al .htaccess.

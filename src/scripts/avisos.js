@@ -59,6 +59,31 @@ export function agendarReunion() {
     .then((r) => { if (r.isConfirmed) pedirPresupuesto(); });
 }
 
+/** Formularios en página (contacto y calculadoras): validación accesible + acuse.
+ *  TODO MADOS: aquí se hará el POST al endpoint PHP. En la vista previa no se envía ni se guarda nada. */
+export function enlazarFormularios() {
+  document.querySelectorAll('form[data-formulario]').forEach((f) => {
+    f.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (f.elements.web?.value) return; // antispam
+      let primero = null;
+      f.querySelectorAll('[required]').forEach((c) => {
+        const ok = c.type === 'checkbox' ? c.checked : c.checkValidity() && c.value.trim() !== '';
+        c.setAttribute('aria-invalid', ok ? 'false' : 'true');
+        if (!ok && !primero) primero = c;
+      });
+      if (primero) {
+        await swal.fire({ icon: 'warning', title: 'Falta algún dato', text: 'Revisa los campos marcados en rojo.' });
+        primero.focus();
+        return;
+      }
+      const n = (f.elements.nombre?.value || '').trim().replace(/[<>&"]/g, '');
+      await swal.fire({ icon: 'success', title: 'Solicitud recibida', html: `Gracias, ${n}. Revisamos tu caso y te llamamos para concretar la videollamada de 15 minutos.<p style="margin-top:14px;font-size:13px">Vista previa: el envío real se activará al conectar el formulario con MADOS.</p>` });
+      f.reset();
+    });
+  });
+}
+
 /** Botones con data-accion="presupuesto|reunion" (data-servicio preselecciona) */
 export function enlazarAcciones() {
   document.addEventListener('click', (e) => {

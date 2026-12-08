@@ -1,0 +1,58 @@
+---
+/**
+ * Formulario de solicitud en la propia página (contacto y calculadoras).
+ * Valida en el navegador y muestra el acuse con SweetAlert. Hasta que se conecte
+ * el envío a MADOS (endpoint PHP en LucusHost) NO envía ni guarda nada.
+ *  - planes: opciones del plan (radio), opcional
+ *  - extras: casillas de extras, opcional
+ *  - presupuesto: desplegable de presupuesto aproximado (contacto)
+ */
+interface Props { id: string; origen: string; planes?: string[]; extras?: string[]; presupuesto?: boolean; servicio?: boolean; boton?: string }
+const { id, origen, planes = [], extras = [], presupuesto = false, servicio = false, boton = 'Enviar solicitud' } = Astro.props;
+const B = import.meta.env.BASE_URL;
+---
+<form class="fsol" id={id} data-formulario={origen} novalidate>
+  <div class="fsol__g">
+    <div class="campo"><label for={`${id}-n`}>Nombre*</label><input id={`${id}-n`} name="nombre" autocomplete="name" required /></div>
+    <div class="campo"><label for={`${id}-e`}>Correo electrónico*</label><input id={`${id}-e`} name="email" type="email" autocomplete="email" required /></div>
+    <div class="campo"><label for={`${id}-t`}>Teléfono*</label><input id={`${id}-t`} name="tel" type="tel" autocomplete="tel" required /></div>
+    {servicio
+      ? <div class="campo"><label for={`${id}-s`}>Servicio que te interesa*</label><input id={`${id}-s`} name="servicio" required /></div>
+      : <div class="campo"><label for={`${id}-m`}>Nombre de tu marca*</label><input id={`${id}-m`} name="marca" autocomplete="organization" required /></div>}
+    {!servicio && <div class="campo"><label for={`${id}-sec`}>Sector*</label><input id={`${id}-sec`} name="sector" required /></div>}
+    {!servicio && <div class="campo"><label for={`${id}-w`}>¿Tienes web? Pon la dirección</label><input id={`${id}-w`} name="web_actual" type="url" placeholder="https://" /></div>}
+    {presupuesto && (
+      <div class="campo"><label for={`${id}-p`}>Presupuesto aproximado*</label>
+        <select id={`${id}-p`} name="presupuesto" required><option value="">Selecciona</option><option>Menos de 1.000 €</option><option>1.000 € – 5.000 €</option><option>5.000 € – 10.000 €</option><option>Más de 10.000 €</option></select></div>
+    )}
+  </div>
+  {planes.length > 0 && (
+    <fieldset class="fsol__op"><legend>Plan que más se parece a tu proyecto</legend>
+      {planes.map((p, i) => <label class="opc"><input type="radio" name="plan" value={p} checked={i === 1} /><span>{p}</span></label>)}
+    </fieldset>
+  )}
+  {extras.length > 0 && (
+    <fieldset class="fsol__op"><legend>Extras</legend>
+      {extras.map((x) => <label class="opc"><input type="checkbox" name="extras" value={x} /><span>{x}</span></label>)}
+    </fieldset>
+  )}
+  <div class="campo"><label for={`${id}-msg`}>Cuéntanos brevemente qué necesitas*</label><textarea id={`${id}-msg`} name="mensaje" required></textarea></div>
+  <div class="trampa" aria-hidden="true"><label>Web <input name="web" tabindex="-1" autocomplete="off" /></label></div>
+  <label class="check"><input type="checkbox" name="privacidad" required /><span>He leído y acepto la <a href={`${B}politica-de-privacidad-y-aviso-legal/`}>política de privacidad y el aviso legal</a>.</span></label>
+  <div class="acciones"><button class="btn btn--azul" type="submit">{boton}</button><span class="fsol__tel">o llámanos al <a href="tel:+34856308562">856 30 85 62</a></span></div>
+</form>
+<style>
+  .fsol { display: grid; gap: 18px; background: #fff; border-radius: var(--r-xl); padding: clamp(24px, 3.4vw, 48px); }
+  .fsol__g { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 18px; }
+  @media (max-width: 700px) { .fsol__g { grid-template-columns: 1fr; } }
+  .fsol__op { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .fsol__op legend { font-size: 14px; font-weight: 700; margin-bottom: 10px; }
+  .opc { position: relative; }
+  .opc input { position: absolute; opacity: 0; }
+  .opc span { display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--linea); font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+  .opc input:checked + span { background: var(--azul); border-color: var(--azul); color: #fff; }
+  .opc input:focus-visible + span { outline: 3px solid var(--azul); outline-offset: 2px; }
+  .fsol__tel { color: var(--tinta-2); font-size: 15px; }
+  .fsol__tel a { color: var(--tinta); font-weight: 700; }
+  [aria-invalid='true'] { border-color: #b3261e !important; }
+</style>

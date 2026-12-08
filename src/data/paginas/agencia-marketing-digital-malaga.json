@@ -1,0 +1,272 @@
+{
+ "u": "/agencia-marketing-digital-malaga/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Agencia de marketing digital en Málaga | DonDigital",
+  "d": "Agencia de marketing digital en Málaga: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado por escrito. Te llamamos.",
+  "ogt": "Agencia de marketing digital en Málaga | DonDigital",
+  "ogd": "Agencia de marketing digital en Málaga: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado por escrito. Te llamamos.",
+  "og": "",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/agencia-marketing-digital-malaga/#service\",\"name\":\"Agencia de marketing digital en Málaga\",\"serviceType\":\"Agencia de marketing digital\",\"url\":\"https://dondigital.es/agencia-marketing-digital-malaga/\",\"description\":\"Diseño web, SEO, redes sociales y publicidad para empresas en Málaga.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Málaga\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/agencia-marketing-digital-malaga/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas de Málaga?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con empresas de Málaga capital y de la Costa del Sol a distancia, por videollamada, teléfono y email.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué servicios ofrecéis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización con Odoo y el servicio de Delegado de Protección de Datos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo empezamos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te enviamos la propuesta por escrito con el precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta el marketing digital para una empresa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Agencia de marketing digital en Málaga: web, SEO y redes con un solo equipo.",
+  "lead": "Ayudamos a empresas de Málaga a captar clientes en internet: diseño web, tiendas online, posicionamiento SEO, redes sociales y publicidad. Trabajamos con empresas de Málaga y la Costa del Sol a distancia.",
+  "img": "",
+  "alt": ""
+ },
+ "secciones": [
+  {
+   "h2": "Web, marketing e informática <em>con un solo equipo.</em>",
+   "intro": [
+    "Elige un servicio para ver qué incluye y cuánto cuesta. Trabajamos con empresas de Málaga y la Costa del Sol a distancia."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Diseño web en Málaga",
+     "ps": [
+      "Webs a medida, adaptadas al móvil y preparadas para Google.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Posicionamiento SEO en Málaga",
+     "ps": [
+      "SEO local y Google Maps para que te encuentren.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Tiendas online en Málaga",
+     "ps": [
+      "WooCommerce con pagos, envíos y recogida en tienda.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Redes sociales en Málaga",
+     "ps": [
+      "Estrategia, contenido y comunidad.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Google Ads y Meta Ads",
+     "ps": [
+      "Campañas que se miden en clientes.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Mantenimiento web",
+     "ps": [
+      "WordPress al día, seguro y con copias.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Branding y logotipo",
+     "ps": [
+      "Una marca que se reconoce a la primera.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Vídeos para redes",
+     "ps": [
+      "Guion, grabación y edición.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Mantenimiento informático",
+     "ps": [
+      "Soporte remoto, copias de seguridad y antivirus.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Ciberseguridad",
+     "ps": [
+      "Protege tus equipos, tu correo y tus datos.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Digitalización y Odoo",
+     "ps": [
+      "CRM, facturación e inventario en digital.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Delegado de Protección de Datos",
+     "ps": [
+      "Cumple el RGPD con un DPD certificado.",
+      "Ver servicio"
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que necesita una empresa <em>de Málaga en internet.</em>",
+   "intro": [
+    "Málaga es uno de los mercados más competidos de Andalucía. Para destacar hace falta una web cuidada, SEO local trabajado y, muchas veces, contenidos también en inglés."
+   ],
+   "items": [
+    {
+     "t": "Una web que convierte",
+     "d": "Rápida, clara y con el contacto a un clic, en el móvil y en el ordenador."
+    },
+    {
+     "t": "Visibilidad en Google",
+     "d": "SEO local y Perfil de Empresa para salir cuando buscan tu servicio en Málaga capital y la Costa del Sol (Torremolinos, Benalmádena, Fuengirola, Marbella…)."
+    },
+    {
+     "t": "Redes con estrategia",
+     "d": "Contenido con objetivo, no publicaciones por publicar."
+    },
+    {
+     "t": "Todo medido",
+     "d": "Analítica de contactos, llamadas y WhatsApp para saber qué funciona."
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Así trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [
+    {
+     "t": "Nos cuentas qué necesitas",
+     "d": "Por el formulario, por teléfono o por WhatsApp."
+    },
+    {
+     "t": "Te preparamos una propuesta",
+     "d": "Qué haremos, en qué plazo y cuánto cuesta. Por escrito."
+    },
+    {
+     "t": "Nos ponemos a trabajar",
+     "d": "En cuanto la aceptas, empezamos. Tú solo apruebas."
+    },
+    {
+     "t": "Seguimos a tu lado",
+     "d": "Para que todo funcione y dé resultados."
+    }
+   ],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu agencia de marketing digital en Málaga",
+   "intro": [
+    "No solo diseñamos webs o gestionamos redes: nos encargamos de tu web, tu marketing y tu informática con un solo equipo."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Presupuesto cerrado",
+     "ps": [
+      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+     ]
+    },
+    {
+     "t": "Todo en el mismo equipo",
+     "ps": [
+      "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+     ]
+    },
+    {
+     "t": "Precios claros",
+     "ps": [
+      "Precios desde publicados y propuesta por escrito."
+     ]
+    },
+    {
+     "t": "Trato cercano y directo",
+     "ps": [
+      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+     ]
+    },
+    {
+     "t": "Agentes digitalizadores",
+     "ps": [
+      "Adheridos al programa Kit Digital."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre marketing digital en Málaga.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Trabajáis con empresas de Málaga?",
+     "a": [
+      "Sí. Trabajamos con empresas de Málaga capital y de la Costa del Sol a distancia, por videollamada, teléfono y email."
+     ]
+    },
+    {
+     "q": "¿Qué servicios ofrecéis?",
+     "a": [
+      "Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización con Odoo y el servicio de Delegado de Protección de Datos."
+     ]
+    },
+    {
+     "q": "¿Cómo empezamos?",
+     "a": [
+      "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te enviamos la propuesta por escrito con el precio cerrado."
+     ]
+    },
+    {
+     "q": "¿Cuánto cuesta el marketing digital para una empresa?",
+     "a": [
+      "Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito.",
+      "Agencia de marketing digital en",
+      "Ceuta",
+      "Sevilla",
+      "Cádiz",
+      "Málaga",
+      "Estepona"
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Diseño web en Málaga",
+    "SEO en Málaga",
+    "Tiendas online en Málaga",
+    "Redes sociales en Málaga",
+    "Marketing digital en Málaga"
+   ]
+  }
+ ]
+}

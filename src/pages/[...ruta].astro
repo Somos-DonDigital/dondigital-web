@@ -1,0 +1,35 @@
+---
+/**
+ * Todas las URL migradas desde WordPress con la misma ruta:
+ *  - entradas del blog (src/content/blog)
+ *  - páginas de servicio, ciudades y casos (src/data/paginas)
+ * Title, description, Open Graph y JSON-LD se copian tal cual de la web anterior.
+ */
+import Base from '../layouts/Base.astro';
+import Pagina from '../components/Pagina.astro';
+import Caso from '../components/Caso.astro';
+import Entrada from '../components/Entrada.astro';
+import { entradas, paginas } from '../lib/contenido.js';
+
+export function getStaticPaths() {
+  const blog = entradas();
+  const rutas = [];
+  blog.forEach((e, i) => {
+    const relacionadas = blog.filter((x) => x.url !== e.url).slice(i % 6, (i % 6) + 3);
+    rutas.push({ params: { ruta: e.url.replace(/^\/|\/$/g, '') }, props: { tipo: 'entrada', e, relacionadas } });
+  });
+  for (const p of paginas()) rutas.push({ params: { ruta: p.u.replace(/^\/|\/$/g, '') }, props: { tipo: p.tipo, p } });
+  return rutas;
+}
+const { tipo, e, p, relacionadas } = Astro.props;
+const seo = tipo === 'entrada'
+  ? { t: e.titulo, d: e.descripcion, ogt: e.ogTitulo, ogd: e.ogDescripcion, og: e.imagenOg, ld: e.ld }
+  : p.seo;
+---
+<Base title={seo.t} description={seo.d} ogTitle={seo.ogt || seo.t} ogDescription={seo.ogd || seo.d}
+  ogImage={seo.og || undefined} ldCrudo={seo.ld}
+  articulo={tipo === 'entrada' ? { publicado: e.fecha, modificado: e.modificado || e.fecha } : undefined}>
+  {tipo === 'entrada' && <Entrada e={e} relacionadas={relacionadas} />}
+  {tipo === 'pagina' && <Pagina p={p} />}
+  {tipo === 'caso' && <Caso p={p} />}
+</Base>

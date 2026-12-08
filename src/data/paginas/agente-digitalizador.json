@@ -1,0 +1,269 @@
+{
+ "u": "/agente-digitalizador/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Agente digitalizador del Kit Digital | DonDigital",
+  "d": "DonDigital es agente digitalizador adherido al Kit Digital: tu web, tienda online, redes o ciberseguridad con la ayuda, y justificación incluida.",
+  "ogt": "Agente digitalizador del Kit Digital | DonDigital",
+  "ogd": "DonDigital es agente digitalizador adherido al Kit Digital: tu web, tienda online, redes o ciberseguridad con la ayuda, y justificación incluida.",
+  "og": "",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/agente-digitalizador/#service\",\"name\":\"Agente digitalizador Kit Digital\",\"serviceType\":\"Agente digitalizador\",\"url\":\"https://dondigital.es/agente-digitalizador/\",\"description\":\"DonDigital es agente digitalizador adherido al Kit Digital: página web, tienda online, redes sociales y ciberseguridad con la ayuda, y justificación incluida.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/agente-digitalizador/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué es un agente digitalizador?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Es la empresa adherida al programa Kit Digital que hace las soluciones (web, tienda online, redes sociales, ciberseguridad…) y justifica la ayuda. DonDigital es agente digitalizador.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo elijo un agente digitalizador?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Fíjate en los trabajos que ha hecho, en sus opiniones de clientes y en si podrá seguir atendiéndote cuando acabe el Kit Digital: la web y las redes tienen que funcionar después.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué soluciones hacéis como agentes digitalizadores?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Página web, tienda online, gestión de redes sociales y ciberseguridad. Te decimos cuál encaja con tu negocio en la llamada.\"}},{\"@type\":\"Question\",\"name\":\"Ya tengo el bono, ¿qué hago?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Llámanos al 856 30 85 62. Firmamos el acuerdo de prestación de soluciones y empezamos tu proyecto.\"}},{\"@type\":\"Question\",\"name\":\"¿Tengo que adelantar dinero?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No adelantas el importe que cubre el bono. Te explicamos los detalles en la llamada según tu caso.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuándo vuelve el Kit Digital?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ahora mismo no hay una convocatoria abierta. Lo explicamos en nuestra guía ¿cuándo vuelve el Kit Digital? y, si nos dejas tus datos, te avisamos en cuanto abra.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Agente digitalizador del Kit Digital: hacemos tu proyecto y la justificación.",
+  "lead": "DonDigital es agente digitalizador adherido al Kit Digital. Firmamos el acuerdo contigo, hacemos tu web, tu tienda online, tus redes o tu ciberseguridad y nos encargamos de justificar la ayuda.",
+  "img": "",
+  "alt": ""
+ },
+ "secciones": [
+  {
+   "h2": "¿Ya tienes el bono <em>o aún no lo has pedido?</em>",
+   "intro": [
+    "Te acompañamos en los dos casos.",
+    "Ya tengo el bono"
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "¿Tienes el Kit Digital aprobado? Elígenos como tu agente digitalizador.",
+     "ps": [
+      "Firmamos el acuerdo de prestación de soluciones, hacemos el proyecto y nos encargamos de la justificación. Tú no adelantas el importe que cubre el bono.",
+      "Quiero usar mi bono",
+      "Todavía no lo he pedido"
+     ]
+    },
+    {
+     "t": "Apúntate ya a la nueva convocatoria del Kit Digital.",
+     "ps": [
+      "Comprobamos si tu negocio puede pedirlo y te avisamos en cuanto se abra el plazo para presentar la solicitud contigo.",
+      "Apuntarme",
+      "Solicitar información"
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [
+    {
+     "alt": "Kit Digital",
+     "src": "/wp-content/uploads/2026/10/logo-kit-digital.webp"
+    },
+    {
+     "alt": "Financiado por la Unión Europea NextGenerationEU · Gobierno de España · Red.es · Plan de Recuperación, Transformación y Resiliencia",
+     "src": "/wp-content/uploads/2026/10/kit-digital-financiado-union-europea.webp"
+    }
+   ],
+   "botones": []
+  },
+  {
+   "h2": "La empresa que hace tu Kit Digital <em>y responde de él.</em>",
+   "intro": [
+    "El Kit Digital no se cobra en dinero: se usa con un agente digitalizador adherido al programa, que hace la solución y la justifica. Elegir bien al agente es elegir bien tu web."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Qué hace",
+     "ps": [
+      "Firma contigo el acuerdo de prestación de soluciones, hace el proyecto y presenta la justificación de la ayuda."
+     ]
+    },
+    {
+     "t": "Qué pagas tú",
+     "ps": [
+      "No adelantas el importe que cubre el bono. Te explicamos los detalles de tu caso en la llamada."
+     ]
+    },
+    {
+     "t": "Cómo elegirlo",
+     "ps": [
+      "Mira sus trabajos, sus opiniones y quién te va a atender después. El Kit acaba; tu web sigue."
+     ]
+    },
+    {
+     "t": "Por qué nosotros",
+     "ps": [
+      "Hacemos web, tienda, redes y ciberseguridad con el mismo equipo y con 5,0 en Google."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Qué podemos hacer <em>con tu Kit Digital.</em>",
+   "intro": [
+    "Estas son las soluciones que hacemos como agentes digitalizadores."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Página web",
+     "ps": [
+      "Tu web profesional, adaptada al móvil y preparada para Google."
+     ]
+    },
+    {
+     "t": "Tienda online",
+     "ps": [
+      "Vende por internet con catálogo, pagos y envíos."
+     ]
+    },
+    {
+     "t": "Redes sociales",
+     "ps": [
+      "Gestión de tus redes con estrategia y contenido."
+     ]
+    },
+    {
+     "t": "Ciberseguridad",
+     "ps": [
+      "Protección de los equipos de tu empresa."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu Kit Digital <em>en cuatro pasos.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [
+    {
+     "t": "Nos llamas",
+     "d": "Comprobamos si puedes pedirlo o si ya tienes el bono."
+    },
+    {
+     "t": "Acuerdo",
+     "d": "Firmamos el acuerdo de prestación de soluciones."
+    },
+    {
+     "t": "Proyecto",
+     "d": "Hacemos tu web, tu tienda, tus redes o tu ciberseguridad."
+    },
+    {
+     "t": "Justificación",
+     "d": "Nos encargamos de justificar la ayuda."
+    }
+   ],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu agente digitalizador, todo en uno",
+   "intro": [
+    "Somos agencia de web, marketing e informática: hacemos todo con el mismo equipo."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Presupuesto cerrado",
+     "ps": [
+      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+     ]
+    },
+    {
+     "t": "Agentes digitalizadores",
+     "ps": [
+      "Adheridos al programa Kit Digital."
+     ]
+    },
+    {
+     "t": "Justificación incluida",
+     "ps": [
+      "Nos encargamos del papeleo."
+     ]
+    },
+    {
+     "t": "Todo en el mismo equipo",
+     "ps": [
+      "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+     ]
+    },
+    {
+     "t": "Trato cercano y directo",
+     "ps": [
+      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre el agente digitalizador.</em>",
+   "intro": [
+    "Guía: ¿cuándo vuelve el Kit Digital?"
+   ],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Qué es un agente digitalizador?",
+     "a": [
+      "Es la empresa adherida al programa Kit Digital que hace las soluciones (web, tienda online, redes sociales, ciberseguridad…) y justifica la ayuda. DonDigital es agente digitalizador."
+     ]
+    },
+    {
+     "q": "¿Cómo elijo un agente digitalizador?",
+     "a": [
+      "Fíjate en los trabajos que ha hecho, en sus opiniones de clientes y en si podrá seguir atendiéndote cuando acabe el Kit Digital: la web y las redes tienen que funcionar después."
+     ]
+    },
+    {
+     "q": "¿Qué soluciones hacéis como agentes digitalizadores?",
+     "a": [
+      "Página web, tienda online, gestión de redes sociales y ciberseguridad. Te decimos cuál encaja con tu negocio en la llamada."
+     ]
+    },
+    {
+     "q": "Ya tengo el bono, ¿qué hago?",
+     "a": [
+      "Llámanos al 856 30 85 62. Firmamos el acuerdo de prestación de soluciones y empezamos tu proyecto."
+     ]
+    },
+    {
+     "q": "¿Tengo que adelantar dinero?",
+     "a": [
+      "No adelantas el importe que cubre el bono. Te explicamos los detalles en la llamada según tu caso."
+     ]
+    },
+    {
+     "q": "¿Cuándo vuelve el Kit Digital?",
+     "a": [
+      "Ahora mismo no hay una convocatoria abierta. Lo explicamos en nuestra guía <a href=\"/kit-digital-2026/\">¿cuándo vuelve el Kit Digital?</a> y, si nos dejas tus datos, te avisamos en cuanto abra."
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Kit Digital 2026",
+    "Diseño web",
+    "Tiendas online",
+    "Redes sociales",
+    "Ciberseguridad",
+    "Digitalización y Odoo",
+    "Agente digitalizador"
+   ]
+  }
+ ]
+}

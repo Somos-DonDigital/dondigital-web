@@ -17,6 +17,20 @@ RewriteRule ^ https://dondigital.es%{REQUEST_URI} [L,R=301]
 # --- Redirecciones 301 heredadas de WordPress (ver docs/URLS.md) ---
 # Include redirecciones.conf no está permitido en .htaccess: se pegan aquí debajo.
 # RewriteRule ^ruta-antigua/?$ /ruta-nueva/ [L,R=301]
+# Redirecciones que ya existían en WordPress (comprobadas el 08/12/2026) — no quitar
+RewriteRule ^soporte-it/?$ /servicios-informaticos/ [L,R=301]
+RewriteRule ^diseno-web/?$ /servicios/diseno-web/ [L,R=301]
+RewriteRule ^aviso-legal/?$ /politica-de-privacidad-y-aviso-legal/#aviso-legal [L,R=301,NE]
+RewriteRule ^politica-de-privacidad/?$ /politica-de-privacidad-y-aviso-legal/ [L,R=301]
+RewriteRule ^politica-de-cookies/?$ /politica-de-privacidad-y-aviso-legal/#cookies [L,R=301,NE]
+RewriteRule ^calculadora-redes-sociales/?$ /presupuesto-gestion-redes-sociales/ [L,R=301]
+RewriteRule ^calculadora-tienda-online/?$ /presupuesto-de-tienda-online/ [L,R=301]
+RewriteRule ^feed/?$ / [L,R=301]
+# Paginación del blog: ahora todas las entradas están en /blog/
+RewriteRule ^blog/page/[0-9]+/?$ /blog/ [L,R=301]
+# Sitemaps de Rank Math → sitemap de Astro (Search Console tiene dados de alta los antiguos)
+RewriteRule ^(sitemap_index|page-sitemap|post-sitemap|local-sitemap)\.xml$ /sitemap-index.xml [L,R=301]
+# /wp-content/uploads se mantiene en el servidor: no se mueve ninguna imagen
 
 <IfModule mod_headers.c>
   Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"

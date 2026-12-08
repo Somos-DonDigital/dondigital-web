@@ -1,0 +1,256 @@
+{
+ "u": "/posicionamiento-seo/malaga/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Posicionamiento SEO en Málaga para empresas | DonDigital",
+  "d": "Posicionamiento SEO en Málaga: SEO local, Google Maps, SEO técnico y contenidos para aparecer en Google. Te llamamos.",
+  "ogt": "Posicionamiento SEO en Málaga para empresas | DonDigital",
+  "ogd": "Posicionamiento SEO en Málaga: SEO local, Google Maps, SEO técnico y contenidos para aparecer en Google. Te llamamos.",
+  "og": "",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/posicionamiento-seo/malaga/#service\",\"name\":\"Posicionamiento SEO en Málaga\",\"serviceType\":\"Posicionamiento SEO\",\"url\":\"https://dondigital.es/posicionamiento-seo/malaga/\",\"description\":\"SEO local, técnico y de contenidos para empresas en Málaga.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Málaga\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/posicionamiento-seo/malaga/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas de Málaga?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con empresas de Málaga capital y de la Costa del Sol a distancia, por videollamada, teléfono y email.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta el posicionamiento SEO en Málaga?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de la competencia de tu sector, del estado de tu web y de lo que quieras posicionar. Tras una auditoría te enviamos la propuesta por escrito con el precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo salgo en Google Maps en Málaga?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Con un Perfil de Empresa en Google completo y verificado, las categorías correctas, fotos, reseñas reales y una web que confirme tu dirección y tus servicios. Lo trabajamos dentro del SEO local.\"}},{\"@type\":\"Question\",\"name\":\"¿Garantizáis el primer puesto en Google?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Nadie puede garantizar posiciones en Google, y desconfía de quien lo haga. Lo que sí garantizamos es el trabajo, la transparencia y los informes mensuales.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto tarda el SEO en dar resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"El SEO es trabajo de meses. Los cambios técnicos y la ficha de Google se notan antes; posicionar búsquedas competidas lleva tiempo y constancia.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Posicionamiento SEO en Málaga para empresas que quieren aparecer en Google cuando les buscan.",
+  "lead": "Auditoría, SEO técnico, SEO local y contenidos para que tu negocio salga en Google y en Google Maps cuando buscan tu servicio en Málaga. Trabajamos con empresas de Málaga y la Costa del Sol a distancia.",
+  "img": "",
+  "alt": ""
+ },
+ "secciones": [
+  {
+   "h2": "Aparece en Google cuando te buscan <em>en Málaga.</em>",
+   "intro": [
+    "Málaga es uno de los mercados más competidos de Andalucía. Para destacar hace falta una web cuidada, SEO local trabajado y, muchas veces, contenidos también en inglés."
+   ],
+   "items": [
+    {
+     "t": "Búsquedas de tu zona",
+     "d": "Trabajamos las búsquedas que hace tu cliente en Málaga capital y la Costa del Sol (Torremolinos, Benalmádena, Fuengirola, Marbella…)."
+    },
+    {
+     "t": "Google Maps y Perfil de Empresa",
+     "d": "Optimizamos tu ficha de Google, las categorías, las fotos y las reseñas para salir en el mapa."
+    },
+    {
+     "t": "Páginas por servicio y zona",
+     "d": "Una página bien trabajada para cada servicio importante, en lugar de una sola página genérica."
+    },
+    {
+     "t": "Experiencia en tu sector",
+     "d": "Conocemos cómo buscan los clientes de hostelería, turismo, inmobiliarias, comercio, empresas tecnológicas y de servicios."
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "SEO real, <em>sin atajos ni trucos.</em>",
+   "intro": [
+    "Trabajamos lo que Google valora: una web técnicamente sana, contenidos útiles y una buena reputación."
+   ],
+   "items": [
+    {
+     "t": "Auditoría SEO",
+     "d": "Revisamos tu web, tus palabras clave y tu competencia, y priorizamos lo que más impacto tiene."
+    },
+    {
+     "t": "SEO técnico",
+     "d": "Velocidad, indexación, estructura, datos estructurados y Search Console."
+    },
+    {
+     "t": "SEO local",
+     "d": "Perfil de Empresa en Google, reseñas y páginas por ciudad para negocios con zona de trabajo."
+    },
+    {
+     "t": "Contenidos",
+     "d": "Páginas de servicio y artículos que responden a lo que busca tu cliente."
+    },
+    {
+     "t": "Enlaces y menciones",
+     "d": "Directorios, medios y menciones de calidad que refuerzan tu autoridad."
+    },
+    {
+     "t": "Informe mensual",
+     "d": "Posiciones, visitas y contactos que llegan desde Google."
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "SEO para cada tipo <em>de negocio.</em>",
+   "intro": [
+    "Adaptamos el trabajo a cómo te busca tu cliente."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Negocio local",
+     "ps": [
+      "Aparece en el mapa y en las búsquedas de tu ciudad."
+     ]
+    },
+    {
+     "t": "Empresa de servicios",
+     "ps": [
+      "Posiciona cada servicio en las búsquedas que traen clientes."
+     ]
+    },
+    {
+     "t": "Tienda online",
+     "ps": [
+      "Categorías y fichas de producto que aparecen en Google."
+     ]
+    },
+    {
+     "t": "Web nueva o rediseño",
+     "ps": [
+      "Lanza o migra tu web sin perder posicionamiento."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu SEO <em>en cuatro pasos.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [
+    {
+     "t": "Videollamada de 15 minutos",
+     "d": "Nos cuentas tu negocio, tu zona y qué quieres posicionar."
+    },
+    {
+     "t": "Auditoría y propuesta",
+     "d": "Analizamos tu web y competencia y te enviamos el plan con precio cerrado."
+    },
+    {
+     "t": "Trabajo técnico y contenidos",
+     "d": "Corregimos lo técnico y creamos los contenidos que faltan."
+    },
+    {
+     "t": "Seguimiento mensual",
+     "d": "Medimos posiciones, visitas y contactos y ajustamos."
+    }
+   ],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu agencia SEO en Málaga, todo en uno",
+   "intro": [
+    "No solo hacemos SEO: si hace falta mejorar la web, la mejoramos nosotros. Diseño, tecnología y posicionamiento en el mismo equipo."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Presupuesto cerrado",
+     "ps": [
+      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+     ]
+    },
+    {
+     "t": "SEO con medición",
+     "ps": [
+      "Sabes cuántos contactos llegan desde Google."
+     ]
+    },
+    {
+     "t": "Web y SEO juntos",
+     "ps": [
+      "Sin esperar a otro proveedor para aplicar los cambios."
+     ]
+    },
+    {
+     "t": "Sin atajos",
+     "ps": [
+      "Nada de técnicas que hoy suben y mañana penalizan."
+     ]
+    },
+    {
+     "t": "Trato cercano y directo",
+     "ps": [
+      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre SEO en Málaga.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Trabajáis con empresas de Málaga?",
+     "a": [
+      "Sí. Trabajamos con empresas de Málaga capital y de la Costa del Sol a distancia, por videollamada, teléfono y email."
+     ]
+    },
+    {
+     "q": "¿Cuánto cuesta el posicionamiento SEO en Málaga?",
+     "a": [
+      "Depende de la competencia de tu sector, del estado de tu web y de lo que quieras posicionar. Tras una auditoría te enviamos la propuesta por escrito con el precio cerrado."
+     ]
+    },
+    {
+     "q": "¿Cómo salgo en Google Maps en Málaga?",
+     "a": [
+      "Con un Perfil de Empresa en Google completo y verificado, las categorías correctas, fotos, reseñas reales y una web que confirme tu dirección y tus servicios. Lo trabajamos dentro del SEO local."
+     ]
+    },
+    {
+     "q": "¿Garantizáis el primer puesto en Google?",
+     "a": [
+      "No. Nadie puede garantizar posiciones en Google, y desconfía de quien lo haga. Lo que sí garantizamos es el trabajo, la transparencia y los informes mensuales."
+     ]
+    },
+    {
+     "q": "¿Cuánto tarda el SEO en dar resultados?",
+     "a": [
+      "El SEO es trabajo de meses. Los cambios técnicos y la ficha de Google se notan antes; posicionar búsquedas competidas lleva tiempo y constancia.",
+      "SEO en",
+      "Ceuta",
+      "Sevilla",
+      "Cádiz",
+      "Málaga",
+      "Estepona",
+      "Toda España"
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Agencia de marketing digital en Málaga",
+    "Diseño web en Málaga",
+    "Google Ads y Meta Ads",
+    "Tiendas online en Málaga",
+    "SEO en Málaga"
+   ]
+  }
+ ]
+}

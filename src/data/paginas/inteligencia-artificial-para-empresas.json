@@ -1,0 +1,226 @@
+{
+ "u": "/inteligencia-artificial-para-empresas/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Inteligencia artificial para empresas: IA y automatización | DonDigital",
+  "d": "Asistentes con IA, automatización de procesos, IA y programación a medida y formación para tu equipo. Datos protegidos y presupuesto cerrado. Te llamamos.",
+  "ogt": "Inteligencia artificial para empresas: IA y automatización | DonDigital",
+  "ogd": "Asistentes con IA, automatización de procesos, IA y programación a medida y formación para tu equipo. Datos protegidos y presupuesto cerrado. Te llamamos.",
+  "og": "",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/inteligencia-artificial-para-empresas/#service\",\"name\":\"Inteligencia artificial para empresas\",\"serviceType\":\"Inteligencia artificial y automatización de procesos\",\"url\":\"https://dondigital.es/inteligencia-artificial-para-empresas/\",\"description\":\"Asistentes con IA, automatización de procesos, IA y programación a medida y formación en IA para empresas.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué puede hacer la inteligencia artificial en una pyme?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Atender a clientes a cualquier hora, preparar presupuestos y correos, pasar datos entre programas, resumir documentos y generar informes. Lo habitual es empezar por una o dos tareas que hoy os quitan muchas horas.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué es un asistente con IA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Un programa que conversa con tus clientes en la web o en WhatsApp, responde con la información de tu empresa, recoge sus datos y avisa a tu equipo cuando hace falta una persona.\"}},{\"@type\":\"Question\",\"name\":\"¿Es seguro usar IA con los datos de mi empresa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí, si se monta bien. Elegimos herramientas que no usan tus datos para entrenar, limitamos qué información ve la IA y lo revisamos con nuestro Delegado de Protección de Datos certificado para cumplir el RGPD.\"}},{\"@type\":\"Question\",\"name\":\"¿Tengo que cambiar los programas que ya uso?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Conectamos la IA con lo que ya tenéis: correo, CRM, Odoo, hojas de cálculo o tu web. Si hace falta una pieza que no existe, la programamos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta automatizar procesos con IA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de las tareas y de las herramientas. Tras la videollamada te enviamos la propuesta por escrito, con precio cerrado y plazo.\"}},{\"@type\":\"Question\",\"name\":\"¿Formáis a mi equipo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Formamos a tu equipo en Claude, ChatGPT y las herramientas que montemos, con ejemplos de vuestro trabajo.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Inteligencia artificial para empresas: automatiza procesos y gana tiempo.",
+  "lead": "Ponemos la IA a trabajar en tu empresa: asistentes que atienden a tus clientes, procesos que se hacen solos y programación a medida conectada con lo que ya usáis.",
+  "img": "",
+  "alt": ""
+ },
+ "secciones": [
+  {
+   "h2": "IA que trabaja para tu empresa, <em>no al revés.</em>",
+   "intro": [
+    "Empezamos por las tareas que más tiempo os quitan y elegimos la herramienta que encaja con vuestra forma de trabajar."
+   ],
+   "items": [
+    {
+     "t": "Asistentes con IA",
+     "d": "En tu web o en WhatsApp: responden dudas, recogen contactos y pasan a tu equipo lo que necesita una persona."
+    },
+    {
+     "t": "Automatización de procesos",
+     "d": "Presupuestos, facturas, correos, citas y seguimiento de clientes que se hacen solos, conectados con Odoo y con lo que ya usáis."
+    },
+    {
+     "t": "IA a medida",
+     "d": "Agentes conectados con vuestro software y vuestros datos para tareas concretas de tu empresa."
+    },
+    {
+     "t": "Programación a medida",
+     "d": "Herramientas internas, integraciones y conexiones entre programas cuando no existe una solución hecha."
+    },
+    {
+     "t": "Formación en IA",
+     "d": "Tu equipo aprende a usar Claude, ChatGPT y otras herramientas con casos reales de vuestro trabajo."
+    },
+    {
+     "t": "Datos protegidos",
+     "d": "Cada proyecto cumple el RGPD, con nuestro Delegado de Protección de Datos certificado."
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que más <em>automatizamos.</em>",
+   "intro": [
+    "Proyectos concretos que se notan en el día a día desde la primera semana."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Atención al cliente",
+     "ps": [
+      "Un asistente que responde a cualquier hora y avisa a tu equipo cuando hace falta."
+     ]
+    },
+    {
+     "t": "Presupuestos y facturas",
+     "ps": [
+      "Del correo del cliente a la propuesta enviada, en minutos y sin copiar datos a mano."
+     ]
+    },
+    {
+     "t": "Contactos al CRM",
+     "ps": [
+      "Cada contacto de la web, WhatsApp o redes entra solo en tu CRM, con su seguimiento."
+     ]
+    },
+    {
+     "t": "Informes automáticos",
+     "ps": [
+      "Ventas, campañas o soporte resumidos y en tu correo cada semana."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "De la idea a la IA funcionando <em>en cuatro pasos.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [
+    {
+     "t": "Videollamada de 15 minutos",
+     "d": "Nos cuentas cómo trabajáis y qué tareas os quitan más tiempo."
+    },
+    {
+     "t": "Propuesta por escrito",
+     "d": "Qué automatizar primero, con qué herramienta, plazo y precio cerrado."
+    },
+    {
+     "t": "Montaje y pruebas",
+     "d": "Lo construimos y lo probamos con vuestros datos antes de ponerlo en marcha."
+    },
+    {
+     "t": "Formación y soporte",
+     "d": "Formamos al equipo y ajustamos lo que haga falta."
+    }
+   ],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "IA con los pies en el suelo",
+   "intro": [
+    "Somos el departamento digital e informático de muchas empresas: conocemos sus procesos, sus programas y sus datos."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Primero el proceso",
+     "ps": [
+      "Automatizamos lo que ya funciona; la IA no arregla un proceso desordenado."
+     ]
+    },
+    {
+     "t": "Programamos lo que no existe",
+     "ps": [
+      "Si no hay una herramienta que encaje, la desarrollamos a medida."
+     ]
+    },
+    {
+     "t": "Datos protegidos",
+     "ps": [
+      "Delegado de Protección de Datos certificado y partners de ThreatDown y LastPass."
+     ]
+    },
+    {
+     "t": "Presupuesto cerrado",
+     "ps": [
+      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+     ]
+    },
+    {
+     "t": "Todo en el mismo equipo",
+     "ps": [
+      "Web, Odoo, informática y marketing conectados, sin cambiar de proveedor."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre IA para empresas.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Qué puede hacer la inteligencia artificial en una pyme?",
+     "a": [
+      "Atender a clientes a cualquier hora, preparar presupuestos y correos, pasar datos entre programas, resumir documentos y generar informes. Lo habitual es empezar por una o dos tareas que hoy os quitan muchas horas."
+     ]
+    },
+    {
+     "q": "¿Qué es un asistente con IA?",
+     "a": [
+      "Un programa que conversa con tus clientes en la web o en WhatsApp, responde con la información de tu empresa, recoge sus datos y avisa a tu equipo cuando hace falta una persona."
+     ]
+    },
+    {
+     "q": "¿Es seguro usar IA con los datos de mi empresa?",
+     "a": [
+      "Sí, si se monta bien. Elegimos herramientas que no usan tus datos para entrenar, limitamos qué información ve la IA y lo revisamos con nuestro Delegado de Protección de Datos certificado para cumplir el RGPD."
+     ]
+    },
+    {
+     "q": "¿Tengo que cambiar los programas que ya uso?",
+     "a": [
+      "No. Conectamos la IA con lo que ya tenéis: correo, CRM, Odoo, hojas de cálculo o tu web. Si hace falta una pieza que no existe, la programamos."
+     ]
+    },
+    {
+     "q": "¿Cuánto cuesta automatizar procesos con IA?",
+     "a": [
+      "Depende de las tareas y de las herramientas. Tras la videollamada te enviamos la propuesta por escrito, con precio cerrado y plazo."
+     ]
+    },
+    {
+     "q": "¿Formáis a mi equipo?",
+     "a": [
+      "Sí. Formamos a tu equipo en Claude, ChatGPT y las herramientas que montemos, con ejemplos de vuestro trabajo."
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Digitalización de empresas",
+    "Mantenimiento informático",
+    "Ciberseguridad",
+    "Delegado de Protección de Datos",
+    "IA para empresas"
+   ]
+  }
+ ]
+}

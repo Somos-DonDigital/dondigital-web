@@ -1,0 +1,366 @@
+{
+ "u": "/gestion-de-redes-sociales/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Gestión de redes sociales y grabación de vídeos | DonDigital",
+  "d": "Gestión de redes sociales y grabación de vídeos para redes sociales en tu negocio: editamos y publicamos.",
+  "ogt": "Gestión de redes sociales y grabación de vídeos | DonDigital",
+  "ogd": "Gestión de redes sociales y grabación de vídeos para redes sociales en tu negocio: editamos y publicamos.",
+  "og": "https://dondigital.es/wp-content/uploads/2026/06/encabezado_Servicio_Produccion_Audiovisual_DonDigital-1024x683.webp",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/gestion-de-redes-sociales/#service\",\"name\":\"Gestión de redes sociales para empresas\",\"serviceType\":\"Gestión de redes sociales\",\"url\":\"https://dondigital.es/gestion-de-redes-sociales/\",\"description\":\"Community manager para empresas: estrategia, contenido, publicaciones y gestión de comunidad.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/gestion-de-redes-sociales/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta la gestión de redes sociales?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende del número de vídeos, las redes y la frecuencia de grabación. Te enviamos la propuesta con precio cerrado tras la videollamada. Tienes rangos de mercado en nuestra guía de precios de gestión de redes.\"}},{\"@type\":\"Question\",\"name\":\"¿Tengo que salir yo en los vídeos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No es obligatorio. Podemos grabar el producto, el espacio o a tu equipo.\"}},{\"@type\":\"Question\",\"name\":\"¿Grabáis fuera de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí, en cualquier parte de España. El desplazamiento se presupuesta aparte.\"}},{\"@type\":\"Question\",\"name\":\"¿Respondéis los comentarios y mensajes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No entra en los planes. Si lo necesitas, se presupuesta aparte.\"}},{\"@type\":\"Question\",\"name\":\"¿Incluye publicidad?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La gestión de campañas y la inversión en anuncios van aparte. Los vídeos sí sirven para tus anuncios.\"}},{\"@type\":\"Question\",\"name\":\"¿En qué redes publicáis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Instagram y TikTok en los planes Esencial y Crecimiento; hasta 3 redes en el Avanzado.\"}},{\"@type\":\"Question\",\"name\":\"¿Quién hace los guiones?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Nosotros preparamos las ideas y los temas; lo revisamos contigo antes de grabar.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuándo se ven resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La constancia es lo que funciona: a partir del segundo o tercer mes se nota en alcance y mensajes.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Gestión de redes sociales: grabamos en tu negocio <em>y publicamos por ti.</em>",
+  "lead": "Vamos a tu negocio, grabamos vídeos verticales, los editamos y los publicamos en Instagram o TikTok con un calendario. Tú sigues trabajando; tus redes, también.",
+  "img": "/wp-content/uploads/2026/06/encabezado_Servicio_Produccion_Audiovisual_DonDigital-scaled.webp",
+  "alt": "Cámara de vídeo sobre trípode con micrófono y foco durante una grabación a contraluz, fotografía del servicio de producción audiovisual realizada por DonDigital."
+ },
+ "secciones": [
+  {
+   "h2": "Vídeos que enseñan <em>tu negocio de verdad.</em>",
+   "intro": [
+    "Nada de plantillas genéricas: grabamos a tu equipo, tu producto y tu forma de trabajar."
+   ],
+   "items": [
+    {
+     "t": "Grabación en tu negocio",
+     "d": "Un equipo con material profesional va a tu local y graba en una mañana."
+    },
+    {
+     "t": "Edición vertical",
+     "d": "Montaje, ritmo y sonido pensados para Reels y TikTok."
+    },
+    {
+     "t": "Publicación con calendario",
+     "d": "Publicamos en los días y horas en que tu público está."
+    },
+    {
+     "t": "Estrategia y temas",
+     "d": "Qué contar cada mes para atraer clientes, no solo seguidores."
+    },
+    {
+     "t": "Ideas y guiones con IA*IA",
+     "d": "* Usamos IA para preparar ideas y guiones; el criterio y la grabación son nuestros."
+    },
+    {
+     "t": "Informe mensual",
+     "d": "Alcance, visualizaciones y mensajes recibidos, explicados en claro."
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Elige tu <em>punto de partida.</em>",
+   "intro": [
+    "Tres planes con grabación incluida. Te enviamos la propuesta con precio cerrado tras la videollamada.",
+    "Esencial",
+    "Precio<b>A medida</b>",
+    "Para empezar a tener vídeo en tus redes sin complicarte.",
+    "Incluye:",
+    "Quiero el plan Esencial",
+    "Crecimiento",
+    "El más elegido",
+    "Precio<b>A medida</b>",
+    "Un día de grabación y contenido para tres meses.",
+    "Incluye:",
+    "Quiero el plan Crecimiento",
+    "Avanzado",
+    "Precio<b>A medida</b>",
+    "Para marcas que necesitan volumen y constancia.",
+    "Incluye:",
+    "Quiero el plan Avanzado",
+    "←",
+    "Se presupuesta aparte: desplazamientos para grabar, respuesta a comentarios y mensajes, y la inversión en anuncios."
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "1 grabación al mes en tu negocio"
+    },
+    {
+     "t": "",
+     "d": "4 vídeos verticales al mes"
+    },
+    {
+     "t": "",
+     "d": "Edición"
+    },
+    {
+     "t": "",
+     "d": "Publicación en Instagram o TikTok"
+    },
+    {
+     "t": "",
+     "d": "Calendario de publicación"
+    },
+    {
+     "t": "",
+     "d": "Informe mensual"
+    },
+    {
+     "t": "",
+     "d": "1 día de grabación por trimestre"
+    },
+    {
+     "t": "",
+     "d": "36 vídeos por trimestre"
+    },
+    {
+     "t": "",
+     "d": "Publicación durante 3 meses, 3 por semana"
+    },
+    {
+     "t": "",
+     "d": "Estrategia de contenidos"
+    },
+    {
+     "t": "",
+     "d": "KPIs e informe"
+    },
+    {
+     "t": "",
+     "d": "Contratación trimestral"
+    },
+    {
+     "t": "",
+     "d": "1 grabación al mes en tu negocio"
+    },
+    {
+     "t": "",
+     "d": "20 vídeos verticales al mes"
+    },
+    {
+     "t": "",
+     "d": "Publicación en hasta 3 redes"
+    },
+    {
+     "t": "",
+     "d": "Estrategia, KPIs y seguimiento"
+    },
+    {
+     "t": "",
+     "d": "Apoyo en campañas y lanzamientos"
+    },
+    {
+     "t": "",
+     "d": "Reunión mensual de estrategia"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Negocios que <em>se ven mejor en vídeo.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [
+    {
+     "t": "Restaurantes y bares",
+     "ps": [
+      "Platos, cocina y ambiente que dan ganas de ir."
+     ]
+    },
+    {
+     "t": "Clínicas y estética",
+     "ps": [
+      "Tratamientos explicados y equipo de confianza."
+     ]
+    },
+    {
+     "t": "Comercio",
+     "ps": [
+      "Producto, novedades y trato cercano."
+     ]
+    },
+    {
+     "t": "Servicios profesionales",
+     "ps": [
+      "Consejos útiles que demuestran que sabes de lo tuyo."
+     ]
+    },
+    {
+     "t": "Industria y obra",
+     "ps": [
+      "Proyectos, maquinaria y resultados que impresionan."
+     ]
+    },
+    {
+     "t": "Deporte y ocio",
+     "ps": [
+      "Eventos, torneos y comunidad.",
+      "Cuéntanos tu negocio"
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tus redes en marcha <em>en cuatro pasos.</em>",
+   "intro": [
+    "1. 01Videollamada de 15 minutosConocemos tu negocio, tu público y tus objetivos.",
+    "2. 02Plan de contenidosTemas, formatos y calendario del mes o del trimestre.",
+    "3. 03Día de grabaciónGrabamos en tu negocio con el guion preparado.",
+    "4. 04Edición y publicaciónMontamos, publicamos y te enviamos el informe."
+   ],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Contenido grabado <em>donde pasan las cosas.</em>",
+   "intro": [
+    "3",
+    "meses de contenido de un solo día de grabación"
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Plan Crecimiento",
+     "ps": [
+      "Un día de grabación bien preparado da para 36 vídeos publicados durante un trimestre. El cliente solo dedica una mañana.",
+      "Centro Estética Mía",
+      "· contenido para redes",
+      "Obimasa",
+      "· contenido visual",
+      "Federación de Pádel de Ceuta",
+      "· torneos y comunidad",
+      "Quiero mis vídeos"
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Vídeo, web y publicidad <em>con el mismo equipo.</em>",
+   "intro": [
+    "Los vídeos que grabamos sirven también para tu web y tus anuncios."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Presupuesto cerrado por escrito",
+     "ps": [
+      "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
+     ]
+    },
+    {
+     "t": "Partners de ThreatDown y LastPass",
+     "ps": [
+      "Seguridad y gestión de contraseñas con fabricantes de referencia."
+     ]
+    },
+    {
+     "t": "Delegado de Protección de Datos certificado",
+     "ps": [
+      "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
+     ]
+    },
+    {
+     "t": "Agentes digitalizadores del Kit Digital",
+     "ps": [
+      "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
+     ]
+    },
+    {
+     "t": "Odoo en nuestro día a día",
+     "ps": [
+      "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre redes sociales.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta la gestión de redes sociales?",
+     "a": [
+      "Depende del número de vídeos, las redes y la frecuencia de grabación. Te enviamos la propuesta con precio cerrado tras la videollamada. Tienes rangos de mercado en nuestra guía de precios de gestión de redes."
+     ]
+    },
+    {
+     "q": "¿Tengo que salir yo en los vídeos?",
+     "a": [
+      "No es obligatorio. Podemos grabar el producto, el espacio o a tu equipo."
+     ]
+    },
+    {
+     "q": "¿Grabáis fuera de Ceuta?",
+     "a": [
+      "Sí, en cualquier parte de España. El desplazamiento se presupuesta aparte."
+     ]
+    },
+    {
+     "q": "¿Respondéis los comentarios y mensajes?",
+     "a": [
+      "No entra en los planes. Si lo necesitas, se presupuesta aparte."
+     ]
+    },
+    {
+     "q": "¿Incluye publicidad?",
+     "a": [
+      "La gestión de campañas y la inversión en anuncios van aparte. Los vídeos sí sirven para tus anuncios."
+     ]
+    },
+    {
+     "q": "¿En qué redes publicáis?",
+     "a": [
+      "Instagram y TikTok en los planes Esencial y Crecimiento; hasta 3 redes en el Avanzado."
+     ]
+    },
+    {
+     "q": "¿Quién hace los guiones?",
+     "a": [
+      "Nosotros preparamos las ideas y los temas; lo revisamos contigo antes de grabar."
+     ]
+    },
+    {
+     "q": "¿Cuándo se ven resultados?",
+     "a": [
+      "La constancia es lo que funciona: a partir del segundo o tercer mes se nota en alcance y mensajes."
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Producción audiovisual",
+    "Publicidad en Google y redes",
+    "Diseño web",
+    "Branding"
+   ]
+  }
+ ]
+}

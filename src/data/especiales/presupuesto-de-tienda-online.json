@@ -1,0 +1,134 @@
+{
+ "u": "/presupuesto-de-tienda-online/",
+ "seo": {
+  "t": "Presupuesto de tienda online y ecommerce: calculadora | DonDigital",
+  "d": "Calcula el presupuesto de tu tienda online o ecommerce: planes desde 3.500 € con solo 0,5 % de IPSI, sin 21 % de IVA. Precio al momento y propuesta por escrito.",
+  "ogt": "Presupuesto de tienda online y ecommerce: calculadora | DonDigital",
+  "ogd": "Calcula el presupuesto de tu tienda online o ecommerce: planes desde 3.500 € con solo 0,5 % de IPSI, sin 21 % de IVA. Precio al momento y propuesta por escrito.",
+  "og": "",
+  "ld": []
+ },
+ "md": "# PRESUPUESTO DE TIENDA ONLINE:\n CALCULA EL PRECIO DE TU ECOMMERCE\nCalcula el presupuesto de tu tienda online en pocos minutos: elige el plan que más se parece a tu proyecto y verás el precio de tu ecommerce desde 3.500 €, con solo un 0,5 % de IPSI y sin 21 % de IVA. Después afinamos la propuesta contigo y te la enviamos por escrito, con precio cerrado.\n[BOTÓN: Calcula tu presupuesto](#formulario-presu-ecommerce)\nEsencial\nUna tienda online funcional, clara y profesional para empezar a vender online con una base sólida.\nDesde\n3.500€\nIncluye:\n- Diseño de tienda online\n- Hasta 10 productos cargados\n- Estructura básica de páginas (Home, Tienda, Producto, Contacto, legales)\n- Diseño responsive\n- Configuración básica de métodos de pago\n- Configuración básica de envío\n- SEO básico inicial\n- Integración de formulario de contacto\n\nPara marcas que quieren empezar a vender online de forma sencilla y profesional.\nCrecimiento\nUna tienda online más completa, optimizada para mejorar la experiencia de usuario y facilitar el proceso de compra.\nDesde\n4.500€\nIncluye todo lo anterior más:\n- Hasta 25 productos cargados\n- Arquitectura de categorías optimizada\n- Diseño UX/UI orientado a conversión\n- Filtros básicos de producto\n- Configuración de emails transaccionales\n- Integración con herramientas básicas de analítica\n- Optimización de fichas de producto\n- Configuración de cupones o descuentos básicos\n\nPara negocios que buscan una tienda online optimizada para vender de forma constante.\n[BOTÓN: El más elegido](#formulario-presu-ecommerce)\nAvanzado\nUna tienda online preparada para escalar, con una estructura más estratégica y una experiencia de compra más optimizada.\nDesde\n5.800€\nIncluye todo lo anterior más:\n- Hasta 50 productos cargados\n- Arquitectura avanzada de categorías\n- Optimización UX avanzada para aumentar conversión\n- Integraciones adicionales (newsletter, CRM básico, automatizaciones simples)\n- Configuración avanzada de métodos de envío\n- Configuración de impuestos\n- Diseño más personalizado de páginas clave\n- Formación básica para gestión de productos\n- Soporte inicial tras publicación\n\nPara empresas que utilizan su web como parte central de su estrategia digital.\nFormulario\nDanos un poco de contexto y afinamos la propuesta.\nCuanto mejor entendamos tu punto de partida, más precisa será la propuesta.\nRápido, claro y al grano.\n## Preguntas frecuentes sobre la calculadora de presupuestos\n#### ¿Este cálculo es definitivo o puede cambiar?\nEs una primera estimación para entender el orden de magnitud del proyecto.\nEl presupuesto final lo ajustamos contigo cuando definimos bien el alcance, tiempos y necesidades reales.\n#### ¿Trabajáis con packs cerrados o todo es a medida?\nTrabajamos sobre una base estructurada, pero siempre adaptada a cada proyecto.\nNo creemos en soluciones estándar para problemas distintos.\n#### ¿Cómo sé qué plan elegir?\nElige el que mejor represente tu punto actual.\nSi dudas entre dos opciones, lo vemos contigo y ajustamos sin problema.\n#### ¿Puedo empezar con algo básico y ampliar después?\nSí.\nLo importante es construir una base bien hecha que permita crecer sin rehacerlo todo más adelante.\n#### ¿Trabajáis con empresas de cualquier tamaño?\nSí.\nLo importante no es el tamaño, sino tener claro que quieres hacer las cosas bien.\n#### ¿Cuánto tardáis en enviar una propuesta final?\nNormalmente en pocos días desde que recibimos tu información.\nQueremos entender bien tu caso antes de darte una cifra cerrada.\n#### ¿Hay compromiso al rellenar el formulario?\nNinguno.\nEs simplemente el primer paso para ver si encajamos.\n#### ¿Y si no tengo claro lo que necesito?\nEs completamente normal.\nTe ayudamos a ordenar ideas y definir qué tiene sentido en tu caso antes de presupuestar.",
+ "h1": "Presupuesto de tienda online: calcula el precio de tu ecommerce",
+ "intro": "Calcula el presupuesto de tu tienda online en pocos minutos: elige el plan que más se parece a tu proyecto y verás el precio de tu ecommerce desde 3.500 €, con solo un 0,5 % de IPSI y sin 21 % de IVA. Después afinamos la propuesta contigo y te la enviamos por escrito, con precio cerrado.",
+ "planes": [
+  {
+   "n": "Esencial",
+   "d": "Una tienda online funcional, clara y profesional para empezar a vender online con una base sólida.",
+   "precio": "3.500€",
+   "incl": "Incluye:",
+   "items": [
+    "Diseño de tienda online",
+    "Hasta 10 productos cargados",
+    "Estructura básica de páginas (Home, Tienda, Producto, Contacto, legales)",
+    "Diseño responsive",
+    "Configuración básica de métodos de pago",
+    "Configuración básica de envío",
+    "SEO básico inicial",
+    "Integración de formulario de contacto"
+   ],
+   "pie": "Para marcas que quieren empezar a vender online de forma sencilla y profesional.",
+   "destacado": false
+  },
+  {
+   "n": "Crecimiento",
+   "d": "Una tienda online más completa, optimizada para mejorar la experiencia de usuario y facilitar el proceso de compra.",
+   "precio": "4.500€",
+   "incl": "Incluye todo lo anterior más:",
+   "items": [
+    "Hasta 25 productos cargados",
+    "Arquitectura de categorías optimizada",
+    "Diseño UX/UI orientado a conversión",
+    "Filtros básicos de producto",
+    "Configuración de emails transaccionales",
+    "Integración con herramientas básicas de analítica",
+    "Optimización de fichas de producto",
+    "Configuración de cupones o descuentos básicos"
+   ],
+   "pie": "Para negocios que buscan una tienda online optimizada para vender de forma constante.",
+   "destacado": true
+  },
+  {
+   "n": "Avanzado",
+   "d": "Una tienda online preparada para escalar, con una estructura más estratégica y una experiencia de compra más optimizada.",
+   "precio": "5.800€",
+   "incl": "Incluye todo lo anterior más:",
+   "items": [
+    "Hasta 50 productos cargados",
+    "Arquitectura avanzada de categorías",
+    "Optimización UX avanzada para aumentar conversión",
+    "Integraciones adicionales (newsletter, CRM básico, automatizaciones simples)",
+    "Configuración avanzada de métodos de envío",
+    "Configuración de impuestos",
+    "Diseño más personalizado de páginas clave",
+    "Formación básica para gestión de productos",
+    "Soporte inicial tras publicación"
+   ],
+   "pie": "Para empresas que utilizan su web como parte central de su estrategia digital.",
+   "destacado": false
+  }
+ ],
+ "formTxt": [
+  "Danos un poco de contexto y afinamos la propuesta.",
+  "Cuanto mejor entendamos tu punto de partida, más precisa será la propuesta.",
+  "Rápido, claro y al grano."
+ ],
+ "faq": [
+  {
+   "q": "¿Este cálculo es definitivo o puede cambiar?",
+   "a": [
+    "Es una primera estimación para entender el orden de magnitud del proyecto.",
+    "El presupuesto final lo ajustamos contigo cuando definimos bien el alcance, tiempos y necesidades reales."
+   ]
+  },
+  {
+   "q": "¿Trabajáis con packs cerrados o todo es a medida?",
+   "a": [
+    "Trabajamos sobre una base estructurada, pero siempre adaptada a cada proyecto.",
+    "No creemos en soluciones estándar para problemas distintos."
+   ]
+  },
+  {
+   "q": "¿Cómo sé qué plan elegir?",
+   "a": [
+    "Elige el que mejor represente tu punto actual.",
+    "Si dudas entre dos opciones, lo vemos contigo y ajustamos sin problema."
+   ]
+  },
+  {
+   "q": "¿Puedo empezar con algo básico y ampliar después?",
+   "a": [
+    "Sí.",
+    "Lo importante es construir una base bien hecha que permita crecer sin rehacerlo todo más adelante."
+   ]
+  },
+  {
+   "q": "¿Trabajáis con empresas de cualquier tamaño?",
+   "a": [
+    "Sí.",
+    "Lo importante no es el tamaño, sino tener claro que quieres hacer las cosas bien."
+   ]
+  },
+  {
+   "q": "¿Cuánto tardáis en enviar una propuesta final?",
+   "a": [
+    "Normalmente en pocos días desde que recibimos tu información.",
+    "Queremos entender bien tu caso antes de darte una cifra cerrada."
+   ]
+  },
+  {
+   "q": "¿Hay compromiso al rellenar el formulario?",
+   "a": [
+    "Ninguno.",
+    "Es simplemente el primer paso para ver si encajamos."
+   ]
+  },
+  {
+   "q": "¿Y si no tengo claro lo que necesito?",
+   "a": [
+    "Es completamente normal.",
+    "Te ayudamos a ordenar ideas y definir qué tiene sentido en tu caso antes de presupuestar."
+   ]
+  }
+ ]
+}

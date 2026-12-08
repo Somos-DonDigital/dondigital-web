@@ -1,0 +1,419 @@
+{
+ "u": "/diseno-tienda-online/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Diseño de tienda online para empresas | DonDigital",
+  "d": "Diseño de tiendas online en WooCommerce: tres planes con precio cerrado, pagos, envíos y SEO.",
+  "ogt": "Diseño de tienda online para empresas | DonDigital",
+  "ogd": "Diseño de tiendas online en WooCommerce: tres planes con precio cerrado, pagos, envíos y SEO.",
+  "og": "https://dondigital.es/wp-content/uploads/2026/11/tienda-online-emprendedora-1024x397.webp",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/diseno-tienda-online/#service\",\"name\":\"Diseño de tienda online\",\"serviceType\":\"Diseño de tiendas online\",\"url\":\"https://dondigital.es/diseno-tienda-online/\",\"description\":\"Diseño de tienda online en WooCommerce para empresas, con tres planes de precio cerrado, pagos, envíos y SEO.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/diseno-tienda-online/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta una tienda online?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende del número de productos, las pasarelas y las integraciones. Te enviamos la propuesta por escrito con precio cerrado tras la videollamada.\"}},{\"@type\":\"Question\",\"name\":\"¿Por qué WooCommerce y no Shopify?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La tienda es tuya, sin comisiones por venta de la plataforma y con libertad para conectarla con Odoo o tu ERP. Si Shopify encaja mejor, te lo decimos.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué métodos de pago puedo tener?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tarjeta, Bizum y los métodos que necesites, según tu banco y tu negocio.\"}},{\"@type\":\"Question\",\"name\":\"¿Se conecta con mi programa de gestión?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con Odoo y podemos conectar stock, pedidos y facturas.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto se tarda?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende del catálogo y de las integraciones. Te damos el plazo por escrito con la propuesta, antes de empezar.\"}},{\"@type\":\"Question\",\"name\":\"¿Quién carga los productos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lo hacemos nosotros con tus datos, o te enseñamos a hacerlo.\"}},{\"@type\":\"Question\",\"name\":\"¿Y después de publicarla?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Te ofrecemos mantenimiento mensual: actualizaciones, copias, seguridad y soporte.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con tiendas de toda España?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Todo el proyecto se lleva a distancia, con videollamadas.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Diseño de tiendas online en WooCommerce <em>listas para vender.</em>",
+  "lead": "Montamos tu tienda con pagos, envíos y SEO desde el primer día, y la conectamos con tu stock y tu facturación para que vender no te quite más tiempo.",
+  "img": "/wp-content/uploads/2026/11/tienda-online-emprendedora.webp",
+  "alt": "Emprendedora celebrando las ventas de su tienda online delante del portátil"
+ },
+ "secciones": [
+  {
+   "h2": "Una tienda que vende <em>y no te da trabajo.</em>",
+   "intro": [
+    "Diseño, catálogo, pagos y envíos, pensados para que el cliente compre sin dudas y tú gestiones los pedidos sin copiar datos."
+   ],
+   "items": [
+    {
+     "t": "Diseño a medida",
+     "d": "Tienda con tu identidad, clara en el móvil y rápida."
+    },
+    {
+     "t": "Pagos online",
+     "d": "Tarjeta, Bizum y los métodos que necesites, con pasarelas seguras."
+    },
+    {
+     "t": "Envíos y recogida",
+     "d": "Tarifas por zona, recogida en tienda y avisos al cliente."
+    },
+    {
+     "t": "SEO de catálogo",
+     "d": "Categorías y fichas preparadas para aparecer en Google."
+    },
+    {
+     "t": "Conexión con Odoo*IA",
+     "d": "* Stock, pedidos y facturas sincronizados con tu programa de gestión."
+    },
+    {
+     "t": "Carritos y atención automáticos*IA",
+     "d": "* Recordatorios de carritos abandonados y respuestas a dudas frecuentes."
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Elige tu <em>punto de partida.</em>",
+   "intro": [
+    "Tres planes cerrados y, si tu proyecto lo necesita, una tienda a medida conectada con tu ERP.",
+    "Esencial",
+    "Precio<b>A medida</b>",
+    "Una tienda clara y profesional para empezar a vender.",
+    "Incluye:",
+    "Quiero el plan Esencial",
+    "Crecimiento",
+    "El más elegido",
+    "Precio<b>A medida</b>",
+    "Una tienda más completa, optimizada para la compra.",
+    "Todo lo del Esencial, más:",
+    "Quiero el plan Crecimiento",
+    "Avanzado",
+    "Precio<b>A medida</b>",
+    "Una tienda preparada para crecer.",
+    "Todo lo del Crecimiento, más:",
+    "Quiero el plan Avanzado",
+    "←",
+    "Se presupuesta aparte: fotografía de producto, redacción de fichas, hosting y dominio."
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "Hasta 10 productos"
+    },
+    {
+     "t": "",
+     "d": "Diseño adaptado al móvil"
+    },
+    {
+     "t": "",
+     "d": "Pagos y envíos configurados"
+    },
+    {
+     "t": "",
+     "d": "Páginas legales y de contacto"
+    },
+    {
+     "t": "",
+     "d": "SEO básico del catálogo"
+    },
+    {
+     "t": "",
+     "d": "Hasta 25 productos"
+    },
+    {
+     "t": "",
+     "d": "Filtros y buscador"
+    },
+    {
+     "t": "",
+     "d": "Cupones de descuento"
+    },
+    {
+     "t": "",
+     "d": "Emails transaccionales personalizados"
+    },
+    {
+     "t": "",
+     "d": "Analítica de ventas"
+    },
+    {
+     "t": "",
+     "d": "Hasta 50 productos"
+    },
+    {
+     "t": "",
+     "d": "Integraciones con tu ERP o Odoo"
+    },
+    {
+     "t": "",
+     "d": "Venta a profesionales"
+    },
+    {
+     "t": "",
+     "d": "Formación para gestionar la tienda"
+    },
+    {
+     "t": "",
+     "d": "Soporte tras la publicación"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tiendas para negocios <em>que ya venden.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [
+    {
+     "t": "Comercio que quiere vender online",
+     "ps": [
+      "Lleva tu tienda física a toda España sin duplicar el trabajo."
+     ]
+    },
+    {
+     "t": "Marcas propias",
+     "ps": [
+      "Producto, historia y fotos que convencen."
+     ]
+    },
+    {
+     "t": "Venta a profesionales",
+     "ps": [
+      "Precios por cliente, pedidos mínimos y acceso privado."
+     ]
+    },
+    {
+     "t": "Alimentación y productos locales",
+     "ps": [
+      "Envíos refrigerados, temporadas y packs."
+     ]
+    },
+    {
+     "t": "Tiendas con mucho catálogo",
+     "ps": [
+      "Importación de productos y filtros útiles."
+     ]
+    },
+    {
+     "t": "Empresas con ERP",
+     "ps": [
+      "Conexión con Odoo u otro programa de gestión.",
+      "Cuéntanos tu tienda"
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Una tienda <em>que crece cada mes.</em>",
+   "intro": [
+    "CBD",
+    "tienda online con SEO y mantenimiento"
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Greennap CBD",
+     "ps": [
+      "Llevamos su tienda online: catálogo, posicionamiento y mantenimiento mensual, con campañas en las fechas fuertes como Black Friday.",
+      "Creaciones Arcoíris",
+      "· nueva tienda en WordPress",
+      "Electrodomésticos Barbate",
+      "· Odoo y facturación",
+      "Carnicería El Dorado",
+      "· web y app de turnos",
+      "Quiero una tienda así"
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tiendas online <em>que hemos hecho.</em>",
+   "intro": [
+    "Greennap",
+    "Tienda online de CBD",
+    "Branding, packaging, tienda online y SEO",
+    "Joyería Natalia",
+    "Joyería",
+    "Diseño web y SEO",
+    "Creaciones Arcoíris",
+    "Tienda online · Menorca",
+    "Tienda online en WordPress y WooCommerce",
+    "Quiero una tienda así"
+   ],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [
+    {
+     "alt": "Proyecto Greennap CBD: branding, packaging, diseño web y SEO",
+     "src": "/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp"
+    },
+    {
+     "alt": "Proyecto Joyería Natalia: diseño web y SEO",
+     "src": "/wp-content/uploads/2026/10/proyecto-joyeria-natalia-dondigital.webp"
+    },
+    {
+     "alt": "Tienda online de Creaciones Arcoíris en WooCommerce diseñada por DonDigital",
+     "src": "/wp-content/uploads/2026/11/proyecto-tienda-online-creaciones-arcoiris.webp"
+    }
+   ],
+   "botones": []
+  },
+  {
+   "h2": "Tu tienda en cuatro pasos. <em>Sin complicarte.</em>",
+   "intro": [
+    "1. 01Videollamada de 15 minutosVemos tu catálogo, cómo vendes y cómo envías.",
+    "2. 02Propuesta por escritoPlan, integraciones, precio cerrado y plazo.",
+    "3. 03Diseño y montajeDiseño, carga de productos, pagos y envíos.",
+    "4. 04Lanzamiento y formaciónPedidos de prueba, publicación y formación."
+   ],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Vende más <em>sin estar pendiente.</em>",
+   "intro": [
+    "Automatizamos lo repetitivo para que tú te dediques al producto."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Recuperación de carritos",
+     "ps": [
+      "Correos automáticos a quien deja la compra a medias."
+     ]
+    },
+    {
+     "t": "Fichas de producto con ayuda de IA",
+     "ps": [
+      "Borradores de descripciones y títulos SEO que revisamos antes de publicar."
+     ]
+    },
+    {
+     "t": "Atención al cliente",
+     "ps": [
+      "Respuestas a dudas de envío, tallas o plazos a cualquier hora."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu tienda, <em>en las mismas manos que tu web y tu informática.</em>",
+   "intro": [
+    "Si algo falla un sábado por la mañana, sabes a quién llamar."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Presupuesto cerrado por escrito",
+     "ps": [
+      "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
+     ]
+    },
+    {
+     "t": "Partners de ThreatDown y LastPass",
+     "ps": [
+      "Seguridad y gestión de contraseñas con fabricantes de referencia."
+     ]
+    },
+    {
+     "t": "Delegado de Protección de Datos certificado",
+     "ps": [
+      "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
+     ]
+    },
+    {
+     "t": "Agentes digitalizadores del Kit Digital",
+     "ps": [
+      "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
+     ]
+    },
+    {
+     "t": "Odoo en nuestro día a día",
+     "ps": [
+      "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre tiendas online.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta una tienda online?",
+     "a": [
+      "Depende del número de productos, las pasarelas y las integraciones. Te enviamos la propuesta por escrito con precio cerrado tras la videollamada."
+     ]
+    },
+    {
+     "q": "¿Por qué WooCommerce y no Shopify?",
+     "a": [
+      "La tienda es tuya, sin comisiones por venta de la plataforma y con libertad para conectarla con Odoo o tu ERP. Si Shopify encaja mejor, te lo decimos."
+     ]
+    },
+    {
+     "q": "¿Qué métodos de pago puedo tener?",
+     "a": [
+      "Tarjeta, Bizum y los métodos que necesites, según tu banco y tu negocio."
+     ]
+    },
+    {
+     "q": "¿Se conecta con mi programa de gestión?",
+     "a": [
+      "Sí. Trabajamos con Odoo y podemos conectar stock, pedidos y facturas."
+     ]
+    },
+    {
+     "q": "¿Cuánto se tarda?",
+     "a": [
+      "Depende del catálogo y de las integraciones. Te damos el plazo por escrito con la propuesta, antes de empezar."
+     ]
+    },
+    {
+     "q": "¿Quién carga los productos?",
+     "a": [
+      "Lo hacemos nosotros con tus datos, o te enseñamos a hacerlo."
+     ]
+    },
+    {
+     "q": "¿Y después de publicarla?",
+     "a": [
+      "Te ofrecemos mantenimiento mensual: actualizaciones, copias, seguridad y soporte."
+     ]
+    },
+    {
+     "q": "¿Trabajáis con tiendas de toda España?",
+     "a": [
+      "Sí. Todo el proyecto se lleva a distancia, con videollamadas."
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Diseño web",
+    "Mantenimiento web",
+    "Digitalización con Odoo",
+    "Publicidad en Google y redes"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "u": "/agencia-marketing-digital-cadiz/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Agencia de marketing digital en Cádiz | DonDigital",
+  "d": "Agencia de marketing digital en Cádiz: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado por escrito. Te llamamos.",
+  "ogt": "Agencia de marketing digital en Cádiz | DonDigital",
+  "ogd": "Agencia de marketing digital en Cádiz: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado por escrito. Te llamamos.",
+  "og": "",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/agencia-marketing-digital-cadiz/#service\",\"name\":\"Agencia de marketing digital en Cádiz\",\"serviceType\":\"Agencia de marketing digital\",\"url\":\"https://dondigital.es/agencia-marketing-digital-cadiz/\",\"description\":\"Diseño web, SEO, redes sociales y publicidad para empresas en Cádiz.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Cádiz\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/agencia-marketing-digital-cadiz/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Trabajáis en toda la provincia de Cádiz?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con negocios de Cádiz capital, Jerez, El Puerto, Chiclana, Vejer, Barbate y el resto de la provincia, a distancia o por videollamada.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué servicios ofrecéis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización con Odoo y el servicio de Delegado de Protección de Datos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo empezamos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te enviamos la propuesta por escrito con el precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta el marketing digital para una empresa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Agencia de marketing digital en Cádiz: web, SEO y redes con un solo equipo.",
+  "lead": "Ayudamos a empresas de Cádiz a captar clientes en internet: diseño web, tiendas online, posicionamiento SEO, redes sociales y publicidad. Trabajamos con negocios de toda la provincia de Cádiz, incluida Barbate, donde ya llevamos la gestión digital de empresas locales. La primera reunión es una videollamada de 15 minutos.",
+  "img": "",
+  "alt": ""
+ },
+ "secciones": [
+  {
+   "h2": "Web, marketing e informática <em>con un solo equipo.</em>",
+   "intro": [
+    "Elige un servicio para ver qué incluye y cuánto cuesta. Trabajamos con negocios de toda la provincia de Cádiz, incluida Barbate, donde ya llevamos la gestión digital de empresas locales. La primera reunión es una videollamada de 15 minutos."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Diseño web en Cádiz",
+     "ps": [
+      "Webs a medida, adaptadas al móvil y preparadas para Google.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Posicionamiento SEO en Cádiz",
+     "ps": [
+      "SEO local y Google Maps para que te encuentren.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Tiendas online en Cádiz",
+     "ps": [
+      "WooCommerce con pagos, envíos y recogida en tienda.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Redes sociales en Cádiz",
+     "ps": [
+      "Estrategia, contenido y comunidad.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Google Ads y Meta Ads",
+     "ps": [
+      "Campañas que se miden en clientes.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Mantenimiento web",
+     "ps": [
+      "WordPress al día, seguro y con copias.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Branding y logotipo",
+     "ps": [
+      "Una marca que se reconoce a la primera.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Vídeos para redes",
+     "ps": [
+      "Guion, grabación y edición.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Mantenimiento informático",
+     "ps": [
+      "Soporte remoto, copias de seguridad y antivirus.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Ciberseguridad",
+     "ps": [
+      "Protege tus equipos, tu correo y tus datos.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Digitalización y Odoo",
+     "ps": [
+      "CRM, facturación e inventario en digital.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Delegado de Protección de Datos",
+     "ps": [
+      "Cumple el RGPD con un DPD certificado.",
+      "Ver servicio"
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que necesita una empresa <em>de Cádiz en internet.</em>",
+   "intro": [
+    "En la provincia de Cádiz mucho negocio depende de la temporada: tu presencia en internet tiene que estar lista antes del verano y seguir trayendo clientes el resto del año."
+   ],
+   "items": [
+    {
+     "t": "Una web que convierte",
+     "d": "Rápida, clara y con el contacto a un clic, en el móvil y en el ordenador."
+    },
+    {
+     "t": "Visibilidad en Google",
+     "d": "SEO local y Perfil de Empresa para salir cuando buscan tu servicio en Cádiz capital y la provincia: Jerez, El Puerto de Santa María, San Fernando, Chiclana, Vejer, Barbate y el resto de la costa."
+    },
+    {
+     "t": "Redes con estrategia",
+     "d": "Contenido con objetivo, no publicaciones por publicar."
+    },
+    {
+     "t": "Todo medido",
+     "d": "Analítica de contactos, llamadas y WhatsApp para saber qué funciona."
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Así trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [
+    {
+     "t": "Nos cuentas qué necesitas",
+     "d": "Por el formulario, por teléfono o por WhatsApp."
+    },
+    {
+     "t": "Te preparamos una propuesta",
+     "d": "Qué haremos, en qué plazo y cuánto cuesta. Por escrito."
+    },
+    {
+     "t": "Nos ponemos a trabajar",
+     "d": "En cuanto la aceptas, empezamos. Tú solo apruebas."
+    },
+    {
+     "t": "Seguimos a tu lado",
+     "d": "Para que todo funcione y dé resultados."
+    }
+   ],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu agencia de marketing digital en Cádiz",
+   "intro": [
+    "No solo diseñamos webs o gestionamos redes: nos encargamos de tu web, tu marketing y tu informática con un solo equipo."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Presupuesto cerrado",
+     "ps": [
+      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+     ]
+    },
+    {
+     "t": "Todo en el mismo equipo",
+     "ps": [
+      "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+     ]
+    },
+    {
+     "t": "Precios claros",
+     "ps": [
+      "Precios desde publicados y propuesta por escrito."
+     ]
+    },
+    {
+     "t": "Trato cercano y directo",
+     "ps": [
+      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+     ]
+    },
+    {
+     "t": "Agentes digitalizadores",
+     "ps": [
+      "Adheridos al programa Kit Digital."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre marketing digital en Cádiz.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Trabajáis en toda la provincia de Cádiz?",
+     "a": [
+      "Sí. Trabajamos con negocios de Cádiz capital, Jerez, El Puerto, Chiclana, Vejer, Barbate y el resto de la provincia, a distancia o por videollamada."
+     ]
+    },
+    {
+     "q": "¿Qué servicios ofrecéis?",
+     "a": [
+      "Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización con Odoo y el servicio de Delegado de Protección de Datos."
+     ]
+    },
+    {
+     "q": "¿Cómo empezamos?",
+     "a": [
+      "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te enviamos la propuesta por escrito con el precio cerrado."
+     ]
+    },
+    {
+     "q": "¿Cuánto cuesta el marketing digital para una empresa?",
+     "a": [
+      "Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito.",
+      "Agencia de marketing digital en",
+      "Ceuta",
+      "Sevilla",
+      "Cádiz",
+      "Málaga",
+      "Estepona"
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Diseño web en Cádiz",
+    "SEO en Cádiz",
+    "Tiendas online en Cádiz",
+    "Redes sociales en Cádiz",
+    "Marketing digital en Cádiz"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "u": "/agencia-marketing-digital-ceuta/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Agencia de marketing digital en Ceuta | DonDigital",
+  "d": "Agencia de marketing digital en Ceuta: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado por escrito. Te llamamos.",
+  "ogt": "Agencia de marketing digital en Ceuta | DonDigital",
+  "ogd": "Agencia de marketing digital en Ceuta: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado por escrito. Te llamamos.",
+  "og": "",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/agencia-marketing-digital-ceuta/#service\",\"name\":\"Agencia de marketing digital en Ceuta\",\"serviceType\":\"Agencia de marketing digital\",\"url\":\"https://dondigital.es/agencia-marketing-digital-ceuta/\",\"description\":\"Diseño web, SEO, redes sociales y publicidad para empresas en Ceuta.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Ceuta\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/agencia-marketing-digital-ceuta/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Sois una empresa de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. DonDigital es una empresa de Ceuta que trabaja en digital, sin oficina abierta al público. Puedes llamarnos al 856 30 85 62 o escribirnos por WhatsApp.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta una agencia de marketing digital en Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito, con precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacéis publicidad en Google y en redes sociales para negocios de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Montamos y gestionamos campañas de Google Ads y Meta Ads (Facebook e Instagram) segmentadas por Ceuta o por toda España, y medimos cada llamada, WhatsApp y formulario para saber qué funciona.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis solo con empresas de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Somos de Ceuta, pero la mayoría de nuestros clientes están en la península: trabajamos con empresas de toda España por teléfono, WhatsApp y videollamada.\"}},{\"@type\":\"Question\",\"name\":\"¿En cuánto tiempo se ven resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La publicidad en Google y en redes da contactos desde las primeras semanas. El SEO local y Google Maps suelen tardar entre 3 y 6 meses en dar resultados estables, según la competencia de tu sector.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué servicios ofrecéis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización con Odoo y el servicio de Delegado de Protección de Datos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo empezamos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te enviamos la propuesta por escrito con el precio cerrado.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Agencia de marketing digital en Ceuta: web, SEO y redes con un solo equipo.",
+  "lead": "Ayudamos a empresas de Ceuta a captar clientes en internet: diseño web, tiendas online, posicionamiento SEO, redes sociales y publicidad. Somos una empresa de Ceuta y trabajamos en digital: hablamos por teléfono o por videollamada, como prefieras.",
+  "img": "",
+  "alt": ""
+ },
+ "secciones": [
+  {
+   "h2": "Web, marketing e informática <em>con un solo equipo.</em>",
+   "intro": [
+    "Elige un servicio para ver qué incluye y cuánto cuesta. Somos una empresa de Ceuta y trabajamos en digital: hablamos por teléfono o por videollamada, como prefieras."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Diseño web en Ceuta",
+     "ps": [
+      "Webs a medida, adaptadas al móvil y preparadas para Google.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Posicionamiento SEO en Ceuta",
+     "ps": [
+      "SEO local y Google Maps para que te encuentren.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Tiendas online en Ceuta",
+     "ps": [
+      "WooCommerce con pagos, envíos y recogida en tienda.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Redes sociales en Ceuta",
+     "ps": [
+      "Estrategia, contenido y comunidad.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Google Ads y Meta Ads",
+     "ps": [
+      "Campañas que se miden en clientes.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Mantenimiento web",
+     "ps": [
+      "WordPress al día, seguro y con copias.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Branding y logotipo",
+     "ps": [
+      "Una marca que se reconoce a la primera.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Vídeos para redes",
+     "ps": [
+      "Guion, grabación y edición.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Mantenimiento informático en Ceuta",
+     "ps": [
+      "Equipos, copias y antivirus, con soporte en persona en Ceuta.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Ciberseguridad",
+     "ps": [
+      "Protege tus equipos, tu correo y tus datos.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Digitalización y Odoo",
+     "ps": [
+      "CRM, facturación e inventario en digital.",
+      "Ver servicio"
+     ]
+    },
+    {
+     "t": "Delegado de Protección de Datos",
+     "ps": [
+      "Cumple el RGPD con un DPD certificado.",
+      "Ver servicio"
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que necesita una empresa <em>de Ceuta en internet.</em>",
+   "intro": [
+    "En una ciudad pequeña el boca a boca pesa mucho, pero tus clientes ya te buscan primero en Google, en Google Maps y en Instagram. Como agencia de marketing digital en Ceuta, unimos web, SEO local, redes y publicidad para que esas búsquedas acaben en llamadas."
+   ],
+   "items": [
+    {
+     "t": "Una web que convierte",
+     "d": "Rápida, clara y con el contacto a un clic, en el móvil y en el ordenador."
+    },
+    {
+     "t": "Visibilidad en Google",
+     "d": "SEO local y Perfil de Empresa para salir cuando buscan tu servicio en Ceuta."
+    },
+    {
+     "t": "Redes con estrategia",
+     "d": "Contenido con objetivo, no publicaciones por publicar."
+    },
+    {
+     "t": "Todo medido",
+     "d": "Analítica de contactos, llamadas y WhatsApp para saber qué funciona."
+    },
+    {
+     "t": "Publicidad en Google y en redes",
+     "d": "Campañas de Google Ads y Meta Ads segmentadas por Ceuta o por toda España, medidas en llamadas y formularios. <a href=\"/agencia-publicidad-ceuta/\">Agencia de publicidad en Ceuta →</a>"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Así trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [
+    {
+     "t": "Nos cuentas qué necesitas",
+     "d": "Por el formulario, por teléfono o por WhatsApp."
+    },
+    {
+     "t": "Te preparamos una propuesta",
+     "d": "Qué haremos, en qué plazo y cuánto cuesta. Por escrito."
+    },
+    {
+     "t": "Nos ponemos a trabajar",
+     "d": "En cuanto la aceptas, empezamos. Tú solo apruebas."
+    },
+    {
+     "t": "Seguimos a tu lado",
+     "d": "Para que todo funcione y dé resultados."
+    }
+   ],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu agencia de marketing digital en Ceuta",
+   "intro": [
+    "No solo diseñamos webs o gestionamos redes: nos encargamos de tu web, tu marketing y tu informática con un solo equipo."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Somos de Ceuta",
+     "ps": [
+      "Conocemos la ciudad y sus negocios. Hablamos por teléfono, WhatsApp o videollamada, cuando te venga bien."
+     ]
+    },
+    {
+     "t": "Todo en el mismo equipo",
+     "ps": [
+      "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+     ]
+    },
+    {
+     "t": "Precios claros",
+     "ps": [
+      "Precios desde publicados y propuesta por escrito."
+     ]
+    },
+    {
+     "t": "Trato cercano y directo",
+     "ps": [
+      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+     ]
+    },
+    {
+     "t": "Agentes digitalizadores",
+     "ps": [
+      "Adheridos al programa Kit Digital."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre marketing digital en Ceuta.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Sois una empresa de Ceuta?",
+     "a": [
+      "Sí. DonDigital es una empresa de Ceuta que trabaja en digital, sin oficina abierta al público. Puedes llamarnos al 856 30 85 62 o escribirnos por WhatsApp."
+     ]
+    },
+    {
+     "q": "¿Cuánto cuesta una agencia de marketing digital en Ceuta?",
+     "a": [
+      "Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito, con precio cerrado."
+     ]
+    },
+    {
+     "q": "¿Hacéis publicidad en Google y en redes sociales para negocios de Ceuta?",
+     "a": [
+      "Sí. Montamos y gestionamos campañas de Google Ads y Meta Ads (Facebook e Instagram) segmentadas por Ceuta o por toda España, y medimos cada llamada, WhatsApp y formulario para saber qué funciona."
+     ]
+    },
+    {
+     "q": "¿Trabajáis solo con empresas de Ceuta?",
+     "a": [
+      "No. Somos de Ceuta, pero la mayoría de nuestros clientes están en la península: trabajamos con empresas de toda España por teléfono, WhatsApp y videollamada."
+     ]
+    },
+    {
+     "q": "¿En cuánto tiempo se ven resultados?",
+     "a": [
+      "La publicidad en Google y en redes da contactos desde las primeras semanas. El SEO local y Google Maps suelen tardar entre 3 y 6 meses en dar resultados estables, según la competencia de tu sector."
+     ]
+    },
+    {
+     "q": "¿Qué servicios ofrecéis?",
+     "a": [
+      "Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización con Odoo y el servicio de Delegado de Protección de Datos."
+     ]
+    },
+    {
+     "q": "¿Cómo empezamos?",
+     "a": [
+      "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te enviamos la propuesta por escrito con el precio cerrado.",
+      "Agencia de marketing digital en",
+      "Ceuta",
+      "Sevilla",
+      "Cádiz",
+      "Málaga",
+      "Estepona"
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Diseño web en Ceuta",
+    "SEO en Ceuta",
+    "Tiendas online en Ceuta",
+    "Redes sociales en Ceuta",
+    "Publicidad en Ceuta",
+    "Marketing digital en Ceuta"
+   ]
+  }
+ ]
+}

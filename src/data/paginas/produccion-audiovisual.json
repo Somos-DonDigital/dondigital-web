@@ -1,0 +1,244 @@
+{
+ "u": "/produccion-audiovisual/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Vídeos para redes sociales y producción audiovisual | DonDigital",
+  "d": "Vídeos para tu empresa: reels para Instagram y TikTok, vídeo corporativo, producto y eventos. Del guion a la publicación. Te llamamos.",
+  "ogt": "Vídeos para redes sociales y producción audiovisual | DonDigital",
+  "ogd": "Vídeos para tu empresa: reels para Instagram y TikTok, vídeo corporativo, producto y eventos. Del guion a la publicación. Te llamamos.",
+  "og": "https://dondigital.es/wp-content/uploads/2026/10/proyecto-obimasa-dondigital.webp",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/produccion-audiovisual/#service\",\"name\":\"Vídeos para redes sociales y producción audiovisual\",\"serviceType\":\"Producción audiovisual\",\"url\":\"https://dondigital.es/produccion-audiovisual/\",\"description\":\"Guion, grabación, edición y publicación de vídeos para empresas.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/produccion-audiovisual/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta un vídeo para redes sociales?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende del número de vídeos, de la grabación y de la edición. Tras una videollamada de 15 minutos te enviamos la propuesta por escrito con el precio cerrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Venís a grabar a mi negocio?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Organizamos el día de grabación y grabamos en tu negocio para que los vídeos muestren tu realidad.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacéis el guion?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Preparamos los guiones y los ganchos de los primeros segundos, que es lo que decide si un vídeo funciona en redes.\"}},{\"@type\":\"Question\",\"name\":\"¿Los vídeos se adaptan a cada red?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí: vertical para reels, TikTok y stories, y horizontal para web o YouTube.\"}},{\"@type\":\"Question\",\"name\":\"¿Podéis publicarlos y promocionarlos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí, con nuestra gestión de redes sociales y nuestras campañas en Meta Ads y Google Ads.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas fuera de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Vídeos para redes sociales y producción audiovisual para empresas que quieren impactar.",
+  "lead": "Una imagen vale más que mil palabras, pero un vídeo bien hecho vale más que mil imágenes. Preparamos el guion, grabamos en tu negocio, editamos y publicamos.",
+  "img": "",
+  "alt": ""
+ },
+ "secciones": [
+  {
+   "h2": "Vídeos con un objetivo: <em>que tu empresa venda más.</em>",
+   "intro": [
+    "No grabamos por grabar. Cada vídeo tiene un uso claro: redes, web, anuncios o presentación de tu empresa."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Reels y TikTok",
+     "ps": [
+      "Vídeos verticales cortos con guion y gancho para redes sociales."
+     ]
+    },
+    {
+     "t": "Vídeo corporativo",
+     "ps": [
+      "Presenta tu empresa, tu equipo y tu forma de trabajar."
+     ]
+    },
+    {
+     "t": "Producto y servicio",
+     "ps": [
+      "Muestra lo que vendes para tu web, tu tienda o tus anuncios."
+     ]
+    },
+    {
+     "t": "Eventos y fotografía",
+     "ps": [
+      "Cobertura de eventos y sesiones de fotos para tu marca."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Del guion a la publicación, <em>sin que tengas que pensar en nada.</em>",
+   "intro": [
+    "Nos encargamos de todo el proceso para que tú solo apruebes."
+   ],
+   "items": [
+    {
+     "t": "Guion",
+     "d": "Pensamos qué contar y cómo engancharlo en los primeros segundos."
+    },
+    {
+     "t": "Grabación en tu negocio",
+     "d": "Vamos a grabar con el equipo necesario para que el resultado sea profesional."
+    },
+    {
+     "t": "Edición",
+     "d": "Montaje, subtítulos, música y formatos para cada red."
+    },
+    {
+     "t": "Publicación",
+     "d": "Si quieres, los publicamos con nuestra <a href=\"/gestion-de-redes-sociales/\">gestión de redes sociales</a>."
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Trabajos de imagen <em>para otras empresas.</em>",
+   "intro": [
+    "Sesiones de fotos, vídeo e identidad visual para empresas de distintos sectores.",
+    "Quiero un vídeo así"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "<a href=\"/obimasa/\">01.ObimasaObras, infraestructuras y medio ambienteDiseño web, sesión de fotos y producción audiovisual</a>"
+    },
+    {
+     "t": "",
+     "d": "<a href=\"/greennap-cbd/\">02.GreennapTienda online de CBDBranding, packaging, diseño web y desarrollo, SEO</a>"
+    },
+    {
+     "t": "",
+     "d": "03.Federación de Pádel de CeutaFederación deportivaLogotipo e identidad visual, diseño web y desarrollo, SEO"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tus vídeos <em>en cuatro pasos.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [
+    {
+     "t": "Videollamada de 15 minutos",
+     "d": "Nos cuentas qué quieres conseguir y dónde vas a usar los vídeos."
+    },
+    {
+     "t": "Propuesta por escrito",
+     "d": "Número de vídeos, día de grabación y precio cerrado."
+    },
+    {
+     "t": "Guion y grabación",
+     "d": "Preparamos los guiones y grabamos en tu negocio."
+    },
+    {
+     "t": "Edición y entrega",
+     "d": "Editamos, revisas y te entregamos los vídeos listos para publicar."
+    }
+   ],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu productora audiovisual y agencia, todo en uno",
+   "intro": [
+    "No solo grabamos. Conectamos tus vídeos con tus redes, tu web y tus anuncios para que trabajen por tu negocio."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Presupuesto cerrado",
+     "ps": [
+      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+     ]
+    },
+    {
+     "t": "Vídeo con estrategia",
+     "ps": [
+      "Cada vídeo tiene un objetivo y un lugar donde publicarse."
+     ]
+    },
+    {
+     "t": "Redes y anuncios en el mismo equipo",
+     "ps": [
+      "Publicamos y promocionamos tus vídeos en Meta Ads y Google Ads."
+     ]
+    },
+    {
+     "t": "Trato cercano y directo",
+     "ps": [
+      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+     ]
+    },
+    {
+     "t": "Todo en el mismo equipo",
+     "ps": [
+      "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre vídeos para empresas.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta un vídeo para redes sociales?",
+     "a": [
+      "Depende del número de vídeos, de la grabación y de la edición. Tras una videollamada de 15 minutos te enviamos la propuesta por escrito con el precio cerrado."
+     ]
+    },
+    {
+     "q": "¿Venís a grabar a mi negocio?",
+     "a": [
+      "Sí. Organizamos el día de grabación y grabamos en tu negocio para que los vídeos muestren tu realidad."
+     ]
+    },
+    {
+     "q": "¿Hacéis el guion?",
+     "a": [
+      "Sí. Preparamos los guiones y los ganchos de los primeros segundos, que es lo que decide si un vídeo funciona en redes."
+     ]
+    },
+    {
+     "q": "¿Los vídeos se adaptan a cada red?",
+     "a": [
+      "Sí: vertical para reels, TikTok y stories, y horizontal para web o YouTube."
+     ]
+    },
+    {
+     "q": "¿Podéis publicarlos y promocionarlos?",
+     "a": [
+      "Sí, con nuestra <a href=\"/gestion-de-redes-sociales/\">gestión de redes sociales</a> y nuestras <a href=\"/gestion-de-campana/\">campañas en Meta Ads y Google Ads</a>."
+     ]
+    },
+    {
+     "q": "¿Trabajáis con empresas fuera de Ceuta?",
+     "a": [
+      "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia."
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Redes sociales",
+    "Google Ads y Meta Ads",
+    "Branding y logotipo",
+    "Diseño web",
+    "Presupuesto de vídeo"
+   ]
+  }
+ ]
+}

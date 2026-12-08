@@ -1,0 +1,350 @@
+{
+ "u": "/gestion-de-redes-sociales/malaga/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Gestión de redes sociales en Málaga para empresas | DonDigital",
+  "d": "Gestión de redes sociales en Málaga: Instagram, Facebook, TikTok y LinkedIn. Te llamamos.",
+  "ogt": "Gestión de redes sociales en Málaga para empresas | DonDigital",
+  "ogd": "Gestión de redes sociales en Málaga: Instagram, Facebook, TikTok y LinkedIn. Te llamamos.",
+  "og": "",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/gestion-de-redes-sociales/malaga/#service\",\"name\":\"Gestión de redes sociales en Málaga\",\"serviceType\":\"Gestión de redes sociales\",\"url\":\"https://dondigital.es/gestion-de-redes-sociales/malaga/\",\"description\":\"Community manager para empresas en Málaga: estrategia, contenido y comunidad.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Málaga\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/gestion-de-redes-sociales/malaga/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas de Málaga?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con empresas de Málaga capital y de la Costa del Sol a distancia, por videollamada, teléfono y email.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta un community manager en Málaga?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tenemos tres planes: Esencial (una grabación al mes en tu negocio y 4 vídeos al mes en Instagram o TikTok), Crecimiento (un día de grabación por trimestre y 36 vídeos publicados durante tres meses) y Avanzado (20 vídeos al mes y hasta 3 redes). El desplazamiento para grabar va aparte.\"}},{\"@type\":\"Question\",\"name\":\"¿Tengo que aprobar las publicaciones?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Te enviamos el calendario y las piezas antes de publicar, y tú das el visto bueno.\"}},{\"@type\":\"Question\",\"name\":\"¿La publicidad en redes está incluida?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La gestión de campañas en Meta Ads y Google Ads es un servicio aparte. La inversión en anuncios la decides tú y se paga directamente a Meta.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué redes gestionáis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Instagram, Facebook, TikTok y LinkedIn, entre otras. Te recomendamos las redes donde está tu cliente.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Gestión de redes sociales en Málaga para empresas que quieren presencia real.",
+  "lead": "Estrategia, contenido, publicaciones y comunidad en Instagram, Facebook, TikTok y LinkedIn. Trabajamos con empresas de Málaga y la Costa del Sol a distancia.",
+  "img": "",
+  "alt": ""
+ },
+ "secciones": [
+  {
+   "h2": "Tu negocio, presente donde te buscan <em>en Málaga.</em>",
+   "intro": [
+    "Málaga es uno de los mercados más competidos de Andalucía. Para destacar hace falta una web cuidada, SEO local trabajado y, muchas veces, contenidos también en inglés."
+   ],
+   "items": [
+    {
+     "t": "Contenido de tu zona",
+     "d": "Publicaciones que hablan a tu cliente de Málaga: lo que pasa en tu negocio y en tu entorno."
+    },
+    {
+     "t": "Las redes de tu cliente",
+     "d": "Elegimos las redes según tu sector: hostelería, turismo, inmobiliarias, comercio, empresas tecnológicas y de servicios no se comunican igual."
+    },
+    {
+     "t": "Vídeos y reels",
+     "d": "Formatos de vídeo para cada red; si lo necesitas, preparamos la grabación con nuestro servicio de <a href=\"/produccion-audiovisual/\">producción audiovisual</a>."
+    },
+    {
+     "t": "Redes y Google juntos",
+     "d": "Conectamos tus redes con tu web y tu Perfil de Empresa en Google para que cada visita acabe en contacto."
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Cuánto cuesta la gestión de redes sociales: <em>tres planes al mes.</em>",
+   "intro": [
+    "Sin permanencias enrevesadas ni sorpresas: eliges el volumen de contenido y las redes, y te lo dejamos por escrito.",
+    "Esencial",
+    "Precio<b>A medida</b>",
+    "Para empezar a tener vídeo en tus redes sin complicarte: grabamos una vez al mes en tu negocio.",
+    "Incluye:",
+    "Grabamos en cualquier punto de España. Desplazamiento no incluido.",
+    "Quiero el plan Esencial",
+    "Crecimiento",
+    "El más elegido",
+    "Precio<b>A medida</b>",
+    "Un día de grabación en tu negocio y contenido para tres meses. Tú grabas una vez y nosotros publicamos todo el trimestre.",
+    "Incluye:",
+    "Contratación trimestral. Grabamos en cualquier punto de España. Desplazamiento no incluido.",
+    "Quiero el plan Crecimiento",
+    "Avanzado",
+    "Precio<b>A medida</b>",
+    "Para marcas que viven de su presencia digital y necesitan volumen y constancia.",
+    "Incluye:",
+    "Grabamos en cualquier punto de España. Desplazamiento no incluido.",
+    "Quiero el plan Avanzado",
+    "Se presupuesta aparte"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "1 grabación al mes en tu negocio"
+    },
+    {
+     "t": "",
+     "d": "4 vídeos verticales al mes"
+    },
+    {
+     "t": "",
+     "d": "Edición y subtítulos"
+    },
+    {
+     "t": "",
+     "d": "Publicación en Instagram o TikTok (tú eliges)"
+    },
+    {
+     "t": "",
+     "d": "Calendario de publicación"
+    },
+    {
+     "t": "",
+     "d": "Informe mensual"
+    },
+    {
+     "t": "",
+     "d": "1 día de grabación por trimestre en tu negocio"
+    },
+    {
+     "t": "",
+     "d": "36 vídeos verticales por trimestre"
+    },
+    {
+     "t": "",
+     "d": "Edición y subtítulos"
+    },
+    {
+     "t": "",
+     "d": "Publicación durante 3 meses en Instagram o TikTok (3 vídeos por semana)"
+    },
+    {
+     "t": "",
+     "d": "Estrategia de contenidos"
+    },
+    {
+     "t": "",
+     "d": "KPIs y seguimiento"
+    },
+    {
+     "t": "",
+     "d": "Informe mensual"
+    },
+    {
+     "t": "",
+     "d": "1 grabación al mes en tu negocio"
+    },
+    {
+     "t": "",
+     "d": "20 vídeos verticales al mes"
+    },
+    {
+     "t": "",
+     "d": "Edición y subtítulos"
+    },
+    {
+     "t": "",
+     "d": "Publicación en hasta 3 redes"
+    },
+    {
+     "t": "",
+     "d": "Estrategia de contenidos, KPIs y seguimiento"
+    },
+    {
+     "t": "",
+     "d": "Apoyo en campañas y lanzamientos"
+    },
+    {
+     "t": "",
+     "d": "Reunión mensual de estrategia"
+    },
+    {
+     "t": "",
+     "d": "Desplazamientos para grabar"
+    },
+    {
+     "t": "",
+     "d": "Responder comentarios y mensajes"
+    },
+    {
+     "t": "",
+     "d": "Publicidad en Meta Ads"
+    },
+    {
+     "t": "",
+     "d": "Inversión en anuncios (se paga a Meta)"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tus redes, con estrategia <em>y sin que tengas que pensar en ellas.</em>",
+   "intro": [
+    "Nos encargamos de todo el ciclo: pensar, crear, publicar, responder y medir."
+   ],
+   "items": [
+    {
+     "t": "Estrategia y calendario",
+     "d": "Qué publicar, cuándo y para qué, alineado con lo que vende tu negocio."
+    },
+    {
+     "t": "Diseño y textos",
+     "d": "Publicaciones, stories y portadas con tu identidad visual y textos que invitan a actuar."
+    },
+    {
+     "t": "Vídeos y reels",
+     "d": "Formatos de vídeo para cada red. Si lo necesitas, grabamos en tu negocio con nuestro servicio de <a href=\"/produccion-audiovisual/\">producción audiovisual</a>."
+    },
+    {
+     "t": "Comunidad",
+     "d": "Respondemos comentarios y mensajes y vigilamos lo que se dice de tu marca."
+    },
+    {
+     "t": "Informes con datos",
+     "d": "Qué ha funcionado y qué cambiamos, sin métricas vacías."
+    },
+    {
+     "t": "Instagram, Facebook, TikTok y LinkedIn",
+     "d": "Gestionamos las redes donde está tu cliente, no todas por estar."
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tus redes en marcha <em>en cuatro pasos.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [
+    {
+     "t": "Videollamada de 15 minutos",
+     "d": "Nos cuentas tu negocio, tu cliente y tus objetivos."
+    },
+    {
+     "t": "Propuesta por escrito",
+     "d": "Redes, volumen de publicaciones y precio cerrado al mes."
+    },
+    {
+     "t": "Estrategia y calendario",
+     "d": "Preparamos el plan del primer mes y lo apruebas."
+    },
+    {
+     "t": "Publicamos y medimos",
+     "d": "Publicamos, gestionamos la comunidad y te enseñamos los resultados."
+    }
+   ],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu agencia de redes sociales en Málaga",
+   "intro": [
+    "Nos convertimos en tu equipo de comunicación digital, integrado con tu web, tu publicidad y tu marca."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Presupuesto cerrado",
+     "ps": [
+      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+     ]
+    },
+    {
+     "t": "Contenido con estrategia",
+     "ps": [
+      "Cada pieza tiene un objetivo."
+     ]
+    },
+    {
+     "t": "Vídeo propio",
+     "ps": [
+      "Guion, grabación y edición cuando lo necesitas."
+     ]
+    },
+    {
+     "t": "Redes y publicidad juntas",
+     "ps": [
+      "Conectamos tus redes con campañas en Meta Ads y Google Ads."
+     ]
+    },
+    {
+     "t": "Trato cercano y directo",
+     "ps": [
+      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre redes sociales en Málaga.</em>",
+   "intro": [
+    "Guía: precio de la gestión de redes sociales en 2026"
+   ],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Trabajáis con empresas de Málaga?",
+     "a": [
+      "Sí. Trabajamos con empresas de Málaga capital y de la Costa del Sol a distancia, por videollamada, teléfono y email."
+     ]
+    },
+    {
+     "q": "¿Cuánto cuesta un community manager en Málaga?",
+     "a": [
+      "Tenemos tres planes: Esencial (una grabación al mes en tu negocio y 4 vídeos al mes en Instagram o TikTok), Crecimiento (un día de grabación por trimestre y 36 vídeos publicados durante tres meses) y Avanzado (20 vídeos al mes y hasta 3 redes). El desplazamiento para grabar va aparte."
+     ]
+    },
+    {
+     "q": "¿Tengo que aprobar las publicaciones?",
+     "a": [
+      "Sí. Te enviamos el calendario y las piezas antes de publicar, y tú das el visto bueno."
+     ]
+    },
+    {
+     "q": "¿La publicidad en redes está incluida?",
+     "a": [
+      "La gestión de campañas en <a href=\"/gestion-de-campana/\">Meta Ads y Google Ads</a> es un servicio aparte. La inversión en anuncios la decides tú y se paga directamente a Meta."
+     ]
+    },
+    {
+     "q": "¿Qué redes gestionáis?",
+     "a": [
+      "Instagram, Facebook, TikTok y LinkedIn, entre otras. Te recomendamos las redes donde está tu cliente.",
+      "Redes sociales en",
+      "Ceuta",
+      "Sevilla",
+      "Cádiz",
+      "Málaga",
+      "Estepona",
+      "Toda España"
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Agencia de marketing digital en Málaga",
+    "SEO en Málaga",
+    "Vídeos para redes",
+    "Google Ads y Meta Ads",
+    "Redes sociales en Málaga"
+   ]
+  }
+ ]
+}

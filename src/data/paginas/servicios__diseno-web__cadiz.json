@@ -1,0 +1,455 @@
+{
+ "u": "/servicios/diseno-web/cadiz/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Diseño web en Cádiz para empresas y autónomos | DonDigital",
+  "d": "Diseño web en Cádiz: webs a medida, adaptadas al móvil y preparadas para Google. Te llamamos.",
+  "ogt": "Diseño web en Cádiz para empresas y autónomos | DonDigital",
+  "ogd": "Diseño web en Cádiz: webs a medida, adaptadas al móvil y preparadas para Google. Te llamamos.",
+  "og": "https://dondigital.es/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/servicios/diseno-web/cadiz/#service\",\"name\":\"Diseño web en Cádiz\",\"serviceType\":\"Diseño de páginas web\",\"url\":\"https://dondigital.es/servicios/diseno-web/cadiz/\",\"description\":\"Diseño de páginas web a medida para empresas en Cádiz.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"City\",\"name\":\"Cádiz\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/servicios/diseno-web/cadiz/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Trabajáis en toda la provincia de Cádiz?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con negocios de Cádiz capital, Jerez, El Puerto, Chiclana, Vejer, Barbate y el resto de la provincia, a distancia o por videollamada.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta una página web en Cádiz?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tenemos tres planes: Esencial (hasta 4 páginas), Crecimiento (hasta 6 páginas, blog y correo corporativo) y Avanzado (hasta 8 páginas y formación).\"}},{\"@type\":\"Question\",\"name\":\"¿Podéis posicionar mi web en Cádiz?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos el SEO local para que aparezcas cuando buscan tu servicio en Cádiz. Mira nuestro servicio de posicionamiento SEO en Cádiz.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué tengo que aportar para empezar?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Los textos, las fotos y tu logotipo. Si no tienes textos, los redactamos nosotros.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacéis rediseños sin perder el posicionamiento?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Conservamos lo que posiciona y redirigimos las direcciones antiguas con redirecciones 301.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacéis páginas web para hoteles, restaurantes y negocios de temporada?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. En Cádiz trabajamos mucho con hostelería, alojamientos y actividades turísticas: webs con reservas o formulario de contacto, versión en inglés y textos pensados para quien busca desde fuera antes de venir.\"}},{\"@type\":\"Question\",\"name\":\"¿Nos podemos ver en persona?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Trabajamos en digital: la primera reunión es una videollamada de 15 minutos y el resto del proyecto lo llevamos por teléfono, WhatsApp y correo. Si hace falta grabar o fotografiar tu negocio, nos desplazamos.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Diseño web en Cádiz para empresas que quieren crecer en internet.",
+  "lead": "Diseñamos páginas web a medida para empresas de Cádiz y alrededores, adaptadas al móvil y preparadas para Google. Trabajamos con negocios de toda la provincia de Cádiz, incluida Barbate, donde ya llevamos la gestión digital de empresas locales. La primera reunión es una videollamada de 15 minutos.",
+  "img": "",
+  "alt": ""
+ },
+ "secciones": [
+  {
+   "h2": "Una web pensada <em>para tu cliente de Cádiz.</em>",
+   "intro": [
+    "En la provincia de Cádiz mucho negocio depende de la temporada: tu presencia en internet tiene que estar lista antes del verano y seguir trayendo clientes el resto del año. Como agencia de diseño web en Cádiz, preparamos webs que cargan rápido, se leen bien en el móvil y convierten las visitas en llamadas, reservas y pedidos."
+   ],
+   "items": [
+    {
+     "t": "Preparada para Google",
+     "d": "Estructura, velocidad y SEO local para aparecer cuando buscan tu servicio en Cádiz."
+    },
+    {
+     "t": "Pensada para tu sector",
+     "d": "Trabajamos con hostelería, alojamientos turísticos, comercio, náutica y empresas de servicios."
+    },
+    {
+     "t": "Contacto en un clic",
+     "d": "Botones de llamada, WhatsApp y formularios visibles en cada sección."
+    },
+    {
+     "t": "En varios idiomas si lo necesitas",
+     "d": "Versiones en inglés u otros idiomas para clientes de fuera."
+    },
+    {
+     "t": "En toda la provincia",
+     "d": "Diseño web en Cádiz capital, Jerez, El Puerto de Santa María, Chiclana, San Fernando, Algeciras, La Línea, Sanlúcar, Conil, Vejer, Barbate y Tarifa."
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Cuánto cuesta una página web en Cádiz: <em>tres planes, precio cerrado.</em>",
+   "intro": [
+    "Trabajamos con negocios de toda la provincia de Cádiz, incluida Barbate, donde ya llevamos la gestión digital de empresas locales. La primera reunión es una videollamada de 15 minutos.",
+    "Esencial",
+    "Precio<b>A medida</b>",
+    "Una web clara y profesional para presentar tu empresa y generar confianza.",
+    "Incluye:",
+    "Para empresas que necesitan una presencia online sólida y profesional.",
+    "Quiero el plan Esencial",
+    "Crecimiento",
+    "El más elegido",
+    "Precio<b>A medida</b>",
+    "Una web más completa para explicar tus servicios y captar oportunidades.",
+    "Todo lo del Esencial, más:",
+    "Para empresas que quieren que su web capte clientes.",
+    "Quiero el plan Crecimiento",
+    "Avanzado",
+    "Precio<b>A medida</b>",
+    "Una web preparada para posicionar tu marca y escalar.",
+    "Todo lo del Crecimiento, más:",
+    "Para empresas que usan su web como centro de su estrategia digital.",
+    "Quiero el plan Avanzado",
+    "Se presupuesta aparte"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "Hasta 4 páginas (inicio, servicios, sobre nosotros, contacto)"
+    },
+    {
+     "t": "",
+     "d": "Diseño responsive, adaptado a móvil y tablet"
+    },
+    {
+     "t": "",
+     "d": "Estructura orientada a conversión"
+    },
+    {
+     "t": "",
+     "d": "Formulario de contacto"
+    },
+    {
+     "t": "",
+     "d": "SEO básico inicial"
+    },
+    {
+     "t": "",
+     "d": "Configuración básica de analítica"
+    },
+    {
+     "t": "",
+     "d": "Hasta 6 páginas"
+    },
+    {
+     "t": "",
+     "d": "Arquitectura de contenidos para explicar tus servicios"
+    },
+    {
+     "t": "",
+     "d": "Optimización UX/UI orientada a conversión"
+    },
+    {
+     "t": "",
+     "d": "Formularios personalizados"
+    },
+    {
+     "t": "",
+     "d": "Blog o sección de contenidos"
+    },
+    {
+     "t": "",
+     "d": "1 correo corporativo"
+    },
+    {
+     "t": "",
+     "d": "Ajustes SEO on-page iniciales"
+    },
+    {
+     "t": "",
+     "d": "Hasta 8 páginas o estructura más compleja"
+    },
+    {
+     "t": "",
+     "d": "Definición estratégica de la arquitectura web"
+    },
+    {
+     "t": "",
+     "d": "Experiencia de usuario (UX) avanzada"
+    },
+    {
+     "t": "",
+     "d": "Diseño UI más personalizado"
+    },
+    {
+     "t": "",
+     "d": "Estructura SEO más completa"
+    },
+    {
+     "t": "",
+     "d": "Varios correos corporativos"
+    },
+    {
+     "t": "",
+     "d": "Formación básica para gestionar los contenidos"
+    },
+    {
+     "t": "",
+     "d": "Soporte inicial tras la publicación"
+    },
+    {
+     "t": "",
+     "d": "Redacción de textos"
+    },
+    {
+     "t": "",
+     "d": "Páginas extra"
+    },
+    {
+     "t": "",
+     "d": "Blog, reservas online o e-learning"
+    },
+    {
+     "t": "",
+     "d": "Logotipo e identidad visual"
+    },
+    {
+     "t": "",
+     "d": "Tienda online"
+    },
+    {
+     "t": "",
+     "d": "Hosting y dominio"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Webs que hemos hecho <em>para otras empresas.</em>",
+   "intro": [
+    "Webs corporativas y tiendas online para empresas de toda España.",
+    "Quiero una web así"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "<a href=\"/greennap-cbd/\">01.GreennapTienda online de CBDBranding, packaging, diseño web y desarrollo, SEO</a>"
+    },
+    {
+     "t": "",
+     "d": "<a href=\"/joyeria-natalia/\">02.Joyería NataliaJoyeríaDiseño web y desarrollo, SEO</a>"
+    },
+    {
+     "t": "",
+     "d": "<a href=\"/rentmacon/\">03.RentmaconAlquiler de maquinaria de construcciónNaming, branding, diseño web y desarrollo, SEO</a>"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu web en Cádiz, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [
+    {
+     "t": "Videollamada de 15 minutos",
+     "d": "Nos cuentas tu negocio y qué quieres conseguir con la web."
+    },
+    {
+     "t": "Propuesta por escrito",
+     "d": "El plan, las páginas que lleva, el precio cerrado y el plazo."
+    },
+    {
+     "t": "Diseño y revisiones",
+     "d": "Con tus textos y fotos diseñamos la web. Tú la revisas."
+    },
+    {
+     "t": "Publicación",
+     "d": "La publicamos, la damos de alta en Google y dejamos configurada la analítica."
+    }
+   ],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Y cuando esté publicada, <em>la mantenemos por ti.</em>",
+   "intro": [
+    "Una web sin mantenimiento falla poco a poco: plugins sin actualizar, caídas que nadie ve y sin copia a la que volver. Con el mantenimiento nos encargamos nosotros.",
+    "Esencial",
+    "Precio<b>A medida</b> cuota mensual",
+    "Tu web al día y protegida.",
+    "Crecimiento",
+    "El más elegido",
+    "Precio<b>A medida</b> cuota mensual",
+    "Tu web rápida y en forma.",
+    "Avanzado",
+    "Precio<b>A medida</b> cuota mensual",
+    "Tu web evoluciona y convierte.",
+    "Las horas de implementación no son acumulables. *Firewall y antimalware incluidos con el hosting de DonDigital.",
+    "Ver mantenimiento web"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "Actualización de WordPress, tema y plugins"
+    },
+    {
+     "t": "",
+     "d": "Copia de seguridad"
+    },
+    {
+     "t": "",
+     "d": "Firewall y antimalware (Imunify360)*"
+    },
+    {
+     "t": "",
+     "d": "Monitoreo de seguridad y caídas"
+    },
+    {
+     "t": "",
+     "d": "Informe mensual"
+    },
+    {
+     "t": "",
+     "d": "Todo lo del Esencial"
+    },
+    {
+     "t": "",
+     "d": "1 hora de implementación al mes"
+    },
+    {
+     "t": "",
+     "d": "Optimización de velocidad y base de datos"
+    },
+    {
+     "t": "",
+     "d": "Revisión de malware y enlaces rotos"
+    },
+    {
+     "t": "",
+     "d": "Soporte prioritario"
+    },
+    {
+     "t": "",
+     "d": "Todo lo del Crecimiento"
+    },
+    {
+     "t": "",
+     "d": "Nuevas páginas o secciones (hasta 4 h/mes)"
+    },
+    {
+     "t": "",
+     "d": "Pop-ups y email marketing"
+    },
+    {
+     "t": "",
+     "d": "Pasarelas de pago (Stripe y PayPal)"
+    },
+    {
+     "t": "",
+     "d": "Intermediación con hosting, tema y plugins"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu agencia de diseño web en Cádiz, todo en uno",
+   "intro": [
+    "No solo diseñamos webs. Nos convertimos en tu equipo digital y nos encargamos de que tu presencia en internet funcione."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Presupuesto cerrado",
+     "ps": [
+      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+     ]
+    },
+    {
+     "t": "SEO local desde el primer día",
+     "ps": [
+      "Tu web preparada para aparecer cuando te buscan en Cádiz."
+     ]
+    },
+    {
+     "t": "Todo en el mismo equipo",
+     "ps": [
+      "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+     ]
+    },
+    {
+     "t": "Trato cercano y directo",
+     "ps": [
+      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+     ]
+    },
+    {
+     "t": "Seguimos después",
+     "ps": [
+      "Mantenimiento web mensual."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre diseño web en Cádiz.</em>",
+   "intro": [
+    "Guía: cuánto cuesta una página web en 2026"
+   ],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Trabajáis en toda la provincia de Cádiz?",
+     "a": [
+      "Sí. Trabajamos con negocios de Cádiz capital, Jerez, El Puerto, Chiclana, Vejer, Barbate y el resto de la provincia, a distancia o por videollamada."
+     ]
+    },
+    {
+     "q": "¿Cuánto cuesta una página web en Cádiz?",
+     "a": [
+      "Tenemos tres planes: Esencial (hasta 4 páginas), Crecimiento (hasta 6 páginas, blog y correo corporativo) y Avanzado (hasta 8 páginas y formación)."
+     ]
+    },
+    {
+     "q": "¿Podéis posicionar mi web en Cádiz?",
+     "a": [
+      "Sí. Trabajamos el SEO local para que aparezcas cuando buscan tu servicio en Cádiz. Mira nuestro servicio de <a href=\"/posicionamiento-seo/cadiz/\">posicionamiento SEO en Cádiz</a>."
+     ]
+    },
+    {
+     "q": "¿Qué tengo que aportar para empezar?",
+     "a": [
+      "Los textos, las fotos y tu logotipo. Si no tienes textos, los redactamos nosotros."
+     ]
+    },
+    {
+     "q": "¿Hacéis rediseños sin perder el posicionamiento?",
+     "a": [
+      "Sí. Conservamos lo que posiciona y redirigimos las direcciones antiguas con redirecciones 301."
+     ]
+    },
+    {
+     "q": "¿Hacéis páginas web para hoteles, restaurantes y negocios de temporada?",
+     "a": [
+      "Sí. En Cádiz trabajamos mucho con hostelería, alojamientos y actividades turísticas: webs con reservas o formulario de contacto, versión en inglés y textos pensados para quien busca desde fuera antes de venir."
+     ]
+    },
+    {
+     "q": "¿Nos podemos ver en persona?",
+     "a": [
+      "Trabajamos en digital: la primera reunión es una videollamada de 15 minutos y el resto del proyecto lo llevamos por teléfono, WhatsApp y correo. Si hace falta grabar o fotografiar tu negocio, nos desplazamos.",
+      "Diseño web en",
+      "Ceuta",
+      "Sevilla",
+      "Cádiz",
+      "Málaga",
+      "Estepona",
+      "Córdoba",
+      "Huelva",
+      "Barbate",
+      "Toda España"
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Agencia de marketing digital en Cádiz",
+    "SEO en Cádiz",
+    "Tiendas online en Cádiz",
+    "Mantenimiento web",
+    "Diseño web en Cádiz"
+   ]
+  }
+ ]
+}

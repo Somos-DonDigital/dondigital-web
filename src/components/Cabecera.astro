@@ -8,9 +8,10 @@
 import Logo from './Logo.astro';
 import Icono from './Icono.astro';
 import { EMPRESA } from '../data/empresa.js';
+import { urlServicio } from '../data/servicios.js';
 const B = import.meta.env.BASE_URL;
 const menu = [
-  { t: 'Servicios', h: `${B}#servicios` },
+  { t: 'Servicios', h: `${B}servicios/` },
   { t: 'Blog', h: `${B}blog/` },
   { t: 'Contacto', h: `${B}#contacto` },
 ];
@@ -46,7 +47,7 @@ const servicios = [
     </nav>
     <div class="menu__servicios">
       {servicios.map(([g, l]) => (
-        <div><p class="menu__g">{g}</p><ul>{l.map((s) => <li><a href={`${B}#servicios`}>{s}</a></li>)}</ul></div>
+        <div><p class="menu__g">{g}</p><ul>{l.map((s) => <li><a href={urlServicio(s)}>{s}</a></li>)}</ul></div>
       ))}
     </div>
   </div>

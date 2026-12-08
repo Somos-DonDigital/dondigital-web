@@ -1,0 +1,219 @@
+{
+ "u": "/marketing-digital/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Agencia de marketing digital para empresas | DonDigital",
+  "d": "Agencia de marketing digital: SEO, Google Ads y Meta Ads, redes sociales, vídeo y email marketing. Te llamamos.",
+  "ogt": "Agencia de marketing digital para empresas | DonDigital",
+  "ogd": "Agencia de marketing digital: SEO, Google Ads y Meta Ads, redes sociales, vídeo y email marketing. Te llamamos.",
+  "og": "",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/marketing-digital/#service\",\"name\":\"Marketing digital para empresas\",\"serviceType\":\"Marketing digital\",\"url\":\"https://dondigital.es/marketing-digital/\",\"description\":\"Estrategia de marketing digital: SEO, publicidad online, redes sociales, vídeo y email marketing.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/marketing-digital/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué incluye un servicio de marketing digital?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lo que tu negocio necesite: posicionamiento SEO, publicidad en Google y Meta, redes sociales, vídeo, email marketing y medición. Empezamos con una auditoría y te proponemos un plan.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta el marketing digital para una empresa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito tras una videollamada de 15 minutos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto tarda en dar resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La publicidad puede traer contactos desde las primeras semanas; el SEO y las redes son trabajo de meses. Te enseñamos el avance con datos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo medís los resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Con Google Analytics, Tag Manager y el píxel de Meta: contactos, llamadas, WhatsApp y ventas, y el coste de cada uno.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con pequeñas empresas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con autónomos, pymes y empresas medianas de distintos sectores.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas fuera de Ceuta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Marketing digital para empresas que quieren más clientes, no más métricas vacías.",
+  "lead": "Estrategias de marketing digital adaptadas a tu negocio: que te encuentren en Google, que tus anuncios lleguen a quien tienen que llegar y que cada acción tenga un objetivo.",
+  "img": "",
+  "alt": ""
+ },
+ "secciones": [
+  {
+   "h2": "Todo tu marketing digital, <em>con una sola estrategia.</em>",
+   "intro": [
+    "No vendemos servicios sueltos: elegimos los que tu negocio necesita y los medimos juntos."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Posicionamiento SEO",
+     "ps": [
+      "Aparece en Google cuando tus clientes te buscan. SEO técnico, local y contenidos."
+     ]
+    },
+    {
+     "t": "Google Ads y Meta Ads",
+     "ps": [
+      "Campañas que se miden por contactos y ventas, no por clics."
+     ]
+    },
+    {
+     "t": "Redes sociales",
+     "ps": [
+      "Estrategia, contenido y comunidad, cada mes."
+     ]
+    },
+    {
+     "t": "Vídeo y contenidos",
+     "ps": [
+      "Vídeos para redes, textos para tu web y email marketing."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Marketing que se mide <em>en clientes.</em>",
+   "intro": [
+    "Antes de invertir un euro dejamos la medición lista para saber qué funciona."
+   ],
+   "items": [
+    {
+     "t": "Auditoría y estrategia",
+     "d": "Analizamos tu web, tu competencia y tus canales y te proponemos un plan."
+    },
+    {
+     "t": "Medición completa",
+     "d": "Analytics, Tag Manager, píxel de Meta y conversiones de formularios, llamadas y WhatsApp."
+    },
+    {
+     "t": "Email marketing",
+     "d": "Newsletters, automatizaciones y segmentación para fidelizar clientes."
+    },
+    {
+     "t": "Informes claros",
+     "d": "Qué ha funcionado, qué cambiamos y cuánto cuesta cada cliente."
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu plan de marketing <em>en cuatro pasos.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [
+    {
+     "t": "Videollamada de 15 minutos",
+     "d": "Nos cuentas tu negocio, tu cliente y tus objetivos."
+    },
+    {
+     "t": "Auditoría y propuesta",
+     "d": "Analizamos tu punto de partida y te proponemos acciones y precio."
+    },
+    {
+     "t": "Puesta en marcha",
+     "d": "Medición, web, campañas, redes o SEO: lo que hayamos acordado."
+    },
+    {
+     "t": "Seguimiento",
+     "d": "Revisamos resultados y ajustamos para mejorar cada mes."
+    }
+   ],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu agencia de marketing digital todo en uno",
+   "intro": [
+    "Diseño, tecnología y marketing bajo la misma visión. Un solo equipo para que cada acción tenga sentido dentro de una estrategia global."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Presupuesto cerrado",
+     "ps": [
+      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+     ]
+    },
+    {
+     "t": "Estrategia sin fórmulas genéricas",
+     "ps": [
+      "Cada plan se diseña para tu negocio y tu sector."
+     ]
+    },
+    {
+     "t": "Medición real",
+     "ps": [
+      "Sabes qué trae clientes y qué no."
+     ]
+    },
+    {
+     "t": "Todo en el mismo equipo",
+     "ps": [
+      "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+     ]
+    },
+    {
+     "t": "Trato cercano y directo",
+     "ps": [
+      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre marketing digital.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Qué incluye un servicio de marketing digital?",
+     "a": [
+      "Lo que tu negocio necesite: posicionamiento SEO, publicidad en Google y Meta, redes sociales, vídeo, email marketing y medición. Empezamos con una auditoría y te proponemos un plan."
+     ]
+    },
+    {
+     "q": "¿Cuánto cuesta el marketing digital para una empresa?",
+     "a": [
+      "Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito tras una videollamada de 15 minutos."
+     ]
+    },
+    {
+     "q": "¿Cuánto tarda en dar resultados?",
+     "a": [
+      "La publicidad puede traer contactos desde las primeras semanas; el SEO y las redes son trabajo de meses. Te enseñamos el avance con datos."
+     ]
+    },
+    {
+     "q": "¿Cómo medís los resultados?",
+     "a": [
+      "Con Google Analytics, Tag Manager y el píxel de Meta: contactos, llamadas, WhatsApp y ventas, y el coste de cada uno."
+     ]
+    },
+    {
+     "q": "¿Trabajáis con pequeñas empresas?",
+     "a": [
+      "Sí. Trabajamos con autónomos, pymes y empresas medianas de distintos sectores."
+     ]
+    },
+    {
+     "q": "¿Trabajáis con empresas fuera de Ceuta?",
+     "a": [
+      "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia."
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Posicionamiento SEO",
+    "Google Ads y Meta Ads",
+    "Redes sociales",
+    "Vídeos para redes",
+    "Diseño web",
+    "Marketing digital"
+   ]
+  }
+ ]
+}

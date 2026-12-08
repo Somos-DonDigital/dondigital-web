@@ -1,0 +1,32 @@
+---
+/** /mapa-del-sitio/: todas las páginas, agrupadas. Se genera solo a partir del contenido. */
+import Base from '../../layouts/Base.astro';
+import { especial, paginas, entradas } from '../../lib/contenido.js';
+const p = especial('mapa-del-sitio');
+const ps = paginas();
+const nombre = (x: any) => (x.seo.t || x.u).replace(/\s*\|\s*DonDigital$/, '');
+const grupo = (f: (x: any) => boolean) => ps.filter(f).sort((a, b) => a.u.localeCompare(b.u));
+const locales = (x: any) => /\/(malaga|cadiz|sevilla|ceuta|estepona|barbate|huelva|cordoba)\/$|agencia-marketing-digital-/.test(x.u);
+const grupos = [
+  ['Servicios', grupo((x) => x.tipo === 'pagina' && !locales(x))],
+  ['Por ciudad', grupo((x) => x.tipo === 'pagina' && locales(x))],
+  ['Proyectos', grupo((x) => x.tipo === 'caso')],
+];
+const fijas = [['/contacto/', 'Contacto'], ['/presupuestos/', 'Presupuestos'], ['/calculadora-diseno-web/', 'Calculadora de diseño web'], ['/presupuesto-de-tienda-online/', 'Presupuesto de tienda online'], ['/presupuesto-gestion-redes-sociales/', 'Presupuesto de redes sociales'], ['/blog/', 'Blog'], ['/politica-de-privacidad-y-aviso-legal/', 'Política de privacidad y aviso legal']];
+---
+<Base title={p.seo.t} description={p.seo.d} ogTitle={p.seo.ogt || p.seo.t} ogDescription={p.seo.ogd || p.seo.d} ldCrudo={p.seo.ld}>
+  <section class="phero"><div class="wrap"><h1 class="h1">Mapa <em>del sitio.</em></h1><p class="lead ms__l">Todas las páginas de DonDigital en un solo sitio: servicios, presupuestos, proyectos y páginas de empresa.</p></div></section>
+  <section class="sec"><div class="wrap ms">
+    <div><h2 class="h3">DonDigital</h2><ul><li><a href="/">Inicio</a></li>{fijas.map(([u, t]) => <li><a href={u}>{t}</a></li>)}</ul></div>
+    {grupos.map(([t, l]: any) => <div><h2 class="h3">{t}</h2><ul>{l.map((x: any) => <li><a href={x.u}>{nombre(x)}</a></li>)}</ul></div>)}
+    <div><h2 class="h3">Blog</h2><ul>{entradas().map((e) => <li><a href={e.url}>{e.h1}</a></li>)}</ul></div>
+  </div></section>
+</Base>
+<style>
+  .phero { background: var(--gris); padding-block: clamp(140px, 13vw, 200px) clamp(48px, 5vw, 80px); }
+  .ms__l { margin-top: 20px; }
+  .ms { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 48px 40px; align-items: start; }
+  .ms ul { margin-top: 16px; display: grid; gap: 10px; }
+  .ms a { color: var(--tinta-2); line-height: 1.4; }
+  .ms a:hover { color: var(--azul); }
+</style>

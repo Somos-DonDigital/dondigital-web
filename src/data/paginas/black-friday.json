@@ -1,0 +1,706 @@
+{
+ "u": "/black-friday/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Black Friday 2026: 60 % en diseño web, SEO y redes | DonDigital",
+  "d": "Black Friday 2026 en DonDigital: 60 % de descuento en diseño web, tiendas online, vídeos para redes sociales, SEO, mantenimiento, branding y DPO hasta el 1 de diciembre.",
+  "ogt": "Black Friday 2026: 60 % en diseño web, SEO y redes | DonDigital",
+  "ogd": "Black Friday 2026 en DonDigital: 60 % de descuento en diseño web, tiendas online, vídeos para redes sociales, SEO, mantenimiento, branding y DPO hasta el 1 de diciembre.",
+  "og": "",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Hasta cuándo dura el Black Friday de DonDigital?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Hasta el 1 de diciembre de 2026 a las 23:59. Lo que se contrate hasta ese día tiene el 60 % de descuento.\"}},{\"@type\":\"Question\",\"name\":\"¿Tengo que empezar el proyecto antes del 1 de diciembre?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Basta con contratarlo antes. La fecha de inicio la acordamos contigo.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo se aplica el descuento en los servicios mensuales?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"En vídeos para redes sociales, mantenimiento web y SEO, el 60 % se aplica a los tres primeros meses. A partir del cuarto, la cuota de siempre. En el SEO la permanencia mínima es de 6 meses.\"}},{\"@type\":\"Question\",\"name\":\"¿El descuento vale para todos los planes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí: diseño web, tiendas online, vídeos para redes sociales, mantenimiento web, SEO, branding y Delegado de Protección de Datos, en todos sus planes.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué no entra en la oferta?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lo que siempre se presupuesta aparte: redacción de textos, desplazamientos para grabar, hosting y dominio, e inversión en publicidad. No es acumulable con otras ofertas.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas de toda España?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. La primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia.\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Black Friday 2026: un 60 % de descuento en nuestros servicios.",
+  "lead": "Diseño web, tiendas online, vídeos para redes sociales, SEO, mantenimiento, branding y protección de datos al 60 % hasta el 1 de diciembre de 2026. El mismo equipo y el mismo trabajo, a otro precio.",
+  "img": "",
+  "alt": ""
+ },
+ "secciones": [
+  {
+   "h2": "Diseño web profesional <em>al 60 %.</em>",
+   "intro": [
+    "Los tres planes de siempre, con el mismo trabajo y la misma forma de hacerlo. Solo cambia el precio.",
+    "Esencial",
+    "Antes 1.900 €<b>760 €</b>",
+    "Una web clara y profesional para presentar tu empresa y generar confianza desde el primer momento.",
+    "Incluye:",
+    "Para empresas que necesitan una presencia online sólida y profesional.",
+    "Quiero el Esencial al 60 %",
+    "Crecimiento",
+    "El más elegido",
+    "Antes 2.500 €<b>1.000 €</b>",
+    "Una web más completa para explicar mejor tus servicios y captar oportunidades de forma constante.",
+    "Todo lo del Esencial, más:",
+    "Para empresas que quieren que su web sea una herramienta activa de captación.",
+    "Quiero el Crecimiento al 60 %",
+    "Avanzado",
+    "Antes 3.300 €<b>1.320 €</b>",
+    "Una web preparada para posicionar tu marca, comunicar tu propuesta de valor y escalar.",
+    "Todo lo del Crecimiento, más:",
+    "Para empresas que usan su web como centro de su estrategia digital.",
+    "Quiero el Avanzado al 60 %",
+    "Lo quiero al 60 %"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "Hasta 4 páginas (inicio, servicios, sobre nosotros, contacto)"
+    },
+    {
+     "t": "",
+     "d": "Diseño responsive, adaptado a móvil y tablet"
+    },
+    {
+     "t": "",
+     "d": "Estructura orientada a conversión"
+    },
+    {
+     "t": "",
+     "d": "Formulario de contacto"
+    },
+    {
+     "t": "",
+     "d": "SEO básico inicial"
+    },
+    {
+     "t": "",
+     "d": "Configuración básica de analítica"
+    },
+    {
+     "t": "",
+     "d": "Hasta 6 páginas"
+    },
+    {
+     "t": "",
+     "d": "Arquitectura de contenidos para explicar tus servicios"
+    },
+    {
+     "t": "",
+     "d": "Optimización UX/UI orientada a conversión"
+    },
+    {
+     "t": "",
+     "d": "Formularios personalizados"
+    },
+    {
+     "t": "",
+     "d": "Blog o sección de contenidos"
+    },
+    {
+     "t": "",
+     "d": "1 correo corporativo"
+    },
+    {
+     "t": "",
+     "d": "Ajustes SEO on-page iniciales"
+    },
+    {
+     "t": "",
+     "d": "Hasta 8 páginas o estructura más compleja"
+    },
+    {
+     "t": "",
+     "d": "Definición estratégica de la arquitectura web"
+    },
+    {
+     "t": "",
+     "d": "Experiencia de usuario (UX) avanzada"
+    },
+    {
+     "t": "",
+     "d": "Diseño UI más personalizado"
+    },
+    {
+     "t": "",
+     "d": "Estructura SEO más completa"
+    },
+    {
+     "t": "",
+     "d": "Varios correos corporativos"
+    },
+    {
+     "t": "",
+     "d": "Formación básica para gestionar los contenidos"
+    },
+    {
+     "t": "",
+     "d": "Soporte inicial tras la publicación"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tiendas online en WooCommerce <em>al 60 %.</em>",
+   "intro": [
+    "Tu tienda lista para vender, con pagos, envíos y SEO desde el primer día.",
+    "Esencial",
+    "Antes 3.500 €<b>1.400 €</b>",
+    "Una tienda online clara y profesional para empezar a vender con una base sólida.",
+    "Incluye:",
+    "Para marcas que quieren empezar a vender online de forma sencilla y profesional.",
+    "Quiero el Esencial al 60 %",
+    "Crecimiento",
+    "El más elegido",
+    "Antes 4.500 €<b>1.800 €</b>",
+    "Una tienda más completa, optimizada para mejorar la experiencia y facilitar la compra.",
+    "Todo lo del Esencial, más:",
+    "Para negocios que buscan vender de forma constante.",
+    "Quiero el Crecimiento al 60 %",
+    "Avanzado",
+    "Antes 5.800 €<b>2.320 €</b>",
+    "Una tienda preparada para escalar, con una experiencia de compra más trabajada.",
+    "Todo lo del Crecimiento, más:",
+    "Para empresas que usan su tienda como centro de su estrategia digital.",
+    "Quiero el Avanzado al 60 %",
+    "Lo quiero al 60 %"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "Diseño de tienda online"
+    },
+    {
+     "t": "",
+     "d": "Hasta 10 productos cargados"
+    },
+    {
+     "t": "",
+     "d": "Inicio, tienda, producto, contacto y legales"
+    },
+    {
+     "t": "",
+     "d": "Diseño responsive"
+    },
+    {
+     "t": "",
+     "d": "Métodos de pago y envío básicos"
+    },
+    {
+     "t": "",
+     "d": "SEO básico inicial"
+    },
+    {
+     "t": "",
+     "d": "Formulario de contacto"
+    },
+    {
+     "t": "",
+     "d": "Hasta 25 productos cargados"
+    },
+    {
+     "t": "",
+     "d": "Categorías optimizadas"
+    },
+    {
+     "t": "",
+     "d": "Diseño UX/UI orientado a conversión"
+    },
+    {
+     "t": "",
+     "d": "Filtros de producto"
+    },
+    {
+     "t": "",
+     "d": "Emails transaccionales"
+    },
+    {
+     "t": "",
+     "d": "Analítica básica"
+    },
+    {
+     "t": "",
+     "d": "Fichas de producto optimizadas"
+    },
+    {
+     "t": "",
+     "d": "Cupones y descuentos"
+    },
+    {
+     "t": "",
+     "d": "Hasta 50 productos cargados"
+    },
+    {
+     "t": "",
+     "d": "Arquitectura avanzada de categorías"
+    },
+    {
+     "t": "",
+     "d": "UX avanzada para aumentar la conversión"
+    },
+    {
+     "t": "",
+     "d": "Newsletter, CRM básico y automatizaciones simples"
+    },
+    {
+     "t": "",
+     "d": "Envíos e impuestos avanzados"
+    },
+    {
+     "t": "",
+     "d": "Diseño más personalizado de páginas clave"
+    },
+    {
+     "t": "",
+     "d": "Formación para gestionar productos"
+    },
+    {
+     "t": "",
+     "d": "Soporte inicial tras la publicación"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Grabamos en tu negocio y publicamos por ti, <em>al 60 % los tres primeros meses.</em>",
+   "intro": [
+    "Vamos a tu negocio, grabamos, editamos y publicamos. A partir del cuarto mes, la cuota de siempre.",
+    "Esencial",
+    "Antes 550 €/mes<b>220 €</b> /mes · 3 primeros meses",
+    "Para empezar a tener vídeo en tus redes sin complicarte: grabamos una vez al mes en tu negocio.",
+    "Incluye:",
+    "Grabamos en cualquier punto de España. Desplazamiento no incluido.",
+    "Quiero el Esencial al 60 %",
+    "Crecimiento",
+    "El más elegido",
+    "Antes 1.500 €/mes<b>600 €</b> /mes · 3 primeros meses",
+    "Un día de grabación en tu negocio y contenido para tres meses. Tú grabas una vez y nosotros publicamos todo el trimestre.",
+    "Incluye:",
+    "Contratación trimestral. Grabamos en cualquier punto de España. Desplazamiento no incluido.",
+    "Quiero el Crecimiento al 60 %",
+    "Avanzado",
+    "Antes 2.900 €/mes<b>1.160 €</b> /mes · 3 primeros meses",
+    "Para marcas que viven de su presencia digital y necesitan volumen y constancia.",
+    "Incluye:",
+    "Grabamos en cualquier punto de España. Desplazamiento no incluido.",
+    "Quiero el Avanzado al 60 %",
+    "Lo quiero al 60 %"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "1 grabación al mes en tu negocio"
+    },
+    {
+     "t": "",
+     "d": "4 vídeos verticales al mes"
+    },
+    {
+     "t": "",
+     "d": "Edición y subtítulos"
+    },
+    {
+     "t": "",
+     "d": "Publicación en Instagram o TikTok (tú eliges)"
+    },
+    {
+     "t": "",
+     "d": "Calendario de publicación"
+    },
+    {
+     "t": "",
+     "d": "Informe mensual"
+    },
+    {
+     "t": "",
+     "d": "1 día de grabación por trimestre en tu negocio"
+    },
+    {
+     "t": "",
+     "d": "36 vídeos verticales por trimestre"
+    },
+    {
+     "t": "",
+     "d": "Edición y subtítulos"
+    },
+    {
+     "t": "",
+     "d": "Publicación durante 3 meses en Instagram o TikTok (3 vídeos por semana)"
+    },
+    {
+     "t": "",
+     "d": "Estrategia de contenidos"
+    },
+    {
+     "t": "",
+     "d": "KPIs y seguimiento"
+    },
+    {
+     "t": "",
+     "d": "Informe mensual"
+    },
+    {
+     "t": "",
+     "d": "1 grabación al mes en tu negocio"
+    },
+    {
+     "t": "",
+     "d": "20 vídeos verticales al mes"
+    },
+    {
+     "t": "",
+     "d": "Edición y subtítulos"
+    },
+    {
+     "t": "",
+     "d": "Publicación en hasta 3 redes"
+    },
+    {
+     "t": "",
+     "d": "Estrategia de contenidos, KPIs y seguimiento"
+    },
+    {
+     "t": "",
+     "d": "Apoyo en campañas y lanzamientos"
+    },
+    {
+     "t": "",
+     "d": "Reunión mensual de estrategia"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Tu web al día y segura, <em>al 60 % los tres primeros meses.</em>",
+   "intro": [
+    "Las horas de implementación no son acumulables. *Firewall y antimalware incluidos con el hosting de DonDigital.",
+    "Esencial",
+    "Antes 150 €/mes<b>60 €</b> /mes · 3 primeros meses",
+    "Tu web al día y protegida.",
+    "Incluye:",
+    "Para webs que necesitan estar seguras y al día.",
+    "Quiero el Esencial al 60 %",
+    "Crecimiento",
+    "El más elegido",
+    "Antes 279 €/mes<b>111,60 €</b> /mes · 3 primeros meses",
+    "Tu web rápida y en forma.",
+    "Todo lo del Esencial, más:",
+    "Para webs que tienen que cargar rápido y estar impecables.",
+    "Quiero el Crecimiento al 60 %",
+    "Avanzado",
+    "Antes 499 €/mes<b>199,60 €</b> /mes · 3 primeros meses",
+    "Tu web evoluciona y convierte.",
+    "Todo lo del Crecimiento, más:",
+    "Para webs que crecen cada mes con el negocio.",
+    "Quiero el Avanzado al 60 %",
+    "Lo quiero al 60 %",
+    "Black Friday · SEO, marca y protección de datos"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "Actualización de la web, el tema y las extensiones"
+    },
+    {
+     "t": "",
+     "d": "Copia de seguridad"
+    },
+    {
+     "t": "",
+     "d": "Firewall y antimalware (Imunify360)*"
+    },
+    {
+     "t": "",
+     "d": "Verificación en dos pasos (2FA)"
+    },
+    {
+     "t": "",
+     "d": "Monitoreo de seguridad y de caídas"
+    },
+    {
+     "t": "",
+     "d": "Soporte para dudas por email"
+    },
+    {
+     "t": "",
+     "d": "Informe mensual"
+    },
+    {
+     "t": "",
+     "d": "Válido para tiendas online (WooCommerce)"
+    },
+    {
+     "t": "",
+     "d": "1 hora de implementación al mes"
+    },
+    {
+     "t": "",
+     "d": "Optimización de la velocidad de carga"
+    },
+    {
+     "t": "",
+     "d": "Optimización de base de datos"
+    },
+    {
+     "t": "",
+     "d": "Revisión de malware"
+    },
+    {
+     "t": "",
+     "d": "Revisión de enlaces rotos"
+    },
+    {
+     "t": "",
+     "d": "Soporte prioritario por email"
+    },
+    {
+     "t": "",
+     "d": "Diseño de nuevas páginas o secciones (hasta 4 horas al mes)"
+    },
+    {
+     "t": "",
+     "d": "Configuración de pop-ups"
+    },
+    {
+     "t": "",
+     "d": "Integración con email marketing"
+    },
+    {
+     "t": "",
+     "d": "Optimización de seguridad"
+    },
+    {
+     "t": "",
+     "d": "Intermediación con el soporte de hosting, tema y plugins"
+    },
+    {
+     "t": "",
+     "d": "Gestión de pasarelas de pago (Stripe y PayPal)"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Más servicios <em>al 60 %.</em>",
+   "intro": [
+    "Posicionamiento en Google, identidad de marca y Delegado de Protección de Datos con el mismo descuento.",
+    "Posicionamiento SEO",
+    "Antes 350 €/mes<b>140 €</b> /mes · 3 primeros meses",
+    "Para aparecer en Google cuando te buscan.",
+    "Incluye:",
+    "Quiero el SEO al 60 %",
+    "Branding",
+    "Antes 1.500 €<b>600 €</b>",
+    "Una marca que se reconoce a la primera.",
+    "Incluye:",
+    "Quiero mi marca al 60 %",
+    "Servicio DPO",
+    "Antes 475 €/año<b>190 €</b> /año · primer año",
+    "Un Delegado de Protección de Datos certificado para tu empresa.",
+    "Incluye:",
+    "Quiero el DPO al 60 %",
+    "Lo quiero al 60 %"
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "SEO y SEO local (Google Maps)"
+    },
+    {
+     "t": "",
+     "d": "Auditoría y SEO técnico de tu web"
+    },
+    {
+     "t": "",
+     "d": "Estudio de palabras clave"
+    },
+    {
+     "t": "",
+     "d": "Contenidos y mejoras en tus páginas"
+    },
+    {
+     "t": "",
+     "d": "Permanencia mínima de 6 meses"
+    },
+    {
+     "t": "",
+     "d": "Logotipo"
+    },
+    {
+     "t": "",
+     "d": "Identidad visual"
+    },
+    {
+     "t": "",
+     "d": "Manual de marca"
+    },
+    {
+     "t": "",
+     "d": "Nombramiento de un DPD certificado (Esquema AEPD-DPD) ante la AEPD"
+    },
+    {
+     "t": "",
+     "d": "Documentación de protección de datos para tu negocio y tu web"
+    },
+    {
+     "t": "",
+     "d": "Una formación al inicio"
+    },
+    {
+     "t": "",
+     "d": "Notas informativas cada dos meses"
+    },
+    {
+     "t": "",
+     "d": "Marca del Esquema AEPD-DPD"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Así funciona <em>el Black Friday.</em>",
+   "intro": [
+    "El DPO tiene el descuento el primer año. No acumulable con otras ofertas. Se presupuesta aparte lo de siempre: redacción de textos, desplazamientos para grabar, hosting y dominio e inversión en publicidad. Impuestos aparte.",
+    "Lo quiero al 60 %"
+   ],
+   "items": [],
+   "subs": [],
+   "pasos": [
+    {
+     "t": "Hasta el 1 de diciembre",
+     "d": "La oferta vale para lo que se contrate hasta el 1 de diciembre de 2026 a las 23:59."
+    },
+    {
+     "t": "Empieza cuando te venga bien",
+     "d": "Contratas ahora con el precio de Black Friday y acordamos contigo la fecha de inicio."
+    },
+    {
+     "t": "Cuotas mensuales",
+     "d": "En redes, mantenimiento y SEO, el 60 % se aplica a los tres primeros meses. Después, la cuota de siempre."
+    },
+    {
+     "t": "Precio cerrado por escrito",
+     "d": "Te enviamos la propuesta con el precio de Black Friday, lo que incluye y el plazo."
+    }
+   ],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Web, marketing e informática con el mismo equipo",
+   "intro": [
+    "Departamento digital e informático para tu empresa: un solo interlocutor para tu web, tu marketing y tus equipos."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Presupuesto cerrado",
+     "ps": [
+      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+     ]
+    },
+    {
+     "t": "Todo en el mismo equipo",
+     "ps": [
+      "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+     ]
+    },
+    {
+     "t": "Ciberseguridad de verdad",
+     "ps": [
+      "Somos partners de ThreatDown y LastPass."
+     ]
+    },
+    {
+     "t": "Agentes digitalizadores",
+     "ps": [
+      "Adheridos al programa Kit Digital."
+     ]
+    },
+    {
+     "t": "Trato cercano y directo",
+     "ps": [
+      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre el Black Friday.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Hasta cuándo dura el Black Friday de DonDigital?",
+     "a": [
+      "Hasta el 1 de diciembre de 2026 a las 23:59. Lo que se contrate hasta ese día tiene el 60 % de descuento."
+     ]
+    },
+    {
+     "q": "¿Tengo que empezar el proyecto antes del 1 de diciembre?",
+     "a": [
+      "No. Basta con contratarlo antes. La fecha de inicio la acordamos contigo."
+     ]
+    },
+    {
+     "q": "¿Cómo se aplica el descuento en los servicios mensuales?",
+     "a": [
+      "En vídeos para redes sociales, mantenimiento web y SEO, el 60 % se aplica a los tres primeros meses. A partir del cuarto, la cuota de siempre. En el SEO la permanencia mínima es de 6 meses."
+     ]
+    },
+    {
+     "q": "¿El descuento vale para todos los planes?",
+     "a": [
+      "Sí: diseño web, tiendas online, vídeos para redes sociales, mantenimiento web, SEO, branding y Delegado de Protección de Datos, en todos sus planes."
+     ]
+    },
+    {
+     "q": "¿Qué no entra en la oferta?",
+     "a": [
+      "Lo que siempre se presupuesta aparte: redacción de textos, desplazamientos para grabar, hosting y dominio, e inversión en publicidad. No es acumulable con otras ofertas."
+     ]
+    },
+    {
+     "q": "¿Trabajáis con empresas de toda España?",
+     "a": [
+      "Sí. La primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia.",
+      "Lo quiero al 60 %"
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "IA para empresas",
+    "Diseño web",
+    "Tiendas online",
+    "Vídeos para redes sociales",
+    "Black Friday 2026"
+   ]
+  }
+ ]
+}

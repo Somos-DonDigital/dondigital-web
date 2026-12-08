@@ -1,0 +1,130 @@
+{
+ "u": "/calculadora-diseno-web/",
+ "seo": {
+  "t": "Presupuesto de página web: calcula el precio online | DonDigital",
+  "d": "Calcula el presupuesto de tu página web en un minuto: elige páginas, idiomas y extras y mira el precio al momento. Sin IVA, sin sorpresas.",
+  "ogt": "Presupuesto de página web: calcula el precio online | DonDigital",
+  "ogd": "Calcula el presupuesto de tu página web en un minuto: elige páginas, idiomas y extras y mira el precio al momento. Sin IVA, sin sorpresas.",
+  "og": "",
+  "ld": []
+ },
+ "md": "# CONFIGURA EL PRESUPUESTO DE\n TU PÁGINA WEB CORPORATIVA\nNo hacemos «paginitas web». Desarrollamos proyectos digitales: primero definimos tu base, luego diseñamos una web hecha para vender y captar clientes.\n[BOTÓN: Calcula tu presupuesto](#formulario-presu)\nEsencial\nUna web clara, profesional y bien estructurada para presentar tu empresa con coherencia y generar confianza desde el primer momento.\nDesde\n1.900€\nIncluye:\n- Hasta 4 páginas principales (ej: Home, Servicios, Sobre nosotros, Contacto)\n- Diseño responsive (adaptado a móvil y tablet)\n- Estructura estratégica orientada a conversión\n- Integración de formulario de contacto\n- SEO básico inicial\n- Configuración básica de analítica\n\nPara empresas que necesitan una presencia online sólida, profesional y bien organizada.\nCrecimiento\nUna web más completa, pensada para explicar mejor los servicios y facilitar la captación de oportunidades de forma constante.\nDesde\n2.500€\nIncluye todo lo anterior más:\n- Hasta 6 páginas\n- Arquitectura de contenidos optimizada para explicar servicios\n- Optimización UX/UI orientada a conversión\n- Formularios personalizados\n- Integración básica de blog o sección de contenidos\n- Configuración de 1 correo corporativo\n- Ajustes SEO on-page iniciales\n\nPara empresas que quieren que su web sea una herramienta activa de captación.\n[BOTÓN: El más elegido]()\nAvanzado\nUna web preparada para posicionar mejor la marca, comunicar con claridad su propuesta de valor y escalar en el tiempo.\nDesde\n3.300€\nIncluye todo lo anterior más:\n- Hasta 8 páginas o estructura más compleja\n- Definición estratégica de arquitectura web\n- Optimización avanzada de experiencia de usuario (UX)\n- Diseño UI más personalizado\n- Preparación de estructura SEO más completa\n- Configuración de varios correos corporativos\n- Formación básica para autogestión de contenidos\n- Soporte inicial tras publicación\n\nPara empresas que utilizan su web como parte central de su estrategia digital.\nFormulario\nDanos un poco de contexto y afinamos la propuesta.\nCuanto mejor entendamos tu punto de partida, más precisa será la propuesta.\nRápido, claro y al grano.\n## Preguntas frecuentes sobre la calculadora de presupuestos\n#### ¿Este cálculo es definitivo o puede cambiar?\nEs una primera estimación para entender el orden de magnitud del proyecto.\nEl presupuesto final lo ajustamos contigo cuando definimos bien el alcance, tiempos y necesidades reales.\n#### ¿Trabajáis con packs cerrados o todo es a medida?\nTrabajamos sobre una base estructurada, pero siempre adaptada a cada proyecto.\nNo creemos en soluciones estándar para problemas distintos.\n#### ¿Cómo sé qué plan elegir?\nElige el que mejor represente tu punto actual.\nSi dudas entre dos opciones, lo vemos contigo y ajustamos sin problema.\n#### ¿Puedo empezar con algo básico y ampliar después?\nSí.\nLo importante es construir una base bien hecha que permita crecer sin rehacerlo todo más adelante.\n#### ¿Trabajáis con empresas de cualquier tamaño?\nSí.\nLo importante no es el tamaño, sino tener claro que quieres hacer las cosas bien.\n#### ¿Cuánto tardáis en enviar una propuesta final?\nNormalmente en pocos días desde que recibimos tu información.\nQueremos entender bien tu caso antes de darte una cifra cerrada.\n#### ¿Hay compromiso al rellenar el formulario?\nNinguno.\nEs simplemente el primer paso para ver si encajamos.\n#### ¿Y si no tengo claro lo que necesito?\nEs completamente normal.\nTe ayudamos a ordenar ideas y definir qué tiene sentido en tu caso antes de presupuestar.",
+ "h1": "Configura el presupuesto de tu página web corporativa",
+ "intro": "No hacemos «paginitas web». Desarrollamos proyectos digitales: primero definimos tu base, luego diseñamos una web hecha para vender y captar clientes.",
+ "planes": [
+  {
+   "n": "Esencial",
+   "d": "Una web clara, profesional y bien estructurada para presentar tu empresa con coherencia y generar confianza desde el primer momento.",
+   "precio": "1.900€",
+   "incl": "Incluye:",
+   "items": [
+    "Hasta 4 páginas principales (ej: Home, Servicios, Sobre nosotros, Contacto)",
+    "Diseño responsive (adaptado a móvil y tablet)",
+    "Estructura estratégica orientada a conversión",
+    "Integración de formulario de contacto",
+    "SEO básico inicial",
+    "Configuración básica de analítica"
+   ],
+   "pie": "Para empresas que necesitan una presencia online sólida, profesional y bien organizada.",
+   "destacado": false
+  },
+  {
+   "n": "Crecimiento",
+   "d": "Una web más completa, pensada para explicar mejor los servicios y facilitar la captación de oportunidades de forma constante.",
+   "precio": "2.500€",
+   "incl": "Incluye todo lo anterior más:",
+   "items": [
+    "Hasta 6 páginas",
+    "Arquitectura de contenidos optimizada para explicar servicios",
+    "Optimización UX/UI orientada a conversión",
+    "Formularios personalizados",
+    "Integración básica de blog o sección de contenidos",
+    "Configuración de 1 correo corporativo",
+    "Ajustes SEO on-page iniciales"
+   ],
+   "pie": "Para empresas que quieren que su web sea una herramienta activa de captación.",
+   "destacado": true
+  },
+  {
+   "n": "Avanzado",
+   "d": "Una web preparada para posicionar mejor la marca, comunicar con claridad su propuesta de valor y escalar en el tiempo.",
+   "precio": "3.300€",
+   "incl": "Incluye todo lo anterior más:",
+   "items": [
+    "Hasta 8 páginas o estructura más compleja",
+    "Definición estratégica de arquitectura web",
+    "Optimización avanzada de experiencia de usuario (UX)",
+    "Diseño UI más personalizado",
+    "Preparación de estructura SEO más completa",
+    "Configuración de varios correos corporativos",
+    "Formación básica para autogestión de contenidos",
+    "Soporte inicial tras publicación"
+   ],
+   "pie": "Para empresas que utilizan su web como parte central de su estrategia digital.",
+   "destacado": false
+  }
+ ],
+ "formTxt": [
+  "Danos un poco de contexto y afinamos la propuesta.",
+  "Cuanto mejor entendamos tu punto de partida, más precisa será la propuesta.",
+  "Rápido, claro y al grano."
+ ],
+ "faq": [
+  {
+   "q": "¿Este cálculo es definitivo o puede cambiar?",
+   "a": [
+    "Es una primera estimación para entender el orden de magnitud del proyecto.",
+    "El presupuesto final lo ajustamos contigo cuando definimos bien el alcance, tiempos y necesidades reales."
+   ]
+  },
+  {
+   "q": "¿Trabajáis con packs cerrados o todo es a medida?",
+   "a": [
+    "Trabajamos sobre una base estructurada, pero siempre adaptada a cada proyecto.",
+    "No creemos en soluciones estándar para problemas distintos."
+   ]
+  },
+  {
+   "q": "¿Cómo sé qué plan elegir?",
+   "a": [
+    "Elige el que mejor represente tu punto actual.",
+    "Si dudas entre dos opciones, lo vemos contigo y ajustamos sin problema."
+   ]
+  },
+  {
+   "q": "¿Puedo empezar con algo básico y ampliar después?",
+   "a": [
+    "Sí.",
+    "Lo importante es construir una base bien hecha que permita crecer sin rehacerlo todo más adelante."
+   ]
+  },
+  {
+   "q": "¿Trabajáis con empresas de cualquier tamaño?",
+   "a": [
+    "Sí.",
+    "Lo importante no es el tamaño, sino tener claro que quieres hacer las cosas bien."
+   ]
+  },
+  {
+   "q": "¿Cuánto tardáis en enviar una propuesta final?",
+   "a": [
+    "Normalmente en pocos días desde que recibimos tu información.",
+    "Queremos entender bien tu caso antes de darte una cifra cerrada."
+   ]
+  },
+  {
+   "q": "¿Hay compromiso al rellenar el formulario?",
+   "a": [
+    "Ninguno.",
+    "Es simplemente el primer paso para ver si encajamos."
+   ]
+  },
+  {
+   "q": "¿Y si no tengo claro lo que necesito?",
+   "a": [
+    "Es completamente normal.",
+    "Te ayudamos a ordenar ideas y definir qué tiene sentido en tu caso antes de presupuestar."
+   ]
+  }
+ ]
+}

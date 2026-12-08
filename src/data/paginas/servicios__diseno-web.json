@@ -1,0 +1,451 @@
+{
+ "u": "/servicios/diseno-web/",
+ "tipo": "pagina",
+ "seo": {
+  "t": "Diseño web profesional para empresas | DonDigital",
+  "d": "Diseño web para empresas: webs a medida, adaptadas al móvil y preparadas para Google. Te llamamos.",
+  "ogt": "Diseño web profesional para empresas | DonDigital",
+  "ogd": "Diseño web para empresas: webs a medida, adaptadas al móvil y preparadas para Google. Te llamamos.",
+  "og": "https://dondigital.es/wp-content/uploads/2026/06/Encabezado_Servicio_Diseno_Web_DonDigital-1024x393.webp",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Service\",\"@id\":\"https://dondigital.es/servicios/diseno-web/#service\",\"name\":\"Diseño web profesional para empresas\",\"serviceType\":\"Diseño de páginas web\",\"url\":\"https://dondigital.es/servicios/diseno-web/\",\"description\":\"Diseño de páginas web a medida para empresas en WordPress, adaptadas al móvil y con SEO. Planes Esencial, Crecimiento y Avanzado.\",\"provider\":{\"@id\":\"https://dondigital.es/#organization\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"España\"}},{\"@type\":\"FAQPage\",\"@id\":\"https://dondigital.es/servicios/diseno-web/#faq\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Cuánto cuesta una página web profesional?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de las páginas, las funciones y de si redactamos los textos. Tras la videollamada te enviamos la propuesta por escrito con precio cerrado. Si quieres ver rangos de mercado, lo contamos en nuestra guía sobre cuánto cuesta una página web.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto se tarda en hacer una web?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende del tamaño de la web y de cuándo tengamos los textos y las fotos. Te damos el plazo por escrito con la propuesta, antes de empezar.\"}},{\"@type\":\"Question\",\"name\":\"¿Usáis plantillas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Diseñamos cada web para tu marca y te enseñamos el diseño antes de programarlo.\"}},{\"@type\":\"Question\",\"name\":\"¿Podré cambiar los textos yo mismo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Trabajamos con WordPress y te enseñamos a editar textos, fotos y entradas del blog.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué tengo que aportar?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Los textos, las fotos y tu logotipo. Si no tienes textos, los redactamos nosotros.\"}},{\"@type\":\"Question\",\"name\":\"¿La web sale ya posicionada en Google?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sale preparada: estructura, velocidad, títulos y datos estructurados. Para competir por búsquedas concretas hace falta un trabajo de SEO continuo.\"}},{\"@type\":\"Question\",\"name\":\"¿Hacéis rediseños sin perder posiciones?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Revisamos las páginas que ya posicionan y hacemos las redirecciones para no perder tráfico.\"}},{\"@type\":\"Question\",\"name\":\"¿Trabajáis con empresas de toda España?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. La primera reunión es una videollamada y el proyecto se lleva a distancia.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Diseño web profesional para empresas que quieren <em>más clientes.</em>",
+  "lead": "Diseñamos tu web desde cero: rápida, clara en el móvil y preparada para Google. Pensada para que quien entra entienda lo que haces y te pida presupuesto.",
+  "img": "/wp-content/uploads/2026/06/Encabezado_Servicio_Diseno_Web_DonDigital-scaled.webp",
+  "alt": "Portátil y mano sosteniendo un móvil mostrando el servicio de diseño web y desarrollo de DonDigital con tipografía destacada, fotografía realizada por DonDigital."
+ },
+ "secciones": [
+  {
+   "h2": "Una web que trabaja <em>para tu negocio.</em>",
+   "intro": [
+    "No hacemos webs para quedar bien. Hacemos webs que explican tu servicio, generan confianza y convierten visitas en contactos."
+   ],
+   "items": [
+    {
+     "t": "Diseño a medida",
+     "d": "Diseño propio para tu marca, sin plantillas compradas. Lo apruebas antes de programarlo."
+    },
+    {
+     "t": "Adaptada al móvil",
+     "d": "La mayoría de tus visitas llegan desde el móvil: la diseñamos primero para esa pantalla."
+    },
+    {
+     "t": "Preparada para Google",
+     "d": "Estructura, títulos, velocidad y datos estructurados desde el primer día."
+    },
+    {
+     "t": "Contacto a un clic",
+     "d": "Teléfono, WhatsApp y formularios visibles en cada sección."
+    },
+    {
+     "t": "Formularios conectados a tu CRM*IA",
+     "d": "* Cada contacto entra solo en Odoo o en tu programa de gestión, con su origen."
+    },
+    {
+     "t": "Asistente con IA*IA",
+     "d": "* Un asistente que responde dudas frecuentes y recoge datos de contacto fuera de horario."
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Elige tu <em>punto de partida.</em>",
+   "intro": [
+    "Tres planes pensados para empresas. Tras la videollamada te enviamos la propuesta con precio cerrado y plazo.",
+    "Esencial",
+    "Precio<b>A medida</b>",
+    "Una web clara y profesional para presentar tu empresa y generar confianza.",
+    "Incluye:",
+    "Quiero el plan Esencial",
+    "Crecimiento",
+    "El más elegido",
+    "Precio<b>A medida</b>",
+    "Una web más completa para explicar tus servicios y captar contactos cada semana.",
+    "Todo lo del Esencial, más:",
+    "Quiero el plan Crecimiento",
+    "Avanzado",
+    "Precio<b>A medida</b>",
+    "Una web preparada para posicionar tu marca y crecer con tu negocio.",
+    "Todo lo del Crecimiento, más:",
+    "Quiero el plan Avanzado",
+    "←",
+    "Se presupuesta aparte: redacción de textos, páginas extra, reservas online, logotipo, tienda online, hosting y dominio."
+   ],
+   "items": [
+    {
+     "t": "",
+     "d": "Hasta 4 páginas"
+    },
+    {
+     "t": "",
+     "d": "Diseño adaptado a móvil y tablet"
+    },
+    {
+     "t": "",
+     "d": "Estructura orientada a conversión"
+    },
+    {
+     "t": "",
+     "d": "Formulario de contacto"
+    },
+    {
+     "t": "",
+     "d": "SEO básico inicial"
+    },
+    {
+     "t": "",
+     "d": "Analítica configurada"
+    },
+    {
+     "t": "",
+     "d": "Hasta 6 páginas"
+    },
+    {
+     "t": "",
+     "d": "Arquitectura de contenidos por servicio"
+    },
+    {
+     "t": "",
+     "d": "Formularios personalizados"
+    },
+    {
+     "t": "",
+     "d": "Blog o sección de noticias"
+    },
+    {
+     "t": "",
+     "d": "1 correo corporativo"
+    },
+    {
+     "t": "",
+     "d": "Ajustes SEO on-page"
+    },
+    {
+     "t": "",
+     "d": "Hasta 8 páginas o estructura más compleja"
+    },
+    {
+     "t": "",
+     "d": "Arquitectura web estratégica"
+    },
+    {
+     "t": "",
+     "d": "Diseño de interfaz más personalizado"
+    },
+    {
+     "t": "",
+     "d": "Varios correos corporativos"
+    },
+    {
+     "t": "",
+     "d": "Formación para gestionar los contenidos"
+    },
+    {
+     "t": "",
+     "d": "Soporte tras la publicación"
+    }
+   ],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Webs para empresas <em>que venden servicios.</em>",
+   "intro": [
+    "Cada sector tiene su forma de decidir. Lo tenemos en cuenta en el diseño y en los textos."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Despachos y consultoras",
+     "ps": [
+      "Abogados, asesorías e ingenieros: confianza, especialidades y contacto directo."
+     ]
+    },
+    {
+     "t": "Clínicas y centros de salud",
+     "ps": [
+      "Servicios claros, equipo y cita previa sin llamadas."
+     ]
+    },
+    {
+     "t": "Hostelería y turismo",
+     "ps": [
+      "Carta, reservas y fotos que abren el apetito, también en temporada alta."
+     ]
+    },
+    {
+     "t": "Industria y alquiler",
+     "ps": [
+      "Catálogo técnico, fichas de producto y solicitud de presupuesto."
+     ]
+    },
+    {
+     "t": "Comercio local",
+     "ps": [
+      "Horarios, ubicación, productos y WhatsApp a mano."
+     ]
+    },
+    {
+     "t": "Asociaciones y federaciones",
+     "ps": [
+      "Noticias, inscripciones y pagos online.",
+      "Cuéntanos tu proyecto"
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Del rediseño <em>al primer puesto.</em>",
+   "intro": [
+    "N.º 1",
+    "en Google para su búsqueda principal"
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Rentmacon · alquiler de maquinaria en Estepona",
+     "ps": [
+      "Rediseñamos su web con un catálogo claro y fichas preparadas para posicionar. Hoy es la primera opción en Google cuando buscan alquiler de maquinaria en su zona y seguimos ampliando el catálogo.",
+      "Asador Guillén",
+      "· web de restaurante en Barbate",
+      "Federación de Pádel de Ceuta",
+      "· logotipo, web y pagos online",
+      "Greennap CBD",
+      "· tienda online",
+      "Obimasa",
+      "· web y contenido visual"
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Webs que hemos <em>diseñado.</em>",
+   "intro": [
+    "Una muestra de los proyectos de diseño web y marca que hemos hecho para empresas de distintos sectores.",
+    "Rentmacon",
+    "Alquiler de maquinaria · Estepona",
+    "Diseño web, catálogo y SEO",
+    "Greennap",
+    "Tienda online de CBD",
+    "Branding, packaging, tienda online y SEO",
+    "Federación de Pádel de Ceuta",
+    "Web de la federación",
+    "Diseño web, torneos e inscripciones con pago online",
+    "Joyería Natalia",
+    "Joyería",
+    "Diseño web y SEO",
+    "Obimasa",
+    "Obras e infraestructuras",
+    "Diseño web, fotos y vídeo",
+    "Quiero una web así"
+   ],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [
+    {
+     "alt": "Web de Rentmacon, alquiler de maquinaria en Estepona, diseñada por DonDigital",
+     "src": "/wp-content/uploads/2026/11/proyecto-web-rentmacon.avif"
+    },
+    {
+     "alt": "Proyecto Greennap CBD: branding, packaging, diseño web y SEO",
+     "src": "/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp"
+    },
+    {
+     "alt": "Web de la Federación de Pádel de Ceuta diseñada por DonDigital, con torneos e inscripciones",
+     "src": "/wp-content/uploads/2026/11/proyecto-web-federacion-padel-ceuta.avif"
+    },
+    {
+     "alt": "Proyecto Joyería Natalia: diseño web y SEO",
+     "src": "/wp-content/uploads/2026/10/proyecto-joyeria-natalia-dondigital.webp"
+    },
+    {
+     "alt": "Proyecto Obimasa: diseño web, sesión de fotos y producción audiovisual",
+     "src": "/wp-content/uploads/2026/10/proyecto-obimasa-dondigital.webp"
+    }
+   ],
+   "botones": []
+  },
+  {
+   "h2": "Tu web en cuatro pasos. <em>Tú solo apruebas.</em>",
+   "intro": [
+    "1. 01Videollamada de 15 minutosNos cuentas tu negocio, tus clientes y lo que necesitas.",
+    "2. 02Propuesta por escritoEstructura, plan, precio cerrado y plazo. Sin sorpresas.",
+    "3. 03Diseño y desarrolloTe enseñamos el diseño, lo ajustamos contigo y lo programamos.",
+    "4. 04Publicación y formaciónLa publicamos, la conectamos a Google y te enseñamos a usarla.",
+    "El plazo depende del tamaño de la web y te lo damos por escrito con la propuesta."
+   ],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "La web también <em>trabaja fuera de horario.</em>",
+   "intro": [
+    "Añadimos IA donde ahorra tiempo de verdad, siempre revisada por nuestro equipo."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Asistente para tus clientes",
+     "ps": [
+      "Responde las dudas frecuentes con la información de tu empresa y te pasa los datos de quien quiere presupuesto."
+     ]
+    },
+    {
+     "t": "Contactos directos al CRM",
+     "ps": [
+      "Formularios y WhatsApp entran solos en Odoo con su origen: sabes qué anuncio o página te trae clientes."
+     ]
+    },
+    {
+     "t": "Textos preparados para buscadores e IA",
+     "ps": [
+      "Redactamos con estructura de preguntas y respuestas para que Google y ChatGPT entiendan qué haces.",
+      "¿Quieres ir más allá? Mira <a href=\"/inteligencia-artificial-para-empresas/\">IA para empresas</a>."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Un solo equipo <em>para tu web, tu marketing y tu informática.</em>",
+   "intro": [
+    "Somos el departamento digital e informático de empresas de toda España. Tu web no se queda sola cuando se publica."
+   ],
+   "items": [],
+   "subs": [
+    {
+     "t": "Presupuesto cerrado por escrito",
+     "ps": [
+      "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
+     ]
+    },
+    {
+     "t": "Partners de ThreatDown y LastPass",
+     "ps": [
+      "Seguridad y gestión de contraseñas con fabricantes de referencia."
+     ]
+    },
+    {
+     "t": "Delegado de Protección de Datos certificado",
+     "ps": [
+      "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
+     ]
+    },
+    {
+     "t": "Agentes digitalizadores del Kit Digital",
+     "ps": [
+      "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
+     ]
+    },
+    {
+     "t": "Odoo en nuestro día a día",
+     "ps": [
+      "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
+     ]
+    },
+    {
+     "t": "5,0 en Google",
+     "ps": [
+      "49 opiniones de clientes que ya han trabajado con nosotros."
+     ]
+    }
+   ],
+   "pasos": [],
+   "faq": [],
+   "imgs": [],
+   "botones": []
+  },
+  {
+   "h2": "Lo que nos preguntan <em>sobre diseño web.</em>",
+   "intro": [],
+   "items": [],
+   "subs": [],
+   "pasos": [],
+   "faq": [
+    {
+     "q": "¿Cuánto cuesta una página web profesional?",
+     "a": [
+      "Depende de las páginas, las funciones y de si redactamos los textos. Tras la videollamada te enviamos la propuesta por escrito con precio cerrado. Si quieres ver rangos de mercado, lo contamos en nuestra guía sobre cuánto cuesta una página web."
+     ]
+    },
+    {
+     "q": "¿Cuánto se tarda en hacer una web?",
+     "a": [
+      "Depende del tamaño de la web y de cuándo tengamos los textos y las fotos. Te damos el plazo por escrito con la propuesta, antes de empezar."
+     ]
+    },
+    {
+     "q": "¿Usáis plantillas?",
+     "a": [
+      "No. Diseñamos cada web para tu marca y te enseñamos el diseño antes de programarlo."
+     ]
+    },
+    {
+     "q": "¿Podré cambiar los textos yo mismo?",
+     "a": [
+      "Sí. Trabajamos con WordPress y te enseñamos a editar textos, fotos y entradas del blog."
+     ]
+    },
+    {
+     "q": "¿Qué tengo que aportar?",
+     "a": [
+      "Los textos, las fotos y tu logotipo. Si no tienes textos, los redactamos nosotros."
+     ]
+    },
+    {
+     "q": "¿La web sale ya posicionada en Google?",
+     "a": [
+      "Sale preparada: estructura, velocidad, títulos y datos estructurados. Para competir por búsquedas concretas hace falta un trabajo de SEO continuo."
+     ]
+    },
+    {
+     "q": "¿Hacéis rediseños sin perder posiciones?",
+     "a": [
+      "Sí. Revisamos las páginas que ya posicionan y hacemos las redirecciones para no perder tráfico."
+     ]
+    },
+    {
+     "q": "¿Trabajáis con empresas de toda España?",
+     "a": [
+      "Sí. La primera reunión es una videollamada y el proyecto se lleva a distancia."
+     ]
+    }
+   ],
+   "imgs": [],
+   "botones": [],
+   "rel": [
+    "Tiendas online",
+    "Mantenimiento web",
+    "Posicionamiento SEO",
+    "IA para empresas"
+   ]
+  }
+ ]
+}
