@@ -38,3 +38,9 @@
 - Menú y pie con los 16 servicios (antes faltaban Diseño web WordPress, Ecommerce a medida, Mantenimiento WordPress, Marketing digital, Ciberseguridad y Vídeos para redes), desde una lista única en src/data/servicios.js.
 - El modal de presupuesto incluye Mantenimiento web y Digitalización y Odoo, y se abre con el servicio de la página ya elegido.
 - Opiniones en un componente común (home y servicios).
+
+## Fotos del hero y versión móvil de servicios
+- Previa: las 9 fotos de cabecera de la web actual se sirven locales en el artefacto (su CSP bloquea imágenes remotas). En producción siguen en /wp-content del hosting.
+- Móvil: el hero enseña la cifra y la ventaja sobre la foto (más pequeñas) y pasa a cuadrado en pantallas estrechas.
+- Móvil: planes y opiniones se deslizan en horizontal (clase `.carril`) en vez de apilarse.
+- Móvil: en los pasos, el número va junto al título para ahorrar alto.

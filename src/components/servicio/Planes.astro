@@ -11,7 +11,7 @@ import Icono from '../Icono.astro';
 interface Props { planes: any[]; gris?: boolean; servicio?: string }
 const { planes, gris = false, servicio = '' } = Astro.props;
 ---
-<div class:list={['grid items-stretch gap-4 max-lg:grid-cols-1', planes.length === 2 ? 'grid-cols-2' : 'grid-cols-3']}>
+<div class:list={['carril grid items-stretch gap-4', planes.length === 2 ? 'grid-cols-2' : 'grid-cols-3']}>
   {planes.map((x) => (
     <article class:list={['flex flex-col gap-3.5 rounded-xl p-[clamp(28px,2.6vw,40px)]', x.dest ? 'bg-azul text-white' : gris ? 'bg-white' : 'bg-gris']} data-r>
       <div class="flex flex-wrap items-center justify-between gap-3">

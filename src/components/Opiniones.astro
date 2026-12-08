@@ -16,7 +16,7 @@ const { h2 = 'Lo que dicen <em>nuestros clientes.</em>' } = Astro.props;
     <span><span class="estrellas" aria-hidden="true">★★★★★</span><span class="block text-[15px] text-tinta-2">{EMPRESA.resenas.total} opiniones en Google</span></span>
   </div>
 </div>
-<div class="rejilla rejilla--3">
+<div class="rejilla rejilla--3 carril">
   {OPINIONES.map((o) => (
     <figure class="caja flex flex-col gap-[18px]" data-r>
       <span class="estrellas" aria-hidden="true">★★★★★</span>

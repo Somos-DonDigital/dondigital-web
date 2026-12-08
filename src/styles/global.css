@@ -338,3 +338,16 @@
 .swal2-styled.swal2-cancel { background: #fff !important; color: var(--color-tinta) !important; border: 1px solid var(--color-linea) !important; }
 .swal2-validation-message { border-radius: var(--radius-s) !important; }
 .swal-ancho.swal2-popup { width: min(760px, 94vw) !important; }
+
+/* Carril en móvil: las tarjetas (planes, opiniones) pasan de apilarse a deslizarse
+   en horizontal con imán, dejando ver el borde de la siguiente. Va fuera de las
+   capas para ganar a las utilidades de rejilla (grid, grid-cols-*). */
+@media (max-width: 900px) {
+  .carril {
+    display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
+    margin-inline: calc(var(--margen) * -1); padding-inline: var(--margen);
+    scroll-padding-inline: var(--margen); scrollbar-width: none; overscroll-behavior-x: contain;
+  }
+  .carril::-webkit-scrollbar { display: none; }
+  .carril > * { flex: 0 0 min(86%, 420px); scroll-snap-align: start; }
+}
