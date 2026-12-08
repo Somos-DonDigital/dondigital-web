@@ -191,30 +191,30 @@ const mascaraCinta = '[mask-image:linear-gradient(90deg,transparent,#000_6%,#000
   {/* DPO: «cumplir la ley de protección de datos» y «contratar DPO», con enlaces a las guías de obligación y del servicio;
       «desde 475 € al año» (nunca precio cerrado) */}
   <section class="sec sec--gris" id="dpo" aria-labelledby="t-dpo">
-    <div class="wrap grid grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] items-center gap-[clamp(40px,5vw,96px)] max-xl:grid-cols-1">
-      <div data-r>
-        <h2 id="t-dpo" class="h2">¿Tu empresa cumple la ley de protección de datos? <em>Si no, la AEPD puede sancionarte.</em></h2>
-        <p class="lead mt-6 max-w-[540px]">Nombramos tu Delegado de Protección de Datos (DPO) y dejamos tu empresa y tu web en regla con el RGPD.</p>
-        <a class="mt-8 inline-flex items-center gap-2 font-semibold text-azul underline-offset-4 hover:underline" href={`${B}es-obligatorio-delegado-proteccion-datos/`}>¿Es obligatorio el DPO en tu empresa? <Icono n="flecha" t={18} grosor={2} /></a>
+    <div class="wrap">
+      <div class="mx-auto grid max-w-[920px] justify-items-center text-center" data-r>
+        <span class="grid size-[clamp(150px,13vw,196px)] place-items-center rounded-full bg-azul">
+          <img class="size-[84%]" src={`${B}img/aepd.webp`} width="296" height="296" alt="Esquema de certificación de Delegados de Protección de Datos de la AEPD (Esquema AEPD-DPD)" loading="lazy" />
+        </span>
+        <h2 id="t-dpo" class="h2 mt-10">¿Tu empresa cumple la ley de protección de datos? <em>Si no, la AEPD puede sancionarte.</em></h2>
+        <p class="lead mt-6 max-w-[620px]">Nombramos tu Delegado de Protección de Datos (DPO), certificado por el Esquema AEPD-DPD, y dejamos tu empresa y tu web en regla con el RGPD.</p>
       </div>
-      <article class="grid gap-5 rounded-xl bg-azul p-[clamp(28px,3.4vw,48px)] text-white" data-r>
-        <div class="flex items-center justify-between gap-6">
-          <div>
-            <h3 class="h3">Delegado de Protección de Datos</h3>
-            <p class="mt-3"><small class="block text-[13px] text-white/75">Desde</small><span class="d text-[clamp(44px,4vw,64px)] leading-none tracking-[-0.04em] tabular-nums">475 €</span><small class="mt-1 block text-[13px] text-white/75">al año</small></p>
-          </div>
-          <img class="size-[clamp(80px,7.5vw,112px)] flex-none" src={`${B}img/aepd.webp`} width="296" height="296" alt="Esquema de certificación de Delegados de Protección de Datos de la AEPD (Esquema AEPD-DPD)" loading="lazy" />
+      <article class="mt-[clamp(40px,4vw,64px)] grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-[clamp(24px,3.4vw,56px)] rounded-xl bg-white p-[clamp(28px,3vw,44px)] max-xl:grid-cols-1" data-r>
+        <div>
+          <h3 class="text-[17px] font-semibold">Delegado de Protección de Datos</h3>
+          <p class="mt-2"><small class="block text-[13px] text-tinta-2">Desde</small><span class="d text-[clamp(44px,4vw,60px)] leading-none tracking-[-0.04em] tabular-nums text-azul">475 €</span><small class="mt-1 block text-[13px] text-tinta-2">al año</small></p>
         </div>
-        <ul class="grid gap-2.5 border-t border-white/30 pt-5 text-[15px]">
-          {['DPO certificado por el Esquema AEPD-DPD', 'Nombramiento ante la AEPD', 'Documentación RGPD para tu negocio y tu web'].map((t) => (
-            <li class="flex items-start gap-2.5"><Icono n="check" t={16} grosor={2.2} class="mt-1 flex-none" /><span>{t}</span></li>
+        <ul class="grid gap-2.5 border-l border-linea pl-[clamp(24px,3.4vw,56px)] text-[16px] max-xl:border-l-0 max-xl:border-t max-xl:pt-6 max-xl:pl-0">
+          {['DPO certificado y nombramiento ante la AEPD', 'Documentación RGPD para tu negocio y tu web', 'Sello del Esquema AEPD-DPD para tu web'].map((t) => (
+            <li class="flex items-start gap-3"><span class="mt-0.5 grid size-6 flex-none place-items-center rounded-full bg-azul text-white"><Icono n="check" t={14} grosor={2.4} /></span>{t}</li>
           ))}
         </ul>
-        <div class="flex flex-wrap items-center gap-x-5 gap-y-3 pt-2">
-          <button class="btn btn--blanco" type="button" data-accion="presupuesto" data-servicio="Protección de datos (DPO)">Contratar mi DPO</button>
-          <span class="text-[15px] text-white/75">o llámanos al <a class="font-bold text-white" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+        <div class="grid justify-items-start gap-3">
+          <button class="btn btn--azul" type="button" data-accion="presupuesto" data-servicio="Protección de datos (DPO)">Contratar mi DPO</button>
+          <span class="text-[15px] text-tinta-2">o llámanos al <a class="font-bold text-tinta" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
         </div>
       </article>
+      <p class="mt-8 text-center"><a class="inline-flex items-center gap-2 font-semibold text-azul underline-offset-4 hover:underline" href={`${B}es-obligatorio-delegado-proteccion-datos/`}>¿Es obligatorio el DPO en tu empresa? <Icono n="flecha" t={18} grosor={2} /></a></p>
     </div>
   </section>
 
