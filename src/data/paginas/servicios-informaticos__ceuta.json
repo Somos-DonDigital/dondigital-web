@@ -1,6 +1,6 @@
 {
  "u": "/servicios-informaticos/ceuta/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Mantenimiento informático en Ceuta para empresas | DonDigital",
   "d": "Empresa de informática en Ceuta: mantenimiento de ordenadores, servidores y NAS, copias de seguridad, antivirus ThreatDown y soporte remoto y en persona.",
@@ -14,236 +14,308 @@
  "hero": {
   "h1": "Mantenimiento informático en Ceuta para empresas que no pueden permitirse parar.",
   "lead": "Somos tu departamento de informática en Ceuta: equipos al día, copias de seguridad, antivirus y soporte remoto y en persona cuando algo falla.",
-  "img": "",
-  "alt": ""
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#planes"
+   }
+  ],
+  "img": "/wp-content/uploads/2026/11/soporte-informatico-empresas.webp",
+  "alt": "Técnico de soporte informático ayudando a una clienta frente al ordenador",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "Se nos ha caído el correo y no podemos trabajar.",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Nos conectamos en remoto y lo resolvemos.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "49 opiniones en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Soporte por teléfono y ticket",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "",
    "h2": "Tu informática en Ceuta, <em>con soporte en persona.</em>",
    "intro": [
     "Somos una empresa de Ceuta: resolvemos en remoto lo que se puede y vamos a tu oficina cuando hace falta."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Visitas en Ceuta",
-     "d": "Nos desplazamos a tu negocio para instalaciones, averías y revisiones."
-    },
-    {
-     "t": "Soporte remoto",
-     "d": "La mayoría de incidencias se resuelven en minutos, sin esperar a una visita."
-    },
-    {
-     "t": "Equipos, NAS y redes",
-     "d": "Ordenadores, servidores, NAS, wifi e impresoras de tu oficina."
-    },
-    {
-     "t": "Para empresas, clínicas y asociaciones",
-     "d": "Trabajamos con comercios, despachos, centros y asociaciones de la ciudad."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Visitas en Ceuta",
+       "d": "Nos desplazamos a tu negocio para instalaciones, averías y revisiones.",
+       "ia": false
+      },
+      {
+       "t": "Soporte remoto",
+       "d": "La mayoría de incidencias se resuelven en minutos, sin esperar a una visita.",
+       "ia": false
+      },
+      {
+       "t": "Equipos, NAS y redes",
+       "d": "Ordenadores, servidores, NAS, wifi e impresoras de tu oficina.",
+       "ia": false
+      },
+      {
+       "t": "Para empresas, clínicas y asociaciones",
+       "d": "Trabajamos con comercios, despachos, centros y asociaciones de la ciudad.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "planes"
   },
   {
+   "fondo": "gris",
    "h2": "Tu informática al día, <em>sin sustos.</em>",
    "intro": [
     "Mantenimiento preventivo para que los problemas no lleguen, y soporte rápido para cuando llegan."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Mantenimiento preventivo",
-     "d": "Actualizaciones, limpieza y revisión de ordenadores, servidores y NAS."
-    },
-    {
-     "t": "Copias de seguridad",
-     "d": "Copias automáticas y comprobadas de tus datos, también fuera de la oficina."
-    },
-    {
-     "t": "Antivirus ThreatDown",
-     "d": "Protección profesional gestionada en todos tus equipos."
-    },
-    {
-     "t": "Redes, wifi e impresoras",
-     "d": "Que todo esté conectado y funcione."
-    },
-    {
-     "t": "Soporte remoto y presencial",
-     "d": "Resolvemos en remoto y, cuando hace falta, vamos en persona."
-    },
-    {
-     "t": "Correo corporativo",
-     "d": "Cuentas y correo de empresa configurados y seguros."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Mantenimiento preventivo",
+       "d": "Actualizaciones, limpieza y revisión de ordenadores, servidores y NAS.",
+       "ia": false
+      },
+      {
+       "t": "Copias de seguridad",
+       "d": "Copias automáticas y comprobadas de tus datos, también fuera de la oficina.",
+       "ia": false
+      },
+      {
+       "t": "Antivirus ThreatDown",
+       "d": "Protección profesional gestionada en todos tus equipos.",
+       "ia": false
+      },
+      {
+       "t": "Redes, wifi e impresoras",
+       "d": "Que todo esté conectado y funcione.",
+       "ia": false
+      },
+      {
+       "t": "Soporte remoto y presencial",
+       "d": "Resolvemos en remoto y, cuando hace falta, vamos en persona.",
+       "ia": false
+      },
+      {
+       "t": "Correo corporativo",
+       "d": "Cuentas y correo de empresa configurados y seguros.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "",
    "h2": "Elige lo que necesita <em>tu empresa.</em>",
    "intro": [
     "Desde el mantenimiento mensual hasta un proyecto puntual."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Mantenimiento mensual",
-     "ps": [
-      "Una cuota para tener tus equipos cuidados y soporte cuando lo necesitas."
-     ]
-    },
-    {
-     "t": "Protección de datos",
-     "ps": [
-      "Cumple el RGPD con un Delegado de Protección de Datos certificado."
-     ]
-    },
-    {
-     "t": "Ciberseguridad",
-     "ps": [
-      "Antivirus, correo seguro y formación contra el fraude."
-     ]
-    },
-    {
-     "t": "Digitalización y Odoo",
-     "ps": [
-      "Procesos, facturación y gestión de tu empresa en digital."
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Mantenimiento mensual",
+       "d": "Una cuota para tener tus equipos cuidados y soporte cuando lo necesitas."
+      },
+      {
+       "t": "Protección de datos",
+       "d": "Cumple el RGPD con un Delegado de Protección de Datos certificado."
+      },
+      {
+       "t": "Ciberseguridad",
+       "d": "Antivirus, correo seguro y formación contra el fraude."
+      },
+      {
+       "t": "Digitalización y Odoo",
+       "d": "Procesos, facturación y gestión de tu empresa en digital."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "azul",
    "h2": "Tu informática en buenas manos <em>en cuatro pasos.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [
+   "bloques": [
     {
-     "t": "Videollamada de 15 minutos",
-     "d": "Nos cuentas cuántos equipos tienes y qué te preocupa."
-    },
-    {
-     "t": "Revisión y propuesta",
-     "d": "Revisamos tu situación y te enviamos la propuesta con precio cerrado."
-    },
-    {
-     "t": "Puesta a punto",
-     "d": "Actualizamos, protegemos y dejamos las copias funcionando."
-    },
-    {
-     "t": "Mantenimiento",
-     "d": "Revisiones periódicas y soporte cuando algo falla."
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Nos cuentas cuántos equipos tienes y qué te preocupa."
+      },
+      {
+       "t": "Revisión y propuesta",
+       "d": "Revisamos tu situación y te enviamos la propuesta con precio cerrado."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Actualizamos, protegemos y dejamos las copias funcionando."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Revisiones periódicas y soporte cuando algo falla."
+      }
+     ]
     }
    ],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "azul",
    "h2": "Tu empresa de informática en Ceuta",
    "intro": [
     "Informática, web, marketing y protección de datos con el mismo equipo. Un solo número al que llamar cuando algo no funciona."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Estamos en Ceuta",
-     "ps": [
-      "Trabajamos en remoto y vamos a tu oficina cuando hace falta."
-     ]
-    },
-    {
-     "t": "Prevención antes que avería",
-     "ps": [
-      "Revisiones periódicas para que los problemas no lleguen."
-     ]
-    },
-    {
-     "t": "Copias que funcionan",
-     "ps": [
-      "Comprobamos que tus datos se pueden recuperar."
-     ]
-    },
-    {
-     "t": "Antivirus profesional",
-     "ps": [
-      "ThreatDown gestionado en todos tus equipos."
-     ]
-    },
-    {
-     "t": "Trato cercano y directo",
-     "ps": [
-      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Estamos en Ceuta",
+       "d": "Trabajamos en remoto y vamos a tu oficina cuando hace falta."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisiones periódicas para que los problemas no lleguen."
+      },
+      {
+       "t": "Copias que funcionan",
+       "d": "Comprobamos que tus datos se pueden recuperar."
+      },
+      {
+       "t": "Antivirus profesional",
+       "d": "ThreatDown gestionado en todos tus equipos."
+      },
+      {
+       "t": "Trato cercano y directo",
+       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
    "h2": "Lo que nos preguntan <em>sobre informática en Ceuta.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "bloques": [
     {
-     "q": "¿Sois una empresa de Ceuta?",
-     "a": [
-      "Sí. DonDigital es una empresa de Ceuta que trabaja en digital, sin oficina abierta al público. Puedes llamarnos al 856 30 85 62 o escribirnos por WhatsApp."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Sois una empresa de Ceuta?",
+       "a": [
+        "Sí. DonDigital es una empresa de Ceuta que trabaja en digital, sin oficina abierta al público. Puedes llamarnos al 856 30 85 62 o escribirnos por WhatsApp."
+       ]
+      },
+      {
+       "q": "¿Venís a nuestra oficina en Ceuta?",
+       "a": [
+        "Sí. Resolvemos en remoto todo lo que se puede y, cuando hace falta, vamos en persona a tu negocio en Ceuta."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta el mantenimiento informático para empresas?",
+       "a": [
+        "Depende del número de equipos, servidores y del soporte que necesites. Tras revisar tu situación te enviamos la propuesta por escrito con una cuota cerrada."
+       ]
+      },
+      {
+       "q": "¿Qué antivirus usáis?",
+       "a": [
+        "ThreatDown (de Malwarebytes), un antivirus profesional que gestionamos de forma centralizada en todos tus equipos."
+       ]
+      },
+      {
+       "q": "¿Hacéis copias de seguridad fuera de la oficina?",
+       "a": [
+        "Sí. Configuramos copias automáticas en tu NAS o servidor y una copia fuera de la oficina, y comprobamos que se pueden recuperar."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Venís a nuestra oficina en Ceuta?",
-     "a": [
-      "Sí. Resolvemos en remoto todo lo que se puede y, cuando hace falta, vamos en persona a tu negocio en Ceuta."
-     ]
-    },
-    {
-     "q": "¿Cuánto cuesta el mantenimiento informático para empresas?",
-     "a": [
-      "Depende del número de equipos, servidores y del soporte que necesites. Tras revisar tu situación te enviamos la propuesta por escrito con una cuota cerrada."
-     ]
-    },
-    {
-     "q": "¿Qué antivirus usáis?",
-     "a": [
-      "ThreatDown (de Malwarebytes), un antivirus profesional que gestionamos de forma centralizada en todos tus equipos."
-     ]
-    },
-    {
-     "q": "¿Hacéis copias de seguridad fuera de la oficina?",
-     "a": [
-      "Sí. Configuramos copias automáticas en tu NAS o servidor y una copia fuera de la oficina, y comprobamos que se pueden recuperar."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Agencia de marketing digital en Ceuta",
+       "h": "/agencia-marketing-digital-ceuta/"
+      },
+      {
+       "t": "Mantenimiento informático para empresas",
+       "h": "/servicios-informaticos/"
+      },
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Delegado de Protección de Datos",
+       "h": "/delegado-proteccion-datos/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Agencia de marketing digital en Ceuta",
-    "Mantenimiento informático para empresas",
-    "Ciberseguridad",
-    "Delegado de Protección de Datos",
-    "Informática en Ceuta"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué te falla <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

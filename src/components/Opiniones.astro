@@ -1,0 +1,27 @@
+---
+/**
+ * Opiniones de Google: cabecera con la nota media y tres opiniones en cajas.
+ * Va dentro de una sección (la pone quien lo usa: home y páginas de servicio).
+ * h2: titular en HTML (con <em> para la parte en gris).
+ */
+import { EMPRESA } from '../data/empresa.js';
+import { OPINIONES } from '../data/opiniones.js';
+interface Props { h2?: string }
+const { h2 = 'Lo que dicen <em>nuestros clientes.</em>' } = Astro.props;
+---
+<div class="cabeza" data-r>
+  <div class="cabeza__titulo"><h2 class="h2" set:html={h2} /></div>
+  <div class="cabeza__lateral flex items-center gap-[18px]">
+    <span class="d text-[clamp(64px,6vw,96px)] leading-[0.9] tracking-[-0.05em]">{EMPRESA.resenas.mediaVisible}</span>
+    <span><span class="estrellas" aria-hidden="true">★★★★★</span><span class="block text-[15px] text-tinta-2">{EMPRESA.resenas.total} opiniones en Google</span></span>
+  </div>
+</div>
+<div class="rejilla rejilla--3">
+  {OPINIONES.map((o) => (
+    <figure class="caja flex flex-col gap-[18px]" data-r>
+      <span class="estrellas" aria-hidden="true">★★★★★</span>
+      <blockquote class="text-[clamp(18px,1.35vw,21px)] leading-[1.5] tracking-[-0.01em]">«{o.t}»</blockquote>
+      <figcaption class="mt-auto pt-2 text-[15px]"><b>{o.a}</b><span class="block text-[14px] text-tinta-2">{o.s}</span></figcaption>
+    </figure>
+  ))}
+</div>

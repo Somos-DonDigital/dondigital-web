@@ -1,6 +1,6 @@
 {
  "u": "/digitalizacion-de-empresas/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Digitalización de empresas: Odoo, procesos y automatización | DonDigital",
   "d": "Digitalización de empresas con Odoo (CRM, facturación, inventario), automatización y documentos en la nube.",
@@ -14,213 +14,250 @@
  "hero": {
   "h1": "Digitalización de empresas: procesos, Odoo y automatización que te ahorran tiempo.",
   "lead": "Ordenamos cómo trabaja tu empresa y lo llevamos a herramientas digitales: CRM, facturación, inventario y documentos, con formación para tu equipo.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#planes"
+   }
+  ],
   "img": "",
-  "alt": ""
+  "alt": "",
+  "chips": []
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Menos papeles, <em>más tiempo para vender.</em>",
    "intro": [
     "Empezamos por entender cómo trabajas y digitalizamos lo que más tiempo te quita."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Diagnóstico",
-     "d": "Analizamos tus procesos y detectamos qué automatizar primero."
-    },
-    {
-     "t": "Odoo",
-     "d": "Implantación y personalización de Odoo: CRM, ventas, facturación, inventario e informes."
-    },
-    {
-     "t": "Automatización",
-     "d": "Tareas repetitivas que se hacen solas: avisos, correos, documentos."
-    },
-    {
-     "t": "Documentos en la nube",
-     "d": "Archivos ordenados, compartidos y con copia de seguridad."
-    },
-    {
-     "t": "Formación",
-     "d": "Tu equipo aprende a usar las herramientas desde el primer día."
-    },
-    {
-     "t": "Soporte continuo",
-     "d": "Seguimos contigo para ajustar lo que haga falta."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Diagnóstico",
+       "d": "Analizamos tus procesos y detectamos qué automatizar primero.",
+       "ia": false
+      },
+      {
+       "t": "Odoo",
+       "d": "Implantación y personalización de Odoo: CRM, ventas, facturación, inventario e informes.",
+       "ia": false
+      },
+      {
+       "t": "Automatización",
+       "d": "Tareas repetitivas que se hacen solas: avisos, correos, documentos.",
+       "ia": false
+      },
+      {
+       "t": "Documentos en la nube",
+       "d": "Archivos ordenados, compartidos y con copia de seguridad.",
+       "ia": false
+      },
+      {
+       "t": "Formación",
+       "d": "Tu equipo aprende a usar las herramientas desde el primer día.",
+       "ia": false
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Seguimos contigo para ajustar lo que haga falta.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "planes"
   },
   {
+   "fondo": "",
    "h2": "Lo que más <em>digitalizamos.</em>",
    "intro": [
     "Proyectos concretos con resultados que se notan en el día a día."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "CRM y ventas",
-     "ps": [
-      "Todos tus contactos y oportunidades en un mismo sitio."
-     ]
-    },
-    {
-     "t": "Facturación",
-     "ps": [
-      "Facturas, presupuestos y cobros más rápidos y sin errores."
-     ]
-    },
-    {
-     "t": "Inventario",
-     "ps": [
-      "Stock al día, conectado con tus ventas o tu tienda online."
-     ]
-    },
-    {
-     "t": "Kit Digital",
-     "ps": [
-      "Digitaliza tu empresa con la ayuda del Kit Digital cuando haya convocatoria."
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "CRM y ventas",
+       "d": "Todos tus contactos y oportunidades en un mismo sitio."
+      },
+      {
+       "t": "Facturación",
+       "d": "Facturas, presupuestos y cobros más rápidos y sin errores."
+      },
+      {
+       "t": "Inventario",
+       "d": "Stock al día, conectado con tus ventas o tu tienda online."
+      },
+      {
+       "t": "Kit Digital",
+       "d": "Digitaliza tu empresa con la ayuda del Kit Digital cuando haya convocatoria."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "azul",
    "h2": "Tu empresa digital <em>en cuatro pasos.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [
+   "bloques": [
     {
-     "t": "Videollamada de 15 minutos",
-     "d": "Nos cuentas cómo trabajáis y qué os quita más tiempo."
-    },
-    {
-     "t": "Diagnóstico y propuesta",
-     "d": "Te proponemos qué digitalizar, con qué herramienta, plazo y precio."
-    },
-    {
-     "t": "Implantación",
-     "d": "Configuramos, migramos datos y personalizamos."
-    },
-    {
-     "t": "Formación y soporte",
-     "d": "Formamos al equipo y seguimos a tu lado."
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Nos cuentas cómo trabajáis y qué os quita más tiempo."
+      },
+      {
+       "t": "Diagnóstico y propuesta",
+       "d": "Te proponemos qué digitalizar, con qué herramienta, plazo y precio."
+      },
+      {
+       "t": "Implantación",
+       "d": "Configuramos, migramos datos y personalizamos."
+      },
+      {
+       "t": "Formación y soporte",
+       "d": "Formamos al equipo y seguimos a tu lado."
+      }
+     ]
     }
    ],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "azul",
    "h2": "Tu socio de digitalización todo en uno",
    "intro": [
     "Digitalización, informática, web y marketing con el mismo equipo, para que todo esté conectado."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado",
-     "ps": [
-      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
-     ]
-    },
-    {
-     "t": "Experiencia con Odoo",
-     "ps": [
-      "Implantamos y personalizamos Odoo para empresas reales."
-     ]
-    },
-    {
-     "t": "Primero el proceso",
-     "ps": [
-      "Herramientas que se adaptan a cómo trabajas, no al revés."
-     ]
-    },
-    {
-     "t": "Todo en el mismo equipo",
-     "ps": [
-      "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
-     ]
-    },
-    {
-     "t": "Trato cercano y directo",
-     "ps": [
-      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado",
+       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "Experiencia con Odoo",
+       "d": "Implantamos y personalizamos Odoo para empresas reales."
+      },
+      {
+       "t": "Primero el proceso",
+       "d": "Herramientas que se adaptan a cómo trabajas, no al revés."
+      },
+      {
+       "t": "Todo en el mismo equipo",
+       "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+      },
+      {
+       "t": "Trato cercano y directo",
+       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
    "h2": "Lo que nos preguntan <em>sobre digitalización.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "bloques": [
     {
-     "q": "¿Qué es la digitalización de una empresa?",
-     "a": [
-      "Es llevar a herramientas digitales los procesos del día a día: ventas, facturación, inventario, documentos y comunicación, para trabajar más rápido y con menos errores."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es la digitalización de una empresa?",
+       "a": [
+        "Es llevar a herramientas digitales los procesos del día a día: ventas, facturación, inventario, documentos y comunicación, para trabajar más rápido y con menos errores."
+       ]
+      },
+      {
+       "q": "¿Qué es Odoo?",
+       "a": [
+        "Un programa de gestión (ERP) que reúne CRM, ventas, facturación, inventario y más en una sola herramienta. Lo implantamos y personalizamos para tu empresa."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta digitalizar una empresa?",
+       "a": [
+        "Depende de los procesos y de la herramienta. Tras el diagnóstico te enviamos la propuesta por escrito con el precio cerrado."
+       ]
+      },
+      {
+       "q": "¿Puedo usar el Kit Digital?",
+       "a": [
+        "Somos agentes digitalizadores adheridos. Ahora mismo no hay convocatoria abierta; déjanos tus datos y te avisamos. Más información en <a href=\"/kit-digital/\">Kit Digital</a>."
+       ]
+      },
+      {
+       "q": "¿Formáis a mi equipo?",
+       "a": [
+        "Sí. La formación es parte del proyecto: si nadie usa la herramienta, no sirve."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con empresas fuera de Ceuta?",
+       "a": [
+        "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Qué es Odoo?",
-     "a": [
-      "Un programa de gestión (ERP) que reúne CRM, ventas, facturación, inventario y más en una sola herramienta. Lo implantamos y personalizamos para tu empresa."
-     ]
-    },
-    {
-     "q": "¿Cuánto cuesta digitalizar una empresa?",
-     "a": [
-      "Depende de los procesos y de la herramienta. Tras el diagnóstico te enviamos la propuesta por escrito con el precio cerrado."
-     ]
-    },
-    {
-     "q": "¿Puedo usar el Kit Digital?",
-     "a": [
-      "Somos agentes digitalizadores adheridos. Ahora mismo no hay convocatoria abierta; déjanos tus datos y te avisamos. Más información en <a href=\"/kit-digital/\">Kit Digital</a>."
-     ]
-    },
-    {
-     "q": "¿Formáis a mi equipo?",
-     "a": [
-      "Sí. La formación es parte del proyecto: si nadie usa la herramienta, no sirve."
-     ]
-    },
-    {
-     "q": "¿Trabajáis con empresas fuera de Ceuta?",
-     "a": [
-      "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Kit Digital",
+       "h": "/kit-digital/"
+      },
+      {
+       "t": "Mantenimiento informático",
+       "h": "/servicios-informaticos/"
+      },
+      {
+       "t": "Tiendas online",
+       "h": "/diseno-tienda-online/"
+      },
+      {
+       "t": "Diseño web",
+       "h": "/servicios/diseno-web/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Kit Digital",
-    "Mantenimiento informático",
-    "Tiendas online",
-    "Diseño web",
-    "Digitalización"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Cuéntanos cómo trabajáis <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

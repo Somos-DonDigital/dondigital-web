@@ -1,6 +1,6 @@
 {
  "u": "/branding-e-identidad-de-marca/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Branding, logotipo e identidad visual para empresas | DonDigital",
   "d": "Diseño de logotipo, identidad visual, manual de marca, papelería y packaging para empresas. Te llamamos.",
@@ -14,282 +14,356 @@
  "hero": {
   "h1": "Branding e identidad de marca para empresas <em>que quieren que se las recuerde.</em>",
   "lead": "Creamos el nombre, el logotipo y la identidad visual de tu empresa, y la aplicamos a tu web, tus redes, tu papelería y tu packaging para que se reconozca a la primera.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver proyectos",
+    "h": "#proyectos"
+   }
+  ],
   "img": "/wp-content/uploads/2026/06/encabezado_Servicio_Branding_y_Diseno_DonDigital-scaled.webp",
-  "alt": "Papelería corporativa de DonDigital con el texto \"Branding\", tarjetas de visita y logotipo sobre fondo azul, fotografía del servicio de branding y diseño realizada por DonDigital."
+  "alt": "Papelería corporativa de DonDigital con el texto \"Branding\", tarjetas de visita y logotipo sobre fondo azul, fotografía del servicio de branding y diseño realizada por DonDigital.",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "Mi logo no se parece a lo que hacemos hoy.",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Lo replanteamos y te damos un manual para usarlo bien.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "49 opiniones en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Manual de marca incluido",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Una marca que se entiende, <em>se recuerda y se aplica bien.</em>",
    "intro": [
     "Una marca no es solo un logotipo: es cómo se ve y suena tu empresa en cada sitio donde aparece."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Naming",
-     "d": "Buscamos un nombre que se recuerde, se pronuncie bien y tenga dominio disponible."
-    },
-    {
-     "t": "Logotipo",
-     "d": "Versiones principal, reducida e isotipo, pensadas para pantalla y papel."
-    },
-    {
-     "t": "Identidad visual",
-     "d": "Colores, tipografías, iconos y estilo fotográfico."
-    },
-    {
-     "t": "Manual de marca",
-     "d": "Las normas para usar la marca bien, la aplique quien la aplique."
-    },
-    {
-     "t": "Papelería y packaging",
-     "d": "Tarjetas, facturas, cartelería, envases y etiquetas."
-    },
-    {
-     "t": "Aplicación digital",
-     "d": "Web, redes, plantillas y firmas de correo con la misma identidad."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Naming",
+       "d": "Buscamos un nombre que se recuerde, se pronuncie bien y tenga dominio disponible.",
+       "ia": false
+      },
+      {
+       "t": "Logotipo",
+       "d": "Versiones principal, reducida e isotipo, pensadas para pantalla y papel.",
+       "ia": false
+      },
+      {
+       "t": "Identidad visual",
+       "d": "Colores, tipografías, iconos y estilo fotográfico.",
+       "ia": false
+      },
+      {
+       "t": "Manual de marca",
+       "d": "Las normas para usar la marca bien, la aplique quien la aplique.",
+       "ia": false
+      },
+      {
+       "t": "Papelería y packaging",
+       "d": "Tarjetas, facturas, cartelería, envases y etiquetas.",
+       "ia": false
+      },
+      {
+       "t": "Aplicación digital",
+       "d": "Web, redes, plantillas y firmas de correo con la misma identidad.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "",
    "h2": "Marcas que <em>hemos creado.</em>",
    "intro": [
-    "Identidades completas, desde el nombre hasta la web.",
-    "Rentmacon",
-    "Alquiler de maquinaria · Estepona",
-    "Naming, branding, diseño web y SEO",
-    "Greennap",
-    "Tienda online de CBD",
-    "Branding, packaging, tienda online y SEO",
-    "Federación de Pádel de Ceuta",
-    "Federación deportiva",
-    "Identidad visual, web y SEO",
-    "Quiero mi marca"
+    "Identidades completas, desde el nombre hasta la web."
    ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [
+   "bloques": [
     {
-     "alt": "Proyecto Rentmacon: naming, branding, diseño web y SEO",
-     "src": "/wp-content/uploads/2026/10/proyecto-rentmacon-dondigital.webp"
-    },
-    {
-     "alt": "Proyecto Greennap CBD: branding, packaging, diseño web y SEO",
-     "src": "/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp"
-    },
-    {
-     "alt": "Identidad visual de la Federación de Pádel de Ceuta, diseñada por DonDigital",
-     "src": "/wp-content/uploads/2026/10/proyecto-identidad-visual-federacion-padel-ceuta-dondigital.webp"
+     "tipo": "proyectos",
+     "items": [
+      {
+       "c": "Rentmacon",
+       "tipo": "Alquiler de maquinaria · Estepona",
+       "s": "Naming, branding, diseño web y SEO",
+       "href": "/rentmacon/",
+       "img": "/wp-content/uploads/2026/10/proyecto-rentmacon-dondigital.webp"
+      },
+      {
+       "c": "Greennap",
+       "tipo": "Tienda online de CBD",
+       "s": "Branding, packaging, tienda online y SEO",
+       "href": "/greennap-cbd/",
+       "img": "/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp"
+      },
+      {
+       "c": "Federación de Pádel de Ceuta",
+       "tipo": "Federación deportiva",
+       "s": "Identidad visual, web y SEO",
+       "href": "",
+       "img": "/wp-content/uploads/2026/10/proyecto-identidad-visual-federacion-padel-ceuta-dondigital.webp"
+      }
+     ]
     }
    ],
-   "botones": []
+   "cta": "Quiero mi marca",
+   "id": "proyectos"
   },
   {
+   "fondo": "gris",
    "h2": "Marcas para empresas <em>en momentos de cambio.</em>",
    "intro": [],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Empresas que empiezan",
-     "ps": [
-      "Nombre, logotipo e identidad desde cero."
-     ]
-    },
-    {
-     "t": "Marcas que se han quedado viejas",
-     "ps": [
-      "Un rediseño que respeta lo que ya conocen tus clientes."
-     ]
-    },
-    {
-     "t": "Productos nuevos",
-     "ps": [
-      "Packaging y etiquetado para la tienda o el lineal."
-     ]
-    },
-    {
-     "t": "Federaciones y asociaciones",
-     "ps": [
-      "Una imagen seria y coherente para torneos, socios y patrocinadores."
-     ]
-    },
-    {
-     "t": "Negocios con varias sedes",
-     "ps": [
-      "Una identidad que se aplica igual en todas."
-     ]
-    },
-    {
-     "t": "Empresas que van a internet",
-     "ps": [
-      "Marca preparada para web, redes y anuncios.",
-      "Cuéntanos tu proyecto"
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas que empiezan",
+       "d": "Nombre, logotipo e identidad desde cero."
+      },
+      {
+       "t": "Marcas que se han quedado viejas",
+       "d": "Un rediseño que respeta lo que ya conocen tus clientes."
+      },
+      {
+       "t": "Productos nuevos",
+       "d": "Packaging y etiquetado para la tienda o el lineal."
+      },
+      {
+       "t": "Federaciones y asociaciones",
+       "d": "Una imagen seria y coherente para torneos, socios y patrocinadores."
+      },
+      {
+       "t": "Negocios con varias sedes",
+       "d": "Una identidad que se aplica igual en todas."
+      },
+      {
+       "t": "Empresas que van a internet",
+       "d": "Marca preparada para web, redes y anuncios."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Cuéntanos tu proyecto"
   },
   {
+   "fondo": "",
    "h2": "Del nombre <em>a la primera página de Google.</em>",
-   "intro": [
-    "Rentmacon",
-    "naming, branding, web y SEO"
-   ],
-   "items": [],
-   "subs": [
+   "intro": [],
+   "bloques": [
     {
+     "tipo": "caso",
+     "dato": "Rentmacon",
+     "small": "naming, branding, web y SEO",
      "t": "Una marca creada desde cero",
-     "ps": [
-      "Para su empresa de alquiler de maquinaria en Estepona creamos el nombre, la identidad visual y la web. Hoy aparece la primera en Google para su búsqueda principal.",
-      "Greennap",
-      "· branding y packaging de CBD",
-      "Federación de Pádel de Ceuta",
-      "· identidad visual y web"
+     "p": "Para su empresa de alquiler de maquinaria en Estepona creamos el nombre, la identidad visual y la web. Hoy aparece la primera en Google para su búsqueda principal.",
+     "href": ""
+    },
+    {
+     "tipo": "otros",
+     "items": [
+      "Greennap · branding y packaging de CBD",
+      "Federación de Pádel de Ceuta · identidad visual y web"
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "azul",
    "h2": "Tu marca <em>en cuatro pasos.</em>",
-   "intro": [
-    "1. 01Videollamada de 15 minutosTu empresa, tus clientes y cómo quieres que te vean.",
-    "2. 02Propuesta por escritoQué piezas incluye, precio cerrado y plazo.",
-    "3. 03Diseño y propuestasTe presentamos las propuestas y afinamos la elegida contigo.",
-    "4. 04Entrega y manualTodos los archivos y el manual para aplicarla bien."
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Tu empresa, tus clientes y cómo quieres que te vean."
+      },
+      {
+       "t": "Propuesta por escrito",
+       "d": "Qué piezas incluye, precio cerrado y plazo."
+      },
+      {
+       "t": "Diseño y propuestas",
+       "d": "Te presentamos las propuestas y afinamos la elegida contigo."
+      },
+      {
+       "t": "Entrega y manual",
+       "d": "Todos los archivos y el manual para aplicarla bien."
+      }
+     ]
+    }
    ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "azul",
    "h2": "Tu marca, tu web y tus redes <em>con el mismo equipo.</em>",
    "intro": [
     "La identidad no se pierde por el camino: la aplicamos nosotros en todo lo demás."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado por escrito",
-     "ps": [
-      "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
-     ]
-    },
-    {
-     "t": "Partners de ThreatDown y LastPass",
-     "ps": [
-      "Seguridad y gestión de contraseñas con fabricantes de referencia."
-     ]
-    },
-    {
-     "t": "Delegado de Protección de Datos certificado",
-     "ps": [
-      "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
-     ]
-    },
-    {
-     "t": "Agentes digitalizadores del Kit Digital",
-     "ps": [
-      "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
-     ]
-    },
-    {
-     "t": "Odoo en nuestro día a día",
-     "ps": [
-      "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado por escrito",
+       "d": "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
+      },
+      {
+       "t": "Partners de ThreatDown y LastPass",
+       "d": "Seguridad y gestión de contraseñas con fabricantes de referencia."
+      },
+      {
+       "t": "Delegado de Protección de Datos certificado",
+       "d": "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
+      },
+      {
+       "t": "Agentes digitalizadores del Kit Digital",
+       "d": "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
+      },
+      {
+       "t": "Odoo en nuestro día a día",
+       "d": "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
    "h2": "Lo que nos preguntan <em>sobre branding.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "bloques": [
     {
-     "q": "¿Qué incluye un proyecto de identidad de marca?",
-     "a": [
-      "Logotipo con sus versiones, colores, tipografías, elementos gráficos y manual de marca. Naming, papelería y packaging se añaden según el proyecto."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué incluye un proyecto de identidad de marca?",
+       "a": [
+        "Logotipo con sus versiones, colores, tipografías, elementos gráficos y manual de marca. Naming, papelería y packaging se añaden según el proyecto."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta crear una marca?",
+       "a": [
+        "Depende de las piezas que necesites. Te enviamos la propuesta por escrito con precio cerrado tras la videollamada."
+       ]
+      },
+      {
+       "q": "¿Cuánto se tarda?",
+       "a": [
+        "Depende del alcance y de las rondas de cambios. Te damos el plazo por escrito con la propuesta."
+       ]
+      },
+      {
+       "q": "¿Puedo registrar la marca?",
+       "a": [
+        "Sí. Te ayudamos con la gestión del registro en la OEPM."
+       ]
+      },
+      {
+       "q": "¿Me entregáis los archivos editables?",
+       "a": [
+        "Sí: archivos vectoriales, versiones para web y para imprenta."
+       ]
+      },
+      {
+       "q": "¿Rediseñáis logotipos existentes?",
+       "a": [
+        "Sí. Mantenemos lo que tus clientes ya reconocen y modernizamos el resto."
+       ]
+      },
+      {
+       "q": "¿Diseñáis packaging?",
+       "a": [
+        "Sí, envases y etiquetas, preparados para imprenta."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con empresas de toda España?",
+       "a": [
+        "Sí. Todo el proyecto se lleva a distancia, con videollamadas."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Cuánto cuesta crear una marca?",
-     "a": [
-      "Depende de las piezas que necesites. Te enviamos la propuesta por escrito con precio cerrado tras la videollamada."
-     ]
-    },
-    {
-     "q": "¿Cuánto se tarda?",
-     "a": [
-      "Depende del alcance y de las rondas de cambios. Te damos el plazo por escrito con la propuesta."
-     ]
-    },
-    {
-     "q": "¿Puedo registrar la marca?",
-     "a": [
-      "Sí. Te ayudamos con la gestión del registro en la OEPM."
-     ]
-    },
-    {
-     "q": "¿Me entregáis los archivos editables?",
-     "a": [
-      "Sí: archivos vectoriales, versiones para web y para imprenta."
-     ]
-    },
-    {
-     "q": "¿Rediseñáis logotipos existentes?",
-     "a": [
-      "Sí. Mantenemos lo que tus clientes ya reconocen y modernizamos el resto."
-     ]
-    },
-    {
-     "q": "¿Diseñáis packaging?",
-     "a": [
-      "Sí, envases y etiquetas, preparados para imprenta."
-     ]
-    },
-    {
-     "q": "¿Trabajáis con empresas de toda España?",
-     "a": [
-      "Sí. Todo el proyecto se lleva a distancia, con videollamadas."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Diseño web",
+       "h": "/servicios/diseno-web/"
+      },
+      {
+       "t": "Vídeos para redes sociales",
+       "h": "/gestion-de-redes-sociales/"
+      },
+      {
+       "t": "Producción audiovisual",
+       "h": "/produccion-audiovisual/"
+      },
+      {
+       "t": "Publicidad",
+       "h": "/gestion-de-campana/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Diseño web",
-    "Vídeos para redes sociales",
-    "Producción audiovisual",
-    "Publicidad"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Cuéntanos tu marca <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

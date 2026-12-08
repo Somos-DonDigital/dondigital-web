@@ -11,7 +11,7 @@
 import Logo from './Logo.astro';
 import Icono from './Icono.astro';
 import { EMPRESA } from '../data/empresa.js';
-import { urlServicio } from '../data/servicios.js';
+import { AREAS } from '../data/servicios.js';
 
 const B = import.meta.env.BASE_URL;
 
@@ -22,12 +22,6 @@ const menu = [
   { t: 'Contacto', h: `${B}#contacto` },
 ];
 
-/** Servicios del menú, por áreas. Las URL salen de data/servicios.js */
-const servicios = [
-  ['Web y marca', ['Diseño web', 'Tiendas online', 'Branding y logotipo', 'Mantenimiento web']],
-  ['Marketing', ['Posicionamiento SEO', 'Google Ads y Meta Ads', 'Vídeos y redes sociales']],
-  ['Tecnología', ['Informática y ciberseguridad', 'Inteligencia artificial', 'Digitalización y Odoo', 'Protección de datos']],
-] as const;
 ---
 <header class="cab absolute inset-x-0 top-0 z-30 text-tinta" data-cab>
   <div class="wrap flex h-[104px] items-center justify-between gap-6 transition-[height] duration-400 ease-dd max-sm:h-20" data-cab-cont>
@@ -56,19 +50,21 @@ const servicios = [
     </button>
   </div>
 
-  <div class="wrap grid flex-1 grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] items-center gap-[clamp(32px,6vw,120px)] py-[clamp(16px,4vh,56px)] max-lg:grid-cols-1 max-lg:content-center">
+  <div class="wrap grid flex-1 grid-cols-[minmax(0,0.75fr)_minmax(0,1.5fr)] items-center gap-[clamp(32px,5vw,96px)] py-[clamp(16px,4vh,56px)] max-lg:grid-cols-1 max-lg:content-center">
     {/* Enlaces principales en grande */}
     <nav aria-label="Menú principal" class="menu__principal d flex flex-col items-start gap-[clamp(2px,0.6vh,8px)] text-[clamp(36px,4.4vw,84px)] leading-[1.08] tracking-[-0.025em]">
       {menu.map((m, i) => (
         <a class="text-white/70 transition-[color,transform] duration-[250ms,400ms] ease-dd hover:translate-x-2.5 hover:text-white focus-visible:translate-x-2.5 focus-visible:text-white" href={m.h} style={`--i:${i}`}>{m.t}</a>
       ))}
     </nav>
-    {/* Servicios por áreas (solo escritorio) */}
+    {/* Todos los servicios por áreas (solo escritorio), de data/servicios.js */}
     <div class="menu__servicios grid grid-cols-3 gap-8 max-lg:hidden">
-      {servicios.map(([g, l]) => (
+      {AREAS.map((a) => (
         <div>
-          <p class="mb-2.5 text-[15px] font-bold">{g}</p>
-          <ul>{l.map((s) => <li><a class="block py-1.5 font-medium text-white/85 hover:text-white" href={urlServicio(s)}>{s}</a></li>)}</ul>
+          <p class="mb-2.5 text-[15px] font-bold">{a.area}</p>
+          <ul>{a.servicios.map((x) => (
+            <li><a class="group block py-1.5" href={x.u}><span class="block font-medium text-white/90 group-hover:text-white">{x.n}</span><span class="block text-[13px] leading-[1.35] text-white/60">{x.d}</span></a></li>
+          ))}</ul>
         </div>
       ))}
     </div>

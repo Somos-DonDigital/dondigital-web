@@ -123,6 +123,12 @@
   /* Sección con su aire vertical; --gris para alternar el fondo */
   .sec { padding-block: var(--sec); }
   .sec--gris { background: var(--color-gris); }
+  /* Sección en azul de marca: textos en blanco */
+  .sec--azul { background: var(--color-azul); color: #fff; }
+  .sec--azul .lead { color: rgb(255 255 255 / 0.8); }
+  .sec--azul :is(.d, .h1, .h2, .h3) em { color: rgb(255 255 255 / 0.66); }
+  .sec--azul .cta-fin { color: rgb(255 255 255 / 0.75); }
+  .sec--azul .cta-fin a.tel { color: #fff; }
 
   /* Cabecera de las páginas interiores: fondo gris con hueco para la cabecera fija */
   .phero { background: var(--color-gris); padding-block: var(--alto-hero) clamp(56px, 6vw, 96px); }
@@ -226,6 +232,12 @@
   .faq__i[open] summary svg { transform: rotate(90deg); }
   .faq__a { padding: 0 0 26px; color: var(--color-tinta-2); max-width: 72ch; display: grid; gap: 10px; }
   .faq__a a { color: var(--color-azul); font-weight: 600; }
+
+  /* Nota al pie de un bloque (lo que se presupuesta aparte, condiciones…).
+     Si trae una lista, se muestra en línea separada por puntos. */
+  .nota > span:first-child { font-weight: 700; margin-right: 6px; }
+  .nota ul, .nota li { display: inline; }
+  .nota li + li::before { content: ' · '; }
 
   /* --- Formularios ---------------------------------------------------------- */
 

@@ -1,0 +1,117 @@
+---
+/**
+ * Plantilla de las páginas de servicio y de ciudad (51 URL), con la misma
+ * distribución que tenían en WordPress y el sistema de diseño nuevo:
+ *
+ *   cabecera con foto → secciones por bloques → contacto con formulario
+ *
+ * Cada sección trae su fondo (blanco, gris o azul), su titular, su texto de
+ * introducción, sus bloques y el botón con el que se cierra: lleva a ctaHref si
+ * lo trae, al formulario si habla de llamar y, si no, abre el modal de presupuesto.
+ * Datos en src/data/paginas/<ruta>.json (tipo "servicio"), generados por
+ * migracion/servicios/convertir.py.
+ *
+ * Tipos de bloque y su componente:
+ *   checks → Checks       planes → Planes        pasos → Pasos
+ *   datos → Datos         tipos/porque/servicios → Tarjetas
+ *   iab → Lista           caso → Caso            otros → Otros
+ *   proyectos → Proyectos kd2 → Kit              rel → Relacionados
+ *   faq → Faq             opiniones → Opiniones  nota / imagen: aquí mismo
+ */
+import Icono from '../Icono.astro';
+import Faq from '../Faq.astro';
+import Opiniones from '../Opiniones.astro';
+import Hero from './Hero.astro';
+import Checks from './Checks.astro';
+import Planes from './Planes.astro';
+import Pasos from './Pasos.astro';
+import Datos from './Datos.astro';
+import Tarjetas from './Tarjetas.astro';
+import Lista from './Lista.astro';
+import Caso from './Caso.astro';
+import Otros from './Otros.astro';
+import Proyectos from './Proyectos.astro';
+import Kit from './Kit.astro';
+import Relacionados from './Relacionados.astro';
+import Contacto from './Contacto.astro';
+import { EMPRESA } from '../../data/empresa.js';
+import { img } from '../../lib/contenido.js';
+interface Props { p: any }
+const { p } = Astro.props;
+
+/** Servicio que se preselecciona en el modal de presupuesto, según la URL */
+const SERVICIO_POR_URL: [RegExp, string][] = [
+  [/mantenimiento-web|mantenimiento-wordpress/, 'Mantenimiento web'],
+  [/tienda|ecommerce/, 'Tienda online'],
+  [/diseno-web|servicios\/diseno/, 'Diseño web'],
+  [/branding/, 'Branding y logotipo'],
+  [/posicionamiento-seo/, 'Posicionamiento SEO'],
+  [/campana|publicidad/, 'Google Ads y Meta Ads'],
+  [/redes-sociales|audiovisual/, 'Vídeos y redes sociales'],
+  [/informaticos|ciberseguridad/, 'Informática y ciberseguridad'],
+  [/inteligencia-artificial/, 'Inteligencia artificial'],
+  [/digitalizacion/, 'Digitalización y Odoo'],
+  [/proteccion-datos/, 'Protección de datos (DPO)'],
+  [/kit-digital|agente-digitalizador/, 'Kit Digital'],
+];
+const servicio = SERVICIO_POR_URL.find(([r]) => r.test(p.u))?.[1] ?? '';
+
+const tiene = (s: any, tipo: string) => s.bloques.some((b: any) => b.tipo === tipo);
+/** Las secciones de preguntas van en dos columnas: titular a la izquierda y acordeón a la derecha */
+const esFaq = (s: any) => tiene(s, 'faq');
+---
+<Hero h={p.hero} />
+
+{p.secciones.map((s: any) => {
+  const azul = s.fondo === 'azul';
+  const gris = s.fondo === 'gris';
+  const opiniones = tiene(s, 'opiniones');
+  const llamamos = /llam/i.test(s.cta);
+  return (
+    <section class:list={['sec', { 'sec--gris': gris, 'sec--azul': azul }]} id={opiniones ? 'opiniones' : s.id || undefined}>
+      <div class:list={['wrap', esFaq(s) && 'grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] items-start gap-x-[clamp(32px,5vw,96px)] max-xl:grid-cols-1']}>
+
+        {opiniones
+          ? <Opiniones h2={s.h2 || undefined} />
+          : s.h2 && (
+            <div class:list={['cabeza', esFaq(s) && 'xl:sticky xl:top-[120px]']} data-r>
+              <div class="cabeza__titulo"><h2 class="h2" set:html={s.h2} /></div>
+              {s.intro.length > 0 && <div class="cabeza__lateral">{s.intro.map((t: string) => <p class="lead" set:html={t} />)}</div>}
+            </div>
+          )}
+
+        <div>
+          {s.bloques.map((b: any) =>
+            b.tipo === 'checks' ? <Checks items={b.items} azul={azul} />
+            : b.tipo === 'planes' ? <Planes planes={b.planes} gris={gris} servicio={servicio} />
+            : b.tipo === 'pasos' ? <Pasos items={b.items} azul={azul} />
+            : b.tipo === 'datos' ? <Datos items={b.items} />
+            : b.tipo === 'tipos' || b.tipo === 'porque' || b.tipo === 'servicios' ? <Tarjetas items={b.items} azul={azul} />
+            : b.tipo === 'iab' ? <Lista items={b.items} nota={b.nota} />
+            : b.tipo === 'caso' ? <Caso b={b} />
+            : b.tipo === 'otros' ? <Otros items={b.items} />
+            : b.tipo === 'proyectos' ? <Proyectos items={b.items} />
+            : b.tipo === 'kd2' ? <Kit items={b.items} />
+            : b.tipo === 'faq' ? <Faq items={b.items} />
+            : b.tipo === 'rel' ? <Relacionados items={b.items} titulo={b.items.some((r: any) => r.t === 'Toda España') ? 'En otras ciudades' : undefined} />
+            : b.tipo === 'imagen' ? <img class="mx-auto mt-10 h-auto w-full max-w-[860px]" src={img(b.src)} alt={b.alt} loading="lazy" />
+            : b.tipo === 'nota' ? <div class:list={['nota mt-8 max-w-[90ch] text-[14px] leading-[1.6]', azul ? 'text-white/75' : 'text-tinta-2']} set:html={b.html} />
+            : null)}
+
+          {s.cta && (
+            <div class="cta-fin" data-r>
+              {s.ctaHref
+                ? <a class:list={['btn', azul ? 'btn--blanco' : 'btn--azul']} href={s.ctaHref}>{s.cta} <Icono n="flecha" t={18} grosor={2} /></a>
+                : llamamos
+                ? <a class:list={['btn', azul ? 'btn--blanco' : 'btn--azul']} href="#te-llamamos">{s.cta} <Icono n="flecha" t={18} grosor={2} /></a>
+                : <button class:list={['btn', azul ? 'btn--blanco' : 'btn--azul']} type="button" data-accion="presupuesto" data-servicio={servicio}>{s.cta} <Icono n="flecha" t={18} grosor={2} /></button>}
+              <span>o llámanos al <a class="tel" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+  );
+})}
+
+<Contacto h2={p.contacto.h2} p={p.contacto.p} origen={p.u} />

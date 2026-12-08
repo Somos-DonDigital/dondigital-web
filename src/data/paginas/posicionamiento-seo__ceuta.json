@@ -1,6 +1,6 @@
 {
  "u": "/posicionamiento-seo/ceuta/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Posicionamiento SEO en Ceuta para empresas | DonDigital",
   "d": "Posicionamiento SEO en Ceuta: SEO local, Google Maps, SEO técnico y contenidos para aparecer en Google. Te llamamos.",
@@ -14,243 +14,337 @@
  "hero": {
   "h1": "Posicionamiento SEO en Ceuta para empresas que quieren aparecer en Google cuando les buscan.",
   "lead": "Auditoría, SEO técnico, SEO local y contenidos para que tu negocio salga en Google y en Google Maps cuando buscan tu servicio en Ceuta. Somos una empresa de Ceuta y trabajamos en digital: hablamos por teléfono o por videollamada, como prefieras.",
-  "img": "",
-  "alt": ""
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#planes"
+   }
+  ],
+  "img": "/wp-content/uploads/2026/11/posicionamiento-seo-emprendedora.webp",
+  "alt": "Emprendedora revisando en el móvil los resultados del posicionamiento SEO de su web",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "¿Me recomendará ChatGPT si le preguntan por mi sector?",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Trabajamos para que te cite. Lo medimos cada mes.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "N.º 1",
+    "texto": "Rentmacon en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Informe mensual con datos reales",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "",
    "h2": "Aparece en Google cuando te buscan <em>en Ceuta.</em>",
    "intro": [
     "En una ciudad pequeña el boca a boca pesa mucho, pero tus clientes ya te buscan primero en Google, en Google Maps y en Instagram."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Búsquedas de tu zona",
-     "d": "Trabajamos las búsquedas que hace tu cliente en Ceuta."
-    },
-    {
-     "t": "Google Maps y Perfil de Empresa",
-     "d": "Optimizamos tu ficha de Google, las categorías, las fotos y las reseñas para salir en el mapa."
-    },
-    {
-     "t": "Páginas por servicio y zona",
-     "d": "Una página bien trabajada para cada servicio importante, en lugar de una sola página genérica."
-    },
-    {
-     "t": "Experiencia en tu sector",
-     "d": "Conocemos cómo buscan los clientes de comercios, hostelería, clínicas, asociaciones y despachos profesionales."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Búsquedas de tu zona",
+       "d": "Trabajamos las búsquedas que hace tu cliente en Ceuta.",
+       "ia": false
+      },
+      {
+       "t": "Google Maps y Perfil de Empresa",
+       "d": "Optimizamos tu ficha de Google, las categorías, las fotos y las reseñas para salir en el mapa.",
+       "ia": false
+      },
+      {
+       "t": "Páginas por servicio y zona",
+       "d": "Una página bien trabajada para cada servicio importante, en lugar de una sola página genérica.",
+       "ia": false
+      },
+      {
+       "t": "Experiencia en tu sector",
+       "d": "Conocemos cómo buscan los clientes de comercios, hostelería, clínicas, asociaciones y despachos profesionales.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "planes"
   },
   {
+   "fondo": "gris",
    "h2": "SEO real, <em>sin atajos ni trucos.</em>",
    "intro": [
     "Trabajamos lo que Google valora: una web técnicamente sana, contenidos útiles y una buena reputación."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Auditoría SEO",
-     "d": "Revisamos tu web, tus palabras clave y tu competencia, y priorizamos lo que más impacto tiene."
-    },
-    {
-     "t": "SEO técnico",
-     "d": "Velocidad, indexación, estructura, datos estructurados y Search Console."
-    },
-    {
-     "t": "SEO local",
-     "d": "Perfil de Empresa en Google, reseñas y páginas por ciudad para negocios con zona de trabajo."
-    },
-    {
-     "t": "Contenidos",
-     "d": "Páginas de servicio y artículos que responden a lo que busca tu cliente."
-    },
-    {
-     "t": "Enlaces y menciones",
-     "d": "Directorios, medios y menciones de calidad que refuerzan tu autoridad."
-    },
-    {
-     "t": "Informe mensual",
-     "d": "Posiciones, visitas y contactos que llegan desde Google."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Auditoría SEO",
+       "d": "Revisamos tu web, tus palabras clave y tu competencia, y priorizamos lo que más impacto tiene.",
+       "ia": false
+      },
+      {
+       "t": "SEO técnico",
+       "d": "Velocidad, indexación, estructura, datos estructurados y Search Console.",
+       "ia": false
+      },
+      {
+       "t": "SEO local",
+       "d": "Perfil de Empresa en Google, reseñas y páginas por ciudad para negocios con zona de trabajo.",
+       "ia": false
+      },
+      {
+       "t": "Contenidos",
+       "d": "Páginas de servicio y artículos que responden a lo que busca tu cliente.",
+       "ia": false
+      },
+      {
+       "t": "Enlaces y menciones",
+       "d": "Directorios, medios y menciones de calidad que refuerzan tu autoridad.",
+       "ia": false
+      },
+      {
+       "t": "Informe mensual",
+       "d": "Posiciones, visitas y contactos que llegan desde Google.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "",
    "h2": "SEO para cada tipo <em>de negocio.</em>",
    "intro": [
     "Adaptamos el trabajo a cómo te busca tu cliente."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Negocio local",
-     "ps": [
-      "Aparece en el mapa y en las búsquedas de tu ciudad."
-     ]
-    },
-    {
-     "t": "Empresa de servicios",
-     "ps": [
-      "Posiciona cada servicio en las búsquedas que traen clientes."
-     ]
-    },
-    {
-     "t": "Tienda online",
-     "ps": [
-      "Categorías y fichas de producto que aparecen en Google."
-     ]
-    },
-    {
-     "t": "Web nueva o rediseño",
-     "ps": [
-      "Lanza o migra tu web sin perder posicionamiento."
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Negocio local",
+       "d": "Aparece en el mapa y en las búsquedas de tu ciudad."
+      },
+      {
+       "t": "Empresa de servicios",
+       "d": "Posiciona cada servicio en las búsquedas que traen clientes."
+      },
+      {
+       "t": "Tienda online",
+       "d": "Categorías y fichas de producto que aparecen en Google."
+      },
+      {
+       "t": "Web nueva o rediseño",
+       "d": "Lanza o migra tu web sin perder posicionamiento."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "azul",
    "h2": "Tu SEO <em>en cuatro pasos.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [
+   "bloques": [
     {
-     "t": "Videollamada de 15 minutos",
-     "d": "Nos cuentas tu negocio, tu zona y qué quieres posicionar."
-    },
-    {
-     "t": "Auditoría y propuesta",
-     "d": "Analizamos tu web y competencia y te enviamos el plan con precio cerrado."
-    },
-    {
-     "t": "Trabajo técnico y contenidos",
-     "d": "Corregimos lo técnico y creamos los contenidos que faltan."
-    },
-    {
-     "t": "Seguimiento mensual",
-     "d": "Medimos posiciones, visitas y contactos y ajustamos."
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Nos cuentas tu negocio, tu zona y qué quieres posicionar."
+      },
+      {
+       "t": "Auditoría y propuesta",
+       "d": "Analizamos tu web y competencia y te enviamos el plan con precio cerrado."
+      },
+      {
+       "t": "Trabajo técnico y contenidos",
+       "d": "Corregimos lo técnico y creamos los contenidos que faltan."
+      },
+      {
+       "t": "Seguimiento mensual",
+       "d": "Medimos posiciones, visitas y contactos y ajustamos."
+      }
+     ]
     }
    ],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "azul",
    "h2": "Tu agencia SEO en Ceuta, todo en uno",
    "intro": [
     "No solo hacemos SEO: si hace falta mejorar la web, la mejoramos nosotros. Diseño, tecnología y posicionamiento en el mismo equipo."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Cerca de ti",
-     "ps": [
-      "Somos de Ceuta: puedes venir a vernos o lo hablamos por videollamada."
-     ]
-    },
-    {
-     "t": "SEO con medición",
-     "ps": [
-      "Sabes cuántos contactos llegan desde Google."
-     ]
-    },
-    {
-     "t": "Web y SEO juntos",
-     "ps": [
-      "Sin esperar a otro proveedor para aplicar los cambios."
-     ]
-    },
-    {
-     "t": "Sin atajos",
-     "ps": [
-      "Nada de técnicas que hoy suben y mañana penalizan."
-     ]
-    },
-    {
-     "t": "Trato cercano y directo",
-     "ps": [
-      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Cerca de ti",
+       "d": "Somos de Ceuta: puedes venir a vernos o lo hablamos por videollamada."
+      },
+      {
+       "t": "SEO con medición",
+       "d": "Sabes cuántos contactos llegan desde Google."
+      },
+      {
+       "t": "Web y SEO juntos",
+       "d": "Sin esperar a otro proveedor para aplicar los cambios."
+      },
+      {
+       "t": "Sin atajos",
+       "d": "Nada de técnicas que hoy suben y mañana penalizan."
+      },
+      {
+       "t": "Trato cercano y directo",
+       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
    "h2": "Lo que nos preguntan <em>sobre SEO en Ceuta.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "bloques": [
     {
-     "q": "¿Sois una empresa de Ceuta?",
-     "a": [
-      "Sí. DonDigital es una empresa de Ceuta que trabaja en digital, sin oficina abierta al público. Puedes llamarnos al 856 30 85 62 o escribirnos por WhatsApp."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Sois una empresa de Ceuta?",
+       "a": [
+        "Sí. DonDigital es una empresa de Ceuta que trabaja en digital, sin oficina abierta al público. Puedes llamarnos al 856 30 85 62 o escribirnos por WhatsApp."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta el posicionamiento SEO en Ceuta?",
+       "a": [
+        "Depende de la competencia de tu sector, del estado de tu web y de lo que quieras posicionar. Tras una auditoría te enviamos la propuesta por escrito con el precio cerrado."
+       ]
+      },
+      {
+       "q": "¿Cómo salgo en Google Maps en Ceuta?",
+       "a": [
+        "Con un Perfil de Empresa en Google completo y verificado, las categorías correctas, fotos, reseñas reales y una web que confirme tu dirección y tus servicios. Lo trabajamos dentro del SEO local."
+       ]
+      },
+      {
+       "q": "¿Garantizáis el primer puesto en Google?",
+       "a": [
+        "No. Nadie puede garantizar posiciones en Google, y desconfía de quien lo haga. Lo que sí garantizamos es el trabajo, la transparencia y los informes mensuales."
+       ]
+      },
+      {
+       "q": "¿Cuánto tarda el SEO en dar resultados?",
+       "a": [
+        "El SEO es trabajo de meses. Los cambios técnicos y la ficha de Google se notan antes; posicionar búsquedas competidas lleva tiempo y constancia."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Cuánto cuesta el posicionamiento SEO en Ceuta?",
-     "a": [
-      "Depende de la competencia de tu sector, del estado de tu web y de lo que quieras posicionar. Tras una auditoría te enviamos la propuesta por escrito con el precio cerrado."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ceuta",
+       "h": "/posicionamiento-seo/ceuta/"
+      },
+      {
+       "t": "Sevilla",
+       "h": "/posicionamiento-seo/sevilla/"
+      },
+      {
+       "t": "Cádiz",
+       "h": "/posicionamiento-seo/cadiz/"
+      },
+      {
+       "t": "Málaga",
+       "h": "/posicionamiento-seo/malaga/"
+      },
+      {
+       "t": "Estepona",
+       "h": "/posicionamiento-seo/estepona/"
+      },
+      {
+       "t": "Toda España",
+       "h": "/posicionamiento-seo/"
+      }
      ]
     },
     {
-     "q": "¿Cómo salgo en Google Maps en Ceuta?",
-     "a": [
-      "Con un Perfil de Empresa en Google completo y verificado, las categorías correctas, fotos, reseñas reales y una web que confirme tu dirección y tus servicios. Lo trabajamos dentro del SEO local."
-     ]
-    },
-    {
-     "q": "¿Garantizáis el primer puesto en Google?",
-     "a": [
-      "No. Nadie puede garantizar posiciones en Google, y desconfía de quien lo haga. Lo que sí garantizamos es el trabajo, la transparencia y los informes mensuales."
-     ]
-    },
-    {
-     "q": "¿Cuánto tarda el SEO en dar resultados?",
-     "a": [
-      "El SEO es trabajo de meses. Los cambios técnicos y la ficha de Google se notan antes; posicionar búsquedas competidas lleva tiempo y constancia.",
-      "SEO en",
-      "Ceuta",
-      "Sevilla",
-      "Cádiz",
-      "Málaga",
-      "Estepona",
-      "Toda España"
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Agencia de marketing digital en Ceuta",
+       "h": "/agencia-marketing-digital-ceuta/"
+      },
+      {
+       "t": "Diseño web en Ceuta",
+       "h": "/servicios/diseno-web/ceuta/"
+      },
+      {
+       "t": "Google Ads y Meta Ads",
+       "h": "/gestion-de-campana/"
+      },
+      {
+       "t": "Tiendas online en Ceuta",
+       "h": "/diseno-ecommerce/ceuta/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Agencia de marketing digital en Ceuta",
-    "Diseño web en Ceuta",
-    "Google Ads y Meta Ads",
-    "Tiendas online en Ceuta",
-    "SEO en Ceuta"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué quieres posicionar <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

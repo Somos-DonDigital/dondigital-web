@@ -1,6 +1,6 @@
 {
  "u": "/gestion-de-campana/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Gestión de campañas en Google Ads y Meta Ads | DonDigital",
   "d": "Campañas de Google Ads, Meta Ads y LinkedIn Ads para conseguir clientes, con medición de conversiones. Te llamamos.",
@@ -14,268 +14,351 @@
  "hero": {
   "h1": "Gestión de campañas en Google Ads y Meta Ads <em>medidas en clientes.</em>",
   "lead": "Montamos y optimizamos tus anuncios en Google, Instagram, Facebook y LinkedIn. Medimos cada llamada, cada WhatsApp y cada formulario para que sepas qué te trae clientes.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver planes",
+    "h": "#planes"
+   }
+  ],
   "img": "/wp-content/uploads/2026/11/publicidad-negocio-local.webp",
-  "alt": "Dueños de una cafetería sonriendo tras el mostrador de su negocio"
+  "alt": "Dueños de una cafetería sonriendo tras el mostrador de su negocio",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "Invierto en anuncios y no sé si funcionan.",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Medimos cada contacto y te lo enseñamos en un informe.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "49 opiniones en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "La cuenta es tuya",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Anuncios que se miden <em>por contactos, no por clics.</em>",
    "intro": [],
-   "items": [
+   "bloques": [
     {
-     "t": "Google Ads",
-     "d": "Búsqueda, Maps y remarketing para quien ya te está buscando."
-    },
-    {
-     "t": "Meta Ads",
-     "d": "Instagram y Facebook para llegar a quien encaja con tu cliente."
-    },
-    {
-     "t": "LinkedIn Ads",
-     "d": "Para vender a otras empresas y llegar a quien decide."
-    },
-    {
-     "t": "Medición completa",
-     "d": "Llamadas, WhatsApp y formularios medidos con Analytics y Tag Manager."
-    },
-    {
-     "t": "Contactos al CRM*IA",
-     "d": "* Cada contacto entra en Odoo con la campaña que lo trajo."
-    },
-    {
-     "t": "Campañas automáticas supervisadas*IA",
-     "d": "* Usamos las herramientas de IA de Google y Meta, pero revisamos y ajustamos cada semana."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Google Ads",
+       "d": "Búsqueda, Maps y remarketing para quien ya te está buscando.",
+       "ia": false
+      },
+      {
+       "t": "Meta Ads",
+       "d": "Instagram y Facebook para llegar a quien encaja con tu cliente.",
+       "ia": false
+      },
+      {
+       "t": "LinkedIn Ads",
+       "d": "Para vender a otras empresas y llegar a quien decide.",
+       "ia": false
+      },
+      {
+       "t": "Medición completa",
+       "d": "Llamadas, WhatsApp y formularios medidos con Analytics y Tag Manager.",
+       "ia": false
+      },
+      {
+       "t": "Contactos al CRM",
+       "d": "Cada contacto entra en Odoo con la campaña que lo trajo.",
+       "ia": true
+      },
+      {
+       "t": "Campañas automáticas supervisadas",
+       "d": "Usamos las herramientas de IA de Google y Meta, pero revisamos y ajustamos cada semana.",
+       "ia": true
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "planes"
   },
   {
+   "fondo": "",
    "h2": "Campañas para negocios <em>que quieren contactos.</em>",
    "intro": [],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Servicios locales",
-     "ps": [
-      "Clínicas, talleres, despachos o reformas en tu ciudad."
-     ]
-    },
-    {
-     "t": "Tiendas online",
-     "ps": [
-      "Campañas de venta y remarketing producto a producto."
-     ]
-    },
-    {
-     "t": "Empresas B2B",
-     "ps": [
-      "Captación de empresas con LinkedIn y Google."
-     ]
-    },
-    {
-     "t": "Lanzamientos",
-     "ps": [
-      "Productos, aperturas y eventos con fecha."
-     ]
-    },
-    {
-     "t": "Temporada",
-     "ps": [
-      "Hostelería y turismo en los meses fuertes."
-     ]
-    },
-    {
-     "t": "Kit Digital y ayudas",
-     "ps": [
-      "Captación de solicitudes en convocatorias abiertas.",
-      "Cuéntanos tu negocio"
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Servicios locales",
+       "d": "Clínicas, talleres, despachos o reformas en tu ciudad."
+      },
+      {
+       "t": "Tiendas online",
+       "d": "Campañas de venta y remarketing producto a producto."
+      },
+      {
+       "t": "Empresas B2B",
+       "d": "Captación de empresas con LinkedIn y Google."
+      },
+      {
+       "t": "Lanzamientos",
+       "d": "Productos, aperturas y eventos con fecha."
+      },
+      {
+       "t": "Temporada",
+       "d": "Hostelería y turismo en los meses fuertes."
+      },
+      {
+       "t": "Kit Digital y ayudas",
+       "d": "Captación de solicitudes en convocatorias abiertas."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Cuéntanos tu negocio"
   },
   {
+   "fondo": "azul",
    "h2": "Tus campañas <em>en cuatro pasos.</em>",
-   "intro": [
-    "1. 01Videollamada de 15 minutosObjetivos, zona, presupuesto de inversión y clientes ideales.",
-    "2. 02Medición primeroConfiguramos el seguimiento de llamadas, WhatsApp y formularios.",
-    "3. 03Campañas y anunciosMontamos las campañas y los anuncios, con tus vídeos si los tienes.",
-    "4. 04Optimización semanalAjustamos pujas, públicos y anuncios, y te enviamos el informe.",
-    "La cuenta publicitaria es tuya y pagas la inversión directamente a Google o a Meta."
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Objetivos, zona, presupuesto de inversión y clientes ideales."
+      },
+      {
+       "t": "Medición primero",
+       "d": "Configuramos el seguimiento de llamadas, WhatsApp y formularios."
+      },
+      {
+       "t": "Campañas y anuncios",
+       "d": "Montamos las campañas y los anuncios, con tus vídeos si los tienes."
+      },
+      {
+       "t": "Optimización semanal",
+       "d": "Ajustamos pujas, públicos y anuncios, y te enviamos el informe."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "La cuenta publicitaria es tuya y pagas la inversión directamente a Google o a Meta."
+    }
    ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "gris",
    "h2": "Automatizado, <em>pero con criterio.</em>",
    "intro": [
     "Las campañas con IA de Google y Meta funcionan bien si se les da buena información y se vigilan."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Señales de conversión reales",
-     "ps": [
-      "Enviamos a Google y Meta qué contactos se convierten en clientes para que optimicen hacia ellos."
-     ]
-    },
+     "tipo": "iab",
+     "h2": "Automatizado, <em>pero con criterio.</em>",
+     "intro": "Las campañas con IA de Google y Meta funcionan bien si se les da buena información y se vigilan.",
+     "items": [
+      {
+       "t": "Señales de conversión reales",
+       "d": "Enviamos a Google y Meta qué contactos se convierten en clientes para que optimicen hacia ellos."
+      },
+      {
+       "t": "Anuncios con variantes",
+       "d": "Preparamos varias versiones de textos e imágenes y dejamos que los datos elijan."
+      },
+      {
+       "t": "Revisión humana cada semana",
+       "d": "Términos de búsqueda, ubicaciones y gasto: nada se deja en piloto automático."
+      }
+     ],
+     "nota": ""
+    }
+   ],
+   "cta": "Pedir presupuesto"
+  },
+  {
+   "fondo": "",
+   "h2": "Lo que conviene saber <em>antes de invertir.</em>",
+   "intro": [],
+   "bloques": [
     {
-     "t": "Anuncios con variantes",
-     "ps": [
-      "Preparamos varias versiones de textos e imágenes y dejamos que los datos elijan."
-     ]
-    },
-    {
-     "t": "Revisión humana cada semana",
-     "ps": [
-      "Términos de búsqueda, ubicaciones y gasto: nada se deja en piloto automático."
+     "tipo": "datos",
+     "items": [
+      {
+       "b": "Tu cuenta",
+       "p": "La cuenta publicitaria siempre a tu nombre.",
+       "cite": "Así trabajamos"
+      },
+      {
+       "b": "2–3 semanas",
+       "p": "Tiempo mínimo para juzgar una campaña nueva.",
+       "cite": "Fase de aprendizaje de Meta y Google"
+      },
+      {
+       "b": "100 %",
+       "p": "De los contactos medidos: llamadas, WhatsApp y formularios.",
+       "cite": "Configuración con Tag Manager"
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Quiero mis campañas"
   },
   {
-   "h2": "Lo que conviene saber <em>antes de invertir.</em>",
-   "intro": [
-    "Tu cuenta",
-    "La cuenta publicitaria siempre a tu nombre.",
-    "Así trabajamos",
-    "2–3 semanas",
-    "Tiempo mínimo para juzgar una campaña nueva.",
-    "Fase de aprendizaje de Meta y Google",
-    "100 %",
-    "De los contactos medidos: llamadas, WhatsApp y formularios.",
-    "Configuración con Tag Manager",
-    "Quiero mis campañas"
-   ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
-  },
-  {
+   "fondo": "azul",
    "h2": "Anuncios, web y vídeo <em>con el mismo equipo.</em>",
    "intro": [
     "Si la página de destino no convierte, la cambiamos nosotros. No hay excusas entre proveedores."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado por escrito",
-     "ps": [
-      "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
-     ]
-    },
-    {
-     "t": "Partners de ThreatDown y LastPass",
-     "ps": [
-      "Seguridad y gestión de contraseñas con fabricantes de referencia."
-     ]
-    },
-    {
-     "t": "Delegado de Protección de Datos certificado",
-     "ps": [
-      "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
-     ]
-    },
-    {
-     "t": "Agentes digitalizadores del Kit Digital",
-     "ps": [
-      "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
-     ]
-    },
-    {
-     "t": "Odoo en nuestro día a día",
-     "ps": [
-      "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado por escrito",
+       "d": "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
+      },
+      {
+       "t": "Partners de ThreatDown y LastPass",
+       "d": "Seguridad y gestión de contraseñas con fabricantes de referencia."
+      },
+      {
+       "t": "Delegado de Protección de Datos certificado",
+       "d": "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
+      },
+      {
+       "t": "Agentes digitalizadores del Kit Digital",
+       "d": "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
+      },
+      {
+       "t": "Odoo en nuestro día a día",
+       "d": "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
    "h2": "Lo que nos preguntan <em>sobre publicidad online.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "bloques": [
     {
-     "q": "¿Cuánto hay que invertir en anuncios?",
-     "a": [
-      "Depende de tu sector y tu zona. Te recomendamos una inversión de partida en la videollamada. Lo explicamos en nuestra guía sobre cuánto cuesta la publicidad en redes sociales."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cuánto hay que invertir en anuncios?",
+       "a": [
+        "Depende de tu sector y tu zona. Te recomendamos una inversión de partida en la videollamada. Lo explicamos en nuestra guía sobre cuánto cuesta la publicidad en redes sociales."
+       ]
+      },
+      {
+       "q": "¿Cuánto cobráis por gestionar las campañas?",
+       "a": [
+        "Una cuota de gestión cerrada que te damos por escrito. La inversión en anuncios la pagas tú directamente a la plataforma."
+       ]
+      },
+      {
+       "q": "¿Qué es mejor, Google o redes sociales?",
+       "a": [
+        "Google capta a quien ya te busca; las redes llegan a quien aún no te conoce. Muchos negocios combinan las dos."
+       ]
+      },
+      {
+       "q": "¿Cuándo se ven resultados?",
+       "a": [
+        "En Google, a menudo desde la primera semana. En Meta, tras dos o tres semanas de aprendizaje."
+       ]
+      },
+      {
+       "q": "¿La cuenta es mía?",
+       "a": [
+        "Sí, siempre. Si un día dejas de trabajar con nosotros, la cuenta y los datos se quedan contigo."
+       ]
+      },
+      {
+       "q": "¿Hacéis los anuncios?",
+       "a": [
+        "Sí: textos, imágenes y vídeos. Si tienes vídeos de redes, los aprovechamos."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con empresas de toda España?",
+       "a": [
+        "Sí. Todo se gestiona a distancia, con informes mensuales."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Cuánto cobráis por gestionar las campañas?",
-     "a": [
-      "Una cuota de gestión cerrada que te damos por escrito. La inversión en anuncios la pagas tú directamente a la plataforma."
-     ]
-    },
-    {
-     "q": "¿Qué es mejor, Google o redes sociales?",
-     "a": [
-      "Google capta a quien ya te busca; las redes llegan a quien aún no te conoce. Muchos negocios combinan las dos."
-     ]
-    },
-    {
-     "q": "¿Cuándo se ven resultados?",
-     "a": [
-      "En Google, a menudo desde la primera semana. En Meta, tras dos o tres semanas de aprendizaje."
-     ]
-    },
-    {
-     "q": "¿La cuenta es mía?",
-     "a": [
-      "Sí, siempre. Si un día dejas de trabajar con nosotros, la cuenta y los datos se quedan contigo."
-     ]
-    },
-    {
-     "q": "¿Hacéis los anuncios?",
-     "a": [
-      "Sí: textos, imágenes y vídeos. Si tienes vídeos de redes, los aprovechamos."
-     ]
-    },
-    {
-     "q": "¿Trabajáis con empresas de toda España?",
-     "a": [
-      "Sí. Todo se gestiona a distancia, con informes mensuales."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Vídeos para redes sociales",
+       "h": "/gestion-de-redes-sociales/"
+      },
+      {
+       "t": "Posicionamiento SEO",
+       "h": "/posicionamiento-seo/"
+      },
+      {
+       "t": "Diseño web",
+       "h": "/servicios/diseno-web/"
+      },
+      {
+       "t": "Agencia de publicidad en Ceuta",
+       "h": "/agencia-publicidad-ceuta/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Vídeos para redes sociales",
-    "Posicionamiento SEO",
-    "Diseño web",
-    "Agencia de publicidad en Ceuta"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Cuéntanos tu objetivo <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

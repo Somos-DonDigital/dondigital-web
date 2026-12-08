@@ -1,6 +1,6 @@
 {
  "u": "/agencia-publicidad-ceuta/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Agencia de publicidad en Ceuta: Google y redes | DonDigital",
   "d": "Agencia de publicidad en Ceuta: campañas de Google Ads, Instagram y Facebook medidas en llamadas y WhatsApp. Te llamamos.",
@@ -14,220 +14,289 @@
  "hero": {
   "h1": "Agencia de publicidad en Ceuta: anuncios en Google y en redes que traen clientes.",
   "lead": "Campañas de Google Ads, Instagram y Facebook para negocios de Ceuta y de toda España. Medimos cada llamada y cada WhatsApp.",
-  "img": "",
-  "alt": ""
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#planes"
+   }
+  ],
+  "img": "/wp-content/uploads/2026/11/publicidad-negocio-local.webp",
+  "alt": "Dueños de una cafetería sonriendo tras el mostrador de su negocio",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "Invierto en anuncios y no sé si funcionan.",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Medimos cada contacto y te lo enseñamos en un informe.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "49 opiniones en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "La cuenta es tuya",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Campañas que se miden <em>por clientes, no por «me gusta».</em>",
    "intro": [
     "Antes de lanzar nada dejamos la medición lista: sabrás cuántos contactos y ventas trae cada campaña."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Google Ads",
-     "d": "Búsqueda, Performance Max y remarketing para aparecer cuando te buscan."
-    },
-    {
-     "t": "Meta Ads",
-     "d": "Anuncios en Instagram y Facebook para llegar a tu cliente ideal y generar contactos."
-    },
-    {
-     "t": "LinkedIn Ads",
-     "d": "Para empresas que venden a otras empresas y necesitan llegar a decisores."
-    },
-    {
-     "t": "Medición de conversiones",
-     "d": "Etiquetas de Google, píxel de Meta y eventos de formularios, llamadas y WhatsApp."
-    },
-    {
-     "t": "Creatividades y textos",
-     "d": "Anuncios, imágenes y vídeos pensados para cada plataforma."
-    },
-    {
-     "t": "Optimización e informes",
-     "d": "Ajustamos pujas, públicos y anuncios cada semana y te enseñamos los resultados."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Google Ads",
+       "d": "Búsqueda, Performance Max y remarketing para aparecer cuando te buscan.",
+       "ia": false
+      },
+      {
+       "t": "Meta Ads",
+       "d": "Anuncios en Instagram y Facebook para llegar a tu cliente ideal y generar contactos.",
+       "ia": false
+      },
+      {
+       "t": "LinkedIn Ads",
+       "d": "Para empresas que venden a otras empresas y necesitan llegar a decisores.",
+       "ia": false
+      },
+      {
+       "t": "Medición de conversiones",
+       "d": "Etiquetas de Google, píxel de Meta y eventos de formularios, llamadas y WhatsApp.",
+       "ia": false
+      },
+      {
+       "t": "Creatividades y textos",
+       "d": "Anuncios, imágenes y vídeos pensados para cada plataforma.",
+       "ia": false
+      },
+      {
+       "t": "Optimización e informes",
+       "d": "Ajustamos pujas, públicos y anuncios cada semana y te enseñamos los resultados.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "planes"
   },
   {
+   "fondo": "gris",
    "h2": "Elige el objetivo, <em>nosotros montamos la campaña.</em>",
    "intro": [
     "Cada negocio de Ceuta necesita algo distinto. Estas son las campañas que más hacemos."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Comercio y hostelería",
-     "ps": [
-      "Que te encuentren en Google Maps y en Instagram quienes buscan dónde comprar o comer en Ceuta."
-     ]
-    },
-    {
-     "t": "Clínicas y servicios",
-     "ps": [
-      "Citas y llamadas de pacientes y clientes que buscan tu servicio en la ciudad."
-     ]
-    },
-    {
-     "t": "Vender a la península",
-     "ps": [
-      "Campañas en toda España para empresas de Ceuta que quieren crecer fuera."
-     ]
-    },
-    {
-     "t": "Aperturas y promociones",
-     "ps": [
-      "Dar a conocer un local nuevo, una temporada o una oferta en pocos días."
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Comercio y hostelería",
+       "d": "Que te encuentren en Google Maps y en Instagram quienes buscan dónde comprar o comer en Ceuta."
+      },
+      {
+       "t": "Clínicas y servicios",
+       "d": "Citas y llamadas de pacientes y clientes que buscan tu servicio en la ciudad."
+      },
+      {
+       "t": "Vender a la península",
+       "d": "Campañas en toda España para empresas de Ceuta que quieren crecer fuera."
+      },
+      {
+       "t": "Aperturas y promociones",
+       "d": "Dar a conocer un local nuevo, una temporada o una oferta en pocos días."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "azul",
    "h2": "Tus campañas en marcha <em>en cuatro pasos.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [
+   "bloques": [
     {
-     "t": "Videollamada de 15 minutos",
-     "d": "Nos cuentas tu negocio, tu cliente y cuánto quieres invertir."
-    },
-    {
-     "t": "Propuesta por escrito",
-     "d": "Plataformas, objetivo, inversión recomendada y precio de la gestión."
-    },
-    {
-     "t": "Medición y lanzamiento",
-     "d": "Configuramos la medición, preparamos los anuncios y los lanzamos."
-    },
-    {
-     "t": "Optimización continua",
-     "d": "Ajustamos cada semana y te enseñamos qué trae cada euro."
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Nos cuentas tu negocio, tu cliente y cuánto quieres invertir."
+      },
+      {
+       "t": "Propuesta por escrito",
+       "d": "Plataformas, objetivo, inversión recomendada y precio de la gestión."
+      },
+      {
+       "t": "Medición y lanzamiento",
+       "d": "Configuramos la medición, preparamos los anuncios y los lanzamos."
+      },
+      {
+       "t": "Optimización continua",
+       "d": "Ajustamos cada semana y te enseñamos qué trae cada euro."
+      }
+     ]
     }
    ],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "azul",
    "h2": "Tu agencia de publicidad en Ceuta",
    "intro": [
     "No solo lanzamos anuncios. Conectamos tu publicidad con tu web, tus redes y tu medición para que sepas qué funciona."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado",
-     "ps": [
-      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
-     ]
-    },
-    {
-     "t": "Medición desde el primer día",
-     "ps": [
-      "Formularios, llamadas y WhatsApp medidos en Google y Meta."
-     ]
-    },
-    {
-     "t": "Web y anuncios en el mismo equipo",
-     "ps": [
-      "Si la página no convierte, la mejoramos nosotros."
-     ]
-    },
-    {
-     "t": "Tu inversión es tuya",
-     "ps": [
-      "Pagas los anuncios directamente a Google o Meta, sin recargos ocultos."
-     ]
-    },
-    {
-     "t": "Somos de Ceuta",
-     "ps": [
-      "Conocemos la ciudad y su público. Hablamos por teléfono, WhatsApp o videollamada."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado",
+       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "Medición desde el primer día",
+       "d": "Formularios, llamadas y WhatsApp medidos en Google y Meta."
+      },
+      {
+       "t": "Web y anuncios en el mismo equipo",
+       "d": "Si la página no convierte, la mejoramos nosotros."
+      },
+      {
+       "t": "Tu inversión es tuya",
+       "d": "Pagas los anuncios directamente a Google o Meta, sin recargos ocultos."
+      },
+      {
+       "t": "Somos de Ceuta",
+       "d": "Conocemos la ciudad y su público. Hablamos por teléfono, WhatsApp o videollamada."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
    "h2": "Lo que nos preguntan <em>sobre publicidad en Ceuta.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "bloques": [
     {
-     "q": "¿Hacéis publicidad para negocios de Ceuta?",
-     "a": [
-      "Sí. Somos una empresa de Ceuta y montamos campañas de Google Ads y Meta Ads para negocios de la ciudad: comercios, hostelería, clínicas, despachos y empresas de servicios. También para empresas de Ceuta que venden en la península."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Hacéis publicidad para negocios de Ceuta?",
+       "a": [
+        "Sí. Somos una empresa de Ceuta y montamos campañas de Google Ads y Meta Ads para negocios de la ciudad: comercios, hostelería, clínicas, despachos y empresas de servicios. También para empresas de Ceuta que venden en la península."
+       ]
+      },
+      {
+       "q": "¿Cuánto hay que invertir en publicidad en Ceuta?",
+       "a": [
+        "La inversión la decides tú y se paga directamente a Google o a Meta. En una ciudad como Ceuta, con un presupuesto pequeño ya se llega a mucha gente de tu zona; empezamos con lo justo para medir y subimos cuando las campañas traen clientes. Tienes cifras de referencia en <a href=\"/cuanto-cuesta-la-publicidad-en-redes-sociales/\">cuánto cuesta la publicidad en redes sociales</a>."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta la gestión de las campañas?",
+       "a": [
+        "Depende de las plataformas, del número de campañas y de las creatividades. Tras una videollamada de 15 minutos te enviamos la propuesta por escrito con el precio cerrado de la gestión."
+       ]
+      },
+      {
+       "q": "¿Qué es mejor, Google Ads o anuncios en Instagram y Facebook?",
+       "a": [
+        "Google Ads capta a quien ya está buscando lo que vendes; Instagram y Facebook llegan a quien encaja con tu cliente aunque aún no te busque. En Ceuta muchos negocios combinan las dos."
+       ]
+      },
+      {
+       "q": "¿Cómo sé si la publicidad funciona?",
+       "a": [
+        "Medimos formularios, llamadas, WhatsApp y ventas con las etiquetas de Google y el píxel de Meta, y te enseñamos el coste de cada contacto."
+       ]
+      },
+      {
+       "q": "¿Hacéis también los anuncios y los vídeos?",
+       "a": [
+        "Sí: textos, imágenes y vídeos para cada plataforma. Si hace falta grabar en tu negocio, lo organizamos nosotros."
+       ]
+      },
+      {
+       "q": "¿Cómo empezamos?",
+       "a": [
+        "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te enviamos la propuesta por escrito."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Cuánto hay que invertir en publicidad en Ceuta?",
-     "a": [
-      "La inversión la decides tú y se paga directamente a Google o a Meta. En una ciudad como Ceuta, con un presupuesto pequeño ya se llega a mucha gente de tu zona; empezamos con lo justo para medir y subimos cuando las campañas traen clientes. Tienes cifras de referencia en <a href=\"/cuanto-cuesta-la-publicidad-en-redes-sociales/\">cuánto cuesta la publicidad en redes sociales</a>."
-     ]
-    },
-    {
-     "q": "¿Cuánto cuesta la gestión de las campañas?",
-     "a": [
-      "Depende de las plataformas, del número de campañas y de las creatividades. Tras una videollamada de 15 minutos te enviamos la propuesta por escrito con el precio cerrado de la gestión."
-     ]
-    },
-    {
-     "q": "¿Qué es mejor, Google Ads o anuncios en Instagram y Facebook?",
-     "a": [
-      "Google Ads capta a quien ya está buscando lo que vendes; Instagram y Facebook llegan a quien encaja con tu cliente aunque aún no te busque. En Ceuta muchos negocios combinan las dos."
-     ]
-    },
-    {
-     "q": "¿Cómo sé si la publicidad funciona?",
-     "a": [
-      "Medimos formularios, llamadas, WhatsApp y ventas con las etiquetas de Google y el píxel de Meta, y te enseñamos el coste de cada contacto."
-     ]
-    },
-    {
-     "q": "¿Hacéis también los anuncios y los vídeos?",
-     "a": [
-      "Sí: textos, imágenes y vídeos para cada plataforma. Si hace falta grabar en tu negocio, lo organizamos nosotros."
-     ]
-    },
-    {
-     "q": "¿Cómo empezamos?",
-     "a": [
-      "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te enviamos la propuesta por escrito."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Agencia de marketing digital en Ceuta",
+       "h": "/agencia-marketing-digital-ceuta/"
+      },
+      {
+       "t": "Redes sociales en Ceuta",
+       "h": "/gestion-de-redes-sociales/ceuta/"
+      },
+      {
+       "t": "Diseño web en Ceuta",
+       "h": "/servicios/diseno-web/ceuta/"
+      },
+      {
+       "t": "SEO en Ceuta",
+       "h": "/posicionamiento-seo/ceuta/"
+      },
+      {
+       "t": "Gestión de campañas en toda España",
+       "h": "/gestion-de-campana/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Agencia de marketing digital en Ceuta",
-    "Redes sociales en Ceuta",
-    "Diseño web en Ceuta",
-    "SEO en Ceuta",
-    "Gestión de campañas en toda España",
-    "Publicidad en Ceuta"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Cuéntanos tu objetivo <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

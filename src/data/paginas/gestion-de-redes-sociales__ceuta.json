@@ -1,6 +1,6 @@
 {
  "u": "/gestion-de-redes-sociales/ceuta/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Gestión de redes sociales en Ceuta para empresas | DonDigital",
   "d": "Gestión de redes sociales en Ceuta: Instagram, Facebook, TikTok y LinkedIn. Te llamamos.",
@@ -14,337 +14,384 @@
  "hero": {
   "h1": "Gestión de redes sociales en Ceuta para empresas que quieren presencia real.",
   "lead": "Estrategia, contenido, publicaciones y comunidad en Instagram, Facebook, TikTok y LinkedIn. Somos una empresa de Ceuta y trabajamos en digital: hablamos por teléfono o por videollamada, como prefieras.",
-  "img": "",
-  "alt": ""
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Configura tu presupuesto",
+    "h": "#planes"
+   }
+  ],
+  "img": "/wp-content/uploads/2026/06/encabezado_Servicio_Produccion_Audiovisual_DonDigital-scaled.webp",
+  "alt": "Cámara de vídeo sobre trípode con micrófono y foco durante una grabación a contraluz, fotografía del servicio de producción audiovisual realizada por DonDigital.",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "No tengo tiempo para grabar ni para publicar.",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Grabamos un día y publicamos durante semanas.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "49 opiniones en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Grabación en tu negocio",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "",
    "h2": "Tu negocio, presente donde te buscan <em>en Ceuta.</em>",
    "intro": [
     "En una ciudad pequeña el boca a boca pesa mucho, pero tus clientes ya te buscan primero en Google, en Google Maps y en Instagram."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Contenido de tu zona",
-     "d": "Publicaciones que hablan a tu cliente de Ceuta: lo que pasa en tu negocio y en tu entorno."
-    },
-    {
-     "t": "Las redes de tu cliente",
-     "d": "Elegimos las redes según tu sector: comercios, hostelería, clínicas, asociaciones y despachos profesionales no se comunican igual."
-    },
-    {
-     "t": "Vídeos y reels",
-     "d": "Formatos de vídeo para cada red; si lo necesitas, preparamos la grabación con nuestro servicio de <a href=\"/produccion-audiovisual/\">producción audiovisual</a>."
-    },
-    {
-     "t": "Redes y Google juntos",
-     "d": "Conectamos tus redes con tu web y tu Perfil de Empresa en Google para que cada visita acabe en contacto."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Contenido de tu zona",
+       "d": "Publicaciones que hablan a tu cliente de Ceuta: lo que pasa en tu negocio y en tu entorno.",
+       "ia": false
+      },
+      {
+       "t": "Las redes de tu cliente",
+       "d": "Elegimos las redes según tu sector: comercios, hostelería, clínicas, asociaciones y despachos profesionales no se comunican igual.",
+       "ia": false
+      },
+      {
+       "t": "Vídeos y reels",
+       "d": "Formatos de vídeo para cada red; si lo necesitas, preparamos la grabación con nuestro servicio de producción audiovisual.",
+       "ia": false
+      },
+      {
+       "t": "Redes y Google juntos",
+       "d": "Conectamos tus redes con tu web y tu Perfil de Empresa en Google para que cada visita acabe en contacto.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "gris",
    "h2": "Cuánto cuesta la gestión de redes sociales: <em>tres planes al mes.</em>",
    "intro": [
-    "Sin permanencias enrevesadas ni sorpresas: eliges el volumen de contenido y las redes, y te lo dejamos por escrito.",
-    "Esencial",
-    "Precio<b>A medida</b>",
-    "Para empezar a tener vídeo en tus redes sin complicarte: grabamos una vez al mes en tu negocio.",
-    "Incluye:",
-    "Grabamos en cualquier punto de España. Desplazamiento no incluido.",
-    "Quiero el plan Esencial",
-    "Crecimiento",
-    "El más elegido",
-    "Precio<b>A medida</b>",
-    "Un día de grabación en tu negocio y contenido para tres meses. Tú grabas una vez y nosotros publicamos todo el trimestre.",
-    "Incluye:",
-    "Contratación trimestral. Grabamos en cualquier punto de España. Desplazamiento no incluido.",
-    "Quiero el plan Crecimiento",
-    "Avanzado",
-    "Precio<b>A medida</b>",
-    "Para marcas que viven de su presencia digital y necesitan volumen y constancia.",
-    "Incluye:",
-    "Grabamos en cualquier punto de España. Desplazamiento no incluido.",
-    "Quiero el plan Avanzado",
-    "Se presupuesta aparte"
+    "Sin permanencias enrevesadas ni sorpresas: eliges el volumen de contenido y las redes, y te lo dejamos por escrito."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "1 grabación al mes en tu negocio"
+     "tipo": "planes",
+     "planes": [
+      {
+       "n": "Esencial",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Para empezar a tener vídeo en tus redes sin complicarte: grabamos una vez al mes en tu negocio.",
+       "lbl": "Incluye:",
+       "items": [
+        "1 grabación al mes en tu negocio",
+        "4 vídeos verticales al mes",
+        "Edición y subtítulos",
+        "Publicación en Instagram o TikTok (tú eliges)",
+        "Calendario de publicación",
+        "Informe mensual"
+       ],
+       "para": "Grabamos en cualquier punto de España. Desplazamiento no incluido.",
+       "boton": "Quiero el plan Esencial",
+       "dest": false
+      },
+      {
+       "n": "Crecimiento",
+       "badge": "El más elegido",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Un día de grabación en tu negocio y contenido para tres meses. Tú grabas una vez y nosotros publicamos todo el trimestre.",
+       "lbl": "Incluye:",
+       "items": [
+        "1 día de grabación por trimestre en tu negocio",
+        "36 vídeos verticales por trimestre",
+        "Edición y subtítulos",
+        "Publicación durante 3 meses en Instagram o TikTok (3 vídeos por semana)",
+        "Estrategia de contenidos",
+        "KPIs y seguimiento",
+        "Informe mensual"
+       ],
+       "para": "Contratación trimestral. Grabamos en cualquier punto de España. Desplazamiento no incluido.",
+       "boton": "Quiero el plan Crecimiento",
+       "dest": true
+      },
+      {
+       "n": "Avanzado",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Para marcas que viven de su presencia digital y necesitan volumen y constancia.",
+       "lbl": "Incluye:",
+       "items": [
+        "1 grabación al mes en tu negocio",
+        "20 vídeos verticales al mes",
+        "Edición y subtítulos",
+        "Publicación en hasta 3 redes",
+        "Estrategia de contenidos, KPIs y seguimiento",
+        "Apoyo en campañas y lanzamientos",
+        "Reunión mensual de estrategia"
+       ],
+       "para": "Grabamos en cualquier punto de España. Desplazamiento no incluido.",
+       "boton": "Quiero el plan Avanzado",
+       "dest": false
+      }
+     ]
     },
     {
-     "t": "",
-     "d": "4 vídeos verticales al mes"
-    },
-    {
-     "t": "",
-     "d": "Edición y subtítulos"
-    },
-    {
-     "t": "",
-     "d": "Publicación en Instagram o TikTok (tú eliges)"
-    },
-    {
-     "t": "",
-     "d": "Calendario de publicación"
-    },
-    {
-     "t": "",
-     "d": "Informe mensual"
-    },
-    {
-     "t": "",
-     "d": "1 día de grabación por trimestre en tu negocio"
-    },
-    {
-     "t": "",
-     "d": "36 vídeos verticales por trimestre"
-    },
-    {
-     "t": "",
-     "d": "Edición y subtítulos"
-    },
-    {
-     "t": "",
-     "d": "Publicación durante 3 meses en Instagram o TikTok (3 vídeos por semana)"
-    },
-    {
-     "t": "",
-     "d": "Estrategia de contenidos"
-    },
-    {
-     "t": "",
-     "d": "KPIs y seguimiento"
-    },
-    {
-     "t": "",
-     "d": "Informe mensual"
-    },
-    {
-     "t": "",
-     "d": "1 grabación al mes en tu negocio"
-    },
-    {
-     "t": "",
-     "d": "20 vídeos verticales al mes"
-    },
-    {
-     "t": "",
-     "d": "Edición y subtítulos"
-    },
-    {
-     "t": "",
-     "d": "Publicación en hasta 3 redes"
-    },
-    {
-     "t": "",
-     "d": "Estrategia de contenidos, KPIs y seguimiento"
-    },
-    {
-     "t": "",
-     "d": "Apoyo en campañas y lanzamientos"
-    },
-    {
-     "t": "",
-     "d": "Reunión mensual de estrategia"
-    },
-    {
-     "t": "",
-     "d": "Desplazamientos para grabar"
-    },
-    {
-     "t": "",
-     "d": "Responder comentarios y mensajes"
-    },
-    {
-     "t": "",
-     "d": "Publicidad en Meta Ads"
-    },
-    {
-     "t": "",
-     "d": "Inversión en anuncios (se paga a Meta)"
+     "tipo": "nota",
+     "html": "<span>Se presupuesta aparte</span><ul><li><span>Desplazamientos para grabar</span></li><li><span>Responder comentarios y mensajes</span></li><li><span>Publicidad en Meta Ads</span></li><li><span>Inversión en anuncios (se paga a Meta)</span></li></ul>"
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "planes"
   },
   {
+   "fondo": "gris",
    "h2": "Tus redes, con estrategia <em>y sin que tengas que pensar en ellas.</em>",
    "intro": [
     "Nos encargamos de todo el ciclo: pensar, crear, publicar, responder y medir."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Estrategia y calendario",
-     "d": "Qué publicar, cuándo y para qué, alineado con lo que vende tu negocio."
-    },
-    {
-     "t": "Diseño y textos",
-     "d": "Publicaciones, stories y portadas con tu identidad visual y textos que invitan a actuar."
-    },
-    {
-     "t": "Vídeos y reels",
-     "d": "Formatos de vídeo para cada red. Si lo necesitas, grabamos en tu negocio con nuestro servicio de <a href=\"/produccion-audiovisual/\">producción audiovisual</a>."
-    },
-    {
-     "t": "Comunidad",
-     "d": "Respondemos comentarios y mensajes y vigilamos lo que se dice de tu marca."
-    },
-    {
-     "t": "Informes con datos",
-     "d": "Qué ha funcionado y qué cambiamos, sin métricas vacías."
-    },
-    {
-     "t": "Instagram, Facebook, TikTok y LinkedIn",
-     "d": "Gestionamos las redes donde está tu cliente, no todas por estar."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Estrategia y calendario",
+       "d": "Qué publicar, cuándo y para qué, alineado con lo que vende tu negocio.",
+       "ia": false
+      },
+      {
+       "t": "Diseño y textos",
+       "d": "Publicaciones, stories y portadas con tu identidad visual y textos que invitan a actuar.",
+       "ia": false
+      },
+      {
+       "t": "Vídeos y reels",
+       "d": "Formatos de vídeo para cada red. Si lo necesitas, grabamos en tu negocio con nuestro servicio de producción audiovisual.",
+       "ia": false
+      },
+      {
+       "t": "Comunidad",
+       "d": "Respondemos comentarios y mensajes y vigilamos lo que se dice de tu marca.",
+       "ia": false
+      },
+      {
+       "t": "Informes con datos",
+       "d": "Qué ha funcionado y qué cambiamos, sin métricas vacías.",
+       "ia": false
+      },
+      {
+       "t": "Instagram, Facebook, TikTok y LinkedIn",
+       "d": "Gestionamos las redes donde está tu cliente, no todas por estar.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "azul",
    "h2": "Tus redes en marcha <em>en cuatro pasos.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [
+   "bloques": [
     {
-     "t": "Videollamada de 15 minutos",
-     "d": "Nos cuentas tu negocio, tu cliente y tus objetivos."
-    },
-    {
-     "t": "Propuesta por escrito",
-     "d": "Redes, volumen de publicaciones y precio cerrado al mes."
-    },
-    {
-     "t": "Estrategia y calendario",
-     "d": "Preparamos el plan del primer mes y lo apruebas."
-    },
-    {
-     "t": "Publicamos y medimos",
-     "d": "Publicamos, gestionamos la comunidad y te enseñamos los resultados."
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Nos cuentas tu negocio, tu cliente y tus objetivos."
+      },
+      {
+       "t": "Propuesta por escrito",
+       "d": "Redes, volumen de publicaciones y precio cerrado al mes."
+      },
+      {
+       "t": "Estrategia y calendario",
+       "d": "Preparamos el plan del primer mes y lo apruebas."
+      },
+      {
+       "t": "Publicamos y medimos",
+       "d": "Publicamos, gestionamos la comunidad y te enseñamos los resultados."
+      }
+     ]
     }
    ],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "azul",
    "h2": "Tu agencia de redes sociales en Ceuta",
    "intro": [
     "Nos convertimos en tu equipo de comunicación digital, integrado con tu web, tu publicidad y tu marca."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Cerca de ti",
-     "ps": [
-      "Somos de Ceuta: puedes venir a vernos o lo hablamos por videollamada."
-     ]
-    },
-    {
-     "t": "Contenido con estrategia",
-     "ps": [
-      "Cada pieza tiene un objetivo."
-     ]
-    },
-    {
-     "t": "Vídeo propio",
-     "ps": [
-      "Guion, grabación y edición cuando lo necesitas."
-     ]
-    },
-    {
-     "t": "Redes y publicidad juntas",
-     "ps": [
-      "Conectamos tus redes con campañas en Meta Ads y Google Ads."
-     ]
-    },
-    {
-     "t": "Trato cercano y directo",
-     "ps": [
-      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Cerca de ti",
+       "d": "Somos de Ceuta: puedes venir a vernos o lo hablamos por videollamada."
+      },
+      {
+       "t": "Contenido con estrategia",
+       "d": "Cada pieza tiene un objetivo."
+      },
+      {
+       "t": "Vídeo propio",
+       "d": "Guion, grabación y edición cuando lo necesitas."
+      },
+      {
+       "t": "Redes y publicidad juntas",
+       "d": "Conectamos tus redes con campañas en Meta Ads y Google Ads."
+      },
+      {
+       "t": "Trato cercano y directo",
+       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
-   "h2": "Lo que nos preguntan <em>sobre redes sociales en Ceuta.</em>",
-   "intro": [
-    "Guía: precio de la gestión de redes sociales en 2026"
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
    ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que nos preguntan <em>sobre redes sociales en Ceuta.</em>",
+   "intro": [],
+   "bloques": [
     {
-     "q": "¿Sois una empresa de Ceuta?",
-     "a": [
-      "Sí. DonDigital es una empresa de Ceuta que trabaja en digital, sin oficina abierta al público. Puedes llamarnos al 856 30 85 62 o escribirnos por WhatsApp."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Sois una empresa de Ceuta?",
+       "a": [
+        "Sí. DonDigital es una empresa de Ceuta que trabaja en digital, sin oficina abierta al público. Puedes llamarnos al 856 30 85 62 o escribirnos por WhatsApp."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta un community manager en Ceuta?",
+       "a": [
+        "Tenemos tres planes: Esencial (una grabación al mes en tu negocio y 4 vídeos al mes en Instagram o TikTok), Crecimiento (un día de grabación por trimestre y 36 vídeos publicados durante tres meses) y Avanzado (20 vídeos al mes y hasta 3 redes). El desplazamiento para grabar va aparte."
+       ]
+      },
+      {
+       "q": "¿Tengo que aprobar las publicaciones?",
+       "a": [
+        "Sí. Te enviamos el calendario y las piezas antes de publicar, y tú das el visto bueno."
+       ]
+      },
+      {
+       "q": "¿La publicidad en redes está incluida?",
+       "a": [
+        "La gestión de campañas en <a href=\"/gestion-de-campana/\">Meta Ads y Google Ads</a> es un servicio aparte. La inversión en anuncios la decides tú y se paga directamente a Meta."
+       ]
+      },
+      {
+       "q": "¿Qué redes gestionáis?",
+       "a": [
+        "Instagram, Facebook, TikTok y LinkedIn, entre otras. Te recomendamos las redes donde está tu cliente."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Cuánto cuesta un community manager en Ceuta?",
-     "a": [
-      "Tenemos tres planes: Esencial (una grabación al mes en tu negocio y 4 vídeos al mes en Instagram o TikTok), Crecimiento (un día de grabación por trimestre y 36 vídeos publicados durante tres meses) y Avanzado (20 vídeos al mes y hasta 3 redes). El desplazamiento para grabar va aparte."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ceuta",
+       "h": "/gestion-de-redes-sociales/ceuta/"
+      },
+      {
+       "t": "Sevilla",
+       "h": "/gestion-de-redes-sociales/sevilla/"
+      },
+      {
+       "t": "Cádiz",
+       "h": "/gestion-de-redes-sociales/cadiz/"
+      },
+      {
+       "t": "Málaga",
+       "h": "/gestion-de-redes-sociales/malaga/"
+      },
+      {
+       "t": "Estepona",
+       "h": "/gestion-de-redes-sociales/estepona/"
+      },
+      {
+       "t": "Toda España",
+       "h": "/gestion-de-redes-sociales/"
+      }
      ]
     },
     {
-     "q": "¿Tengo que aprobar las publicaciones?",
-     "a": [
-      "Sí. Te enviamos el calendario y las piezas antes de publicar, y tú das el visto bueno."
-     ]
-    },
-    {
-     "q": "¿La publicidad en redes está incluida?",
-     "a": [
-      "La gestión de campañas en <a href=\"/gestion-de-campana/\">Meta Ads y Google Ads</a> es un servicio aparte. La inversión en anuncios la decides tú y se paga directamente a Meta."
-     ]
-    },
-    {
-     "q": "¿Qué redes gestionáis?",
-     "a": [
-      "Instagram, Facebook, TikTok y LinkedIn, entre otras. Te recomendamos las redes donde está tu cliente.",
-      "Redes sociales en",
-      "Ceuta",
-      "Sevilla",
-      "Cádiz",
-      "Málaga",
-      "Estepona",
-      "Toda España"
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Agencia de marketing digital en Ceuta",
+       "h": "/agencia-marketing-digital-ceuta/"
+      },
+      {
+       "t": "SEO en Ceuta",
+       "h": "/posicionamiento-seo/ceuta/"
+      },
+      {
+       "t": "Vídeos para redes",
+       "h": "/produccion-audiovisual/"
+      },
+      {
+       "t": "Google Ads y Meta Ads",
+       "h": "/gestion-de-campana/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Agencia de marketing digital en Ceuta",
-    "SEO en Ceuta",
-    "Vídeos para redes",
-    "Google Ads y Meta Ads",
-    "Redes sociales en Ceuta"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Pide el presupuesto de tus redes <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

@@ -1,6 +1,6 @@
 {
  "u": "/agencia-marketing-digital-estepona/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Agencia de marketing digital en Estepona | DonDigital",
   "d": "Agencia de marketing digital en Estepona: diseño web, tiendas online, SEO local, redes y Google Ads. Presupuesto cerrado por escrito. Te llamamos.",
@@ -14,259 +14,297 @@
  "hero": {
   "h1": "Agencia de marketing digital en Estepona: web, SEO y redes con un solo equipo.",
   "lead": "Ayudamos a empresas de Estepona a captar clientes en internet: diseño web, tiendas online, posicionamiento SEO, redes sociales y publicidad. Trabajamos con negocios de Estepona y la Costa del Sol occidental a distancia.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#planes"
+   }
+  ],
   "img": "",
-  "alt": ""
+  "alt": "",
+  "chips": []
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Web, marketing e informática <em>con un solo equipo.</em>",
    "intro": [
     "Elige un servicio para ver qué incluye y cuánto cuesta. Trabajamos con negocios de Estepona y la Costa del Sol occidental a distancia."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Diseño web en Estepona",
-     "ps": [
-      "Webs a medida, adaptadas al móvil y preparadas para Google.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Posicionamiento SEO en Estepona",
-     "ps": [
-      "SEO local y Google Maps para que te encuentren.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Tiendas online en Estepona",
-     "ps": [
-      "WooCommerce con pagos, envíos y recogida en tienda.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Redes sociales en Estepona",
-     "ps": [
-      "Estrategia, contenido y comunidad.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Google Ads y Meta Ads",
-     "ps": [
-      "Campañas que se miden en clientes.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Mantenimiento web",
-     "ps": [
-      "WordPress al día, seguro y con copias.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Branding y logotipo",
-     "ps": [
-      "Una marca que se reconoce a la primera.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Vídeos para redes",
-     "ps": [
-      "Guion, grabación y edición.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Mantenimiento informático",
-     "ps": [
-      "Soporte remoto, copias de seguridad y antivirus.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Ciberseguridad",
-     "ps": [
-      "Protege tus equipos, tu correo y tus datos.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Digitalización y Odoo",
-     "ps": [
-      "CRM, facturación e inventario en digital.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Delegado de Protección de Datos",
-     "ps": [
-      "Cumple el RGPD con un DPD certificado.",
-      "Ver servicio"
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Diseño web en Estepona",
+       "d": "Webs a medida, adaptadas al móvil y preparadas para Google.",
+       "href": "/servicios/diseno-web/estepona/"
+      },
+      {
+       "t": "Posicionamiento SEO en Estepona",
+       "d": "SEO local y Google Maps para que te encuentren.",
+       "href": "/posicionamiento-seo/estepona/"
+      },
+      {
+       "t": "Tiendas online en Estepona",
+       "d": "WooCommerce con pagos, envíos y recogida en tienda.",
+       "href": "/diseno-ecommerce/estepona/"
+      },
+      {
+       "t": "Redes sociales en Estepona",
+       "d": "Estrategia, contenido y comunidad.",
+       "href": "/gestion-de-redes-sociales/estepona/"
+      },
+      {
+       "t": "Google Ads y Meta Ads",
+       "d": "Campañas que se miden en clientes.",
+       "href": "/gestion-de-campana/"
+      },
+      {
+       "t": "Mantenimiento web",
+       "d": "WordPress al día, seguro y con copias.",
+       "href": "/mantenimiento-web/"
+      },
+      {
+       "t": "Branding y logotipo",
+       "d": "Una marca que se reconoce a la primera.",
+       "href": "/branding-e-identidad-de-marca/"
+      },
+      {
+       "t": "Vídeos para redes",
+       "d": "Guion, grabación y edición.",
+       "href": "/produccion-audiovisual/"
+      },
+      {
+       "t": "Mantenimiento informático",
+       "d": "Soporte remoto, copias de seguridad y antivirus.",
+       "href": "/servicios-informaticos/"
+      },
+      {
+       "t": "Ciberseguridad",
+       "d": "Protege tus equipos, tu correo y tus datos.",
+       "href": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Digitalización y Odoo",
+       "d": "CRM, facturación e inventario en digital.",
+       "href": "/digitalizacion-de-empresas/"
+      },
+      {
+       "t": "Delegado de Protección de Datos",
+       "d": "Cumple el RGPD con un DPD certificado.",
+       "href": "/delegado-proteccion-datos/"
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "planes"
   },
   {
+   "fondo": "",
    "h2": "Lo que necesita una empresa <em>de Estepona en internet.</em>",
    "intro": [
     "En Estepona buena parte de tus clientes son extranjeros o viven fuera parte del año: tu web, tus redes y tu ficha de Google tienen que funcionar también en inglés."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Una web que convierte",
-     "d": "Rápida, clara y con el contacto a un clic, en el móvil y en el ordenador."
-    },
-    {
-     "t": "Visibilidad en Google",
-     "d": "SEO local y Perfil de Empresa para salir cuando buscan tu servicio en Estepona y la Costa del Sol occidental (Marbella, San Pedro de Alcántara, Casares, Manilva)."
-    },
-    {
-     "t": "Redes con estrategia",
-     "d": "Contenido con objetivo, no publicaciones por publicar."
-    },
-    {
-     "t": "Todo medido",
-     "d": "Analítica de contactos, llamadas y WhatsApp para saber qué funciona."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Una web que convierte",
+       "d": "Rápida, clara y con el contacto a un clic, en el móvil y en el ordenador.",
+       "ia": false
+      },
+      {
+       "t": "Visibilidad en Google",
+       "d": "SEO local y Perfil de Empresa para salir cuando buscan tu servicio en Estepona y la Costa del Sol occidental (Marbella, San Pedro de Alcántara, Casares, Manilva).",
+       "ia": false
+      },
+      {
+       "t": "Redes con estrategia",
+       "d": "Contenido con objetivo, no publicaciones por publicar.",
+       "ia": false
+      },
+      {
+       "t": "Todo medido",
+       "d": "Analítica de contactos, llamadas y WhatsApp para saber qué funciona.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "azul",
    "h2": "Así trabajamos, <em>en cuatro pasos.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [
+   "bloques": [
     {
-     "t": "Nos cuentas qué necesitas",
-     "d": "Por el formulario, por teléfono o por WhatsApp."
-    },
-    {
-     "t": "Te preparamos una propuesta",
-     "d": "Qué haremos, en qué plazo y cuánto cuesta. Por escrito."
-    },
-    {
-     "t": "Nos ponemos a trabajar",
-     "d": "En cuanto la aceptas, empezamos. Tú solo apruebas."
-    },
-    {
-     "t": "Seguimos a tu lado",
-     "d": "Para que todo funcione y dé resultados."
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Nos cuentas qué necesitas",
+       "d": "Por el formulario, por teléfono o por WhatsApp."
+      },
+      {
+       "t": "Te preparamos una propuesta",
+       "d": "Qué haremos, en qué plazo y cuánto cuesta. Por escrito."
+      },
+      {
+       "t": "Nos ponemos a trabajar",
+       "d": "En cuanto la aceptas, empezamos. Tú solo apruebas."
+      },
+      {
+       "t": "Seguimos a tu lado",
+       "d": "Para que todo funcione y dé resultados."
+      }
+     ]
     }
    ],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "azul",
    "h2": "Tu agencia de marketing digital en Estepona",
    "intro": [
     "No solo diseñamos webs o gestionamos redes: nos encargamos de tu web, tu marketing y tu informática con un solo equipo."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado",
-     "ps": [
-      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
-     ]
-    },
-    {
-     "t": "Todo en el mismo equipo",
-     "ps": [
-      "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
-     ]
-    },
-    {
-     "t": "Precios claros",
-     "ps": [
-      "Precios desde publicados y propuesta por escrito."
-     ]
-    },
-    {
-     "t": "Trato cercano y directo",
-     "ps": [
-      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-     ]
-    },
-    {
-     "t": "Agentes digitalizadores",
-     "ps": [
-      "Adheridos al programa Kit Digital."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado",
+       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "Todo en el mismo equipo",
+       "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+      },
+      {
+       "t": "Precios claros",
+       "d": "Precios desde publicados y propuesta por escrito."
+      },
+      {
+       "t": "Trato cercano y directo",
+       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+      },
+      {
+       "t": "Agentes digitalizadores",
+       "d": "Adheridos al programa Kit Digital."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
    "h2": "Lo que nos preguntan <em>sobre marketing digital en Estepona.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "bloques": [
     {
-     "q": "¿Hacéis webs en inglés para negocios de Estepona?",
-     "a": [
-      "Sí. Podemos preparar la web en español e inglés (u otros idiomas), con las páginas traducidas y preparadas para Google en cada idioma."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Hacéis webs en inglés para negocios de Estepona?",
+       "a": [
+        "Sí. Podemos preparar la web en español e inglés (u otros idiomas), con las páginas traducidas y preparadas para Google en cada idioma."
+       ]
+      },
+      {
+       "q": "¿Qué servicios ofrecéis?",
+       "a": [
+        "Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización con Odoo y el servicio de Delegado de Protección de Datos."
+       ]
+      },
+      {
+       "q": "¿Cómo empezamos?",
+       "a": [
+        "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te enviamos la propuesta por escrito con el precio cerrado."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta el marketing digital para una empresa?",
+       "a": [
+        "Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Qué servicios ofrecéis?",
-     "a": [
-      "Diseño web y tiendas online, posicionamiento SEO, redes sociales, Google Ads y Meta Ads, vídeo, branding, mantenimiento informático, ciberseguridad, digitalización con Odoo y el servicio de Delegado de Protección de Datos."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ceuta",
+       "h": "/agencia-marketing-digital-ceuta/"
+      },
+      {
+       "t": "Sevilla",
+       "h": "/agencia-marketing-digital-sevilla/"
+      },
+      {
+       "t": "Cádiz",
+       "h": "/agencia-marketing-digital-cadiz/"
+      },
+      {
+       "t": "Málaga",
+       "h": "/agencia-marketing-digital-malaga/"
+      },
+      {
+       "t": "Estepona",
+       "h": "/agencia-marketing-digital-estepona/"
+      }
      ]
     },
     {
-     "q": "¿Cómo empezamos?",
-     "a": [
-      "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu negocio. Después te enviamos la propuesta por escrito con el precio cerrado."
-     ]
-    },
-    {
-     "q": "¿Cuánto cuesta el marketing digital para una empresa?",
-     "a": [
-      "Depende de los canales y del volumen de trabajo. Te lo presupuestamos por escrito.",
-      "Agencia de marketing digital en",
-      "Ceuta",
-      "Sevilla",
-      "Cádiz",
-      "Málaga",
-      "Estepona"
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Diseño web en Estepona",
+       "h": "/servicios/diseno-web/estepona/"
+      },
+      {
+       "t": "SEO en Estepona",
+       "h": "/posicionamiento-seo/estepona/"
+      },
+      {
+       "t": "Tiendas online en Estepona",
+       "h": "/diseno-ecommerce/estepona/"
+      },
+      {
+       "t": "Redes sociales en Estepona",
+       "h": "/gestion-de-redes-sociales/estepona/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Diseño web en Estepona",
-    "SEO en Estepona",
-    "Tiendas online en Estepona",
-    "Redes sociales en Estepona",
-    "Marketing digital en Estepona"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesita tu empresa <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

@@ -1,6 +1,6 @@
 {
  "u": "/mantenimiento-wordpress/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Mantenimiento WordPress para empresas | DonDigital",
   "d": "Mantenimiento WordPress y WooCommerce: actualizaciones, copias, seguridad y velocidad. Informe mensual.",
@@ -14,333 +14,359 @@
  "hero": {
   "h1": "Mantenimiento WordPress: tu web actualizada, segura y rápida cada mes.",
   "lead": "Actualizamos WordPress, el tema y los plugins, hacemos copias y vigilamos la seguridad de tu web o tu tienda WooCommerce. Tú te centras en tu negocio.",
-  "img": "",
-  "alt": ""
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver planes",
+    "h": "#planes"
+   }
+  ],
+  "img": "/wp-content/uploads/2026/11/mantenimiento-web-empresa.webp",
+  "alt": "Empresaria tranquila trabajando con su portátil mientras DonDigital mantiene su web",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "Mi web va lenta y no sé si está actualizada.",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "La revisamos y te mandamos un informe cada mes.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "49 opiniones en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Copias de seguridad periódicas",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Mantenimiento WordPress: <em>tres planes al mes.</em>",
    "intro": [
-    "Las horas de implementación no son acumulables. *Firewall y antimalware incluidos con el hosting de DonDigital.",
-    "Esencial",
-    "Precio<b>A medida</b>",
-    "Tu web al día y protegida.",
-    "Incluye:",
-    "Para webs que necesitan estar seguras y al día.",
-    "Quiero el plan Esencial",
-    "Crecimiento",
-    "El más elegido",
-    "Precio<b>A medida</b>",
-    "Tu web rápida y en forma.",
-    "Todo lo del Esencial, más:",
-    "Para webs que tienen que cargar rápido y estar impecables.",
-    "Quiero el plan Crecimiento",
-    "Avanzado",
-    "Precio<b>A medida</b>",
-    "Tu web evoluciona y convierte.",
-    "Todo lo del Crecimiento, más:",
-    "Para webs que crecen cada mes con el negocio.",
-    "Quiero el plan Avanzado"
+    "Las horas de implementación no son acumulables. *Firewall y antimalware incluidos con el hosting de DonDigital."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "Actualización de WordPress, tema y plugins"
-    },
-    {
-     "t": "",
-     "d": "Copia de seguridad"
-    },
-    {
-     "t": "",
-     "d": "Firewall y antimalware (Imunify360)*"
-    },
-    {
-     "t": "",
-     "d": "Verificación en dos pasos (2FA)"
-    },
-    {
-     "t": "",
-     "d": "Monitoreo de seguridad y de caídas"
-    },
-    {
-     "t": "",
-     "d": "Soporte para dudas por email"
-    },
-    {
-     "t": "",
-     "d": "Informe mensual"
-    },
-    {
-     "t": "",
-     "d": "Válido para tiendas online (WooCommerce)"
-    },
-    {
-     "t": "",
-     "d": "1 hora de implementación al mes"
-    },
-    {
-     "t": "",
-     "d": "Optimización de la velocidad de carga"
-    },
-    {
-     "t": "",
-     "d": "Optimización de base de datos"
-    },
-    {
-     "t": "",
-     "d": "Revisión de malware"
-    },
-    {
-     "t": "",
-     "d": "Revisión de enlaces rotos"
-    },
-    {
-     "t": "",
-     "d": "Soporte prioritario por email"
-    },
-    {
-     "t": "",
-     "d": "Diseño de nuevas páginas o secciones (hasta 4 horas al mes)"
-    },
-    {
-     "t": "",
-     "d": "Configuración de pop-ups"
-    },
-    {
-     "t": "",
-     "d": "Integración con email marketing"
-    },
-    {
-     "t": "",
-     "d": "Optimización de seguridad"
-    },
-    {
-     "t": "",
-     "d": "Intermediación con el soporte de hosting, tema y plugins"
-    },
-    {
-     "t": "",
-     "d": "Gestión de pasarelas de pago (Stripe y PayPal)"
+     "tipo": "planes",
+     "planes": [
+      {
+       "n": "Esencial",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Tu web al día y protegida.",
+       "lbl": "Incluye:",
+       "items": [
+        "Actualización de WordPress, tema y plugins",
+        "Copia de seguridad",
+        "Firewall y antimalware (Imunify360)*",
+        "Verificación en dos pasos (2FA)",
+        "Monitoreo de seguridad y de caídas",
+        "Soporte para dudas por email",
+        "Informe mensual",
+        "Válido para tiendas online (WooCommerce)"
+       ],
+       "para": "Para webs que necesitan estar seguras y al día.",
+       "boton": "Quiero el plan Esencial",
+       "dest": false
+      },
+      {
+       "n": "Crecimiento",
+       "badge": "El más elegido",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Tu web rápida y en forma.",
+       "lbl": "Todo lo del Esencial, más:",
+       "items": [
+        "1 hora de implementación al mes",
+        "Optimización de la velocidad de carga",
+        "Optimización de base de datos",
+        "Revisión de malware",
+        "Revisión de enlaces rotos",
+        "Soporte prioritario por email"
+       ],
+       "para": "Para webs que tienen que cargar rápido y estar impecables.",
+       "boton": "Quiero el plan Crecimiento",
+       "dest": true
+      },
+      {
+       "n": "Avanzado",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Tu web evoluciona y convierte.",
+       "lbl": "Todo lo del Crecimiento, más:",
+       "items": [
+        "Diseño de nuevas páginas o secciones (hasta 4 horas al mes)",
+        "Configuración de pop-ups",
+        "Integración con email marketing",
+        "Optimización de seguridad",
+        "Intermediación con el soporte de hosting, tema y plugins",
+        "Gestión de pasarelas de pago (Stripe y PayPal)"
+       ],
+       "para": "Para webs que crecen cada mes con el negocio.",
+       "boton": "Quiero el plan Avanzado",
+       "dest": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "planes"
   },
   {
+   "fondo": "",
    "h2": "Un WordPress descuidado no falla de golpe. <em>Falla poco a poco.</em>",
    "intro": [
     "Y cada fallo es un cliente que se va."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Nadie actualiza tu WordPress",
-     "d": "WordPress, el tema y los plugins se quedan atrás. Cada versión antigua es una puerta abierta a un hackeo."
-    },
-    {
-     "t": "Un plugin lo rompe todo",
-     "d": "Una actualización a destiempo y tu web deja de funcionar, sin aviso y sin nadie que lo arregle."
-    },
-    {
-     "t": "Te enteras por un cliente",
-     "d": "La web lleva días caída y nadie lo ha visto, hasta que alguien te llama para decírtelo."
-    },
-    {
-     "t": "Tarda en cargar",
-     "d": "Si tu web va lenta, las visitas se marchan antes de llamarte. Y Google lo nota."
-    },
-    {
-     "t": "Sin copia de seguridad",
-     "d": "Si algo sale mal, no hay a qué volver. Perder la web es perder tu escaparate."
-    },
-    {
-     "t": "Cada cambio, una odisea",
-     "d": "Añadir una página o cambiar un texto depende de alguien que nunca tiene tiempo."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Nadie actualiza tu WordPress",
+       "d": "WordPress, el tema y los plugins se quedan atrás. Cada versión antigua es una puerta abierta a un hackeo.",
+       "ia": false
+      },
+      {
+       "t": "Un plugin lo rompe todo",
+       "d": "Una actualización a destiempo y tu web deja de funcionar, sin aviso y sin nadie que lo arregle.",
+       "ia": false
+      },
+      {
+       "t": "Te enteras por un cliente",
+       "d": "La web lleva días caída y nadie lo ha visto, hasta que alguien te llama para decírtelo.",
+       "ia": false
+      },
+      {
+       "t": "Tarda en cargar",
+       "d": "Si tu web va lenta, las visitas se marchan antes de llamarte. Y Google lo nota.",
+       "ia": false
+      },
+      {
+       "t": "Sin copia de seguridad",
+       "d": "Si algo sale mal, no hay a qué volver. Perder la web es perder tu escaparate.",
+       "ia": false
+      },
+      {
+       "t": "Cada cambio, una odisea",
+       "d": "Añadir una página o cambiar un texto depende de alguien que nunca tiene tiempo.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "gris",
    "h2": "Así cuidamos tu web, <em>mes a mes.</em>",
    "intro": [
     "Cuatro frentes de trabajo. Tu plan decide hasta dónde llegamos."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "01. Mantenemos",
-     "ps": [
-      "Actualizaciones de WordPress, tema y plugins, copia de seguridad e informe mensual. Todos los planes."
-     ]
-    },
-    {
-     "t": "02. Protegemos",
-     "ps": [
-      "Firewall y antimalware con Imunify360, verificación en dos pasos y monitoreo de caídas. Todos los planes."
-     ]
-    },
-    {
-     "t": "03. Aceleramos",
-     "ps": [
-      "Velocidad de carga, base de datos, malware y enlaces rotos. Desde el plan Crecimiento."
-     ]
-    },
-    {
-     "t": "04. Evolucionamos",
-     "ps": [
-      "Nuevas páginas o secciones, pop-ups, email marketing y pasarelas de pago. Plan Avanzado."
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "01. Mantenemos",
+       "d": "Actualizaciones de WordPress, tema y plugins, copia de seguridad e informe mensual. Todos los planes."
+      },
+      {
+       "t": "02. Protegemos",
+       "d": "Firewall y antimalware con Imunify360, verificación en dos pasos y monitoreo de caídas. Todos los planes."
+      },
+      {
+       "t": "03. Aceleramos",
+       "d": "Velocidad de carga, base de datos, malware y enlaces rotos. Desde el plan Crecimiento."
+      },
+      {
+       "t": "04. Evolucionamos",
+       "d": "Nuevas páginas o secciones, pop-ups, email marketing y pasarelas de pago. Plan Avanzado."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "azul",
    "h2": "Empezar es sencillo, <em>en cuatro pasos.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [
+   "bloques": [
     {
-     "t": "Nos cuentas cómo es tu web",
-     "d": "Con la dirección de tu web y lo que necesitas nos basta."
-    },
-    {
-     "t": "Revisamos y elegimos el plan",
-     "d": "Vemos en qué estado está y te proponemos el plan que mejor encaja."
-    },
-    {
-     "t": "Nos ponemos manos a la obra",
-     "d": "Actualizaciones, copias y todo lo que incluya tu plan."
-    },
-    {
-     "t": "Tú sigues con tu negocio",
-     "d": "Cada mes recibes el informe con todo lo que hemos hecho."
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Nos cuentas cómo es tu web",
+       "d": "Con la dirección de tu web y lo que necesitas nos basta."
+      },
+      {
+       "t": "Revisamos y elegimos el plan",
+       "d": "Vemos en qué estado está y te proponemos el plan que mejor encaja."
+      },
+      {
+       "t": "Nos ponemos manos a la obra",
+       "d": "Actualizaciones, copias y todo lo que incluya tu plan."
+      },
+      {
+       "t": "Tú sigues con tu negocio",
+       "d": "Cada mes recibes el informe con todo lo que hemos hecho."
+      }
+     ]
     }
    ],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "azul",
    "h2": "Hosting DonDigital: tu web aún más protegida",
    "intro": [
     "Si alojas tu web con nosotros, tienes copias de seguridad y el firewall y el antimalware de Imunify360 incluidos en tu plan. Un único proveedor: si algo falla, no hay que llamar a nadie más."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado",
-     "ps": [
-      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
-     ]
-    },
-    {
-     "t": "WordPress y WooCommerce",
-     "ps": [
-      "Todos los planes sirven para webs y tiendas online en WordPress."
-     ]
-    },
-    {
-     "t": "Informe mensual",
-     "ps": [
-      "Sabes exactamente qué hemos hecho cada mes."
-     ]
-    },
-    {
-     "t": "Un único proveedor",
-     "ps": [
-      "Hosting, web y mantenimiento en las mismas manos."
-     ]
-    },
-    {
-     "t": "Trato cercano y directo",
-     "ps": [
-      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado",
+       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "WordPress y WooCommerce",
+       "d": "Todos los planes sirven para webs y tiendas online en WordPress."
+      },
+      {
+       "t": "Informe mensual",
+       "d": "Sabes exactamente qué hemos hecho cada mes."
+      },
+      {
+       "t": "Un único proveedor",
+       "d": "Hosting, web y mantenimiento en las mismas manos."
+      },
+      {
+       "t": "Trato cercano y directo",
+       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
-   "h2": "Lo que nos preguntan <em>sobre el mantenimiento de WordPress.</em>",
-   "intro": [
-    "Guía: web WordPress hackeada, qué hacer"
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
    ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que nos preguntan <em>sobre el mantenimiento de WordPress.</em>",
+   "intro": [],
+   "bloques": [
     {
-     "q": "¿Cuánto cuesta el mantenimiento de WordPress?",
-     "a": [
-      "Tenemos tres planes al mes: Esencial, Crecimiento y Avanzado. Todos sirven para webs y tiendas WooCommerce."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cuánto cuesta el mantenimiento de WordPress?",
+       "a": [
+        "Tenemos tres planes al mes: Esencial, Crecimiento y Avanzado. Todos sirven para webs y tiendas WooCommerce."
+       ]
+      },
+      {
+       "q": "¿Qué incluye el mantenimiento de WordPress?",
+       "a": [
+        "Actualización de WordPress, tema y plugins, copias de seguridad, firewall y antimalware, verificación en dos pasos, vigilancia de caídas e informe mensual. Desde el plan Crecimiento, también velocidad, base de datos y horas para cambios."
+       ]
+      },
+      {
+       "q": "¿Por qué no actualizar WordPress uno mismo?",
+       "a": [
+        "Porque una actualización a destiempo puede romper la web. Nosotros hacemos copia antes, actualizamos con orden y comprobamos que todo funciona después."
+       ]
+      },
+      {
+       "q": "¿Qué pasa si mi WordPress se cae o lo hackean?",
+       "a": [
+        "La vigilamos: si se cae, nos enteramos antes que tus clientes y la recuperamos desde la copia. Si te lo han hackeado, mira nuestra guía sobre <a href=\"/web-wordpress-hackeada/\">qué hacer si tu web WordPress ha sido hackeada</a>."
+       ]
+      },
+      {
+       "q": "¿Mantenéis webs WordPress que no habéis hecho vosotros?",
+       "a": [
+        "Sí. Primero revisamos en qué estado está y te proponemos el plan que mejor encaja."
+       ]
+      },
+      {
+       "q": "¿Tengo que tener el hosting con vosotros?",
+       "a": [
+        "No es obligatorio, pero con el hosting de DonDigital el firewall y el antimalware de Imunify360 vienen incluidos."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con empresas fuera de Ceuta?",
+       "a": [
+        "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Qué incluye el mantenimiento de WordPress?",
-     "a": [
-      "Actualización de WordPress, tema y plugins, copias de seguridad, firewall y antimalware, verificación en dos pasos, vigilancia de caídas e informe mensual. Desde el plan Crecimiento, también velocidad, base de datos y horas para cambios."
-     ]
-    },
-    {
-     "q": "¿Por qué no actualizar WordPress uno mismo?",
-     "a": [
-      "Porque una actualización a destiempo puede romper la web. Nosotros hacemos copia antes, actualizamos con orden y comprobamos que todo funciona después."
-     ]
-    },
-    {
-     "q": "¿Qué pasa si mi WordPress se cae o lo hackean?",
-     "a": [
-      "La vigilamos: si se cae, nos enteramos antes que tus clientes y la recuperamos desde la copia. Si te lo han hackeado, mira nuestra guía sobre <a href=\"/web-wordpress-hackeada/\">qué hacer si tu web WordPress ha sido hackeada</a>."
-     ]
-    },
-    {
-     "q": "¿Mantenéis webs WordPress que no habéis hecho vosotros?",
-     "a": [
-      "Sí. Primero revisamos en qué estado está y te proponemos el plan que mejor encaja."
-     ]
-    },
-    {
-     "q": "¿Tengo que tener el hosting con vosotros?",
-     "a": [
-      "No es obligatorio, pero con el hosting de DonDigital el firewall y el antimalware de Imunify360 vienen incluidos."
-     ]
-    },
-    {
-     "q": "¿Trabajáis con empresas fuera de Ceuta?",
-     "a": [
-      "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Diseño web",
+       "h": "/servicios/diseno-web/"
+      },
+      {
+       "t": "Tiendas online",
+       "h": "/diseno-tienda-online/"
+      },
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Posicionamiento SEO",
+       "h": "/posicionamiento-seo/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Diseño web",
-    "Tiendas online",
-    "Ciberseguridad",
-    "Posicionamiento SEO",
-    "Mantenimiento WordPress"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Cuéntanos cómo es tu WordPress <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

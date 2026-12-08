@@ -1,0 +1,36 @@
+---
+/**
+ * Cierre de las páginas de servicio: titular propio de cada página, vías de
+ * contacto directas y formulario corto. Es el destino de los botones
+ * «Te llamamos» (ancla #te-llamamos).
+ * h2: titular en HTML · p: texto · origen: URL de la página (va con el lead a MADOS)
+ */
+import Formulario from '../Formulario.astro';
+import { EMPRESA } from '../../data/empresa.js';
+interface Props { h2: string; p: string; origen: string }
+const { h2, p, origen } = Astro.props;
+/** Vías directas: [etiqueta, texto, enlace] */
+const vias = [
+  ['Teléfono', EMPRESA.telefonoVisible, `tel:${EMPRESA.telefono}`],
+  ['WhatsApp', 'Escríbenos por WhatsApp', EMPRESA.whatsapp],
+  ['Correo', EMPRESA.email, `mailto:${EMPRESA.email}`],
+  ['Horario', EMPRESA.horarioVisible, ''],
+];
+---
+<section class="sec sec--gris" id="te-llamamos">
+  <div class="wrap grid grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] items-start gap-[clamp(32px,5vw,96px)] max-xl:grid-cols-1">
+    <div data-r>
+      <h2 class="h2" set:html={h2} />
+      <p class="lead mt-5">{p}</p>
+      <ul class="mt-8 border-t border-linea">
+        {vias.map(([e, t, h]) => (
+          <li class="flex justify-between gap-4 border-b border-linea py-4">
+            <span class="text-tinta-2">{e}</span>
+            {h ? <a class="font-semibold text-azul" href={h} target={h.startsWith('http') ? '_blank' : undefined} rel={h.startsWith('http') ? 'noopener' : undefined}>{t}</a> : <b>{t}</b>}
+          </li>
+        ))}
+      </ul>
+    </div>
+    <div data-r><Formulario id="f-servicio" origen={origen} corto boton="Te llamamos" /></div>
+  </div>
+</section>

@@ -1,0 +1,52 @@
+---
+/**
+ * Cabecera de las páginas de servicio (misma distribución que la web anterior):
+ * titular a la izquierda; entradilla, botones y nota de Google a la derecha; y
+ * debajo, la foto a todo el ancho con burbujas de conversación encima.
+ *
+ * Burbujas (chips), en la posición que traían de WordPress (pos = estilo CSS):
+ *  - cliente:   la duda del cliente (blanca)
+ *  - respuesta: la respuesta de DonDigital (azul)
+ *  - nota:      una cifra destacada (5,0 en Google, N.º 1…)
+ *  - check:     una ventaja con marca de verificación
+ * En móvil solo se ve la de verificación, para no tapar la foto.
+ */
+import Icono from '../Icono.astro';
+import { EMPRESA } from '../../data/empresa.js';
+import { img } from '../../lib/contenido.js';
+interface Props { h: any }
+const { h } = Astro.props;
+/** Segundo botón de la cabecera (el primero siempre es «Te llamamos») */
+const segundo = h.botones.find((b: any) => b.h !== '#te-llamamos');
+const chip = 'absolute z-10 max-w-[300px] rounded-[18px] px-4 py-3 text-[15px] leading-[1.4] shadow-[0_12px_40px_rgb(0_0_0/0.12)]';
+---
+<section class:list={['pt-[var(--alto-hero)]', !h.img && 'pb-[clamp(56px,6vw,96px)]']}>
+  <div class="wrap">
+    <div class="grid grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] items-end gap-x-[clamp(32px,5vw,96px)] gap-y-7 max-lg:grid-cols-1">
+      <h1 class="h1 h1-pagina" data-a="aparece" set:html={h.h1} />
+      <div data-a="aparece">
+        {h.lead && <p class="lead" set:html={h.lead} />}
+        <div class="acciones mt-7">
+          <a class="btn btn--azul" href="#te-llamamos">Te llamamos <Icono n="flecha" t={18} grosor={2} /></a>
+          {segundo && <a class="btn btn--linea" href={segundo.h}>{segundo.t}</a>}
+        </div>
+        <a class="mt-5 inline-flex items-center gap-2 text-[15px] text-tinta-2 hover:text-tinta" href="#opiniones">
+          <b class="text-tinta">{EMPRESA.resenas.mediaVisible}</b><span class="estrellas" aria-hidden="true">★★★★★</span>{EMPRESA.resenas.total} opiniones en Google
+        </a>
+      </div>
+    </div>
+
+    {h.img && (
+      <figure class="relative mt-[clamp(40px,4.5vw,72px)] aspect-[16/7] overflow-hidden rounded-xl bg-gris-2 max-lg:aspect-[4/3]" data-a="foto">
+        <img class="size-full object-cover" src={img(h.img)} alt={h.alt} fetchpriority="high" />
+        {h.chips.map((c: any) => (
+          c.tipo === 'nota'
+            ? <div class={`${chip} bg-white text-center max-lg:hidden`} style={c.pos}><b class="block text-[40px] leading-none font-semibold tracking-[-0.04em]">{c.b}</b><span class="text-[14px] text-tinta-2">{c.texto}</span></div>
+            : c.tipo === 'check'
+            ? <div class={`${chip} flex items-center gap-2.5 bg-white max-lg:bottom-4! max-lg:left-4! max-lg:right-auto!`} style={c.pos}><span class="grid size-6 flex-none place-items-center rounded-full bg-azul text-white"><Icono n="check" t={14} grosor={2.4} /></span>{c.texto}</div>
+            : <div class:list={[chip, 'max-lg:hidden', c.tipo === 'respuesta' ? 'bg-azul text-white' : 'bg-white']} style={c.pos}><small class:list={['block text-[12px] font-semibold', c.tipo === 'respuesta' ? 'text-white/75' : 'text-azul']}>{c.quien}</small>{c.texto}</div>
+        ))}
+      </figure>
+    )}
+  </div>
+</section>

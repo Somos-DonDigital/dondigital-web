@@ -1,0 +1,12 @@
+---
+/**
+ * Enlaces a servicios o ciudades relacionados, en píldoras.
+ * items: [{ t: texto, h: URL }] · titulo: texto delante
+ */
+interface Props { items: { t: string; h: string }[]; titulo?: string }
+const { items, titulo = 'También te puede interesar' } = Astro.props;
+---
+<nav class="mt-8 flex flex-wrap items-center gap-2.5" aria-label={titulo}>
+  <span class="mr-1 text-[15px] text-tinta-2">{titulo}:</span>
+  {items.map((r) => <a class="btn btn--linea btn--s" href={r.h}>{r.t}</a>)}
+</nav>

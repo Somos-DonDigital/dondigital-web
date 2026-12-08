@@ -1,6 +1,6 @@
 {
  "u": "/ciberseguridad-para-empresas/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Ciberseguridad para empresas: antivirus y copias | DonDigital",
   "d": "Ciberseguridad para pymes: auditoría, antivirus ThreatDown gestionado, copias fuera de la oficina y formación antifraude. Te llamamos.",
@@ -14,212 +14,275 @@
  "hero": {
   "h1": "Ciberseguridad para empresas: protege tus equipos, tu correo y tus datos.",
   "lead": "Un correo fraudulento o un ransomware pueden parar tu empresa días enteros. Auditamos tu situación, protegemos tus equipos y preparamos a tu equipo para que no caiga en la trampa.",
-  "img": "",
-  "alt": ""
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#planes"
+   }
+  ],
+  "img": "/wp-content/uploads/2026/11/soporte-informatico-empresas.webp",
+  "alt": "Técnico de soporte informático ayudando a una clienta frente al ordenador",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "Se nos ha caído el correo y no podemos trabajar.",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Nos conectamos en remoto y lo resolvemos.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "49 opiniones en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Soporte por teléfono y ticket",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Protección real, <em>adaptada a tu empresa.</em>",
    "intro": [
     "No hay una única herramienta que lo resuelva todo: combinamos tecnología, copias y formación."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Auditoría de seguridad",
-     "d": "Revisamos equipos, red, correo y contraseñas y te damos un plan priorizado."
-    },
-    {
-     "t": "Antivirus ThreatDown",
-     "d": "Protección profesional gestionada contra malware y ransomware en todos tus equipos."
-    },
-    {
-     "t": "Copias de seguridad",
-     "d": "Copias automáticas fuera de la oficina para recuperarte de un ataque."
-    },
-    {
-     "t": "Correo protegido",
-     "d": "Configuración de seguridad del correo y del dominio para frenar suplantaciones."
-    },
-    {
-     "t": "Contraseñas y doble factor",
-     "d": "Accesos seguros a correo, programas y web."
-    },
-    {
-     "t": "Formación al equipo",
-     "d": "Cómo reconocer un correo fraudulento antes de hacer clic."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Auditoría de seguridad",
+       "d": "Revisamos equipos, red, correo y contraseñas y te damos un plan priorizado.",
+       "ia": false
+      },
+      {
+       "t": "Antivirus ThreatDown",
+       "d": "Protección profesional gestionada contra malware y ransomware en todos tus equipos.",
+       "ia": false
+      },
+      {
+       "t": "Copias de seguridad",
+       "d": "Copias automáticas fuera de la oficina para recuperarte de un ataque.",
+       "ia": false
+      },
+      {
+       "t": "Correo protegido",
+       "d": "Configuración de seguridad del correo y del dominio para frenar suplantaciones.",
+       "ia": false
+      },
+      {
+       "t": "Contraseñas y doble factor",
+       "d": "Accesos seguros a correo, programas y web.",
+       "ia": false
+      },
+      {
+       "t": "Formación al equipo",
+       "d": "Cómo reconocer un correo fraudulento antes de hacer clic.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "planes"
   },
   {
+   "fondo": "",
    "h2": "Seguridad para cada <em>parte de tu empresa.</em>",
    "intro": [
     "Empezamos por lo que más riesgo tiene en tu caso."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Equipos",
-     "ps": [
-      "Antivirus gestionado, actualizaciones y control de accesos."
-     ]
-    },
-    {
-     "t": "Datos",
-     "ps": [
-      "Copias de seguridad y recuperación comprobada."
-     ]
-    },
-    {
-     "t": "Web",
-     "ps": [
-      "Firewall, antimalware y copias con el mantenimiento web."
-     ]
-    },
-    {
-     "t": "Protección de datos",
-     "ps": [
-      "Cumple el RGPD con un Delegado de Protección de Datos."
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Equipos",
+       "d": "Antivirus gestionado, actualizaciones y control de accesos."
+      },
+      {
+       "t": "Datos",
+       "d": "Copias de seguridad y recuperación comprobada."
+      },
+      {
+       "t": "Web",
+       "d": "Firewall, antimalware y copias con el mantenimiento web."
+      },
+      {
+       "t": "Protección de datos",
+       "d": "Cumple el RGPD con un Delegado de Protección de Datos."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "azul",
    "h2": "Tu empresa protegida <em>en cuatro pasos.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [
+   "bloques": [
     {
-     "t": "Videollamada de 15 minutos",
-     "d": "Nos cuentas cómo trabajáis y qué os preocupa."
-    },
-    {
-     "t": "Auditoría",
-     "d": "Revisamos vuestra situación y os damos un informe con prioridades."
-    },
-    {
-     "t": "Protección",
-     "d": "Instalamos y configuramos antivirus, copias y correo."
-    },
-    {
-     "t": "Formación y seguimiento",
-     "d": "Formamos al equipo y revisamos periódicamente."
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Nos cuentas cómo trabajáis y qué os preocupa."
+      },
+      {
+       "t": "Auditoría",
+       "d": "Revisamos vuestra situación y os damos un informe con prioridades."
+      },
+      {
+       "t": "Protección",
+       "d": "Instalamos y configuramos antivirus, copias y correo."
+      },
+      {
+       "t": "Formación y seguimiento",
+       "d": "Formamos al equipo y revisamos periódicamente."
+      }
+     ]
     }
    ],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "azul",
    "h2": "Tu ciberseguridad, en las mismas manos que tu informática",
    "intro": [
     "Seguridad, mantenimiento informático y protección de datos con el mismo equipo."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado",
-     "ps": [
-      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
-     ]
-    },
-    {
-     "t": "Herramientas profesionales",
-     "ps": [
-      "Antivirus ThreatDown gestionado de forma centralizada."
-     ]
-    },
-    {
-     "t": "Copias que funcionan",
-     "ps": [
-      "Comprobamos que puedes recuperar tus datos."
-     ]
-    },
-    {
-     "t": "RGPD incluido en la conversación",
-     "ps": [
-      "Seguridad y protección de datos van de la mano."
-     ]
-    },
-    {
-     "t": "Trato cercano y directo",
-     "ps": [
-      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado",
+       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "Herramientas profesionales",
+       "d": "Antivirus ThreatDown gestionado de forma centralizada."
+      },
+      {
+       "t": "Copias que funcionan",
+       "d": "Comprobamos que puedes recuperar tus datos."
+      },
+      {
+       "t": "RGPD incluido en la conversación",
+       "d": "Seguridad y protección de datos van de la mano."
+      },
+      {
+       "t": "Trato cercano y directo",
+       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
    "h2": "Lo que nos preguntan <em>sobre ciberseguridad.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "bloques": [
     {
-     "q": "¿Cuánto cuesta la ciberseguridad para una pyme?",
-     "a": [
-      "Depende del número de equipos y de lo que haya que proteger. Tras la auditoría te enviamos la propuesta por escrito con el precio cerrado."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cuánto cuesta la ciberseguridad para una pyme?",
+       "a": [
+        "Depende del número de equipos y de lo que haya que proteger. Tras la auditoría te enviamos la propuesta por escrito con el precio cerrado."
+       ]
+      },
+      {
+       "q": "¿Cómo protejo mi empresa de un ransomware?",
+       "a": [
+        "Con copias de seguridad automáticas guardadas fuera de la oficina, un antivirus profesional gestionado, los equipos actualizados y una plantilla que sepa reconocer un correo fraudulento."
+       ]
+      },
+      {
+       "q": "¿Qué antivirus usáis?",
+       "a": [
+        "ThreatDown (de Malwarebytes), gestionado de forma centralizada para que todos tus equipos estén protegidos y actualizados."
+       ]
+      },
+      {
+       "q": "¿Qué hago si ya he sufrido un ataque?",
+       "a": [
+        "Llámanos al 856 30 85 62. Aislamos los equipos afectados, valoramos el daño y recuperamos desde las copias si las hay."
+       ]
+      },
+      {
+       "q": "¿La ciberseguridad tiene que ver con el RGPD?",
+       "a": [
+        "Sí: el RGPD obliga a proteger los datos personales que tratas. Te ayudamos con nuestro servicio de <a href=\"/delegado-proteccion-datos/\">Delegado de Protección de Datos</a>."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con empresas fuera de Ceuta?",
+       "a": [
+        "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Cómo protejo mi empresa de un ransomware?",
-     "a": [
-      "Con copias de seguridad automáticas guardadas fuera de la oficina, un antivirus profesional gestionado, los equipos actualizados y una plantilla que sepa reconocer un correo fraudulento."
-     ]
-    },
-    {
-     "q": "¿Qué antivirus usáis?",
-     "a": [
-      "ThreatDown (de Malwarebytes), gestionado de forma centralizada para que todos tus equipos estén protegidos y actualizados."
-     ]
-    },
-    {
-     "q": "¿Qué hago si ya he sufrido un ataque?",
-     "a": [
-      "Llámanos al 856 30 85 62. Aislamos los equipos afectados, valoramos el daño y recuperamos desde las copias si las hay."
-     ]
-    },
-    {
-     "q": "¿La ciberseguridad tiene que ver con el RGPD?",
-     "a": [
-      "Sí: el RGPD obliga a proteger los datos personales que tratas. Te ayudamos con nuestro servicio de <a href=\"/delegado-proteccion-datos/\">Delegado de Protección de Datos</a>."
-     ]
-    },
-    {
-     "q": "¿Trabajáis con empresas fuera de Ceuta?",
-     "a": [
-      "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Mantenimiento informático",
+       "h": "/servicios-informaticos/"
+      },
+      {
+       "t": "Delegado de Protección de Datos",
+       "h": "/delegado-proteccion-datos/"
+      },
+      {
+       "t": "Mantenimiento web",
+       "h": "/mantenimiento-web/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Mantenimiento informático",
-    "Delegado de Protección de Datos",
-    "Mantenimiento web",
-    "Ciberseguridad"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué te preocupa <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

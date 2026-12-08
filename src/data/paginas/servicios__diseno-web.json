@@ -1,6 +1,6 @@
 {
  "u": "/servicios/diseno-web/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Diseño web profesional para empresas | DonDigital",
   "d": "Diseño web para empresas: webs a medida, adaptadas al móvil y preparadas para Google. Te llamamos.",
@@ -14,438 +14,485 @@
  "hero": {
   "h1": "Diseño web profesional para empresas que quieren <em>más clientes.</em>",
   "lead": "Diseñamos tu web desde cero: rápida, clara en el móvil y preparada para Google. Pensada para que quien entra entienda lo que haces y te pida presupuesto.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver planes",
+    "h": "#planes"
+   }
+  ],
   "img": "/wp-content/uploads/2026/06/Encabezado_Servicio_Diseno_Web_DonDigital-scaled.webp",
-  "alt": "Portátil y mano sosteniendo un móvil mostrando el servicio de diseño web y desarrollo de DonDigital con tipografía destacada, fotografía realizada por DonDigital."
+  "alt": "Portátil y mano sosteniendo un móvil mostrando el servicio de diseño web y desarrollo de DonDigital con tipografía destacada, fotografía realizada por DonDigital.",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "¿Me haréis la web a medida o con plantilla?",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "A medida. Te enseñamos el diseño antes de programarlo.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "49 opiniones en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Propuesta cerrada por escrito",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Una web que trabaja <em>para tu negocio.</em>",
    "intro": [
     "No hacemos webs para quedar bien. Hacemos webs que explican tu servicio, generan confianza y convierten visitas en contactos."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Diseño a medida",
-     "d": "Diseño propio para tu marca, sin plantillas compradas. Lo apruebas antes de programarlo."
-    },
-    {
-     "t": "Adaptada al móvil",
-     "d": "La mayoría de tus visitas llegan desde el móvil: la diseñamos primero para esa pantalla."
-    },
-    {
-     "t": "Preparada para Google",
-     "d": "Estructura, títulos, velocidad y datos estructurados desde el primer día."
-    },
-    {
-     "t": "Contacto a un clic",
-     "d": "Teléfono, WhatsApp y formularios visibles en cada sección."
-    },
-    {
-     "t": "Formularios conectados a tu CRM*IA",
-     "d": "* Cada contacto entra solo en Odoo o en tu programa de gestión, con su origen."
-    },
-    {
-     "t": "Asistente con IA*IA",
-     "d": "* Un asistente que responde dudas frecuentes y recoge datos de contacto fuera de horario."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Diseño a medida",
+       "d": "Diseño propio para tu marca, sin plantillas compradas. Lo apruebas antes de programarlo.",
+       "ia": false
+      },
+      {
+       "t": "Adaptada al móvil",
+       "d": "La mayoría de tus visitas llegan desde el móvil: la diseñamos primero para esa pantalla.",
+       "ia": false
+      },
+      {
+       "t": "Preparada para Google",
+       "d": "Estructura, títulos, velocidad y datos estructurados desde el primer día.",
+       "ia": false
+      },
+      {
+       "t": "Contacto a un clic",
+       "d": "Teléfono, WhatsApp y formularios visibles en cada sección.",
+       "ia": false
+      },
+      {
+       "t": "Formularios conectados a tu CRM",
+       "d": "Cada contacto entra solo en Odoo o en tu programa de gestión, con su origen.",
+       "ia": true
+      },
+      {
+       "t": "Asistente con IA",
+       "d": "Un asistente que responde dudas frecuentes y recoge datos de contacto fuera de horario.",
+       "ia": true
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "",
    "h2": "Elige tu <em>punto de partida.</em>",
    "intro": [
-    "Tres planes pensados para empresas. Tras la videollamada te enviamos la propuesta con precio cerrado y plazo.",
-    "Esencial",
-    "Precio<b>A medida</b>",
-    "Una web clara y profesional para presentar tu empresa y generar confianza.",
-    "Incluye:",
-    "Quiero el plan Esencial",
-    "Crecimiento",
-    "El más elegido",
-    "Precio<b>A medida</b>",
-    "Una web más completa para explicar tus servicios y captar contactos cada semana.",
-    "Todo lo del Esencial, más:",
-    "Quiero el plan Crecimiento",
-    "Avanzado",
-    "Precio<b>A medida</b>",
-    "Una web preparada para posicionar tu marca y crecer con tu negocio.",
-    "Todo lo del Crecimiento, más:",
-    "Quiero el plan Avanzado",
-    "←",
-    "Se presupuesta aparte: redacción de textos, páginas extra, reservas online, logotipo, tienda online, hosting y dominio."
+    "Tres planes pensados para empresas. Tras la videollamada te enviamos la propuesta con precio cerrado y plazo."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "Hasta 4 páginas"
+     "tipo": "planes",
+     "planes": [
+      {
+       "n": "Esencial",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Una web clara y profesional para presentar tu empresa y generar confianza.",
+       "lbl": "Incluye:",
+       "items": [
+        "Hasta 4 páginas",
+        "Diseño adaptado a móvil y tablet",
+        "Estructura orientada a conversión",
+        "Formulario de contacto",
+        "SEO básico inicial",
+        "Analítica configurada"
+       ],
+       "para": "",
+       "boton": "Quiero el plan Esencial",
+       "dest": false
+      },
+      {
+       "n": "Crecimiento",
+       "badge": "El más elegido",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Una web más completa para explicar tus servicios y captar contactos cada semana.",
+       "lbl": "Todo lo del Esencial, más:",
+       "items": [
+        "Hasta 6 páginas",
+        "Arquitectura de contenidos por servicio",
+        "Formularios personalizados",
+        "Blog o sección de noticias",
+        "1 correo corporativo",
+        "Ajustes SEO on-page"
+       ],
+       "para": "",
+       "boton": "Quiero el plan Crecimiento",
+       "dest": true
+      },
+      {
+       "n": "Avanzado",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Una web preparada para posicionar tu marca y crecer con tu negocio.",
+       "lbl": "Todo lo del Crecimiento, más:",
+       "items": [
+        "Hasta 8 páginas o estructura más compleja",
+        "Arquitectura web estratégica",
+        "Diseño de interfaz más personalizado",
+        "Varios correos corporativos",
+        "Formación para gestionar los contenidos",
+        "Soporte tras la publicación"
+       ],
+       "para": "",
+       "boton": "Quiero el plan Avanzado",
+       "dest": false
+      }
+     ]
     },
     {
-     "t": "",
-     "d": "Diseño adaptado a móvil y tablet"
-    },
-    {
-     "t": "",
-     "d": "Estructura orientada a conversión"
-    },
-    {
-     "t": "",
-     "d": "Formulario de contacto"
-    },
-    {
-     "t": "",
-     "d": "SEO básico inicial"
-    },
-    {
-     "t": "",
-     "d": "Analítica configurada"
-    },
-    {
-     "t": "",
-     "d": "Hasta 6 páginas"
-    },
-    {
-     "t": "",
-     "d": "Arquitectura de contenidos por servicio"
-    },
-    {
-     "t": "",
-     "d": "Formularios personalizados"
-    },
-    {
-     "t": "",
-     "d": "Blog o sección de noticias"
-    },
-    {
-     "t": "",
-     "d": "1 correo corporativo"
-    },
-    {
-     "t": "",
-     "d": "Ajustes SEO on-page"
-    },
-    {
-     "t": "",
-     "d": "Hasta 8 páginas o estructura más compleja"
-    },
-    {
-     "t": "",
-     "d": "Arquitectura web estratégica"
-    },
-    {
-     "t": "",
-     "d": "Diseño de interfaz más personalizado"
-    },
-    {
-     "t": "",
-     "d": "Varios correos corporativos"
-    },
-    {
-     "t": "",
-     "d": "Formación para gestionar los contenidos"
-    },
-    {
-     "t": "",
-     "d": "Soporte tras la publicación"
+     "tipo": "nota",
+     "html": "Se presupuesta aparte: redacción de textos, páginas extra, reservas online, logotipo, tienda online, hosting y dominio."
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "",
+   "id": "planes"
   },
   {
+   "fondo": "gris",
    "h2": "Webs para empresas <em>que venden servicios.</em>",
    "intro": [
     "Cada sector tiene su forma de decidir. Lo tenemos en cuenta en el diseño y en los textos."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Despachos y consultoras",
-     "ps": [
-      "Abogados, asesorías e ingenieros: confianza, especialidades y contacto directo."
-     ]
-    },
-    {
-     "t": "Clínicas y centros de salud",
-     "ps": [
-      "Servicios claros, equipo y cita previa sin llamadas."
-     ]
-    },
-    {
-     "t": "Hostelería y turismo",
-     "ps": [
-      "Carta, reservas y fotos que abren el apetito, también en temporada alta."
-     ]
-    },
-    {
-     "t": "Industria y alquiler",
-     "ps": [
-      "Catálogo técnico, fichas de producto y solicitud de presupuesto."
-     ]
-    },
-    {
-     "t": "Comercio local",
-     "ps": [
-      "Horarios, ubicación, productos y WhatsApp a mano."
-     ]
-    },
-    {
-     "t": "Asociaciones y federaciones",
-     "ps": [
-      "Noticias, inscripciones y pagos online.",
-      "Cuéntanos tu proyecto"
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Despachos y consultoras",
+       "d": "Abogados, asesorías e ingenieros: confianza, especialidades y contacto directo."
+      },
+      {
+       "t": "Clínicas y centros de salud",
+       "d": "Servicios claros, equipo y cita previa sin llamadas."
+      },
+      {
+       "t": "Hostelería y turismo",
+       "d": "Carta, reservas y fotos que abren el apetito, también en temporada alta."
+      },
+      {
+       "t": "Industria y alquiler",
+       "d": "Catálogo técnico, fichas de producto y solicitud de presupuesto."
+      },
+      {
+       "t": "Comercio local",
+       "d": "Horarios, ubicación, productos y WhatsApp a mano."
+      },
+      {
+       "t": "Asociaciones y federaciones",
+       "d": "Noticias, inscripciones y pagos online."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Cuéntanos tu proyecto"
   },
   {
+   "fondo": "",
    "h2": "Del rediseño <em>al primer puesto.</em>",
-   "intro": [
-    "N.º 1",
-    "en Google para su búsqueda principal"
-   ],
-   "items": [],
-   "subs": [
+   "intro": [],
+   "bloques": [
     {
+     "tipo": "caso",
+     "dato": "N.º 1",
+     "small": "en Google para su búsqueda principal",
      "t": "Rentmacon · alquiler de maquinaria en Estepona",
-     "ps": [
-      "Rediseñamos su web con un catálogo claro y fichas preparadas para posicionar. Hoy es la primera opción en Google cuando buscan alquiler de maquinaria en su zona y seguimos ampliando el catálogo.",
-      "Asador Guillén",
-      "· web de restaurante en Barbate",
-      "Federación de Pádel de Ceuta",
-      "· logotipo, web y pagos online",
-      "Greennap CBD",
-      "· tienda online",
-      "Obimasa",
-      "· web y contenido visual"
+     "p": "Rediseñamos su web con un catálogo claro y fichas preparadas para posicionar. Hoy es la primera opción en Google cuando buscan alquiler de maquinaria en su zona y seguimos ampliando el catálogo.",
+     "href": "/rentmacon/"
+    },
+    {
+     "tipo": "otros",
+     "items": [
+      "Asador Guillén · web de restaurante en Barbate",
+      "Federación de Pádel de Ceuta · logotipo, web y pagos online",
+      "Greennap CBD · tienda online",
+      "Obimasa · web y contenido visual"
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "gris",
    "h2": "Webs que hemos <em>diseñado.</em>",
    "intro": [
-    "Una muestra de los proyectos de diseño web y marca que hemos hecho para empresas de distintos sectores.",
-    "Rentmacon",
-    "Alquiler de maquinaria · Estepona",
-    "Diseño web, catálogo y SEO",
-    "Greennap",
-    "Tienda online de CBD",
-    "Branding, packaging, tienda online y SEO",
-    "Federación de Pádel de Ceuta",
-    "Web de la federación",
-    "Diseño web, torneos e inscripciones con pago online",
-    "Joyería Natalia",
-    "Joyería",
-    "Diseño web y SEO",
-    "Obimasa",
-    "Obras e infraestructuras",
-    "Diseño web, fotos y vídeo",
-    "Quiero una web así"
+    "Una muestra de los proyectos de diseño web y marca que hemos hecho para empresas de distintos sectores."
    ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [
+   "bloques": [
     {
-     "alt": "Web de Rentmacon, alquiler de maquinaria en Estepona, diseñada por DonDigital",
-     "src": "/wp-content/uploads/2026/11/proyecto-web-rentmacon.avif"
-    },
-    {
-     "alt": "Proyecto Greennap CBD: branding, packaging, diseño web y SEO",
-     "src": "/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp"
-    },
-    {
-     "alt": "Web de la Federación de Pádel de Ceuta diseñada por DonDigital, con torneos e inscripciones",
-     "src": "/wp-content/uploads/2026/11/proyecto-web-federacion-padel-ceuta.avif"
-    },
-    {
-     "alt": "Proyecto Joyería Natalia: diseño web y SEO",
-     "src": "/wp-content/uploads/2026/10/proyecto-joyeria-natalia-dondigital.webp"
-    },
-    {
-     "alt": "Proyecto Obimasa: diseño web, sesión de fotos y producción audiovisual",
-     "src": "/wp-content/uploads/2026/10/proyecto-obimasa-dondigital.webp"
+     "tipo": "proyectos",
+     "items": [
+      {
+       "c": "Rentmacon",
+       "tipo": "Alquiler de maquinaria · Estepona",
+       "s": "Diseño web, catálogo y SEO",
+       "href": "/rentmacon/",
+       "img": "/wp-content/uploads/2026/11/proyecto-web-rentmacon.avif"
+      },
+      {
+       "c": "Greennap",
+       "tipo": "Tienda online de CBD",
+       "s": "Branding, packaging, tienda online y SEO",
+       "href": "/greennap-cbd/",
+       "img": "/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp"
+      },
+      {
+       "c": "Federación de Pádel de Ceuta",
+       "tipo": "Web de la federación",
+       "s": "Diseño web, torneos e inscripciones con pago online",
+       "href": "",
+       "img": "/wp-content/uploads/2026/11/proyecto-web-federacion-padel-ceuta.avif"
+      },
+      {
+       "c": "Joyería Natalia",
+       "tipo": "Joyería",
+       "s": "Diseño web y SEO",
+       "href": "/joyeria-natalia/",
+       "img": "/wp-content/uploads/2026/10/proyecto-joyeria-natalia-dondigital.webp"
+      },
+      {
+       "c": "Obimasa",
+       "tipo": "Obras e infraestructuras",
+       "s": "Diseño web, fotos y vídeo",
+       "href": "/obimasa/",
+       "img": "/wp-content/uploads/2026/10/proyecto-obimasa-dondigital.webp"
+      }
+     ]
     }
    ],
-   "botones": []
+   "cta": "Quiero una web así",
+   "id": "proyectos"
   },
   {
+   "fondo": "azul",
    "h2": "Tu web en cuatro pasos. <em>Tú solo apruebas.</em>",
-   "intro": [
-    "1. 01Videollamada de 15 minutosNos cuentas tu negocio, tus clientes y lo que necesitas.",
-    "2. 02Propuesta por escritoEstructura, plan, precio cerrado y plazo. Sin sorpresas.",
-    "3. 03Diseño y desarrolloTe enseñamos el diseño, lo ajustamos contigo y lo programamos.",
-    "4. 04Publicación y formaciónLa publicamos, la conectamos a Google y te enseñamos a usarla.",
-    "El plazo depende del tamaño de la web y te lo damos por escrito con la propuesta."
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Nos cuentas tu negocio, tus clientes y lo que necesitas."
+      },
+      {
+       "t": "Propuesta por escrito",
+       "d": "Estructura, plan, precio cerrado y plazo. Sin sorpresas."
+      },
+      {
+       "t": "Diseño y desarrollo",
+       "d": "Te enseñamos el diseño, lo ajustamos contigo y lo programamos."
+      },
+      {
+       "t": "Publicación y formación",
+       "d": "La publicamos, la conectamos a Google y te enseñamos a usarla."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "El plazo depende del tamaño de la web y te lo damos por escrito con la propuesta."
+    }
    ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "gris",
    "h2": "La web también <em>trabaja fuera de horario.</em>",
    "intro": [
     "Añadimos IA donde ahorra tiempo de verdad, siempre revisada por nuestro equipo."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Asistente para tus clientes",
-     "ps": [
-      "Responde las dudas frecuentes con la información de tu empresa y te pasa los datos de quien quiere presupuesto."
-     ]
-    },
-    {
-     "t": "Contactos directos al CRM",
-     "ps": [
-      "Formularios y WhatsApp entran solos en Odoo con su origen: sabes qué anuncio o página te trae clientes."
-     ]
-    },
-    {
-     "t": "Textos preparados para buscadores e IA",
-     "ps": [
-      "Redactamos con estructura de preguntas y respuestas para que Google y ChatGPT entiendan qué haces.",
-      "¿Quieres ir más allá? Mira <a href=\"/inteligencia-artificial-para-empresas/\">IA para empresas</a>."
-     ]
+     "tipo": "iab",
+     "h2": "La web también <em>trabaja fuera de horario.</em>",
+     "intro": "Añadimos IA donde ahorra tiempo de verdad, siempre revisada por nuestro equipo.",
+     "items": [
+      {
+       "t": "Asistente para tus clientes",
+       "d": "Responde las dudas frecuentes con la información de tu empresa y te pasa los datos de quien quiere presupuesto."
+      },
+      {
+       "t": "Contactos directos al CRM",
+       "d": "Formularios y WhatsApp entran solos en Odoo con su origen: sabes qué anuncio o página te trae clientes."
+      },
+      {
+       "t": "Textos preparados para buscadores e IA",
+       "d": "Redactamos con estructura de preguntas y respuestas para que Google y ChatGPT entiendan qué haces."
+      }
+     ],
+     "nota": "¿Quieres ir más allá? Mira <a href=\"/inteligencia-artificial-para-empresas/\">IA para empresas</a>."
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "azul",
    "h2": "Un solo equipo <em>para tu web, tu marketing y tu informática.</em>",
    "intro": [
     "Somos el departamento digital e informático de empresas de toda España. Tu web no se queda sola cuando se publica."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado por escrito",
-     "ps": [
-      "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
-     ]
-    },
-    {
-     "t": "Partners de ThreatDown y LastPass",
-     "ps": [
-      "Seguridad y gestión de contraseñas con fabricantes de referencia."
-     ]
-    },
-    {
-     "t": "Delegado de Protección de Datos certificado",
-     "ps": [
-      "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
-     ]
-    },
-    {
-     "t": "Agentes digitalizadores del Kit Digital",
-     "ps": [
-      "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
-     ]
-    },
-    {
-     "t": "Odoo en nuestro día a día",
-     "ps": [
-      "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado por escrito",
+       "d": "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
+      },
+      {
+       "t": "Partners de ThreatDown y LastPass",
+       "d": "Seguridad y gestión de contraseñas con fabricantes de referencia."
+      },
+      {
+       "t": "Delegado de Protección de Datos certificado",
+       "d": "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
+      },
+      {
+       "t": "Agentes digitalizadores del Kit Digital",
+       "d": "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
+      },
+      {
+       "t": "Odoo en nuestro día a día",
+       "d": "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
    "h2": "Lo que nos preguntan <em>sobre diseño web.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "bloques": [
     {
-     "q": "¿Cuánto cuesta una página web profesional?",
-     "a": [
-      "Depende de las páginas, las funciones y de si redactamos los textos. Tras la videollamada te enviamos la propuesta por escrito con precio cerrado. Si quieres ver rangos de mercado, lo contamos en nuestra guía sobre cuánto cuesta una página web."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cuánto cuesta una página web profesional?",
+       "a": [
+        "Depende de las páginas, las funciones y de si redactamos los textos. Tras la videollamada te enviamos la propuesta por escrito con precio cerrado. Si quieres ver rangos de mercado, lo contamos en nuestra guía sobre cuánto cuesta una página web."
+       ]
+      },
+      {
+       "q": "¿Cuánto se tarda en hacer una web?",
+       "a": [
+        "Depende del tamaño de la web y de cuándo tengamos los textos y las fotos. Te damos el plazo por escrito con la propuesta, antes de empezar."
+       ]
+      },
+      {
+       "q": "¿Usáis plantillas?",
+       "a": [
+        "No. Diseñamos cada web para tu marca y te enseñamos el diseño antes de programarlo."
+       ]
+      },
+      {
+       "q": "¿Podré cambiar los textos yo mismo?",
+       "a": [
+        "Sí. Trabajamos con WordPress y te enseñamos a editar textos, fotos y entradas del blog."
+       ]
+      },
+      {
+       "q": "¿Qué tengo que aportar?",
+       "a": [
+        "Los textos, las fotos y tu logotipo. Si no tienes textos, los redactamos nosotros."
+       ]
+      },
+      {
+       "q": "¿La web sale ya posicionada en Google?",
+       "a": [
+        "Sale preparada: estructura, velocidad, títulos y datos estructurados. Para competir por búsquedas concretas hace falta un trabajo de SEO continuo."
+       ]
+      },
+      {
+       "q": "¿Hacéis rediseños sin perder posiciones?",
+       "a": [
+        "Sí. Revisamos las páginas que ya posicionan y hacemos las redirecciones para no perder tráfico."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con empresas de toda España?",
+       "a": [
+        "Sí. La primera reunión es una videollamada y el proyecto se lleva a distancia."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Cuánto se tarda en hacer una web?",
-     "a": [
-      "Depende del tamaño de la web y de cuándo tengamos los textos y las fotos. Te damos el plazo por escrito con la propuesta, antes de empezar."
-     ]
-    },
-    {
-     "q": "¿Usáis plantillas?",
-     "a": [
-      "No. Diseñamos cada web para tu marca y te enseñamos el diseño antes de programarlo."
-     ]
-    },
-    {
-     "q": "¿Podré cambiar los textos yo mismo?",
-     "a": [
-      "Sí. Trabajamos con WordPress y te enseñamos a editar textos, fotos y entradas del blog."
-     ]
-    },
-    {
-     "q": "¿Qué tengo que aportar?",
-     "a": [
-      "Los textos, las fotos y tu logotipo. Si no tienes textos, los redactamos nosotros."
-     ]
-    },
-    {
-     "q": "¿La web sale ya posicionada en Google?",
-     "a": [
-      "Sale preparada: estructura, velocidad, títulos y datos estructurados. Para competir por búsquedas concretas hace falta un trabajo de SEO continuo."
-     ]
-    },
-    {
-     "q": "¿Hacéis rediseños sin perder posiciones?",
-     "a": [
-      "Sí. Revisamos las páginas que ya posicionan y hacemos las redirecciones para no perder tráfico."
-     ]
-    },
-    {
-     "q": "¿Trabajáis con empresas de toda España?",
-     "a": [
-      "Sí. La primera reunión es una videollamada y el proyecto se lleva a distancia."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Tiendas online",
+       "h": "/diseno-tienda-online/"
+      },
+      {
+       "t": "Mantenimiento web",
+       "h": "/mantenimiento-web/"
+      },
+      {
+       "t": "Posicionamiento SEO",
+       "h": "/posicionamiento-seo/"
+      },
+      {
+       "t": "IA para empresas",
+       "h": "/inteligencia-artificial-para-empresas/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Tiendas online",
-    "Mantenimiento web",
-    "Posicionamiento SEO",
-    "IA para empresas"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Pide el presupuesto de tu web <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

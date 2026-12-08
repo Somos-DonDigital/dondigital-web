@@ -1,0 +1,17 @@
+---
+/**
+ * Cifras destacadas con su fuente.
+ * items: [{ b: cifra, p: texto, cite: fuente }]
+ */
+interface Props { items: { b: string; p: string; cite?: string }[] }
+const { items } = Astro.props;
+---
+<div class="grid grid-cols-3 gap-x-[clamp(24px,4vw,64px)] gap-y-10 max-lg:grid-cols-1">
+  {items.map((it) => (
+    <div class="border-t border-linea pt-6" data-r>
+      <b class="block text-[clamp(48px,5vw,88px)] leading-none font-semibold tracking-[-0.045em] text-azul tabular-nums">{it.b}</b>
+      <p class="mt-4 text-[16px] leading-[1.55]" set:html={it.p} />
+      {it.cite && <cite class="mt-2 block text-[13px] text-tinta-2 not-italic">{it.cite}</cite>}
+    </div>
+  ))}
+</div>

@@ -1,6 +1,6 @@
 {
  "u": "/diseno-web-wordpress/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Diseño web WordPress para empresas | DonDigital",
   "d": "Diseño web WordPress a medida: web propia, que gestionas tú y preparada para Google. Te llamamos.",
@@ -14,465 +14,495 @@
  "hero": {
   "h1": "Diseño web WordPress: una web profesional que gestionas tú.",
   "lead": "Hacemos tu web en WordPress, la plataforma más usada del mundo: rápida, preparada para Google y fácil de actualizar. Cambias textos, fotos y entradas del blog sin depender de nadie.",
-  "img": "",
-  "alt": ""
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Configura tu presupuesto",
+    "h": "#planes"
+   }
+  ],
+  "img": "/wp-content/uploads/2026/06/Encabezado_Servicio_Diseno_Web_DonDigital-scaled.webp",
+  "alt": "Portátil y mano sosteniendo un móvil mostrando el servicio de diseño web y desarrollo de DonDigital con tipografía destacada, fotografía realizada por DonDigital.",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "¿Me haréis la web a medida o con plantilla?",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "A medida. Te enseñamos el diseño antes de programarlo.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "49 opiniones en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Propuesta cerrada por escrito",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Tu web en WordPress: <em>tres planes, precio cerrado.</em>",
    "intro": [
-    "Elige el punto de partida de tu empresa. Antes de empezar te enviamos la propuesta por escrito con el precio y el plazo.",
-    "Esencial",
-    "Precio<b>A medida</b>",
-    "Una web clara y profesional para presentar tu empresa y generar confianza desde el primer momento.",
-    "Incluye:",
-    "Para empresas que necesitan una presencia online sólida y profesional.",
-    "Quiero el plan Esencial",
-    "Crecimiento",
-    "El más elegido",
-    "Precio<b>A medida</b>",
-    "Una web más completa para explicar mejor tus servicios y captar oportunidades de forma constante.",
-    "Todo lo del Esencial, más:",
-    "Para empresas que quieren que su web sea una herramienta activa de captación.",
-    "Quiero el plan Crecimiento",
-    "Avanzado",
-    "Precio<b>A medida</b>",
-    "Una web preparada para posicionar tu marca, comunicar tu propuesta de valor y escalar.",
-    "Todo lo del Crecimiento, más:",
-    "Para empresas que usan su web como centro de su estrategia digital.",
-    "Quiero el plan Avanzado",
-    "Se presupuesta aparte"
+    "Elige el punto de partida de tu empresa. Antes de empezar te enviamos la propuesta por escrito con el precio y el plazo."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "Hasta 4 páginas (inicio, servicios, sobre nosotros, contacto)"
+     "tipo": "planes",
+     "planes": [
+      {
+       "n": "Esencial",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Una web clara y profesional para presentar tu empresa y generar confianza desde el primer momento.",
+       "lbl": "Incluye:",
+       "items": [
+        "Hasta 4 páginas (inicio, servicios, sobre nosotros, contacto)",
+        "Diseño responsive, adaptado a móvil y tablet",
+        "Estructura orientada a conversión",
+        "Formulario de contacto",
+        "SEO básico inicial",
+        "Configuración básica de analítica"
+       ],
+       "para": "Para empresas que necesitan una presencia online sólida y profesional.",
+       "boton": "Quiero el plan Esencial",
+       "dest": false
+      },
+      {
+       "n": "Crecimiento",
+       "badge": "El más elegido",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Una web más completa para explicar mejor tus servicios y captar oportunidades de forma constante.",
+       "lbl": "Todo lo del Esencial, más:",
+       "items": [
+        "Hasta 6 páginas",
+        "Arquitectura de contenidos para explicar tus servicios",
+        "Optimización UX/UI orientada a conversión",
+        "Formularios personalizados",
+        "Blog o sección de contenidos",
+        "1 correo corporativo",
+        "Ajustes SEO on-page iniciales"
+       ],
+       "para": "Para empresas que quieren que su web sea una herramienta activa de captación.",
+       "boton": "Quiero el plan Crecimiento",
+       "dest": true
+      },
+      {
+       "n": "Avanzado",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Una web preparada para posicionar tu marca, comunicar tu propuesta de valor y escalar.",
+       "lbl": "Todo lo del Crecimiento, más:",
+       "items": [
+        "Hasta 8 páginas o estructura más compleja",
+        "Definición estratégica de la arquitectura web",
+        "Experiencia de usuario (UX) avanzada",
+        "Diseño UI más personalizado",
+        "Estructura SEO más completa",
+        "Varios correos corporativos",
+        "Formación básica para gestionar los contenidos",
+        "Soporte inicial tras la publicación"
+       ],
+       "para": "Para empresas que usan su web como centro de su estrategia digital.",
+       "boton": "Quiero el plan Avanzado",
+       "dest": false
+      }
+     ]
     },
     {
-     "t": "",
-     "d": "Diseño responsive, adaptado a móvil y tablet"
-    },
-    {
-     "t": "",
-     "d": "Estructura orientada a conversión"
-    },
-    {
-     "t": "",
-     "d": "Formulario de contacto"
-    },
-    {
-     "t": "",
-     "d": "SEO básico inicial"
-    },
-    {
-     "t": "",
-     "d": "Configuración básica de analítica"
-    },
-    {
-     "t": "",
-     "d": "Hasta 6 páginas"
-    },
-    {
-     "t": "",
-     "d": "Arquitectura de contenidos para explicar tus servicios"
-    },
-    {
-     "t": "",
-     "d": "Optimización UX/UI orientada a conversión"
-    },
-    {
-     "t": "",
-     "d": "Formularios personalizados"
-    },
-    {
-     "t": "",
-     "d": "Blog o sección de contenidos"
-    },
-    {
-     "t": "",
-     "d": "1 correo corporativo"
-    },
-    {
-     "t": "",
-     "d": "Ajustes SEO on-page iniciales"
-    },
-    {
-     "t": "",
-     "d": "Hasta 8 páginas o estructura más compleja"
-    },
-    {
-     "t": "",
-     "d": "Definición estratégica de la arquitectura web"
-    },
-    {
-     "t": "",
-     "d": "Experiencia de usuario (UX) avanzada"
-    },
-    {
-     "t": "",
-     "d": "Diseño UI más personalizado"
-    },
-    {
-     "t": "",
-     "d": "Estructura SEO más completa"
-    },
-    {
-     "t": "",
-     "d": "Varios correos corporativos"
-    },
-    {
-     "t": "",
-     "d": "Formación básica para gestionar los contenidos"
-    },
-    {
-     "t": "",
-     "d": "Soporte inicial tras la publicación"
-    },
-    {
-     "t": "",
-     "d": "Redacción de textos"
-    },
-    {
-     "t": "",
-     "d": "Páginas extra"
-    },
-    {
-     "t": "",
-     "d": "Blog, reservas online o e-learning"
-    },
-    {
-     "t": "",
-     "d": "Correos corporativos adicionales"
-    },
-    {
-     "t": "",
-     "d": "Logotipo e identidad visual"
-    },
-    {
-     "t": "",
-     "d": "Tienda online"
-    },
-    {
-     "t": "",
-     "d": "Hosting y dominio"
+     "tipo": "nota",
+     "html": "<span>Se presupuesta aparte</span><ul><li><span>Redacción de textos</span></li><li><span>Páginas extra</span></li><li><span>Blog, reservas online o e-learning</span></li><li><span>Correos corporativos adicionales</span></li><li><span>Logotipo e identidad visual</span></li><li><span>Tienda online</span></li><li><span>Hosting y dominio</span></li></ul>"
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "planes"
   },
   {
+   "fondo": "",
    "h2": "WordPress hecho a tu medida, <em>no una plantilla comprada.</em>",
    "intro": [
     "Diseñamos cada web desde cero con WordPress y Elementor. Estas son las que más hacemos."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Web WordPress a medida",
-     "ps": [
-      "Diseño propio para tu empresa, adaptado al móvil y preparado para Google desde el primer día."
-     ]
-    },
-    {
-     "t": "Rediseño de tu WordPress",
-     "ps": [
-      "Si tu web WordPress está anticuada o va lenta, la renovamos y conservamos lo que ya posiciona."
-     ]
-    },
-    {
-     "t": "Paso a WordPress",
-     "ps": [
-      "Si tu web está en Wix, Joomla u otra plataforma, la pasamos a WordPress sin perder lo que ya tienes en Google."
-     ]
-    },
-    {
-     "t": "Tienda en WordPress",
-     "ps": [
-      "Si además quieres vender por internet, la hacemos con WooCommerce, el sistema de tiendas de WordPress."
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Web WordPress a medida",
+       "d": "Diseño propio para tu empresa, adaptado al móvil y preparado para Google desde el primer día."
+      },
+      {
+       "t": "Rediseño de tu WordPress",
+       "d": "Si tu web WordPress está anticuada o va lenta, la renovamos y conservamos lo que ya posiciona."
+      },
+      {
+       "t": "Paso a WordPress",
+       "d": "Si tu web está en Wix, Joomla u otra plataforma, la pasamos a WordPress sin perder lo que ya tienes en Google."
+      },
+      {
+       "t": "Tienda en WordPress",
+       "d": "Si además quieres vender por internet, la hacemos con WooCommerce, el sistema de tiendas de WordPress."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "gris",
    "h2": "Webs que hemos hecho <em>para otras empresas.</em>",
    "intro": [
-    "Webs corporativas y tiendas online para empresas de toda España.",
-    "Quiero una web así"
+    "Webs corporativas y tiendas online para empresas de toda España."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "<a href=\"/greennap-cbd/\">01.GreennapTienda online de CBDBranding, packaging, diseño web y desarrollo, SEO</a>"
-    },
-    {
-     "t": "",
-     "d": "<a href=\"/joyeria-natalia/\">02.Joyería NataliaJoyeríaDiseño web y desarrollo, SEO</a>"
-    },
-    {
-     "t": "",
-     "d": "<a href=\"/rentmacon/\">03.RentmaconAlquiler de maquinaria de construcciónNaming, branding, diseño web y desarrollo, SEO</a>"
-    },
-    {
-     "t": "",
-     "d": "04.Federación de Pádel de CeutaFederación deportivaIdentidad visual, diseño web y desarrollo, SEO"
-    },
-    {
-     "t": "",
-     "d": "<a href=\"/obimasa/\">05.ObimasaObras, infraestructuras y medio ambienteDiseño web, sesión de fotos y producción audiovisual</a>"
+     "tipo": "proyectos",
+     "items": [
+      {
+       "c": "Greennap",
+       "tipo": "Tienda online de CBD",
+       "s": "Branding, packaging, diseño web y desarrollo, SEO",
+       "href": "/greennap-cbd/",
+       "img": "/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp"
+      },
+      {
+       "c": "Joyería Natalia",
+       "tipo": "Joyería",
+       "s": "Diseño web y desarrollo, SEO",
+       "href": "/joyeria-natalia/",
+       "img": "/wp-content/uploads/2026/10/proyecto-joyeria-natalia-dondigital.webp"
+      },
+      {
+       "c": "Rentmacon",
+       "tipo": "Alquiler de maquinaria de construcción",
+       "s": "Naming, branding, diseño web y desarrollo, SEO",
+       "href": "/rentmacon/",
+       "img": "/wp-content/uploads/2026/10/proyecto-rentmacon-dondigital.webp"
+      },
+      {
+       "c": "Federación de Pádel de Ceuta",
+       "tipo": "Federación deportiva",
+       "s": "Identidad visual, diseño web y desarrollo, SEO",
+       "href": "",
+       "img": "/wp-content/uploads/2026/10/proyecto-identidad-visual-federacion-padel-ceuta-dondigital.webp"
+      },
+      {
+       "c": "Obimasa",
+       "tipo": "Obras, infraestructuras y medio ambiente",
+       "s": "Diseño web, sesión de fotos y producción audiovisual",
+       "href": "/obimasa/",
+       "img": "/wp-content/uploads/2026/10/proyecto-obimasa-dondigital.webp"
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Quiero una web así",
+   "id": "proyectos"
   },
   {
+   "fondo": "azul",
    "h2": "Tu web, en cuatro pasos. <em>Tú solo apruebas.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [
+   "bloques": [
     {
-     "t": "Videollamada de 15 minutos",
-     "d": "Nos cuentas tu negocio y qué quieres conseguir con la web."
-    },
-    {
-     "t": "Propuesta por escrito",
-     "d": "El plan, las páginas que lleva, el precio cerrado y el plazo de entrega."
-    },
-    {
-     "t": "Diseño y revisiones",
-     "d": "Con tus textos y fotos diseñamos la web. Tú la revisas y nos pides los cambios."
-    },
-    {
-     "t": "Publicación",
-     "d": "La publicamos, la damos de alta en Google y dejamos configurada la analítica."
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Nos cuentas tu negocio y qué quieres conseguir con la web."
+      },
+      {
+       "t": "Propuesta por escrito",
+       "d": "El plan, las páginas que lleva, el precio cerrado y el plazo de entrega."
+      },
+      {
+       "t": "Diseño y revisiones",
+       "d": "Con tus textos y fotos diseñamos la web. Tú la revisas y nos pides los cambios."
+      },
+      {
+       "t": "Publicación",
+       "d": "La publicamos, la damos de alta en Google y dejamos configurada la analítica."
+      }
+     ]
     }
    ],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "gris",
    "h2": "Y cuando esté publicada, <em>la mantenemos por ti.</em>",
    "intro": [
-    "Una web sin mantenimiento falla poco a poco: plugins sin actualizar, caídas que nadie ve y sin copia a la que volver. Con el mantenimiento nos encargamos nosotros.",
-    "Esencial",
-    "Precio<b>A medida</b> cuota mensual",
-    "Tu web al día y protegida.",
-    "Crecimiento",
-    "El más elegido",
-    "Precio<b>A medida</b> cuota mensual",
-    "Tu web rápida y en forma.",
-    "Avanzado",
-    "Precio<b>A medida</b> cuota mensual",
-    "Tu web evoluciona y convierte.",
-    "Las horas de implementación no son acumulables. *Firewall y antimalware incluidos con el hosting de DonDigital.",
-    "Ver mantenimiento WordPress"
+    "Una web sin mantenimiento falla poco a poco: plugins sin actualizar, caídas que nadie ve y sin copia a la que volver. Con el mantenimiento nos encargamos nosotros."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "Actualización de WordPress, tema y plugins"
+     "tipo": "planes",
+     "planes": [
+      {
+       "n": "Esencial",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "cuota": "cuota mensual",
+       "d": "Tu web al día y protegida.",
+       "lbl": "",
+       "para": "",
+       "boton": "",
+       "dest": false,
+       "items": [
+        "Actualización de WordPress, tema y plugins",
+        "Copia de seguridad",
+        "Firewall y antimalware (Imunify360)*",
+        "Monitoreo de seguridad y caídas",
+        "Informe mensual"
+       ]
+      },
+      {
+       "n": "Crecimiento",
+       "badge": "El más elegido",
+       "antes": "",
+       "precio": "A medida",
+       "cuota": "cuota mensual",
+       "d": "Tu web rápida y en forma.",
+       "lbl": "",
+       "para": "",
+       "boton": "",
+       "dest": true,
+       "items": [
+        "Todo lo del Esencial",
+        "1 hora de implementación al mes",
+        "Optimización de velocidad y base de datos",
+        "Revisión de malware y enlaces rotos",
+        "Soporte prioritario"
+       ]
+      },
+      {
+       "n": "Avanzado",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "cuota": "cuota mensual",
+       "d": "Tu web evoluciona y convierte.",
+       "lbl": "",
+       "para": "",
+       "boton": "",
+       "dest": false,
+       "items": [
+        "Todo lo del Crecimiento",
+        "Nuevas páginas o secciones (hasta 4 h/mes)",
+        "Pop-ups y email marketing",
+        "Pasarelas de pago (Stripe y PayPal)",
+        "Intermediación con hosting, tema y plugins"
+       ]
+      }
+     ]
     },
     {
-     "t": "",
-     "d": "Copia de seguridad"
-    },
-    {
-     "t": "",
-     "d": "Firewall y antimalware (Imunify360)*"
-    },
-    {
-     "t": "",
-     "d": "Monitoreo de seguridad y caídas"
-    },
-    {
-     "t": "",
-     "d": "Informe mensual"
-    },
-    {
-     "t": "",
-     "d": "Todo lo del Esencial"
-    },
-    {
-     "t": "",
-     "d": "1 hora de implementación al mes"
-    },
-    {
-     "t": "",
-     "d": "Optimización de velocidad y base de datos"
-    },
-    {
-     "t": "",
-     "d": "Revisión de malware y enlaces rotos"
-    },
-    {
-     "t": "",
-     "d": "Soporte prioritario"
-    },
-    {
-     "t": "",
-     "d": "Todo lo del Crecimiento"
-    },
-    {
-     "t": "",
-     "d": "Nuevas páginas o secciones (hasta 4 h/mes)"
-    },
-    {
-     "t": "",
-     "d": "Pop-ups y email marketing"
-    },
-    {
-     "t": "",
-     "d": "Pasarelas de pago (Stripe y PayPal)"
-    },
-    {
-     "t": "",
-     "d": "Intermediación con hosting, tema y plugins"
+     "tipo": "nota",
+     "html": "Las horas de implementación no son acumulables. *Firewall y antimalware incluidos con el hosting de DonDigital."
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Ver mantenimiento WordPress",
+   "id": "mantenimiento",
+   "ctaHref": "/mantenimiento-wordpress/"
   },
   {
+   "fondo": "azul",
    "h2": "Por qué hacemos tu web en WordPress",
    "intro": [
     "Es la plataforma con la que se hacen más de 4 de cada 10 webs del mundo. Para tu empresa significa una web propia, que crece contigo y que no te ata a nadie."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Es tuya",
-     "ps": [
-      "Sin cuotas de plataforma: la web y los contenidos son de tu empresa."
-     ]
-    },
-    {
-     "t": "La gestionas tú",
-     "ps": [
-      "Cambias textos, fotos y entradas del blog desde un panel sencillo."
-     ]
-    },
-    {
-     "t": "Preparada para Google",
-     "ps": [
-      "Títulos, velocidad y estructura listos para posicionar desde que se publica."
-     ]
-    },
-    {
-     "t": "Crece contigo",
-     "ps": [
-      "Blog, tienda, idiomas o reservas: se añaden sin rehacer la web."
-     ]
-    },
-    {
-     "t": "Presupuesto cerrado",
-     "ps": [
-      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Es tuya",
+       "d": "Sin cuotas de plataforma: la web y los contenidos son de tu empresa."
+      },
+      {
+       "t": "La gestionas tú",
+       "d": "Cambias textos, fotos y entradas del blog desde un panel sencillo."
+      },
+      {
+       "t": "Preparada para Google",
+       "d": "Títulos, velocidad y estructura listos para posicionar desde que se publica."
+      },
+      {
+       "t": "Crece contigo",
+       "d": "Blog, tienda, idiomas o reservas: se añaden sin rehacer la web."
+      },
+      {
+       "t": "Presupuesto cerrado",
+       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
-   "h2": "Lo que nos preguntan <em>sobre webs en WordPress.</em>",
-   "intro": [
-    "Guía: cuánto tarda en hacerse una página web"
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
    ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que nos preguntan <em>sobre webs en WordPress.</em>",
+   "intro": [],
+   "bloques": [
     {
-     "q": "¿Cuánto cuesta una web en WordPress?",
-     "a": [
-      "Tenemos tres planes: Esencial (hasta 4 páginas), Crecimiento (hasta 6 páginas, blog y correo corporativo) y Avanzado (hasta 8 páginas, diseño más personalizado y formación)."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cuánto cuesta una web en WordPress?",
+       "a": [
+        "Tenemos tres planes: Esencial (hasta 4 páginas), Crecimiento (hasta 6 páginas, blog y correo corporativo) y Avanzado (hasta 8 páginas, diseño más personalizado y formación)."
+       ]
+      },
+      {
+       "q": "¿Por qué WordPress y no Wix u otra plataforma?",
+       "a": [
+        "Porque la web es tuya y no pagas cuotas a una plataforma, se puede ampliar con blog, tienda o idiomas, y está preparada para posicionar en Google. Con Wix dependes de su sistema y es más difícil cambiar de proveedor."
+       ]
+      },
+      {
+       "q": "¿Podré actualizar la web yo mismo?",
+       "a": [
+        "Sí. Hacemos la web con WordPress y Elementor para que cambies textos, fotos y entradas del blog sin tocar código. En el plan Avanzado incluimos una formación básica."
+       ]
+      },
+      {
+       "q": "¿Usáis plantillas compradas?",
+       "a": [
+        "No. Diseñamos cada web desde cero para tu empresa. Usamos WordPress y Elementor como base técnica, pero el diseño es propio."
+       ]
+      },
+      {
+       "q": "¿Podéis pasar mi web de Wix u otra plataforma a WordPress?",
+       "a": [
+        "Sí. Pasamos los contenidos a WordPress y dejamos las redirecciones hechas para no perder lo que ya tienes en Google."
+       ]
+      },
+      {
+       "q": "¿El hosting y el dominio están incluidos?",
+       "a": [
+        "No, van aparte. Si quieres, te los contratamos y gestionamos nosotros para que no tengas que preocuparte de nada."
+       ]
+      },
+      {
+       "q": "¿Quién mantiene la web después?",
+       "a": [
+        "Puedes hacerlo tú o dejarlo en nuestras manos con el <a href=\"/mantenimiento-wordpress/\">mantenimiento WordPress</a> mensual: actualizaciones, copias y seguridad."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con empresas fuera de Ceuta?",
+       "a": [
+        "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Por qué WordPress y no Wix u otra plataforma?",
-     "a": [
-      "Porque la web es tuya y no pagas cuotas a una plataforma, se puede ampliar con blog, tienda o idiomas, y está preparada para posicionar en Google. Con Wix dependes de su sistema y es más difícil cambiar de proveedor."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ceuta",
+       "h": "/servicios/diseno-web/ceuta/"
+      },
+      {
+       "t": "Córdoba",
+       "h": "/servicios/diseno-web/cordoba/"
+      },
+      {
+       "t": "Sevilla",
+       "h": "/servicios/diseno-web/sevilla/"
+      },
+      {
+       "t": "Huelva",
+       "h": "/servicios/diseno-web/huelva/"
+      },
+      {
+       "t": "Barbate",
+       "h": "/servicios/diseno-web/barbate/"
+      },
+      {
+       "t": "Cádiz",
+       "h": "/servicios/diseno-web/cadiz/"
+      },
+      {
+       "t": "Málaga",
+       "h": "/servicios/diseno-web/malaga/"
+      },
+      {
+       "t": "Estepona",
+       "h": "/servicios/diseno-web/estepona/"
+      }
      ]
     },
     {
-     "q": "¿Podré actualizar la web yo mismo?",
-     "a": [
-      "Sí. Hacemos la web con WordPress y Elementor para que cambies textos, fotos y entradas del blog sin tocar código. En el plan Avanzado incluimos una formación básica."
-     ]
-    },
-    {
-     "q": "¿Usáis plantillas compradas?",
-     "a": [
-      "No. Diseñamos cada web desde cero para tu empresa. Usamos WordPress y Elementor como base técnica, pero el diseño es propio."
-     ]
-    },
-    {
-     "q": "¿Podéis pasar mi web de Wix u otra plataforma a WordPress?",
-     "a": [
-      "Sí. Pasamos los contenidos a WordPress y dejamos las redirecciones hechas para no perder lo que ya tienes en Google."
-     ]
-    },
-    {
-     "q": "¿El hosting y el dominio están incluidos?",
-     "a": [
-      "No, van aparte. Si quieres, te los contratamos y gestionamos nosotros para que no tengas que preocuparte de nada."
-     ]
-    },
-    {
-     "q": "¿Quién mantiene la web después?",
-     "a": [
-      "Puedes hacerlo tú o dejarlo en nuestras manos con el <a href=\"/mantenimiento-wordpress/\">mantenimiento WordPress</a> mensual: actualizaciones, copias y seguridad."
-     ]
-    },
-    {
-     "q": "¿Trabajáis con empresas fuera de Ceuta?",
-     "a": [
-      "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia.",
-      "Diseño web en",
-      "Ceuta",
-      "Córdoba",
-      "Sevilla",
-      "Huelva",
-      "Barbate",
-      "Cádiz",
-      "Málaga",
-      "Estepona",
-      "Toda España"
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Tiendas online",
+       "h": "/diseno-tienda-online/"
+      },
+      {
+       "t": "Posicionamiento SEO",
+       "h": "/posicionamiento-seo/"
+      },
+      {
+       "t": "Mantenimiento web",
+       "h": "/mantenimiento-web/"
+      },
+      {
+       "t": "Branding y logotipo",
+       "h": "/branding-e-identidad-de-marca/"
+      },
+      {
+       "t": "Google Ads y Meta Ads",
+       "h": "/gestion-de-campana/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Tiendas online",
-    "Posicionamiento SEO",
-    "Mantenimiento web",
-    "Branding y logotipo",
-    "Google Ads y Meta Ads",
-    "Presupuesto de web WordPress"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Pide el presupuesto de tu web WordPress <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

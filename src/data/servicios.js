@@ -1,23 +1,52 @@
 /**
- * Servicios y su URL (las mismas que en la web de WordPress).
- * Lo usan el menú, el pie y el índice de servicios de la home.
- * Varios nombres pueden llevar a la misma página (p. ej. «Redes sociales» y
- * «Vídeos y redes sociales»).
+ * Servicios de DonDigital: nombre, descripción corta, URL (las mismas que en
+ * WordPress) y área. Es la lista única que usan el menú y el pie.
+ * Si se añade un servicio, se añade aquí y aparece en los dos sitios.
  */
-export const URL_SERVICIO = {
-  'Diseño web': '/servicios/diseno-web/',
-  'Tiendas online': '/diseno-tienda-online/',
-  'Mantenimiento web': '/mantenimiento-web/',
-  'Branding y logotipo': '/branding-e-identidad-de-marca/',
-  'Posicionamiento SEO': '/posicionamiento-seo/',
-  'Google Ads y Meta Ads': '/gestion-de-campana/',
+export const AREAS = [
+  {
+    area: 'Web y marca',
+    servicios: [
+      { n: 'Diseño web', d: 'Webs a medida que traen clientes', u: '/servicios/diseno-web/' },
+      { n: 'Diseño web WordPress', d: 'Fáciles de gestionar por tu equipo', u: '/diseno-web-wordpress/' },
+      { n: 'Tiendas online', d: 'Listas para vender desde el primer día', u: '/diseno-tienda-online/' },
+      { n: 'Ecommerce a medida', d: 'Para catálogos y procesos complejos', u: '/diseno-ecommerce/' },
+      { n: 'Mantenimiento web', d: 'Actualizaciones, copias y seguridad', u: '/mantenimiento-web/' },
+      { n: 'Mantenimiento WordPress', d: 'Plugins, rendimiento y soporte', u: '/mantenimiento-wordpress/' },
+      { n: 'Branding y logotipo', d: 'Una identidad de marca coherente', u: '/branding-e-identidad-de-marca/' },
+    ],
+  },
+  {
+    area: 'Marketing',
+    servicios: [
+      { n: 'Marketing digital', d: 'Qué hacemos y cómo trabajamos', u: '/marketing-digital/' },
+      { n: 'Posicionamiento SEO', d: 'Aparece en Google donde te buscan', u: '/posicionamiento-seo/' },
+      { n: 'Redes sociales', d: 'Grabamos, editamos y publicamos', u: '/gestion-de-redes-sociales/' },
+      { n: 'Google Ads y Meta Ads', d: 'Campañas medidas por resultados', u: '/gestion-de-campana/' },
+      { n: 'Vídeos para redes', d: 'Reels y vídeo corto para tu marca', u: '/produccion-audiovisual/' },
+    ],
+  },
+  {
+    area: 'Tecnología',
+    servicios: [
+      { n: 'Mantenimiento informático', d: 'Soporte para equipos, redes y usuarios', u: '/servicios-informaticos/' },
+      { n: 'Ciberseguridad', d: 'Protección de equipos, datos y copias', u: '/ciberseguridad-para-empresas/' },
+      { n: 'Inteligencia artificial', d: 'Automatiza tareas con IA', u: '/inteligencia-artificial-para-empresas/' },
+      { n: 'Digitalización y Odoo', d: 'ERP y CRM en un solo sitio', u: '/digitalizacion-de-empresas/' },
+      { n: 'Delegado de Protección de Datos', d: 'DPO externo y cumplimiento del RGPD', u: '/delegado-proteccion-datos/' },
+    ],
+  },
+];
+
+/** Todos los servicios en una lista */
+export const SERVICIOS = AREAS.flatMap((a) => a.servicios);
+
+/** Nombres que usa el índice de la home y que no coinciden con los del menú */
+const ALIAS = {
   'Vídeos y redes sociales': '/gestion-de-redes-sociales/',
   'Informática y ciberseguridad': '/servicios-informaticos/',
-  'Inteligencia artificial': '/inteligencia-artificial-para-empresas/',
-  'Digitalización y Odoo': '/digitalizacion-de-empresas/',
-  'Protección de datos': '/delegado-proteccion-datos/',
   'Protección de datos (DPO)': '/delegado-proteccion-datos/',
 };
 
-/** URL de un servicio; si no está en la lista, la página general de servicios */
-export const urlServicio = (n) => URL_SERVICIO[n] ?? '/servicios/';
+/** URL de un servicio por su nombre; si no existe, la página general de servicios */
+export const urlServicio = (n) => SERVICIOS.find((s) => s.n === n)?.u ?? ALIAS[n] ?? '/servicios/';

@@ -10,6 +10,7 @@
 import Base from '../layouts/Base.astro';
 import Icono from '../components/Icono.astro';
 import Foto from '../components/Foto.astro';
+import Opiniones from '../components/Opiniones.astro';
 import { EMPRESA } from '../data/empresa.js';
 import { urlServicio } from '../data/servicios.js';
 
@@ -68,13 +69,6 @@ const servicios = [
   { t: 'Informática', e: 'y ciberseguridad', subs: ['Mantenimiento', 'Copias de seguridad', 'Soporte por tickets'], s: 'Informática y ciberseguridad' },
   { t: 'Inteligencia', e: 'artificial', subs: ['Asistentes con IA', 'Automatización', 'Formación'], s: 'Inteligencia artificial' },
   { t: 'Protección', e: 'de datos', subs: ['DPD certificado', 'Documentación RGPD', 'Desde 475 € al año'], s: 'Protección de datos (DPO)' },
-];
-
-/** Opiniones reales de la ficha de Google */
-const opiniones = [
-  { t: 'Se han encargado de todo: definir el nombre de la empresa, el logotipo, todo el material publicitario, la página web y las redes sociales.', a: 'Rentmacon Ibérica', s: 'Marca, web, redes e informática' },
-  { t: 'Hoy podemos decir que contamos con una marca sólida y una presencia digital que transmite la confianza y cercanía que queremos dar a nuestros clientes.', a: 'Témesis Abogados', s: 'Marca, web y redes sociales' },
-  { t: 'Gabriel lleva el mantenimiento de mi ordenador, también me hace revisiones periódicas y controla la seguridad.', a: 'Eloisa Corona', s: 'Mantenimiento informático' },
 ];
 
 /** Logos de clientes: [archivo, ancho, alto, nombre, escala visual para igualar su peso] */
@@ -168,24 +162,7 @@ const mascaraCinta = '[mask-image:linear-gradient(90deg,transparent,#000_6%,#000
   </section>
 
   {/* OPINIONES: texto real de Google */}
-  <section class="sec" id="opiniones" aria-labelledby="t-op">
-    <div class="wrap">
-      <div class="cabeza" data-r>
-        <div class="cabeza__titulo"><h2 id="t-op" class="h2">Lo que dicen <em>nuestros clientes.</em></h2></div>
-        <div class="cabeza__lateral flex items-center gap-[18px]">
-          <span class="d text-[clamp(64px,6vw,96px)] leading-[0.9] tracking-[-0.05em]">{EMPRESA.resenas.mediaVisible}</span>
-          <span><span class="estrellas" aria-hidden="true">★★★★★</span><span class="block text-[15px] text-tinta-2">{nota}</span></span>
-        </div>
-      </div>
-      <div class="rejilla rejilla--3">
-        {opiniones.map((o) => (
-          <figure class="caja flex flex-col gap-[18px]" data-r>
-            <span class="estrellas" aria-hidden="true">★★★★★</span>
-            <blockquote class="text-[clamp(18px,1.35vw,21px)] leading-[1.5] tracking-[-0.01em]">«{o.t}»</blockquote>
-            <figcaption class="mt-auto pt-2 text-[15px]"><b>{o.a}</b><span class="block text-[14px] text-tinta-2">{o.s}</span></figcaption>
-          </figure>
-        ))}
-      </div>
-    </div>
+  <section class="sec" id="opiniones" aria-label="Opiniones de clientes">
+    <div class="wrap"><Opiniones /></div>
   </section>
 </Base>

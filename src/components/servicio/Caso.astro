@@ -1,0 +1,21 @@
+---
+/**
+ * Caso destacado dentro de una página de servicio: una cifra grande (N.º 1…) y
+ * el relato breve, con enlace al caso completo si existe.
+ * dato, small (texto bajo la cifra), t (cliente), p (relato), href.
+ */
+import Icono from '../Icono.astro';
+interface Props { b: any }
+const { b } = Astro.props;
+---
+<div class="caja grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] items-center gap-[clamp(24px,4vw,64px)] max-lg:grid-cols-1" data-r>
+  <div>
+    <b class="block text-[clamp(56px,6vw,104px)] leading-none font-semibold tracking-[-0.05em] text-azul">{b.dato}</b>
+    <small class="mt-3 block text-[15px] text-tinta-2">{b.small}</small>
+  </div>
+  <div>
+    <h3 class="h3">{b.t}</h3>
+    <p class="mt-3 text-[16px] leading-[1.6] text-tinta-2" set:html={b.p} />
+    {b.href && <a class="mt-5 inline-flex items-center gap-2 font-bold text-azul" href={b.href}>Ver el caso <Icono n="flecha" t={18} grosor={2} /></a>}
+  </div>
+</div>

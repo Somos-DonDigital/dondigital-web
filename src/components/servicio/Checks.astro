@@ -1,0 +1,23 @@
+---
+/**
+ * Lista de lo que incluye el servicio, en dos columnas con marca de verificación.
+ * items: [{ t: título, d: descripción, ia: lleva la etiqueta «IA» }]
+ * azul: la sección es azul (líneas y textos en blanco).
+ */
+import Icono from '../Icono.astro';
+interface Props { items: { t: string; d: string; ia?: boolean }[]; azul?: boolean }
+const { items, azul = false } = Astro.props;
+---
+<ul class="grid grid-cols-2 gap-x-[clamp(32px,5vw,96px)] max-lg:grid-cols-1">
+  {items.map((it) => (
+    <li class:list={['flex gap-4 border-t py-6', azul ? 'border-white/25' : 'border-linea']} data-r>
+      <span class:list={['mt-0.5 grid size-8 flex-none place-items-center rounded-full', azul ? 'bg-white text-azul' : 'bg-azul-s text-azul']}><Icono n="check" t={16} grosor={2.4} /></span>
+      <div>
+        <p class="flex items-center gap-2.5 text-[clamp(18px,1.4vw,21px)] font-semibold tracking-[-0.01em]">
+          {it.t}{it.ia && <span class="rounded-full bg-azul px-2 py-0.5 text-[11px] font-bold text-white">IA</span>}
+        </p>
+        <p class:list={['mt-1.5 text-[15px] leading-[1.55]', azul ? 'text-white/80' : 'text-tinta-2']} set:html={it.d} />
+      </div>
+    </li>
+  ))}
+</ul>

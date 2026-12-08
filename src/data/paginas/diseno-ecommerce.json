@@ -1,6 +1,6 @@
 {
  "u": "/diseno-ecommerce/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Agencia ecommerce: desarrollo de ecommerce a medida | DonDigital",
   "d": "Agencia ecommerce: desarrollamos tu ecommerce a medida, conectado con Odoo o tu programa de gestión, venta a empresas y varios idiomas.",
@@ -14,391 +14,438 @@
  "hero": {
   "h1": "Agencia ecommerce: desarrollamos tu ecommerce a medida, conectado con tu negocio.",
   "lead": "Para empresas que necesitan más que una tienda: conexión con tu programa de gestión (como Odoo), venta a otras empresas, varios idiomas o cambiar de plataforma. Lo diseñamos, lo desarrollamos y lo dejamos funcionando.",
-  "img": "",
-  "alt": ""
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Precio",
+    "h": "#precio"
+   }
+  ],
+  "img": "/wp-content/uploads/2026/11/tienda-online-emprendedora.webp",
+  "alt": "Emprendedora celebrando las ventas de su tienda online delante del portátil",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "¿Puedo cobrar con tarjeta y Bizum?",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Sí. Y el pedido llega solo a tu facturación.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "49 opiniones en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Formación incluida",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Lo que una tienda de plantilla no resuelve, <em>lo desarrollamos.</em>",
    "intro": [
     "Cada proyecto empieza con un análisis de tu negocio y termina con una propuesta por escrito: alcance, precio cerrado y plazo."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Conectado con tu programa de gestión",
-     "ps": [
-      "Productos, stock, pedidos y facturas al día entre tu tienda y Odoo u otro programa de gestión. Sin pasar datos a mano."
-     ]
-    },
-    {
-     "t": "Venta a empresas",
-     "ps": [
-      "Zona privada para clientes profesionales, precios para cada cliente, pedidos mínimos y repetir un pedido en pocos clics."
-     ]
-    },
-    {
-     "t": "Varios idiomas",
-     "ps": [
-      "Tu ecommerce traducido y preparado para vender fuera de España, con cada idioma optimizado para Google."
-     ]
-    },
-    {
-     "t": "Cambio de plataforma",
-     "ps": [
-      "Pasamos tu tienda de Shopify, PrestaShop u otra plataforma a WooCommerce, con productos y contenidos, sin perder lo que ya tienes en Google."
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Conectado con tu programa de gestión",
+       "d": "Productos, stock, pedidos y facturas al día entre tu tienda y Odoo u otro programa de gestión. Sin pasar datos a mano."
+      },
+      {
+       "t": "Venta a empresas",
+       "d": "Zona privada para clientes profesionales, precios para cada cliente, pedidos mínimos y repetir un pedido en pocos clics."
+      },
+      {
+       "t": "Varios idiomas",
+       "d": "Tu ecommerce traducido y preparado para vender fuera de España, con cada idioma optimizado para Google."
+      },
+      {
+       "t": "Cambio de plataforma",
+       "d": "Pasamos tu tienda de Shopify, PrestaShop u otra plataforma a WooCommerce, con productos y contenidos, sin perder lo que ya tienes en Google."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
    "h2": "Tu ecommerce a medida, <em>con precio cerrado antes de empezar.</em>",
    "intro": [
-    "El precio final depende de las conexiones con otros programas, el número de productos y los idiomas. Tras la videollamada te enviamos la propuesta por escrito con el precio y el plazo.",
-    "Ecommerce a medida",
-    "Precio<b>A medida</b>",
-    "Diseñado y desarrollado para tu negocio, conectado con los sistemas que ya usas.",
-    "Incluye:"
+    "El precio final depende de las conexiones con otros programas, el número de productos y los idiomas. Tras la videollamada te enviamos la propuesta por escrito con el precio y el plazo."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "Análisis y propuesta técnica por escrito"
-    },
-    {
-     "t": "",
-     "d": "Diseño a medida de tu ecommerce"
-    },
-    {
-     "t": "",
-     "d": "Desarrollo en WordPress y WooCommerce"
-    },
-    {
-     "t": "",
-     "d": "Conexión con Odoo o tu programa de gestión, según el proyecto"
-    },
-    {
-     "t": "",
-     "d": "Pagos, envíos e impuestos configurados"
-    },
-    {
-     "t": "",
-     "d": "SEO inicial y analítica"
-    },
-    {
-     "t": "",
-     "d": "Formación para gestionarlo"
+     "tipo": "planes",
+     "planes": [
+      {
+       "n": "Ecommerce a medida",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Diseñado y desarrollado para tu negocio, conectado con los sistemas que ya usas.",
+       "lbl": "Incluye:",
+       "items": [
+        "Análisis y propuesta técnica por escrito",
+        "Diseño a medida de tu ecommerce",
+        "Desarrollo en WordPress y WooCommerce",
+        "Conexión con Odoo o tu programa de gestión, según el proyecto",
+        "Pagos, envíos e impuestos configurados",
+        "SEO inicial y analítica",
+        "Formación para gestionarlo"
+       ],
+       "para": "",
+       "boton": "Pedir presupuesto",
+       "dest": true
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos",
+   "id": "precio"
   },
   {
+   "fondo": "",
    "h2": "Cuándo necesitas un ecommerce a medida <em>y no una tienda de plan cerrado.</em>",
    "intro": [
     "Si tu caso es vender tu catálogo con pagos y envíos, te basta una tienda online de nuestros planes. Si te reconoces en alguno de estos puntos, necesitas un desarrollo a medida."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Llevas el stock en otro programa",
-     "ps": [
-      "Llevas el inventario o la facturación en Odoo u otro programa de gestión y no quieres actualizar dos sitios."
-     ]
-    },
-    {
-     "t": "Vendes a profesionales",
-     "ps": [
-      "Tus clientes tienen precios distintos, necesitan registrarse o hacen pedidos grandes y repetidos."
-     ]
-    },
-    {
-     "t": "Vendes fuera de España",
-     "ps": [
-      "Necesitas varios idiomas y una tienda preparada para clientes de otros países."
-     ]
-    },
-    {
-     "t": "Tu catálogo es grande",
-     "ps": [
-      "Muchos productos, variantes o importaciones periódicas desde un proveedor.",
-      "Pedir presupuesto a medida",
-      "o mira los",
-      "planes de diseño de tienda online"
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Llevas el stock en otro programa",
+       "d": "Llevas el inventario o la facturación en Odoo u otro programa de gestión y no quieres actualizar dos sitios."
+      },
+      {
+       "t": "Vendes a profesionales",
+       "d": "Tus clientes tienen precios distintos, necesitan registrarse o hacen pedidos grandes y repetidos."
+      },
+      {
+       "t": "Vendes fuera de España",
+       "d": "Necesitas varios idiomas y una tienda preparada para clientes de otros países."
+      },
+      {
+       "t": "Tu catálogo es grande",
+       "d": "Muchos productos, variantes o importaciones periódicas desde un proveedor."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto a medida"
   },
   {
+   "fondo": "gris",
    "h2": "Tiendas y webs <em>que hemos hecho.</em>",
    "intro": [
-    "Proyectos de comercio electrónico y webs corporativas para empresas de toda España.",
-    "Quiero un ecommerce así"
+    "Proyectos de comercio electrónico y webs corporativas para empresas de toda España."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "<a href=\"/greennap-cbd/\">01.GreennapTienda online de CBDBranding, packaging, diseño web y desarrollo, SEO</a>"
-    },
-    {
-     "t": "",
-     "d": "<a href=\"/joyeria-natalia/\">02.Joyería NataliaJoyeríaDiseño web y desarrollo, SEO</a>"
-    },
-    {
-     "t": "",
-     "d": "<a href=\"/rentmacon/\">03.RentmaconAlquiler de maquinaria de construcciónNaming, branding, diseño web y desarrollo, SEO</a>"
-    },
-    {
-     "t": "",
-     "d": "<a href=\"/obimasa/\">04.ObimasaObras, infraestructuras y medio ambienteDiseño web, sesión de fotos y producción audiovisual</a>"
+     "tipo": "proyectos",
+     "items": [
+      {
+       "c": "Greennap",
+       "tipo": "Tienda online de CBD",
+       "s": "Branding, packaging, diseño web y desarrollo, SEO",
+       "href": "/greennap-cbd/",
+       "img": "/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp"
+      },
+      {
+       "c": "Joyería Natalia",
+       "tipo": "Joyería",
+       "s": "Diseño web y desarrollo, SEO",
+       "href": "/joyeria-natalia/",
+       "img": "/wp-content/uploads/2026/10/proyecto-joyeria-natalia-dondigital.webp"
+      },
+      {
+       "c": "Rentmacon",
+       "tipo": "Alquiler de maquinaria de construcción",
+       "s": "Naming, branding, diseño web y desarrollo, SEO",
+       "href": "/rentmacon/",
+       "img": "/wp-content/uploads/2026/10/proyecto-rentmacon-dondigital.webp"
+      },
+      {
+       "c": "Obimasa",
+       "tipo": "Obras, infraestructuras y medio ambiente",
+       "s": "Diseño web, sesión de fotos y producción audiovisual",
+       "href": "/obimasa/",
+       "img": "/wp-content/uploads/2026/10/proyecto-obimasa-dondigital.webp"
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Quiero un ecommerce así",
+   "id": "proyectos"
   },
   {
+   "fondo": "azul",
    "h2": "Tu ecommerce, en cuatro pasos. <em>Tú solo apruebas.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [
+   "bloques": [
     {
-     "t": "Videollamada de 15 minutos",
-     "d": "Nos cuentas qué vendes, a quién y con qué sistemas trabajas."
-    },
-    {
-     "t": "Propuesta por escrito",
-     "d": "El alcance, las integraciones, el precio cerrado y el plazo."
-    },
-    {
-     "t": "Desarrollo e integración",
-     "d": "Diseñamos, desarrollamos, conectamos tus sistemas y lo probamos todo antes de publicar."
-    },
-    {
-     "t": "Lanzamiento",
-     "d": "Lo publicamos, migramos lo que haga falta, lo damos de alta en Google y dejamos la analítica configurada."
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Nos cuentas qué vendes, a quién y con qué sistemas trabajas."
+      },
+      {
+       "t": "Propuesta por escrito",
+       "d": "El alcance, las integraciones, el precio cerrado y el plazo."
+      },
+      {
+       "t": "Desarrollo e integración",
+       "d": "Diseñamos, desarrollamos, conectamos tus sistemas y lo probamos todo antes de publicar."
+      },
+      {
+       "t": "Lanzamiento",
+       "d": "Lo publicamos, migramos lo que haga falta, lo damos de alta en Google y dejamos la analítica configurada."
+      }
+     ]
     }
    ],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "gris",
    "h2": "Y cuando esté vendiendo, <em>lo mantenemos por ti.</em>",
    "intro": [
-    "Un ecommerce sin mantenimiento es un riesgo: plugins sin actualizar, pagos que fallan y sin copia a la que volver. Todos los planes son válidos para WooCommerce.",
-    "Esencial",
-    "Precio<b>A medida</b> cuota mensual",
-    "Tu web al día y protegida.",
-    "Crecimiento",
-    "El más elegido",
-    "Precio<b>A medida</b> cuota mensual",
-    "Tu web rápida y en forma.",
-    "Avanzado",
-    "Precio<b>A medida</b> cuota mensual",
-    "Tu web evoluciona y convierte.",
-    "Las horas de implementación no son acumulables. *Firewall y antimalware incluidos con el hosting de DonDigital.",
-    "Ver mantenimiento web"
+    "Un ecommerce sin mantenimiento es un riesgo: plugins sin actualizar, pagos que fallan y sin copia a la que volver. Todos los planes son válidos para WooCommerce."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "Actualización de WordPress, tema y plugins"
+     "tipo": "planes",
+     "planes": [
+      {
+       "n": "Esencial",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "cuota": "cuota mensual",
+       "d": "Tu web al día y protegida.",
+       "lbl": "",
+       "para": "",
+       "boton": "",
+       "dest": false,
+       "items": [
+        "Actualización de WordPress, tema y plugins",
+        "Copia de seguridad",
+        "Firewall y antimalware (Imunify360)*",
+        "Monitoreo de seguridad y caídas",
+        "Informe mensual"
+       ]
+      },
+      {
+       "n": "Crecimiento",
+       "badge": "El más elegido",
+       "antes": "",
+       "precio": "A medida",
+       "cuota": "cuota mensual",
+       "d": "Tu web rápida y en forma.",
+       "lbl": "",
+       "para": "",
+       "boton": "",
+       "dest": true,
+       "items": [
+        "Todo lo del Esencial",
+        "1 hora de implementación al mes",
+        "Optimización de velocidad y base de datos",
+        "Revisión de malware y enlaces rotos",
+        "Soporte prioritario"
+       ]
+      },
+      {
+       "n": "Avanzado",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "cuota": "cuota mensual",
+       "d": "Tu web evoluciona y convierte.",
+       "lbl": "",
+       "para": "",
+       "boton": "",
+       "dest": false,
+       "items": [
+        "Todo lo del Crecimiento",
+        "Nuevas páginas o secciones (hasta 4 h/mes)",
+        "Pop-ups y email marketing",
+        "Pasarelas de pago (Stripe y PayPal)",
+        "Intermediación con hosting, tema y plugins"
+       ]
+      }
+     ]
     },
     {
-     "t": "",
-     "d": "Copia de seguridad"
-    },
-    {
-     "t": "",
-     "d": "Firewall y antimalware (Imunify360)*"
-    },
-    {
-     "t": "",
-     "d": "Monitoreo de seguridad y caídas"
-    },
-    {
-     "t": "",
-     "d": "Informe mensual"
-    },
-    {
-     "t": "",
-     "d": "Todo lo del Esencial"
-    },
-    {
-     "t": "",
-     "d": "1 hora de implementación al mes"
-    },
-    {
-     "t": "",
-     "d": "Optimización de velocidad y base de datos"
-    },
-    {
-     "t": "",
-     "d": "Revisión de malware y enlaces rotos"
-    },
-    {
-     "t": "",
-     "d": "Soporte prioritario"
-    },
-    {
-     "t": "",
-     "d": "Todo lo del Crecimiento"
-    },
-    {
-     "t": "",
-     "d": "Nuevas páginas o secciones (hasta 4 h/mes)"
-    },
-    {
-     "t": "",
-     "d": "Pop-ups y email marketing"
-    },
-    {
-     "t": "",
-     "d": "Pasarelas de pago (Stripe y PayPal)"
-    },
-    {
-     "t": "",
-     "d": "Intermediación con hosting, tema y plugins"
+     "tipo": "nota",
+     "html": "Las horas de implementación no son acumulables. *Firewall y antimalware incluidos con el hosting de DonDigital."
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Ver mantenimiento web",
+   "id": "mantenimiento",
+   "ctaHref": "/mantenimiento-web/"
   },
   {
+   "fondo": "azul",
    "h2": "Tu agencia de ecommerce todo en uno",
    "intro": [
     "No solo desarrollamos tu ecommerce. Nos convertimos en tu equipo digital: desarrollo, SEO, publicidad y redes para que venda y crezca."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado",
-     "ps": [
-      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
-     ]
-    },
-    {
-     "t": "Conectado con tu negocio",
-     "ps": [
-      "Integramos tu ecommerce con Odoo y tus sistemas para que no tengas que hacer nada dos veces."
-     ]
-    },
-    {
-     "t": "Ecommerce y marketing juntos",
-     "ps": [
-      "Tu ecommerce nace preparado para Google, Meta Ads y Google Ads."
-     ]
-    },
-    {
-     "t": "Trato cercano y directo",
-     "ps": [
-      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-     ]
-    },
-    {
-     "t": "Seguimos después",
-     "ps": [
-      "Mantenimiento mensual, válido para WooCommerce."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado",
+       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "Conectado con tu negocio",
+       "d": "Integramos tu ecommerce con Odoo y tus sistemas para que no tengas que hacer nada dos veces."
+      },
+      {
+       "t": "Ecommerce y marketing juntos",
+       "d": "Tu ecommerce nace preparado para Google, Meta Ads y Google Ads."
+      },
+      {
+       "t": "Trato cercano y directo",
+       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+      },
+      {
+       "t": "Seguimos después",
+       "d": "Mantenimiento mensual, válido para WooCommerce."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
-   "h2": "Lo que nos preguntan <em>sobre ecommerce a medida.</em>",
-   "intro": [
-    "Guía: Shopify o WooCommerce"
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
    ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que nos preguntan <em>sobre ecommerce a medida.</em>",
+   "intro": [],
+   "bloques": [
     {
-     "q": "¿Qué hace una agencia ecommerce?",
-     "a": [
-      "Diseña, desarrolla y pone en marcha tu tienda en internet, y la conecta con los sistemas de tu empresa. En DonDigital además nos ocupamos del SEO, la publicidad y el mantenimiento, con un solo equipo."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué hace una agencia ecommerce?",
+       "a": [
+        "Diseña, desarrolla y pone en marcha tu tienda en internet, y la conecta con los sistemas de tu empresa. En DonDigital además nos ocupamos del SEO, la publicidad y el mantenimiento, con un solo equipo."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta un ecommerce a medida?",
+       "a": [
+        "Depende del alcance: conexiones con otros programas, número de productos, idiomas o venta a profesionales. Tras la videollamada te enviamos una propuesta por escrito con precio cerrado y plazo. Si solo necesitas una tienda para vender tu catálogo, tienes los <a href=\"/diseno-tienda-online/\">planes de diseño de tienda online</a>."
+       ]
+      },
+      {
+       "q": "¿Con qué plataforma desarrolláis?",
+       "a": [
+        "Con WordPress y WooCommerce, la plataforma de comercio electrónico más usada. Es tuya, sin cuotas por venta, y se puede ampliar y conectar con otros sistemas."
+       ]
+      },
+      {
+       "q": "¿Podéis conectar la tienda con Odoo o mi programa de gestión?",
+       "a": [
+        "Sí. Conectamos productos, stock, pedidos y clientes entre tu tienda y Odoo u otro programa de gestión, para que no tengas que pasar datos a mano. También implantamos <a href=\"/digitalizacion-de-empresas/\">Odoo</a> si aún no lo usas."
+       ]
+      },
+      {
+       "q": "¿Podéis hacer una tienda para vender a empresas?",
+       "a": [
+        "Sí: zona privada para clientes profesionales, precios para cada cliente o grupo, pedidos mínimos y pedidos repetidos en pocos clics. Puede convivir con la venta a particulares en el mismo ecommerce."
+       ]
+      },
+      {
+       "q": "¿Podéis pasar mi tienda desde otra plataforma?",
+       "a": [
+        "Sí. Pasamos productos y contenidos a WooCommerce y dejamos las redirecciones hechas para no perder el posicionamiento que ya tienes en Google."
+       ]
+      },
+      {
+       "q": "¿Quién mantiene el ecommerce después?",
+       "a": [
+        "Puedes hacerlo tú o dejarlo en nuestras manos con el <a href=\"/mantenimiento-web/\">mantenimiento web</a> mensual: actualizaciones, copias y seguridad."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con empresas fuera de Ceuta?",
+       "a": [
+        "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Cuánto cuesta un ecommerce a medida?",
-     "a": [
-      "Depende del alcance: conexiones con otros programas, número de productos, idiomas o venta a profesionales. Tras la videollamada te enviamos una propuesta por escrito con precio cerrado y plazo. Si solo necesitas una tienda para vender tu catálogo, tienes los <a href=\"/diseno-tienda-online/\">planes de diseño de tienda online</a>."
-     ]
-    },
-    {
-     "q": "¿Con qué plataforma desarrolláis?",
-     "a": [
-      "Con WordPress y WooCommerce, la plataforma de comercio electrónico más usada. Es tuya, sin cuotas por venta, y se puede ampliar y conectar con otros sistemas."
-     ]
-    },
-    {
-     "q": "¿Podéis conectar la tienda con Odoo o mi programa de gestión?",
-     "a": [
-      "Sí. Conectamos productos, stock, pedidos y clientes entre tu tienda y Odoo u otro programa de gestión, para que no tengas que pasar datos a mano. También implantamos <a href=\"/digitalizacion-de-empresas/\">Odoo</a> si aún no lo usas."
-     ]
-    },
-    {
-     "q": "¿Podéis hacer una tienda para vender a empresas?",
-     "a": [
-      "Sí: zona privada para clientes profesionales, precios para cada cliente o grupo, pedidos mínimos y pedidos repetidos en pocos clics. Puede convivir con la venta a particulares en el mismo ecommerce."
-     ]
-    },
-    {
-     "q": "¿Podéis pasar mi tienda desde otra plataforma?",
-     "a": [
-      "Sí. Pasamos productos y contenidos a WooCommerce y dejamos las redirecciones hechas para no perder el posicionamiento que ya tienes en Google."
-     ]
-    },
-    {
-     "q": "¿Quién mantiene el ecommerce después?",
-     "a": [
-      "Puedes hacerlo tú o dejarlo en nuestras manos con el <a href=\"/mantenimiento-web/\">mantenimiento web</a> mensual: actualizaciones, copias y seguridad."
-     ]
-    },
-    {
-     "q": "¿Trabajáis con empresas fuera de Ceuta?",
-     "a": [
-      "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Diseño de tienda online",
+       "h": "/diseno-tienda-online/"
+      },
+      {
+       "t": "Odoo y digitalización",
+       "h": "/digitalizacion-de-empresas/"
+      },
+      {
+       "t": "Posicionamiento SEO",
+       "h": "/posicionamiento-seo/"
+      },
+      {
+       "t": "Mantenimiento web",
+       "h": "/mantenimiento-web/"
+      },
+      {
+       "t": "Google Ads y Meta Ads",
+       "h": "/gestion-de-campana/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Diseño de tienda online",
-    "Odoo y digitalización",
-    "Posicionamiento SEO",
-    "Mantenimiento web",
-    "Google Ads y Meta Ads",
-    "Presupuesto de ecommerce"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Cuéntanos tu proyecto de ecommerce <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

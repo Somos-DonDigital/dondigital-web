@@ -1,0 +1,19 @@
+---
+/**
+ * Dos caminos del Kit Digital («Ya tengo el bono» / «Todavía no lo he pedido»),
+ * en dos cajas; la primera en azul.
+ * items: [{ tag, t, d, boton, href, az }]
+ */
+interface Props { items: any[] }
+const { items } = Astro.props;
+---
+<div class="grid grid-cols-2 gap-4 max-lg:grid-cols-1">
+  {items.map((k) => (
+    <div class:list={['flex flex-col gap-4 rounded-xl p-[clamp(28px,3vw,48px)]', k.az ? 'bg-azul text-white' : 'bg-white']} data-r>
+      <span class:list={['self-start rounded-full px-3 py-1.5 text-[13px] font-bold', k.az ? 'bg-white text-azul' : 'bg-azul-s text-azul']}>{k.tag}</span>
+      <h3 class="h3">{k.t}</h3>
+      <p class:list={['text-[16px] leading-[1.6]', k.az ? 'text-white/85' : 'text-tinta-2']} set:html={k.d} />
+      <div class="mt-auto pt-2"><a class:list={['btn', k.az ? 'btn--blanco' : 'btn--azul']} href="#te-llamamos">{k.boton}</a></div>
+    </div>
+  ))}
+</div>

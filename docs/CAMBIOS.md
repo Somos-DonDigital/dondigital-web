@@ -29,3 +29,12 @@
 - Fuera lo que ya no se usaba: imágenes de proyectos, mockups y Kit Digital de diseños anteriores, herramientas/mockups, iconos y servicios sin uso, carruseles y contadores de animaciones.js, src/data/especiales/inicio.json.
 - Todo el código comentado: cabecera en cada archivo y explicación de cada bloque.
 - Unificado el tamaño del h1 de las páginas interiores (clase .h1-pagina).
+
+## 2026-12-08 · Páginas de servicio con la distribución de la web actual
+- Las 51 páginas de servicio y ciudad se vuelven a extraer de dondigital.es por bloques (migracion/servicios/extraccion.json) y se montan con la plantilla components/servicio/Servicio.astro: cabecera con foto y burbujas, lo que incluye, planes con precio, pasos, cifras, tipos de proyecto, por qué DonDigital, proyectos, opiniones, preguntas frecuentes y formulario final (#te-llamamos).
+- Las páginas sin foto propia usan la de su servicio principal (p. ej. las de diseño web por ciudad).
+- Planes de mantenimiento al final de las páginas de diseño web y tienda online, que antes se perdían.
+- Corregida la errata «Tu web en Barbate» en las páginas de diseño web de Málaga y Estepona.
+- Menú y pie con los 16 servicios (antes faltaban Diseño web WordPress, Ecommerce a medida, Mantenimiento WordPress, Marketing digital, Ciberseguridad y Vídeos para redes), desde una lista única en src/data/servicios.js.
+- El modal de presupuesto incluye Mantenimiento web y Digitalización y Odoo, y se abre con el servicio de la página ya elegido.
+- Opiniones en un componente común (home y servicios).

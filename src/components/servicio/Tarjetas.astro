@@ -1,0 +1,27 @@
+---
+/**
+ * Rejilla de bloques con título y texto, con una línea encima de cada uno.
+ * Sirve para los tipos de proyecto (tipos), los motivos para elegirnos (porque,
+ * en sección azul) y la lista de servicios (servicios, con enlace).
+ * items: [{ t: título, d: texto, href?: enlace }]
+ */
+import Icono from '../Icono.astro';
+interface Props { items: { t: string; d: string; href?: string }[]; azul?: boolean }
+const { items, azul = false } = Astro.props;
+/** Cuatro columnas si son cuatro o múltiplo de cuatro (sin serlo de tres); si no, tres */
+const cols = items.length % 4 === 0 && items.length % 3 !== 0 ? 'grid-cols-4 max-2xl:grid-cols-2' : 'grid-cols-3 max-lg:grid-cols-2';
+---
+<div class={`grid gap-x-6 gap-y-10 max-md:grid-cols-1 ${cols}`}>
+  {items.map((it) => {
+    const Etiqueta = it.href ? 'a' : 'div';
+    return (
+      <Etiqueta class:list={['group border-t-2 pt-5', azul ? 'border-white/40' : 'border-azul', it.href && 'block']} href={it.href || undefined} data-r>
+        <h3 class:list={['flex items-start justify-between gap-3 text-[clamp(19px,1.5vw,22px)] font-semibold tracking-[-0.015em]', !azul && 'text-azul']}>
+          {it.t}
+          {it.href && <Icono n="diagonal" t={18} class="mt-1 flex-none transition-transform duration-300 group-hover:rotate-45" />}
+        </h3>
+        <p class:list={['mt-2 text-[15px] leading-[1.55]', azul ? 'text-white/80' : 'text-tinta-2']} set:html={it.d} />
+      </Etiqueta>
+    );
+  })}
+</div>

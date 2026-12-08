@@ -1,6 +1,6 @@
 {
  "u": "/servicios/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Servicios de diseño web, marketing digital e informática | DonDigital",
   "d": "Diseño web, tiendas online, SEO, redes sociales, Ads, vídeo, branding, informática y DPO. Presupuesto cerrado por escrito.",
@@ -14,224 +14,264 @@
  "hero": {
   "h1": "Diseño web, marketing digital e informática para empresas.",
   "lead": "Ofrecemos soluciones digitales completas para empresas que quieren mejorar su presencia online, captar clientes y que su tecnología no les frene. Todo con el mismo equipo.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#planes"
+   }
+  ],
   "img": "",
-  "alt": ""
+  "alt": "",
+  "chips": []
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Todo lo que tu empresa necesita <em>en internet y en la oficina.</em>",
    "intro": [
     "Elige un servicio para ver qué incluye. Todo con el mismo equipo."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Diseño web",
-     "ps": [
-      "Webs a medida, adaptadas al móvil y preparadas para Google.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Tiendas online",
-     "ps": [
-      "WooCommerce con pagos, envíos y SEO.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Mantenimiento web",
-     "ps": [
-      "WordPress al día, seguro y con copias.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Posicionamiento SEO",
-     "ps": [
-      "Aparece en Google cuando te buscan.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Redes sociales",
-     "ps": [
-      "Estrategia, contenido y comunidad.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Google Ads y Meta Ads",
-     "ps": [
-      "Campañas que se miden en clientes.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Vídeos para redes",
-     "ps": [
-      "Guion, grabación y edición en tu negocio.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Branding y logotipo",
-     "ps": [
-      "Una marca que se reconoce a la primera.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Mantenimiento informático",
-     "ps": [
-      "Equipos, copias y antivirus para tu empresa.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Ciberseguridad",
-     "ps": [
-      "Protege tus equipos, tu correo y tus datos.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Digitalización y Odoo",
-     "ps": [
-      "CRM, facturación e inventario en digital.",
-      "Ver servicio"
-     ]
-    },
-    {
-     "t": "Delegado de Protección de Datos",
-     "ps": [
-      "Cumple el RGPD con un DPD certificado.",
-      "Ver servicio"
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Diseño web",
+       "d": "Webs a medida, adaptadas al móvil y preparadas para Google.",
+       "href": "/servicios/diseno-web/"
+      },
+      {
+       "t": "Tiendas online",
+       "d": "WooCommerce con pagos, envíos y SEO.",
+       "href": "/diseno-tienda-online/"
+      },
+      {
+       "t": "Mantenimiento web",
+       "d": "WordPress al día, seguro y con copias.",
+       "href": "/mantenimiento-web/"
+      },
+      {
+       "t": "Posicionamiento SEO",
+       "d": "Aparece en Google cuando te buscan.",
+       "href": "/posicionamiento-seo/"
+      },
+      {
+       "t": "Redes sociales",
+       "d": "Estrategia, contenido y comunidad.",
+       "href": "/gestion-de-redes-sociales/"
+      },
+      {
+       "t": "Google Ads y Meta Ads",
+       "d": "Campañas que se miden en clientes.",
+       "href": "/gestion-de-campana/"
+      },
+      {
+       "t": "Vídeos para redes",
+       "d": "Guion, grabación y edición en tu negocio.",
+       "href": "/produccion-audiovisual/"
+      },
+      {
+       "t": "Branding y logotipo",
+       "d": "Una marca que se reconoce a la primera.",
+       "href": "/branding-e-identidad-de-marca/"
+      },
+      {
+       "t": "Mantenimiento informático",
+       "d": "Equipos, copias y antivirus para tu empresa.",
+       "href": "/servicios-informaticos/"
+      },
+      {
+       "t": "Ciberseguridad",
+       "d": "Protege tus equipos, tu correo y tus datos.",
+       "href": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Digitalización y Odoo",
+       "d": "CRM, facturación e inventario en digital.",
+       "href": "/digitalizacion-de-empresas/"
+      },
+      {
+       "t": "Delegado de Protección de Datos",
+       "d": "Cumple el RGPD con un DPD certificado.",
+       "href": "/delegado-proteccion-datos/"
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "planes"
   },
   {
+   "fondo": "azul",
    "h2": "Así trabajamos, <em>en cuatro pasos.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [
+   "bloques": [
     {
-     "t": "Nos cuentas qué necesitas",
-     "d": "Por el formulario, por teléfono o por WhatsApp."
-    },
-    {
-     "t": "Te preparamos una propuesta",
-     "d": "Qué haremos, en qué plazo y cuánto cuesta. Por escrito."
-    },
-    {
-     "t": "Nos ponemos a trabajar",
-     "d": "En cuanto la aceptas, empezamos. Tú solo apruebas."
-    },
-    {
-     "t": "Seguimos a tu lado",
-     "d": "Para que todo funcione y dé resultados."
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Nos cuentas qué necesitas",
+       "d": "Por el formulario, por teléfono o por WhatsApp."
+      },
+      {
+       "t": "Te preparamos una propuesta",
+       "d": "Qué haremos, en qué plazo y cuánto cuesta. Por escrito."
+      },
+      {
+       "t": "Nos ponemos a trabajar",
+       "d": "En cuanto la aceptas, empezamos. Tú solo apruebas."
+      },
+      {
+       "t": "Seguimos a tu lado",
+       "d": "Para que todo funcione y dé resultados."
+      }
+     ]
     }
    ],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "azul",
    "h2": "Una agencia digital integral para empresas",
    "intro": [
     "No solo diseñamos webs o gestionamos redes. Nos encargamos de tu web, tu marketing y tu informática con un solo equipo."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado",
-     "ps": [
-      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
-     ]
-    },
-    {
-     "t": "Todo en el mismo equipo",
-     "ps": [
-      "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
-     ]
-    },
-    {
-     "t": "Precios claros",
-     "ps": [
-      "Precios desde publicados y propuesta por escrito."
-     ]
-    },
-    {
-     "t": "Trato cercano y directo",
-     "ps": [
-      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-     ]
-    },
-    {
-     "t": "Agentes digitalizadores",
-     "ps": [
-      "Adheridos al programa Kit Digital."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado",
+       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "Todo en el mismo equipo",
+       "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+      },
+      {
+       "t": "Precios claros",
+       "d": "Precios desde publicados y propuesta por escrito."
+      },
+      {
+       "t": "Trato cercano y directo",
+       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+      },
+      {
+       "t": "Agentes digitalizadores",
+       "d": "Adheridos al programa Kit Digital."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
    "h2": "Lo que nos preguntan <em>antes de empezar.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "bloques": [
     {
-     "q": "¿Solo hacéis páginas web?",
-     "a": [
-      "No. Hacemos páginas web y tiendas online, posicionamiento SEO, branding, vídeos y gestión de redes sociales, publicidad en Google Ads y Meta Ads, mantenimiento informático y ciberseguridad, digitalización con Odoo y el servicio de Delegado de Protección de Datos."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Solo hacéis páginas web?",
+       "a": [
+        "No. Hacemos páginas web y tiendas online, posicionamiento SEO, branding, vídeos y gestión de redes sociales, publicidad en Google Ads y Meta Ads, mantenimiento informático y ciberseguridad, digitalización con Odoo y el servicio de Delegado de Protección de Datos."
+       ]
+      },
+      {
+       "q": "¿Cómo empezamos?",
+       "a": [
+        "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto. Después te enviamos la propuesta por escrito."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con empresas fuera de Ceuta?",
+       "a": [
+        "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Cómo empezamos?",
-     "a": [
-      "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto. Después te enviamos la propuesta por escrito."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ceuta",
+       "h": "/agencia-marketing-digital-ceuta/"
+      },
+      {
+       "t": "Sevilla",
+       "h": "/agencia-marketing-digital-sevilla/"
+      },
+      {
+       "t": "Cádiz",
+       "h": "/agencia-marketing-digital-cadiz/"
+      },
+      {
+       "t": "Málaga",
+       "h": "/agencia-marketing-digital-malaga/"
+      },
+      {
+       "t": "Estepona",
+       "h": "/agencia-marketing-digital-estepona/"
+      }
      ]
     },
     {
-     "q": "¿Trabajáis con empresas fuera de Ceuta?",
-     "a": [
-      "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia.",
-      "Agencia de marketing digital en",
-      "Ceuta",
-      "Sevilla",
-      "Cádiz",
-      "Málaga",
-      "Estepona",
-      "Diseño web en",
-      "Ceuta",
-      "Córdoba",
-      "Sevilla",
-      "Huelva",
-      "Barbate",
-      "Toda España"
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ceuta",
+       "h": "/servicios/diseno-web/ceuta/"
+      },
+      {
+       "t": "Córdoba",
+       "h": "/servicios/diseno-web/cordoba/"
+      },
+      {
+       "t": "Sevilla",
+       "h": "/servicios/diseno-web/sevilla/"
+      },
+      {
+       "t": "Huelva",
+       "h": "/servicios/diseno-web/huelva/"
+      },
+      {
+       "t": "Barbate",
+       "h": "/servicios/diseno-web/barbate/"
+      },
+      {
+       "t": "Toda España",
+       "h": "/servicios/diseno-web/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": []
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesita tu empresa <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

@@ -1,6 +1,6 @@
 {
  "u": "/posicionamiento-seo/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Posicionamiento SEO para empresas: agencia SEO | DonDigital",
   "d": "Agencia de posicionamiento SEO para empresas: auditoría, SEO técnico, SEO local, contenidos y enlaces. Te llamamos.",
@@ -14,265 +14,352 @@
  "hero": {
   "h1": "Posicionamiento SEO para aparecer en Google <em>y en las respuestas de la IA.</em>",
   "lead": "Trabajamos tu web para que salga cuando te buscan en Google, en Google Maps y en las respuestas de ChatGPT, Gemini o Claude. SEO, GEO y AEO con el mismo equipo y con datos de Search Console cada mes.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#seo-geo-aeo"
+   }
+  ],
   "img": "/wp-content/uploads/2026/11/posicionamiento-seo-emprendedora.webp",
-  "alt": "Emprendedora revisando en el móvil los resultados del posicionamiento SEO de su web"
+  "alt": "Emprendedora revisando en el móvil los resultados del posicionamiento SEO de su web",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "¿Me recomendará ChatGPT si le preguntan por mi sector?",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Trabajamos para que te cite. Lo medimos cada mes.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "N.º 1",
+    "texto": "Rentmacon en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Informe mensual con datos reales",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "SEO, GEO y AEO: <em>tres formas de que te encuentren.</em>",
    "intro": [
     "La gente ya no solo busca en Google. Pregunta a la IA y escucha una respuesta. Trabajamos los tres frentes a la vez."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "SEO · Google y Google Maps",
-     "d": "Que tu web salga arriba cuando buscan tu servicio, también en tu ciudad y en el mapa."
-    },
-    {
-     "t": "GEO · Generative Engine Optimization*IA",
-     "d": "* Que ChatGPT, Gemini, Claude y las respuestas de IA de Google citen a tu empresa como fuente."
-    },
-    {
-     "t": "AEO · Answer Engine Optimization*IA",
-     "d": "* Contenido que responde directamente a las preguntas de tus clientes, para respuestas directas y búsquedas por voz."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "SEO · Google y Google Maps",
+       "d": "Que tu web salga arriba cuando buscan tu servicio, también en tu ciudad y en el mapa.",
+       "ia": false
+      },
+      {
+       "t": "GEO · Generative Engine Optimization",
+       "d": "Que ChatGPT, Gemini, Claude y las respuestas de IA de Google citen a tu empresa como fuente.",
+       "ia": true
+      },
+      {
+       "t": "AEO · Answer Engine Optimization",
+       "d": "Contenido que responde directamente a las preguntas de tus clientes, para respuestas directas y búsquedas por voz.",
+       "ia": true
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "seo-geo-aeo"
   },
   {
+   "fondo": "",
    "h2": "Trabajo continuo, <em>medido en contactos.</em>",
    "intro": [
     "El SEO no es algo que se hace una vez. Cada mes mejoramos, publicamos y medimos."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Auditoría y SEO técnico",
-     "d": "Velocidad, indexación, errores, datos estructurados y arquitectura."
-    },
-    {
-     "t": "Palabras clave reales",
-     "d": "Las búsquedas de tus clientes, con volumen y competencia, no las que suenan bien."
-    },
-    {
-     "t": "SEO local",
-     "d": "Ficha de Google, reseñas, directorios y páginas por ciudad."
-    },
-    {
-     "t": "Contenidos",
-     "d": "Páginas de servicio y artículos que responden a lo que se pregunta."
-    },
-    {
-     "t": "Autoridad",
-     "d": "Enlaces y apariciones en medios que dan confianza a Google y a la IA."
-    },
-    {
-     "t": "Medición",
-     "d": "Search Console, Analytics y contactos generados, en un informe claro."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Auditoría y SEO técnico",
+       "d": "Velocidad, indexación, errores, datos estructurados y arquitectura.",
+       "ia": false
+      },
+      {
+       "t": "Palabras clave reales",
+       "d": "Las búsquedas de tus clientes, con volumen y competencia, no las que suenan bien.",
+       "ia": false
+      },
+      {
+       "t": "SEO local",
+       "d": "Ficha de Google, reseñas, directorios y páginas por ciudad.",
+       "ia": false
+      },
+      {
+       "t": "Contenidos",
+       "d": "Páginas de servicio y artículos que responden a lo que se pregunta.",
+       "ia": false
+      },
+      {
+       "t": "Autoridad",
+       "d": "Enlaces y apariciones en medios que dan confianza a Google y a la IA.",
+       "ia": false
+      },
+      {
+       "t": "Medición",
+       "d": "Search Console, Analytics y contactos generados, en un informe claro.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "gris",
    "h2": "Que la IA <em>te recomiende a ti.</em>",
    "intro": [
     "Los asistentes de IA citan las fuentes que mejor explican un tema y en las que más confían. Te preparamos para ser una de ellas."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Contenido que se puede citar",
-     "ps": [
-      "Respuestas claras al principio de cada página, datos con fuente y preguntas frecuentes reales."
-     ]
-    },
-    {
-     "t": "Datos estructurados completos",
-     "ps": [
-      "Schema de empresa, servicios, preguntas y reseñas para que los motores entiendan quién eres."
-     ]
-    },
-    {
-     "t": "Entidad de marca coherente",
-     "ps": [
-      "Mismo nombre, dirección y servicios en tu web, Google, directorios y prensa."
-     ]
-    },
-    {
-     "t": "Seguimiento de menciones",
-     "ps": [
-      "Revisamos si ChatGPT, Gemini y Google te citan para tus búsquedas clave.",
-      "Lo aplicamos primero en nuestra propia web: preguntas frecuentes en cada servicio, schema completo y archivo llms.txt para los asistentes de IA."
-     ]
+     "tipo": "iab",
+     "h2": "Que la IA <em>te recomiende a ti.</em>",
+     "intro": "Los asistentes de IA citan las fuentes que mejor explican un tema y en las que más confían. Te preparamos para ser una de ellas.",
+     "items": [
+      {
+       "t": "Contenido que se puede citar",
+       "d": "Respuestas claras al principio de cada página, datos con fuente y preguntas frecuentes reales."
+      },
+      {
+       "t": "Datos estructurados completos",
+       "d": "Schema de empresa, servicios, preguntas y reseñas para que los motores entiendan quién eres."
+      },
+      {
+       "t": "Entidad de marca coherente",
+       "d": "Mismo nombre, dirección y servicios en tu web, Google, directorios y prensa."
+      },
+      {
+       "t": "Seguimiento de menciones",
+       "d": "Revisamos si ChatGPT, Gemini y Google te citan para tus búsquedas clave."
+      }
+     ],
+     "nota": "Lo aplicamos primero en nuestra propia web: preguntas frecuentes en cada servicio, schema completo y archivo llms.txt para los asistentes de IA."
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Quiero aparecer en la IA"
   },
   {
+   "fondo": "",
    "h2": "Primeros en Google <em>en su búsqueda principal.</em>",
-   "intro": [
-    "N.º 1",
-    "en Google para alquiler de maquinaria en su zona"
-   ],
-   "items": [],
-   "subs": [
+   "intro": [],
+   "bloques": [
     {
+     "tipo": "caso",
+     "dato": "N.º 1",
+     "small": "en Google para alquiler de maquinaria en su zona",
      "t": "Rentmacon · Estepona",
-     "ps": [
-      "Web nueva, catálogo trabajado ficha a ficha y SEO local. Hoy ocupa la primera posición para su búsqueda principal y seguimos ampliando el catálogo.",
-      "· 8 búsquedas en el puesto 1 en Ceuta",
-      "Luciano Buscemi",
-      "· artículo de su blog citado en AS",
-      "Greennap CBD",
-      "· SEO de tienda online",
-      "Quiero posicionar mi web"
+     "p": "Web nueva, catálogo trabajado ficha a ficha y SEO local. Hoy ocupa la primera posición para su búsqueda principal y seguimos ampliando el catálogo.",
+     "href": "/rentmacon/"
+    },
+    {
+     "tipo": "otros",
+     "items": [
+      "DonDigital · 8 búsquedas en el puesto 1 en Ceuta",
+      "Luciano Buscemi · artículo de su blog citado en AS",
+      "Greennap CBD · SEO de tienda online"
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Quiero posicionar mi web"
   },
   {
+   "fondo": "azul",
    "h2": "Tu SEO <em>en cuatro pasos.</em>",
-   "intro": [
-    "1. 01Videollamada de 15 minutosVemos tu negocio, tu zona y tu competencia.",
-    "2. 02Auditoría y planQué falla, qué palabras clave atacar y en qué orden.",
-    "3. 03Trabajo mensualTécnico, contenidos, SEO local y autoridad.",
-    "4. 04Informe y ajustesCada mes, qué ha mejorado y qué toca después.",
-    "Los primeros resultados suelen verse entre el tercer y el sexto mes. Trabajamos con una permanencia mínima de 6 meses."
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Vemos tu negocio, tu zona y tu competencia."
+      },
+      {
+       "t": "Auditoría y plan",
+       "d": "Qué falla, qué palabras clave atacar y en qué orden."
+      },
+      {
+       "t": "Trabajo mensual",
+       "d": "Técnico, contenidos, SEO local y autoridad."
+      },
+      {
+       "t": "Informe y ajustes",
+       "d": "Cada mes, qué ha mejorado y qué toca después."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Los primeros resultados suelen verse entre el tercer y el sexto mes. Trabajamos con una permanencia mínima de 6 meses."
+    }
    ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "azul",
    "h2": "SEO hecho <em>por quien también hace tu web.</em>",
    "intro": [
     "Si hay que tocar la web, no dependes de otro proveedor: lo hacemos nosotros."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado por escrito",
-     "ps": [
-      "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
-     ]
-    },
-    {
-     "t": "Partners de ThreatDown y LastPass",
-     "ps": [
-      "Seguridad y gestión de contraseñas con fabricantes de referencia."
-     ]
-    },
-    {
-     "t": "Delegado de Protección de Datos certificado",
-     "ps": [
-      "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
-     ]
-    },
-    {
-     "t": "Agentes digitalizadores del Kit Digital",
-     "ps": [
-      "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
-     ]
-    },
-    {
-     "t": "Odoo en nuestro día a día",
-     "ps": [
-      "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado por escrito",
+       "d": "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
+      },
+      {
+       "t": "Partners de ThreatDown y LastPass",
+       "d": "Seguridad y gestión de contraseñas con fabricantes de referencia."
+      },
+      {
+       "t": "Delegado de Protección de Datos certificado",
+       "d": "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
+      },
+      {
+       "t": "Agentes digitalizadores del Kit Digital",
+       "d": "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
+      },
+      {
+       "t": "Odoo en nuestro día a día",
+       "d": "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
    "h2": "Lo que nos preguntan <em>sobre SEO, GEO y AEO.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "bloques": [
     {
-     "q": "¿Qué diferencia hay entre SEO, GEO y AEO?",
-     "a": [
-      "El SEO trabaja tu posición en Google. El GEO busca que los asistentes de IA, como ChatGPT o Gemini, citen tu empresa. El AEO prepara tu contenido para dar respuestas directas a preguntas concretas. Se complementan."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué diferencia hay entre SEO, GEO y AEO?",
+       "a": [
+        "El SEO trabaja tu posición en Google. El GEO busca que los asistentes de IA, como ChatGPT o Gemini, citen tu empresa. El AEO prepara tu contenido para dar respuestas directas a preguntas concretas. Se complementan."
+       ]
+      },
+      {
+       "q": "¿Cuánto tarda el SEO en dar resultados?",
+       "a": [
+        "Entre 3 y 6 meses para ver mejoras claras, según la competencia y el punto de partida."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta el SEO?",
+       "a": [
+        "Depende de tu web, tu sector y tu zona. Tras la auditoría te enviamos la propuesta con precio cerrado al mes."
+       ]
+      },
+      {
+       "q": "¿Garantizáis el primer puesto?",
+       "a": [
+        "No. Nadie puede garantizarlo de forma honesta. Sí nos comprometemos con un plan, un trabajo mensual y datos reales de evolución."
+       ]
+      },
+      {
+       "q": "¿Puedo aparecer en ChatGPT?",
+       "a": [
+        "Sí, si tu web y tu marca son una fuente fiable sobre tu tema. Trabajamos contenido, datos estructurados y presencia externa para conseguirlo."
+       ]
+      },
+      {
+       "q": "¿Hacéis SEO local?",
+       "a": [
+        "Sí. Ficha de Google, reseñas, directorios y páginas por ciudad."
+       ]
+      },
+      {
+       "q": "¿Qué incluye el informe mensual?",
+       "a": [
+        "Posiciones, clics e impresiones de Search Console, contactos generados y el trabajo hecho."
+       ]
+      },
+      {
+       "q": "¿Hay permanencia?",
+       "a": [
+        "Sí, de 6 meses, porque es el tiempo mínimo para que el SEO dé resultados medibles."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Cuánto tarda el SEO en dar resultados?",
-     "a": [
-      "Entre 3 y 6 meses para ver mejoras claras, según la competencia y el punto de partida."
-     ]
-    },
-    {
-     "q": "¿Cuánto cuesta el SEO?",
-     "a": [
-      "Depende de tu web, tu sector y tu zona. Tras la auditoría te enviamos la propuesta con precio cerrado al mes."
-     ]
-    },
-    {
-     "q": "¿Garantizáis el primer puesto?",
-     "a": [
-      "No. Nadie puede garantizarlo de forma honesta. Sí nos comprometemos con un plan, un trabajo mensual y datos reales de evolución."
-     ]
-    },
-    {
-     "q": "¿Puedo aparecer en ChatGPT?",
-     "a": [
-      "Sí, si tu web y tu marca son una fuente fiable sobre tu tema. Trabajamos contenido, datos estructurados y presencia externa para conseguirlo."
-     ]
-    },
-    {
-     "q": "¿Hacéis SEO local?",
-     "a": [
-      "Sí. Ficha de Google, reseñas, directorios y páginas por ciudad."
-     ]
-    },
-    {
-     "q": "¿Qué incluye el informe mensual?",
-     "a": [
-      "Posiciones, clics e impresiones de Search Console, contactos generados y el trabajo hecho."
-     ]
-    },
-    {
-     "q": "¿Hay permanencia?",
-     "a": [
-      "Sí, de 6 meses, porque es el tiempo mínimo para que el SEO dé resultados medibles."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Diseño web",
+       "h": "/servicios/diseno-web/"
+      },
+      {
+       "t": "IA para empresas",
+       "h": "/inteligencia-artificial-para-empresas/"
+      },
+      {
+       "t": "Publicidad en Google y redes",
+       "h": "/gestion-de-campana/"
+      },
+      {
+       "t": "Mantenimiento web",
+       "h": "/mantenimiento-web/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Diseño web",
-    "IA para empresas",
-    "Publicidad en Google y redes",
-    "Mantenimiento web"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué quieres posicionar <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

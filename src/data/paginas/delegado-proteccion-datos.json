@@ -1,6 +1,6 @@
 {
  "u": "/delegado-proteccion-datos/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Delegado de Protección de Datos (DPO) externo para empresas | DonDigital",
   "d": "Delegado de Protección de Datos (DPO) certificado AEPD-DPD: documentación RGPD y formación.",
@@ -14,303 +14,383 @@
  "hero": {
   "h1": "Delegado de Protección de Datos externo, <em>certificado por la AEPD.</em>",
   "lead": "Nombramos un DPD certificado para tu empresa ante la AEPD, preparamos toda la documentación de tu negocio y tu web y te acompañamos cada año. También te ayudamos a usar la IA cumpliendo el RGPD.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#planes"
+   }
+  ],
   "img": "/wp-content/uploads/2026/11/delegado-proteccion-datos-externo.webp",
-  "alt": "Profesional sonriendo en su despacho con el portátil, con la protección de datos en orden"
+  "alt": "Profesional sonriendo en su despacho con el portátil, con la protección de datos en orden",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "¿Estoy obligado a tener un DPO?",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Te lo decimos en la primera llamada, con la norma delante.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "475 € al año",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Cumplir el RGPD <em>sin complicarte.</em>",
    "intro": [
     "Si tratas datos de clientes, pacientes o alumnos, el RGPD te exige protegerlos y, en muchos sectores, nombrar un Delegado de Protección de Datos."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Nombramiento ante la AEPD",
-     "d": "Un DPD certificado por el Esquema AEPD-DPD como delegado de tu empresa."
-    },
-    {
-     "t": "Documentación completa",
-     "d": "Registro de actividades, contratos, cláusulas y textos legales de la web."
-    },
-    {
-     "t": "Formación inicial",
-     "d": "Te explicamos qué hacer y qué no con los datos."
-    },
-    {
-     "t": "Notas cada dos meses",
-     "d": "Novedades legales y recordatorios útiles."
-    },
-    {
-     "t": "IA y protección de datos*IA",
-     "d": "* Cómo usar ChatGPT, Copilot o asistentes sin exponer datos personales."
-    },
-    {
-     "t": "Atención a reclamaciones",
-     "d": "Te acompañamos ante la AEPD y ante las personas que ejercen sus derechos."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Nombramiento ante la AEPD",
+       "d": "Un DPD certificado por el Esquema AEPD-DPD como delegado de tu empresa.",
+       "ia": false
+      },
+      {
+       "t": "Documentación completa",
+       "d": "Registro de actividades, contratos, cláusulas y textos legales de la web.",
+       "ia": false
+      },
+      {
+       "t": "Formación inicial",
+       "d": "Te explicamos qué hacer y qué no con los datos.",
+       "ia": false
+      },
+      {
+       "t": "Notas cada dos meses",
+       "d": "Novedades legales y recordatorios útiles.",
+       "ia": false
+      },
+      {
+       "t": "IA y protección de datos",
+       "d": "Cómo usar ChatGPT, Copilot o asistentes sin exponer datos personales.",
+       "ia": true
+      },
+      {
+       "t": "Atención a reclamaciones",
+       "d": "Te acompañamos ante la AEPD y ante las personas que ejercen sus derechos.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "",
    "h2": "Cuánto cuesta un DPO externo: <em>475 € al año.</em>",
    "intro": [
-    "Un precio cerrado al año, sin sorpresas. Te enviamos la propuesta para tu empresa antes de empezar.",
-    "Servicio DPO",
-    "Precio<b>475 €</b> al año",
-    "Un Delegado de Protección de Datos certificado, con todo lo que necesitas para cumplir el RGPD.",
-    "Incluye:",
-    "Quiero contratar un DPO"
+    "Un precio cerrado al año, sin sorpresas. Te enviamos la propuesta para tu empresa antes de empezar."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "Nombramiento de un DPD certificado ante la AEPD"
-    },
-    {
-     "t": "",
-     "d": "Documentación para tu negocio y tu web"
-    },
-    {
-     "t": "",
-     "d": "Formación al inicio"
-    },
-    {
-     "t": "",
-     "d": "Notas informativas cada dos meses"
-    },
-    {
-     "t": "",
-     "d": "Marca del Esquema AEPD-DPD para tu negocio y tu web"
+     "tipo": "planes",
+     "planes": [
+      {
+       "n": "Servicio DPO",
+       "badge": "",
+       "antes": "",
+       "precio": "475 €",
+       "d": "Un Delegado de Protección de Datos certificado, con todo lo que necesitas para cumplir el RGPD.",
+       "lbl": "Incluye:",
+       "items": [
+        "Nombramiento de un DPD certificado ante la AEPD",
+        "Documentación para tu negocio y tu web",
+        "Formación al inicio",
+        "Notas informativas cada dos meses",
+        "Marca del Esquema AEPD-DPD para tu negocio y tu web"
+       ],
+       "para": "",
+       "boton": "Quiero contratar un DPO",
+       "dest": true
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "",
+   "id": "planes"
   },
   {
+   "fondo": "gris",
    "h2": "¿Necesita tu empresa <em>un DPO?</em>",
    "intro": [
     "El RGPD (artículo 37) y la LOPDGDD (artículo 34) obligan a nombrarlo en muchos casos."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Centros sanitarios",
-     "ps": [
-      "Clínicas, consultas y centros que tratan historias clínicas."
-     ]
-    },
-    {
-     "t": "Centros educativos",
-     "ps": [
-      "Colegios, academias y formación con datos de alumnos."
-     ]
-    },
-    {
-     "t": "Seguridad privada y videovigilancia",
-     "ps": [
-      "Tratamiento a gran escala de imágenes."
-     ]
-    },
-    {
-     "t": "Servicios financieros y seguros",
-     "ps": [
-      "Datos económicos y de solvencia."
-     ]
-    },
-    {
-     "t": "Asociaciones y federaciones",
-     "ps": [
-      "Datos de socios, deportistas o personas con discapacidad."
-     ]
-    },
-    {
-     "t": "Empresas que tratan datos a gran escala",
-     "ps": [
-      "Perfiles, publicidad o datos sensibles.",
-      "Comprobar si estoy obligado"
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Centros sanitarios",
+       "d": "Clínicas, consultas y centros que tratan historias clínicas."
+      },
+      {
+       "t": "Centros educativos",
+       "d": "Colegios, academias y formación con datos de alumnos."
+      },
+      {
+       "t": "Seguridad privada y videovigilancia",
+       "d": "Tratamiento a gran escala de imágenes."
+      },
+      {
+       "t": "Servicios financieros y seguros",
+       "d": "Datos económicos y de solvencia."
+      },
+      {
+       "t": "Asociaciones y federaciones",
+       "d": "Datos de socios, deportistas o personas con discapacidad."
+      },
+      {
+       "t": "Empresas que tratan datos a gran escala",
+       "d": "Perfiles, publicidad o datos sensibles."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Comprobar si estoy obligado"
   },
   {
+   "fondo": "",
    "h2": "Usar la IA <em>sin poner en riesgo tus datos.</em>",
    "intro": [
     "El Reglamento europeo de IA ya exige formar al personal que usa estas herramientas, y el RGPD sigue aplicándose a todo lo que metes en ellas."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Política de uso de IA",
-     "ps": [
-      "Qué herramientas se pueden usar, con qué datos y quién lo decide."
-     ]
-    },
+     "tipo": "iab",
+     "h2": "Usar la IA <em>sin poner en riesgo tus datos.</em>",
+     "intro": "El Reglamento europeo de IA ya exige formar al personal que usa estas herramientas, y el RGPD sigue aplicándose a todo lo que metes en ellas.",
+     "items": [
+      {
+       "t": "Política de uso de IA",
+       "d": "Qué herramientas se pueden usar, con qué datos y quién lo decide."
+      },
+      {
+       "t": "Formación en IA para tu equipo",
+       "d": "La alfabetización en IA del artículo 4 del Reglamento (UE) 2024/1689, adaptada a tu empresa."
+      },
+      {
+       "t": "Revisión de proveedores",
+       "d": "Comprobamos dónde guardan los datos y si los usan para entrenar."
+      }
+     ],
+     "nota": ""
+    }
+   ],
+   "cta": "Pedir presupuesto"
+  },
+  {
+   "fondo": "",
+   "h2": "",
+   "intro": [],
+   "bloques": [
     {
-     "t": "Formación en IA para tu equipo",
-     "ps": [
-      "La alfabetización en IA del artículo 4 del Reglamento (UE) 2024/1689, adaptada a tu empresa."
-     ]
-    },
-    {
-     "t": "Revisión de proveedores",
-     "ps": [
-      "Comprobamos dónde guardan los datos y si los usan para entrenar.",
-      "Art. 37",
-      "RGPD: casos en los que el DPO es obligatorio.",
-      "Reglamento (UE) 2016/679",
-      "Art. 34",
-      "LOPDGDD: lista de entidades obligadas en España.",
-      "Ley Orgánica 3/2018",
-      "Art. 4",
-      "Reglamento de IA: formación del personal que usa IA, desde febrero de 2025.",
-      "Reglamento (UE) 2024/1689"
+     "tipo": "datos",
+     "items": [
+      {
+       "b": "Art. 37",
+       "p": "RGPD: casos en los que el DPO es obligatorio.",
+       "cite": "Reglamento (UE) 2016/679"
+      },
+      {
+       "b": "Art. 34",
+       "p": "LOPDGDD: lista de entidades obligadas en España.",
+       "cite": "Ley Orgánica 3/2018"
+      },
+      {
+       "b": "Art. 4",
+       "p": "Reglamento de IA: formación del personal que usa IA, desde febrero de 2025.",
+       "cite": "Reglamento (UE) 2024/1689"
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": ""
   },
   {
+   "fondo": "azul",
    "h2": "Tu DPO <em>en cuatro pasos.</em>",
-   "intro": [
-    "1. 01Llamada de 15 minutosVemos tu actividad y si estás obligado.",
-    "2. 02Propuesta por escritoPrecio cerrado al año y plazos.",
-    "3. 03Nombramiento y documentaciónComunicamos el DPD a la AEPD y preparamos todo.",
-    "4. 04AcompañamientoFormación, notas cada dos meses y soporte."
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Llamada de 15 minutos",
+       "d": "Vemos tu actividad y si estás obligado."
+      },
+      {
+       "t": "Propuesta por escrito",
+       "d": "Precio cerrado al año y plazos."
+      },
+      {
+       "t": "Nombramiento y documentación",
+       "d": "Comunicamos el DPD a la AEPD y preparamos todo."
+      },
+      {
+       "t": "Acompañamiento",
+       "d": "Formación, notas cada dos meses y soporte."
+      }
+     ]
+    }
    ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "azul",
    "h2": "Protección de datos, <em>informática y web en el mismo equipo.</em>",
    "intro": [
     "Tu DPO trabaja junto a quienes cuidan tus equipos, tu web y tus formularios."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado por escrito",
-     "ps": [
-      "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
-     ]
-    },
-    {
-     "t": "Partners de ThreatDown y LastPass",
-     "ps": [
-      "Seguridad y gestión de contraseñas con fabricantes de referencia."
-     ]
-    },
-    {
-     "t": "Delegado de Protección de Datos certificado",
-     "ps": [
-      "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
-     ]
-    },
-    {
-     "t": "Agentes digitalizadores del Kit Digital",
-     "ps": [
-      "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
-     ]
-    },
-    {
-     "t": "Odoo en nuestro día a día",
-     "ps": [
-      "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado por escrito",
+       "d": "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
+      },
+      {
+       "t": "Partners de ThreatDown y LastPass",
+       "d": "Seguridad y gestión de contraseñas con fabricantes de referencia."
+      },
+      {
+       "t": "Delegado de Protección de Datos certificado",
+       "d": "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
+      },
+      {
+       "t": "Agentes digitalizadores del Kit Digital",
+       "d": "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
+      },
+      {
+       "t": "Odoo en nuestro día a día",
+       "d": "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
    "h2": "Lo que nos preguntan <em>sobre el DPO externo.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "bloques": [
     {
-     "q": "¿Qué es un Delegado de Protección de Datos?",
-     "a": [
-      "La persona que supervisa que tu empresa cumple el RGPD, asesora y sirve de contacto con la AEPD y con las personas cuyos datos tratas."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es un Delegado de Protección de Datos?",
+       "a": [
+        "La persona que supervisa que tu empresa cumple el RGPD, asesora y sirve de contacto con la AEPD y con las personas cuyos datos tratas."
+       ]
+      },
+      {
+       "q": "¿Estoy obligado a tener DPO?",
+       "a": [
+        "Depende de tu actividad. El artículo 34 de la LOPDGDD enumera los casos en España. Te lo confirmamos en la primera llamada."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta un DPO externo?",
+       "a": [
+        "Nuestro servicio cuesta 475 € al año. Incluye el nombramiento, la documentación, la formación inicial, las notas cada dos meses y la marca del Esquema AEPD-DPD."
+       ]
+      },
+      {
+       "q": "¿Qué pasa si no cumplo?",
+       "a": [
+        "La AEPD puede sancionar con multas de hasta 20 millones de euros o el 4 % de la facturación anual."
+       ]
+      },
+      {
+       "q": "¿Incluye los textos legales de la web?",
+       "a": [
+        "Sí: aviso legal, privacidad y cookies. El banner de consentimiento se presupuesta aparte."
+       ]
+      },
+      {
+       "q": "¿Puedo usar ChatGPT con datos de clientes?",
+       "a": [
+        "Con cuidado: hace falta saber qué datos se introducen y dónde se guardan. Te ayudamos a definir una política de uso de IA."
+       ]
+      },
+      {
+       "q": "¿El DPD está certificado?",
+       "a": [
+        "Sí, por el Esquema de certificación AEPD-DPD."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con empresas de toda España?",
+       "a": [
+        "Sí. Todo el servicio se presta a distancia."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Estoy obligado a tener DPO?",
-     "a": [
-      "Depende de tu actividad. El artículo 34 de la LOPDGDD enumera los casos en España. Te lo confirmamos en la primera llamada."
-     ]
-    },
-    {
-     "q": "¿Cuánto cuesta un DPO externo?",
-     "a": [
-      "Nuestro servicio cuesta 475 € al año. Incluye el nombramiento, la documentación, la formación inicial, las notas cada dos meses y la marca del Esquema AEPD-DPD."
-     ]
-    },
-    {
-     "q": "¿Qué pasa si no cumplo?",
-     "a": [
-      "La AEPD puede sancionar con multas de hasta 20 millones de euros o el 4 % de la facturación anual."
-     ]
-    },
-    {
-     "q": "¿Incluye los textos legales de la web?",
-     "a": [
-      "Sí: aviso legal, privacidad y cookies. El banner de consentimiento se presupuesta aparte."
-     ]
-    },
-    {
-     "q": "¿Puedo usar ChatGPT con datos de clientes?",
-     "a": [
-      "Con cuidado: hace falta saber qué datos se introducen y dónde se guardan. Te ayudamos a definir una política de uso de IA."
-     ]
-    },
-    {
-     "q": "¿El DPD está certificado?",
-     "a": [
-      "Sí, por el Esquema de certificación AEPD-DPD."
-     ]
-    },
-    {
-     "q": "¿Trabajáis con empresas de toda España?",
-     "a": [
-      "Sí. Todo el servicio se presta a distancia."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad para empresas",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Mantenimiento informático",
+       "h": "/servicios-informaticos/"
+      },
+      {
+       "t": "IA para empresas",
+       "h": "/inteligencia-artificial-para-empresas/"
+      },
+      {
+       "t": "Diseño web",
+       "h": "/servicios/diseno-web/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Ciberseguridad para empresas",
-    "Mantenimiento informático",
-    "IA para empresas",
-    "Diseño web"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Contrata tu DPO <em>y te enviamos la propuesta.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

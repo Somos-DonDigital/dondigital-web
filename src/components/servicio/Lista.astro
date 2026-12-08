@@ -1,0 +1,21 @@
+---
+/**
+ * Lista numerada en dos columnas (bloque «IA» de la web anterior: GEO y AEO,
+ * automatizaciones, uso de la IA…) con una nota opcional debajo.
+ * items: [{ t: título, d: texto }] · nota: HTML
+ */
+interface Props { items: { t: string; d: string }[]; nota?: string }
+const { items, nota } = Astro.props;
+---
+<ol class="grid grid-cols-2 gap-x-[clamp(32px,5vw,96px)] max-lg:grid-cols-1">
+  {items.map((it, k) => (
+    <li class="grid grid-cols-[48px_minmax(0,1fr)] gap-4 border-t border-linea py-6" data-r>
+      <span class="text-[15px] font-bold text-azul tabular-nums">{String(k + 1).padStart(2, '0')}</span>
+      <div>
+        <h3 class="text-[clamp(18px,1.4vw,21px)] font-semibold tracking-[-0.01em]">{it.t}</h3>
+        <p class="mt-1.5 text-[15px] leading-[1.55] text-tinta-2" set:html={it.d} />
+      </div>
+    </li>
+  ))}
+</ol>
+{nota && <p class="mt-6 max-w-[80ch] text-[15px] text-tinta-2" set:html={nota} />}

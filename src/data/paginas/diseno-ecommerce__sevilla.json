@@ -1,6 +1,6 @@
 {
  "u": "/diseno-ecommerce/sevilla/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Diseño de tiendas online en Sevilla para empresas | DonDigital",
   "d": "Tiendas online en Sevilla: WooCommerce con pagos, envíos, recogida en tienda y SEO. Te llamamos.",
@@ -14,464 +14,488 @@
  "hero": {
   "h1": "Diseño de tiendas online en Sevilla para negocios que quieren vender todos los días.",
   "lead": "Diseñamos tu tienda online a medida en WooCommerce, optimizada para Google y pensada para vender. Trabajamos con empresas y profesionales de Sevilla a distancia.",
-  "img": "",
-  "alt": ""
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Configura tu presupuesto",
+    "h": "#planes"
+   }
+  ],
+  "img": "/wp-content/uploads/2026/11/tienda-online-emprendedora.webp",
+  "alt": "Emprendedora celebrando las ventas de su tienda online delante del portátil",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "¿Puedo cobrar con tarjeta y Bizum?",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Sí. Y el pedido llega solo a tu facturación.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "49 opiniones en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Formación incluida",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "",
    "h2": "Vende en Sevilla <em>y en toda España.</em>",
    "intro": [
     "En Sevilla compites con muchas empresas por las mismas búsquedas. Lo que marca la diferencia es una web rápida, contenidos útiles y una ficha de Google bien trabajada."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Pensada para tu cliente",
-     "d": "Diseñamos la tienda según cómo compra tu cliente: despachos profesionales, comercios, hostelería, turismo y empresas de servicios no venden igual."
-    },
-    {
-     "t": "Recogida en tienda y envío local",
-     "d": "Configuramos envío a domicilio, recogida en tienda o reparto en tu zona, según cómo trabajes."
-    },
-    {
-     "t": "Pagos con tarjeta y Bizum",
-     "d": "Los métodos de pago que ofrezca tu banco o pasarela, listos desde el primer día."
-    },
-    {
-     "t": "Visible en Google",
-     "d": "SEO básico desde el inicio para que te encuentren cuando buscan tus productos en Sevilla."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Pensada para tu cliente",
+       "d": "Diseñamos la tienda según cómo compra tu cliente: despachos profesionales, comercios, hostelería, turismo y empresas de servicios no venden igual.",
+       "ia": false
+      },
+      {
+       "t": "Recogida en tienda y envío local",
+       "d": "Configuramos envío a domicilio, recogida en tienda o reparto en tu zona, según cómo trabajes.",
+       "ia": false
+      },
+      {
+       "t": "Pagos con tarjeta y Bizum",
+       "d": "Los métodos de pago que ofrezca tu banco o pasarela, listos desde el primer día.",
+       "ia": false
+      },
+      {
+       "t": "Visible en Google",
+       "d": "SEO básico desde el inicio para que te encuentren cuando buscan tus productos en Sevilla.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "gris",
    "h2": "Cuánto cuesta una tienda online: <em>tres planes, precio cerrado.</em>",
    "intro": [
-    "Elige el punto de partida de tu negocio. Antes de empezar te enviamos la propuesta por escrito con el precio y el plazo.",
-    "Esencial",
-    "Precio<b>A medida</b>",
-    "Una tienda online clara y profesional para empezar a vender con una base sólida.",
-    "Incluye:",
-    "Para marcas que quieren empezar a vender online de forma sencilla y profesional.",
-    "Quiero el plan Esencial",
-    "Crecimiento",
-    "El más elegido",
-    "Precio<b>A medida</b>",
-    "Una tienda más completa, optimizada para mejorar la experiencia y facilitar la compra.",
-    "Todo lo del Esencial, más:",
-    "Para negocios que buscan vender de forma constante.",
-    "Quiero el plan Crecimiento",
-    "Avanzado",
-    "Precio<b>A medida</b>",
-    "Una tienda preparada para escalar, con una experiencia de compra más trabajada.",
-    "Todo lo del Crecimiento, más:",
-    "Para empresas que usan su tienda como centro de su estrategia digital.",
-    "Quiero el plan Avanzado",
-    "Se presupuesta aparte"
+    "Elige el punto de partida de tu negocio. Antes de empezar te enviamos la propuesta por escrito con el precio y el plazo."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "Diseño de tienda online"
+     "tipo": "planes",
+     "planes": [
+      {
+       "n": "Esencial",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Una tienda online clara y profesional para empezar a vender con una base sólida.",
+       "lbl": "Incluye:",
+       "items": [
+        "Diseño de tienda online",
+        "Hasta 10 productos cargados",
+        "Inicio, tienda, producto, contacto y legales",
+        "Diseño responsive",
+        "Métodos de pago y envío básicos",
+        "SEO básico inicial",
+        "Formulario de contacto"
+       ],
+       "para": "Para marcas que quieren empezar a vender online de forma sencilla y profesional.",
+       "boton": "Quiero el plan Esencial",
+       "dest": false
+      },
+      {
+       "n": "Crecimiento",
+       "badge": "El más elegido",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Una tienda más completa, optimizada para mejorar la experiencia y facilitar la compra.",
+       "lbl": "Todo lo del Esencial, más:",
+       "items": [
+        "Hasta 25 productos cargados",
+        "Categorías optimizadas",
+        "Diseño UX/UI orientado a conversión",
+        "Filtros de producto",
+        "Emails transaccionales",
+        "Analítica básica",
+        "Fichas de producto optimizadas",
+        "Cupones y descuentos"
+       ],
+       "para": "Para negocios que buscan vender de forma constante.",
+       "boton": "Quiero el plan Crecimiento",
+       "dest": true
+      },
+      {
+       "n": "Avanzado",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Una tienda preparada para escalar, con una experiencia de compra más trabajada.",
+       "lbl": "Todo lo del Crecimiento, más:",
+       "items": [
+        "Hasta 50 productos cargados",
+        "Arquitectura avanzada de categorías",
+        "UX avanzada para aumentar la conversión",
+        "Newsletter, CRM básico y automatizaciones simples",
+        "Envíos e impuestos avanzados",
+        "Diseño más personalizado de páginas clave",
+        "Formación para gestionar productos",
+        "Soporte inicial tras la publicación"
+       ],
+       "para": "Para empresas que usan su tienda como centro de su estrategia digital.",
+       "boton": "Quiero el plan Avanzado",
+       "dest": false
+      }
+     ]
     },
     {
-     "t": "",
-     "d": "Hasta 10 productos cargados"
-    },
-    {
-     "t": "",
-     "d": "Inicio, tienda, producto, contacto y legales"
-    },
-    {
-     "t": "",
-     "d": "Diseño responsive"
-    },
-    {
-     "t": "",
-     "d": "Métodos de pago y envío básicos"
-    },
-    {
-     "t": "",
-     "d": "SEO básico inicial"
-    },
-    {
-     "t": "",
-     "d": "Formulario de contacto"
-    },
-    {
-     "t": "",
-     "d": "Hasta 25 productos cargados"
-    },
-    {
-     "t": "",
-     "d": "Categorías optimizadas"
-    },
-    {
-     "t": "",
-     "d": "Diseño UX/UI orientado a conversión"
-    },
-    {
-     "t": "",
-     "d": "Filtros de producto"
-    },
-    {
-     "t": "",
-     "d": "Emails transaccionales"
-    },
-    {
-     "t": "",
-     "d": "Analítica básica"
-    },
-    {
-     "t": "",
-     "d": "Fichas de producto optimizadas"
-    },
-    {
-     "t": "",
-     "d": "Cupones y descuentos"
-    },
-    {
-     "t": "",
-     "d": "Hasta 50 productos cargados"
-    },
-    {
-     "t": "",
-     "d": "Arquitectura avanzada de categorías"
-    },
-    {
-     "t": "",
-     "d": "UX avanzada para aumentar la conversión"
-    },
-    {
-     "t": "",
-     "d": "Newsletter, CRM básico y automatizaciones simples"
-    },
-    {
-     "t": "",
-     "d": "Envíos e impuestos avanzados"
-    },
-    {
-     "t": "",
-     "d": "Diseño más personalizado de páginas clave"
-    },
-    {
-     "t": "",
-     "d": "Formación para gestionar productos"
-    },
-    {
-     "t": "",
-     "d": "Soporte inicial tras la publicación"
-    },
-    {
-     "t": "",
-     "d": "Más productos cargados"
-    },
-    {
-     "t": "",
-     "d": "Redacción de textos y fichas"
-    },
-    {
-     "t": "",
-     "d": "Fotografía de producto"
-    },
-    {
-     "t": "",
-     "d": "Logotipo e identidad visual"
-    },
-    {
-     "t": "",
-     "d": "Hosting y dominio"
+     "tipo": "nota",
+     "html": "<span>Se presupuesta aparte</span><ul><li><span>Más productos cargados</span></li><li><span>Redacción de textos y fichas</span></li><li><span>Fotografía de producto</span></li><li><span>Logotipo e identidad visual</span></li><li><span>Hosting y dominio</span></li></ul>"
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "planes"
   },
   {
+   "fondo": "",
    "h2": "Una tienda pensada para tu producto, <em>no un catálogo más.</em>",
    "intro": [
     "Diseñamos tu tienda desde la estrategia: qué vende, cómo lo encuentra Google y por qué tu cliente te compra a ti."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Tienda a medida",
-     "ps": [
-      "Diseñada desde cero según tu producto y tu cliente. Autogestionable: actualizas productos, precios y stock tú mismo."
-     ]
-    },
-    {
-     "t": "Tienda con SEO",
-     "ps": [
-      "SEO on-page desde el inicio y fichas de producto preparadas para aparecer en Google."
-     ]
-    },
-    {
-     "t": "Rediseño de tienda",
-     "ps": [
-      "Si tu tienda existe pero no vende, la rediseñamos a nivel visual, técnico y comercial sin perder posicionamiento."
-     ]
-    },
-    {
-     "t": "Tienda con el Kit Digital",
-     "ps": [
-      "Somos agentes digitalizadores: tu tienda con la ayuda del Kit Digital cuando haya convocatoria."
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Tienda a medida",
+       "d": "Diseñada desde cero según tu producto y tu cliente. Autogestionable: actualizas productos, precios y stock tú mismo."
+      },
+      {
+       "t": "Tienda con SEO",
+       "d": "SEO on-page desde el inicio y fichas de producto preparadas para aparecer en Google."
+      },
+      {
+       "t": "Rediseño de tienda",
+       "d": "Si tu tienda existe pero no vende, la rediseñamos a nivel visual, técnico y comercial sin perder posicionamiento."
+      },
+      {
+       "t": "Tienda con el Kit Digital",
+       "d": "Somos agentes digitalizadores: tu tienda con la ayuda del Kit Digital cuando haya convocatoria."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "gris",
    "h2": "Tiendas y webs <em>que hemos hecho.</em>",
    "intro": [
-    "Proyectos de comercio electrónico y webs corporativas para empresas de toda España.",
-    "Quiero una tienda así"
+    "Proyectos de comercio electrónico y webs corporativas para empresas de toda España."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "<a href=\"/greennap-cbd/\">01.GreennapTienda online de CBDBranding, packaging, diseño web y desarrollo, SEO</a>"
-    },
-    {
-     "t": "",
-     "d": "<a href=\"/joyeria-natalia/\">02.Joyería NataliaJoyeríaDiseño web y desarrollo, SEO</a>"
-    },
-    {
-     "t": "",
-     "d": "<a href=\"/rentmacon/\">03.RentmaconAlquiler de maquinaria de construcciónNaming, branding, diseño web y desarrollo, SEO</a>"
+     "tipo": "proyectos",
+     "items": [
+      {
+       "c": "Greennap",
+       "tipo": "Tienda online de CBD",
+       "s": "Branding, packaging, diseño web y desarrollo, SEO",
+       "href": "/greennap-cbd/",
+       "img": "/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp"
+      },
+      {
+       "c": "Joyería Natalia",
+       "tipo": "Joyería",
+       "s": "Diseño web y desarrollo, SEO",
+       "href": "/joyeria-natalia/",
+       "img": "/wp-content/uploads/2026/10/proyecto-joyeria-natalia-dondigital.webp"
+      },
+      {
+       "c": "Rentmacon",
+       "tipo": "Alquiler de maquinaria de construcción",
+       "s": "Naming, branding, diseño web y desarrollo, SEO",
+       "href": "/rentmacon/",
+       "img": "/wp-content/uploads/2026/10/proyecto-rentmacon-dondigital.webp"
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Quiero una tienda así",
+   "id": "proyectos"
   },
   {
+   "fondo": "azul",
    "h2": "Tu tienda, en cuatro pasos. <em>Tú solo apruebas.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [
+   "bloques": [
     {
-     "t": "Videollamada de 15 minutos",
-     "d": "Nos cuentas qué vendes, a quién y cómo lo envías."
-    },
-    {
-     "t": "Propuesta por escrito",
-     "d": "El plan, los productos que cargamos, el precio cerrado y el plazo."
-    },
-    {
-     "t": "Diseño y carga",
-     "d": "Diseñamos la tienda, cargamos los productos y configuramos pagos y envíos."
-    },
-    {
-     "t": "Publicación",
-     "d": "La publicamos, la damos de alta en Google y dejamos la analítica configurada."
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Nos cuentas qué vendes, a quién y cómo lo envías."
+      },
+      {
+       "t": "Propuesta por escrito",
+       "d": "El plan, los productos que cargamos, el precio cerrado y el plazo."
+      },
+      {
+       "t": "Diseño y carga",
+       "d": "Diseñamos la tienda, cargamos los productos y configuramos pagos y envíos."
+      },
+      {
+       "t": "Publicación",
+       "d": "La publicamos, la damos de alta en Google y dejamos la analítica configurada."
+      }
+     ]
     }
    ],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "gris",
    "h2": "Y cuando esté vendiendo, <em>la mantenemos por ti.</em>",
    "intro": [
-    "Una tienda sin mantenimiento es un riesgo: plugins sin actualizar, pagos que fallan y sin copia a la que volver. Todos los planes son válidos para WooCommerce.",
-    "Esencial",
-    "Precio<b>A medida</b> cuota mensual",
-    "Tu web al día y protegida.",
-    "Crecimiento",
-    "El más elegido",
-    "Precio<b>A medida</b> cuota mensual",
-    "Tu web rápida y en forma.",
-    "Avanzado",
-    "Precio<b>A medida</b> cuota mensual",
-    "Tu web evoluciona y convierte.",
-    "Las horas de implementación no son acumulables. *Firewall y antimalware incluidos con el hosting de DonDigital.",
-    "Ver mantenimiento web"
+    "Una tienda sin mantenimiento es un riesgo: plugins sin actualizar, pagos que fallan y sin copia a la que volver. Todos los planes son válidos para WooCommerce."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "Actualización de WordPress, tema y plugins"
+     "tipo": "planes",
+     "planes": [
+      {
+       "n": "Esencial",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "cuota": "cuota mensual",
+       "d": "Tu web al día y protegida.",
+       "lbl": "",
+       "para": "",
+       "boton": "",
+       "dest": false,
+       "items": [
+        "Actualización de WordPress, tema y plugins",
+        "Copia de seguridad",
+        "Firewall y antimalware (Imunify360)*",
+        "Monitoreo de seguridad y caídas",
+        "Informe mensual"
+       ]
+      },
+      {
+       "n": "Crecimiento",
+       "badge": "El más elegido",
+       "antes": "",
+       "precio": "A medida",
+       "cuota": "cuota mensual",
+       "d": "Tu web rápida y en forma.",
+       "lbl": "",
+       "para": "",
+       "boton": "",
+       "dest": true,
+       "items": [
+        "Todo lo del Esencial",
+        "1 hora de implementación al mes",
+        "Optimización de velocidad y base de datos",
+        "Revisión de malware y enlaces rotos",
+        "Soporte prioritario"
+       ]
+      },
+      {
+       "n": "Avanzado",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "cuota": "cuota mensual",
+       "d": "Tu web evoluciona y convierte.",
+       "lbl": "",
+       "para": "",
+       "boton": "",
+       "dest": false,
+       "items": [
+        "Todo lo del Crecimiento",
+        "Nuevas páginas o secciones (hasta 4 h/mes)",
+        "Pop-ups y email marketing",
+        "Pasarelas de pago (Stripe y PayPal)",
+        "Intermediación con hosting, tema y plugins"
+       ]
+      }
+     ]
     },
     {
-     "t": "",
-     "d": "Copia de seguridad"
-    },
-    {
-     "t": "",
-     "d": "Firewall y antimalware (Imunify360)*"
-    },
-    {
-     "t": "",
-     "d": "Monitoreo de seguridad y caídas"
-    },
-    {
-     "t": "",
-     "d": "Informe mensual"
-    },
-    {
-     "t": "",
-     "d": "Todo lo del Esencial"
-    },
-    {
-     "t": "",
-     "d": "1 hora de implementación al mes"
-    },
-    {
-     "t": "",
-     "d": "Optimización de velocidad y base de datos"
-    },
-    {
-     "t": "",
-     "d": "Revisión de malware y enlaces rotos"
-    },
-    {
-     "t": "",
-     "d": "Soporte prioritario"
-    },
-    {
-     "t": "",
-     "d": "Todo lo del Crecimiento"
-    },
-    {
-     "t": "",
-     "d": "Nuevas páginas o secciones (hasta 4 h/mes)"
-    },
-    {
-     "t": "",
-     "d": "Pop-ups y email marketing"
-    },
-    {
-     "t": "",
-     "d": "Pasarelas de pago (Stripe y PayPal)"
-    },
-    {
-     "t": "",
-     "d": "Intermediación con hosting, tema y plugins"
+     "tipo": "nota",
+     "html": "Las horas de implementación no son acumulables. *Firewall y antimalware incluidos con el hosting de DonDigital."
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Ver mantenimiento web",
+   "id": "mantenimiento",
+   "ctaHref": "/mantenimiento-web/"
   },
   {
+   "fondo": "azul",
    "h2": "Tu agencia de ecommerce en Sevilla, todo en uno",
    "intro": [
     "No solo diseñamos tiendas online: diseño, SEO, publicidad y redes con el mismo equipo para que tu tienda venda."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado",
-     "ps": [
-      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
-     ]
-    },
-    {
-     "t": "Diseño orientado a ventas",
-     "ps": [
-      "Cada categoría y ficha de producto está pensada para convertir visitas en pedidos."
-     ]
-    },
-    {
-     "t": "Ecommerce y marketing juntos",
-     "ps": [
-      "Tu tienda nace preparada para Google, Meta Ads y Google Ads."
-     ]
-    },
-    {
-     "t": "Trato cercano y directo",
-     "ps": [
-      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-     ]
-    },
-    {
-     "t": "Seguimos después",
-     "ps": [
-      "Mantenimiento mensual, válido para WooCommerce."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado",
+       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "Diseño orientado a ventas",
+       "d": "Cada categoría y ficha de producto está pensada para convertir visitas en pedidos."
+      },
+      {
+       "t": "Ecommerce y marketing juntos",
+       "d": "Tu tienda nace preparada para Google, Meta Ads y Google Ads."
+      },
+      {
+       "t": "Trato cercano y directo",
+       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+      },
+      {
+       "t": "Seguimos después",
+       "d": "Mantenimiento mensual, válido para WooCommerce."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
-   "h2": "Lo que nos preguntan <em>sobre tiendas online en Sevilla.</em>",
-   "intro": [
-    "Guía: cuánto cuesta una tienda online"
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
    ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que nos preguntan <em>sobre tiendas online en Sevilla.</em>",
+   "intro": [],
+   "bloques": [
     {
-     "q": "¿Trabajáis con empresas de Sevilla?",
-     "a": [
-      "Sí. Llevamos proyectos web y de mantenimiento para profesionales de Sevilla, todo a distancia por videollamada, teléfono y email."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Trabajáis con empresas de Sevilla?",
+       "a": [
+        "Sí. Llevamos proyectos web y de mantenimiento para profesionales de Sevilla, todo a distancia por videollamada, teléfono y email."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta una tienda online en Sevilla?",
+       "a": [
+        "Tenemos tres planes: Esencial (hasta 10 productos), Crecimiento (hasta 25 productos) y Avanzado (hasta 50 productos)."
+       ]
+      },
+      {
+       "q": "¿Puedo ofrecer recogida en tienda?",
+       "a": [
+        "Sí. Configuramos recogida en tienda, envío a domicilio o reparto local, con sus precios y condiciones."
+       ]
+      },
+      {
+       "q": "¿Con qué plataforma hacéis las tiendas?",
+       "a": [
+        "Con WordPress y WooCommerce. La tienda es tuya y podrás gestionar productos, precios y stock."
+       ]
+      },
+      {
+       "q": "¿Quién mantiene la tienda después?",
+       "a": [
+        "Puedes hacerlo tú o dejarlo en nuestras manos con el <a href=\"/mantenimiento-web/\">mantenimiento web</a> mensual."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Cuánto cuesta una tienda online en Sevilla?",
-     "a": [
-      "Tenemos tres planes: Esencial (hasta 10 productos), Crecimiento (hasta 25 productos) y Avanzado (hasta 50 productos)."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ceuta",
+       "h": "/diseno-ecommerce/ceuta/"
+      },
+      {
+       "t": "Sevilla",
+       "h": "/diseno-ecommerce/sevilla/"
+      },
+      {
+       "t": "Cádiz",
+       "h": "/diseno-ecommerce/cadiz/"
+      },
+      {
+       "t": "Málaga",
+       "h": "/diseno-ecommerce/malaga/"
+      },
+      {
+       "t": "Estepona",
+       "h": "/diseno-ecommerce/estepona/"
+      },
+      {
+       "t": "Toda España",
+       "h": "/diseno-tienda-online/"
+      }
      ]
     },
     {
-     "q": "¿Puedo ofrecer recogida en tienda?",
-     "a": [
-      "Sí. Configuramos recogida en tienda, envío a domicilio o reparto local, con sus precios y condiciones."
-     ]
-    },
-    {
-     "q": "¿Con qué plataforma hacéis las tiendas?",
-     "a": [
-      "Con WordPress y WooCommerce. La tienda es tuya y podrás gestionar productos, precios y stock."
-     ]
-    },
-    {
-     "q": "¿Quién mantiene la tienda después?",
-     "a": [
-      "Puedes hacerlo tú o dejarlo en nuestras manos con el <a href=\"/mantenimiento-web/\">mantenimiento web</a> mensual.",
-      "Tiendas online en",
-      "Ceuta",
-      "Sevilla",
-      "Cádiz",
-      "Málaga",
-      "Estepona",
-      "Toda España"
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Agencia de marketing digital en Sevilla",
+       "h": "/agencia-marketing-digital-sevilla/"
+      },
+      {
+       "t": "SEO en Sevilla",
+       "h": "/posicionamiento-seo/sevilla/"
+      },
+      {
+       "t": "Diseño web en Sevilla",
+       "h": "/servicios/diseno-web/sevilla/"
+      },
+      {
+       "t": "Mantenimiento web",
+       "h": "/mantenimiento-web/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Agencia de marketing digital en Sevilla",
-    "SEO en Sevilla",
-    "Diseño web en Sevilla",
-    "Mantenimiento web",
-    "Tienda online en Sevilla"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Pide el presupuesto de tu tienda <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

@@ -22,13 +22,15 @@ Requiere Node 20 o superior.
 | Ruta | Qué hay |
 |---|---|
 | `src/layouts/Base.astro` | `<head>` común: SEO, canonical, Open Graph, JSON-LD, Cookiebot y GTM con Consent Mode. Cabecera, contenido y pie. |
-| `src/components/` | Piezas reutilizables: `Cabecera`, `Pie`, `Logo`, `Icono`, `Foto`, `Faq`, `Formulario`, y las plantillas `Pagina` (servicios y ciudades), `Entrada` (blog), `Caso` (proyectos) y `Calculadora`. |
+| `src/components/` | Piezas reutilizables: `Cabecera`, `Pie`, `Logo`, `Icono`, `Foto`, `Faq`, `Formulario`, `Opiniones`, y las plantillas `Entrada` (blog), `Caso` (proyectos), `Calculadora` y `Pagina` (páginas sueltas). |
+| `src/components/servicio/` | Plantilla `Servicio` de las 51 páginas de servicio y ciudad, con un componente por tipo de bloque (`Hero`, `Checks`, `Planes`, `Pasos`, `Datos`, `Tarjetas`, `Lista`, `Caso`, `Otros`, `Proyectos`, `Kit`, `Relacionados`, `Contacto`). |
 | `src/pages/` | Una página por archivo. La URL sale del nombre. `[...ruta].astro` genera todas las URL migradas de WordPress. |
 | `src/content/blog/` | Entradas del blog en Markdown (migradas de WordPress). |
-| `src/data/paginas/` | Páginas de servicio, ciudad y casos en JSON, por secciones. |
+| `src/data/paginas/` | Páginas de servicio y ciudad (por bloques), casos y páginas sueltas, en JSON. Las de servicio las genera `migracion/servicios/convertir.py`. |
 | `src/data/especiales/` | Datos de las páginas con plantilla propia (calculadoras, contacto, legal…). |
 | `src/data/empresa.js` | Datos de la empresa (teléfono, horario, redes, IDs de GTM y Cookiebot). **Se cambian solo aquí.** |
-| `src/data/servicios.js` | Nombre de cada servicio y su URL. |
+| `src/data/servicios.js` | Lista única de servicios (nombre, descripción, URL y área) para el menú y el pie. |
+| `src/data/opiniones.js` | Opiniones de Google que se muestran en la web. |
 | `src/lib/contenido.js` | Lectura del contenido migrado y conversión de Markdown. |
 | `src/styles/global.css` | Tokens de Tailwind (`@theme`) y componentes compartidos. |
 | `src/scripts/` | `ui.js` (cabecera y menú), `animaciones.js` (GSAP + Lenis), `avisos.js` (modales y formularios). |

@@ -1,0 +1,18 @@
+---
+/**
+ * Pasos numerados (cómo trabajamos). Van en una sección azul, en cuatro columnas
+ * con una línea encima de cada paso.
+ * items: [{ t: título, d: texto }]
+ */
+interface Props { items: { t: string; d: string }[]; azul?: boolean }
+const { items, azul = true } = Astro.props;
+---
+<ol class:list={['grid gap-x-6 gap-y-10 max-2xl:grid-cols-2 max-xs:grid-cols-1', items.length === 3 ? 'grid-cols-3' : 'grid-cols-4']}>
+  {items.map((it, k) => (
+    <li class:list={['border-t pt-6', azul ? 'border-white/35' : 'border-linea']} data-r>
+      <span class:list={['block text-[clamp(40px,3.4vw,56px)] leading-none font-light tracking-[-0.03em] tabular-nums', azul ? 'text-white' : 'text-azul']}>{String(k + 1).padStart(2, '0')}</span>
+      <h3 class="mt-5 text-[20px] font-semibold tracking-[-0.01em]">{it.t}</h3>
+      <p class:list={['mt-2 text-[15px] leading-[1.55]', azul ? 'text-white/80' : 'text-tinta-2']} set:html={it.d} />
+    </li>
+  ))}
+</ol>

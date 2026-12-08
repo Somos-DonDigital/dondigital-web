@@ -13,11 +13,12 @@
  *  - extras:      casillas de extras en píldoras
  *  - presupuesto: añade el desplegable de presupuesto aproximado
  *  - servicio:    pide «Servicio que te interesa» en vez de marca, sector y web
+ *  - corto:       solo nombre, correo, teléfono y mensaje (páginas de servicio)
  *  - boton:       texto del botón de envío
  */
 import { EMPRESA } from '../data/empresa.js';
-interface Props { id: string; origen: string; planes?: string[]; extras?: string[]; presupuesto?: boolean; servicio?: boolean; boton?: string }
-const { id, origen, planes = [], extras = [], presupuesto = false, servicio = false, boton = 'Enviar solicitud' } = Astro.props;
+interface Props { id: string; origen: string; planes?: string[]; extras?: string[]; presupuesto?: boolean; servicio?: boolean; corto?: boolean; boton?: string }
+const { id, origen, planes = [], extras = [], presupuesto = false, servicio = false, corto = false, boton = 'Enviar solicitud' } = Astro.props;
 const B = import.meta.env.BASE_URL;
 
 /** Píldora seleccionable (radio o casilla oculta + etiqueta visible) */
@@ -29,14 +30,14 @@ const leyenda = 'mb-2.5 text-[14px] font-bold';
 <form class="grid gap-[18px] rounded-xl bg-white p-[clamp(24px,3.4vw,48px)]" id={id} data-formulario={origen} novalidate>
   {/* Datos de contacto en dos columnas (una en móvil) */}
   <div class="grid grid-cols-2 gap-x-[18px] gap-y-4 max-md:grid-cols-1">
-    <div class="campo"><label for={`${id}-n`}>Nombre*</label><input id={`${id}-n`} name="nombre" autocomplete="name" required /></div>
+    <div class:list={['campo', corto && 'col-span-full']}><label for={`${id}-n`}>Nombre*</label><input id={`${id}-n`} name="nombre" autocomplete="name" required /></div>
     <div class="campo"><label for={`${id}-e`}>Correo electrónico*</label><input id={`${id}-e`} name="email" type="email" autocomplete="email" required /></div>
     <div class="campo"><label for={`${id}-t`}>Teléfono*</label><input id={`${id}-t`} name="tel" type="tel" autocomplete="tel" required /></div>
-    {servicio
+    {corto ? null : servicio
       ? <div class="campo"><label for={`${id}-s`}>Servicio que te interesa*</label><input id={`${id}-s`} name="servicio" required /></div>
       : <div class="campo"><label for={`${id}-m`}>Nombre de tu marca*</label><input id={`${id}-m`} name="marca" autocomplete="organization" required /></div>}
-    {!servicio && <div class="campo"><label for={`${id}-sec`}>Sector*</label><input id={`${id}-sec`} name="sector" required /></div>}
-    {!servicio && <div class="campo"><label for={`${id}-w`}>¿Tienes web? Pon la dirección</label><input id={`${id}-w`} name="web_actual" type="url" placeholder="https://" /></div>}
+    {!servicio && !corto && <div class="campo"><label for={`${id}-sec`}>Sector*</label><input id={`${id}-sec`} name="sector" required /></div>}
+    {!servicio && !corto && <div class="campo"><label for={`${id}-w`}>¿Tienes web? Pon la dirección</label><input id={`${id}-w`} name="web_actual" type="url" placeholder="https://" /></div>}
     {presupuesto && (
       <div class="campo"><label for={`${id}-p`}>Presupuesto aproximado*</label>
         <select id={`${id}-p`} name="presupuesto" required>

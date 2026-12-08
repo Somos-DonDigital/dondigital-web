@@ -1,6 +1,6 @@
 {
  "u": "/servicios/diseno-web/sevilla/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Diseño web en Sevilla para empresas y autónomos | DonDigital",
   "d": "Diseño web en Sevilla: webs a medida, adaptadas al móvil y preparadas para Google. Te llamamos.",
@@ -14,398 +14,436 @@
  "hero": {
   "h1": "Diseño web en Sevilla para empresas que quieren crecer en internet.",
   "lead": "Diseñamos páginas web para empresas y profesionales de Sevilla, con reuniones por videollamada y un equipo que se encarga de todo.",
-  "img": "",
-  "alt": ""
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Configura tu presupuesto",
+    "h": "#planes"
+   }
+  ],
+  "img": "/wp-content/uploads/2026/06/Encabezado_Servicio_Diseno_Web_DonDigital-scaled.webp",
+  "alt": "Portátil y mano sosteniendo un móvil mostrando el servicio de diseño web y desarrollo de DonDigital con tipografía destacada, fotografía realizada por DonDigital.",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "¿Me haréis la web a medida o con plantilla?",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "A medida. Te enseñamos el diseño antes de programarlo.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "49 opiniones en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Propuesta cerrada por escrito",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Cuánto cuesta una página web en Sevilla: <em>tres planes, precio cerrado.</em>",
    "intro": [
-    "Trabajamos con empresas y despachos de Sevilla a distancia. La primera reunión es una videollamada de 15 minutos.",
-    "Esencial",
-    "Precio<b>A medida</b>",
-    "Una web clara y profesional para presentar tu empresa y generar confianza.",
-    "Incluye:",
-    "Para empresas que necesitan una presencia online sólida y profesional.",
-    "Quiero el plan Esencial",
-    "Crecimiento",
-    "El más elegido",
-    "Precio<b>A medida</b>",
-    "Una web más completa para explicar tus servicios y captar oportunidades.",
-    "Todo lo del Esencial, más:",
-    "Para empresas que quieren que su web capte clientes.",
-    "Quiero el plan Crecimiento",
-    "Avanzado",
-    "Precio<b>A medida</b>",
-    "Una web preparada para posicionar tu marca y escalar.",
-    "Todo lo del Crecimiento, más:",
-    "Para empresas que usan su web como centro de su estrategia digital.",
-    "Quiero el plan Avanzado",
-    "Se presupuesta aparte"
+    "Trabajamos con empresas y despachos de Sevilla a distancia. La primera reunión es una videollamada de 15 minutos."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "Hasta 4 páginas (inicio, servicios, sobre nosotros, contacto)"
+     "tipo": "planes",
+     "planes": [
+      {
+       "n": "Esencial",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Una web clara y profesional para presentar tu empresa y generar confianza.",
+       "lbl": "Incluye:",
+       "items": [
+        "Hasta 4 páginas (inicio, servicios, sobre nosotros, contacto)",
+        "Diseño responsive, adaptado a móvil y tablet",
+        "Estructura orientada a conversión",
+        "Formulario de contacto",
+        "SEO básico inicial",
+        "Configuración básica de analítica"
+       ],
+       "para": "Para empresas que necesitan una presencia online sólida y profesional.",
+       "boton": "Quiero el plan Esencial",
+       "dest": false
+      },
+      {
+       "n": "Crecimiento",
+       "badge": "El más elegido",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Una web más completa para explicar tus servicios y captar oportunidades.",
+       "lbl": "Todo lo del Esencial, más:",
+       "items": [
+        "Hasta 6 páginas",
+        "Arquitectura de contenidos para explicar tus servicios",
+        "Optimización UX/UI orientada a conversión",
+        "Formularios personalizados",
+        "Blog o sección de contenidos",
+        "1 correo corporativo",
+        "Ajustes SEO on-page iniciales"
+       ],
+       "para": "Para empresas que quieren que su web capte clientes.",
+       "boton": "Quiero el plan Crecimiento",
+       "dest": true
+      },
+      {
+       "n": "Avanzado",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "d": "Una web preparada para posicionar tu marca y escalar.",
+       "lbl": "Todo lo del Crecimiento, más:",
+       "items": [
+        "Hasta 8 páginas o estructura más compleja",
+        "Definición estratégica de la arquitectura web",
+        "Experiencia de usuario (UX) avanzada",
+        "Diseño UI más personalizado",
+        "Estructura SEO más completa",
+        "Varios correos corporativos",
+        "Formación básica para gestionar los contenidos",
+        "Soporte inicial tras la publicación"
+       ],
+       "para": "Para empresas que usan su web como centro de su estrategia digital.",
+       "boton": "Quiero el plan Avanzado",
+       "dest": false
+      }
+     ]
     },
     {
-     "t": "",
-     "d": "Diseño responsive, adaptado a móvil y tablet"
-    },
-    {
-     "t": "",
-     "d": "Estructura orientada a conversión"
-    },
-    {
-     "t": "",
-     "d": "Formulario de contacto"
-    },
-    {
-     "t": "",
-     "d": "SEO básico inicial"
-    },
-    {
-     "t": "",
-     "d": "Configuración básica de analítica"
-    },
-    {
-     "t": "",
-     "d": "Hasta 6 páginas"
-    },
-    {
-     "t": "",
-     "d": "Arquitectura de contenidos para explicar tus servicios"
-    },
-    {
-     "t": "",
-     "d": "Optimización UX/UI orientada a conversión"
-    },
-    {
-     "t": "",
-     "d": "Formularios personalizados"
-    },
-    {
-     "t": "",
-     "d": "Blog o sección de contenidos"
-    },
-    {
-     "t": "",
-     "d": "1 correo corporativo"
-    },
-    {
-     "t": "",
-     "d": "Ajustes SEO on-page iniciales"
-    },
-    {
-     "t": "",
-     "d": "Hasta 8 páginas o estructura más compleja"
-    },
-    {
-     "t": "",
-     "d": "Definición estratégica de la arquitectura web"
-    },
-    {
-     "t": "",
-     "d": "Experiencia de usuario (UX) avanzada"
-    },
-    {
-     "t": "",
-     "d": "Diseño UI más personalizado"
-    },
-    {
-     "t": "",
-     "d": "Estructura SEO más completa"
-    },
-    {
-     "t": "",
-     "d": "Varios correos corporativos"
-    },
-    {
-     "t": "",
-     "d": "Formación básica para gestionar los contenidos"
-    },
-    {
-     "t": "",
-     "d": "Soporte inicial tras la publicación"
-    },
-    {
-     "t": "",
-     "d": "Redacción de textos"
-    },
-    {
-     "t": "",
-     "d": "Páginas extra"
-    },
-    {
-     "t": "",
-     "d": "Blog, reservas online o e-learning"
-    },
-    {
-     "t": "",
-     "d": "Logotipo e identidad visual"
-    },
-    {
-     "t": "",
-     "d": "Tienda online"
-    },
-    {
-     "t": "",
-     "d": "Hosting y dominio"
+     "tipo": "nota",
+     "html": "<span>Se presupuesta aparte</span><ul><li><span>Redacción de textos</span></li><li><span>Páginas extra</span></li><li><span>Blog, reservas online o e-learning</span></li><li><span>Logotipo e identidad visual</span></li><li><span>Tienda online</span></li><li><span>Hosting y dominio</span></li></ul>"
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "planes"
   },
   {
+   "fondo": "gris",
    "h2": "Webs que hemos hecho <em>para otras empresas.</em>",
    "intro": [
-    "Webs corporativas y tiendas online para empresas de toda España.",
-    "Quiero una web así"
+    "Webs corporativas y tiendas online para empresas de toda España."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "<a href=\"/rentmacon/\">01.RentmaconAlquiler de maquinaria de construcciónNaming, branding, diseño web y desarrollo, SEO</a>"
-    },
-    {
-     "t": "",
-     "d": "<a href=\"/greennap-cbd/\">02.GreennapTienda online de CBDBranding, packaging, diseño web y desarrollo, SEO</a>"
-    },
-    {
-     "t": "",
-     "d": "<a href=\"/joyeria-natalia/\">03.Joyería NataliaJoyeríaDiseño web y desarrollo, SEO</a>"
+     "tipo": "proyectos",
+     "items": [
+      {
+       "c": "Rentmacon",
+       "tipo": "Alquiler de maquinaria de construcción",
+       "s": "Naming, branding, diseño web y desarrollo, SEO",
+       "href": "/rentmacon/",
+       "img": "/wp-content/uploads/2026/10/proyecto-rentmacon-dondigital.webp"
+      },
+      {
+       "c": "Greennap",
+       "tipo": "Tienda online de CBD",
+       "s": "Branding, packaging, diseño web y desarrollo, SEO",
+       "href": "/greennap-cbd/",
+       "img": "/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp"
+      },
+      {
+       "c": "Joyería Natalia",
+       "tipo": "Joyería",
+       "s": "Diseño web y desarrollo, SEO",
+       "href": "/joyeria-natalia/",
+       "img": "/wp-content/uploads/2026/10/proyecto-joyeria-natalia-dondigital.webp"
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Quiero una web así",
+   "id": "proyectos"
   },
   {
+   "fondo": "azul",
    "h2": "Tu web en Sevilla, <em>en cuatro pasos.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [
+   "bloques": [
     {
-     "t": "Videollamada de 15 minutos",
-     "d": "Nos cuentas tu negocio y qué quieres conseguir con la web."
-    },
-    {
-     "t": "Propuesta por escrito",
-     "d": "El plan, las páginas que lleva, el precio cerrado y el plazo."
-    },
-    {
-     "t": "Diseño y revisiones",
-     "d": "Con tus textos y fotos diseñamos la web. Tú la revisas."
-    },
-    {
-     "t": "Publicación",
-     "d": "La publicamos, la damos de alta en Google y dejamos configurada la analítica."
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Nos cuentas tu negocio y qué quieres conseguir con la web."
+      },
+      {
+       "t": "Propuesta por escrito",
+       "d": "El plan, las páginas que lleva, el precio cerrado y el plazo."
+      },
+      {
+       "t": "Diseño y revisiones",
+       "d": "Con tus textos y fotos diseñamos la web. Tú la revisas."
+      },
+      {
+       "t": "Publicación",
+       "d": "La publicamos, la damos de alta en Google y dejamos configurada la analítica."
+      }
+     ]
     }
    ],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "gris",
    "h2": "Y cuando esté publicada, <em>la mantenemos por ti.</em>",
    "intro": [
-    "Una web sin mantenimiento falla poco a poco: plugins sin actualizar, caídas que nadie ve y sin copia a la que volver. Con el mantenimiento nos encargamos nosotros.",
-    "Esencial",
-    "Precio<b>A medida</b> cuota mensual",
-    "Tu web al día y protegida.",
-    "Crecimiento",
-    "El más elegido",
-    "Precio<b>A medida</b> cuota mensual",
-    "Tu web rápida y en forma.",
-    "Avanzado",
-    "Precio<b>A medida</b> cuota mensual",
-    "Tu web evoluciona y convierte.",
-    "Las horas de implementación no son acumulables. *Firewall y antimalware incluidos con el hosting de DonDigital.",
-    "Ver mantenimiento web"
+    "Una web sin mantenimiento falla poco a poco: plugins sin actualizar, caídas que nadie ve y sin copia a la que volver. Con el mantenimiento nos encargamos nosotros."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "Actualización de WordPress, tema y plugins"
+     "tipo": "planes",
+     "planes": [
+      {
+       "n": "Esencial",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "cuota": "cuota mensual",
+       "d": "Tu web al día y protegida.",
+       "lbl": "",
+       "para": "",
+       "boton": "",
+       "dest": false,
+       "items": [
+        "Actualización de WordPress, tema y plugins",
+        "Copia de seguridad",
+        "Firewall y antimalware (Imunify360)*",
+        "Monitoreo de seguridad y caídas",
+        "Informe mensual"
+       ]
+      },
+      {
+       "n": "Crecimiento",
+       "badge": "El más elegido",
+       "antes": "",
+       "precio": "A medida",
+       "cuota": "cuota mensual",
+       "d": "Tu web rápida y en forma.",
+       "lbl": "",
+       "para": "",
+       "boton": "",
+       "dest": true,
+       "items": [
+        "Todo lo del Esencial",
+        "1 hora de implementación al mes",
+        "Optimización de velocidad y base de datos",
+        "Revisión de malware y enlaces rotos",
+        "Soporte prioritario"
+       ]
+      },
+      {
+       "n": "Avanzado",
+       "badge": "",
+       "antes": "",
+       "precio": "A medida",
+       "cuota": "cuota mensual",
+       "d": "Tu web evoluciona y convierte.",
+       "lbl": "",
+       "para": "",
+       "boton": "",
+       "dest": false,
+       "items": [
+        "Todo lo del Crecimiento",
+        "Nuevas páginas o secciones (hasta 4 h/mes)",
+        "Pop-ups y email marketing",
+        "Pasarelas de pago (Stripe y PayPal)",
+        "Intermediación con hosting, tema y plugins"
+       ]
+      }
+     ]
     },
     {
-     "t": "",
-     "d": "Copia de seguridad"
-    },
-    {
-     "t": "",
-     "d": "Firewall y antimalware (Imunify360)*"
-    },
-    {
-     "t": "",
-     "d": "Monitoreo de seguridad y caídas"
-    },
-    {
-     "t": "",
-     "d": "Informe mensual"
-    },
-    {
-     "t": "",
-     "d": "Todo lo del Esencial"
-    },
-    {
-     "t": "",
-     "d": "1 hora de implementación al mes"
-    },
-    {
-     "t": "",
-     "d": "Optimización de velocidad y base de datos"
-    },
-    {
-     "t": "",
-     "d": "Revisión de malware y enlaces rotos"
-    },
-    {
-     "t": "",
-     "d": "Soporte prioritario"
-    },
-    {
-     "t": "",
-     "d": "Todo lo del Crecimiento"
-    },
-    {
-     "t": "",
-     "d": "Nuevas páginas o secciones (hasta 4 h/mes)"
-    },
-    {
-     "t": "",
-     "d": "Pop-ups y email marketing"
-    },
-    {
-     "t": "",
-     "d": "Pasarelas de pago (Stripe y PayPal)"
-    },
-    {
-     "t": "",
-     "d": "Intermediación con hosting, tema y plugins"
+     "tipo": "nota",
+     "html": "Las horas de implementación no son acumulables. *Firewall y antimalware incluidos con el hosting de DonDigital."
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Ver mantenimiento web",
+   "id": "mantenimiento",
+   "ctaHref": "/mantenimiento-web/"
   },
   {
+   "fondo": "azul",
    "h2": "Tu agencia de diseño web en Sevilla, todo en uno",
    "intro": [
     "No solo diseñamos webs. Nos convertimos en tu equipo digital y nos encargamos de que tu presencia en internet funcione."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado",
-     "ps": [
-      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
-     ]
-    },
-    {
-     "t": "SEO local desde el primer día",
-     "ps": [
-      "Tu web preparada para aparecer cuando te buscan en Sevilla."
-     ]
-    },
-    {
-     "t": "Todo en el mismo equipo",
-     "ps": [
-      "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
-     ]
-    },
-    {
-     "t": "Trato cercano y directo",
-     "ps": [
-      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-     ]
-    },
-    {
-     "t": "Seguimos después",
-     "ps": [
-      "Mantenimiento web mensual."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado",
+       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "SEO local desde el primer día",
+       "d": "Tu web preparada para aparecer cuando te buscan en Sevilla."
+      },
+      {
+       "t": "Todo en el mismo equipo",
+       "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+      },
+      {
+       "t": "Trato cercano y directo",
+       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+      },
+      {
+       "t": "Seguimos después",
+       "d": "Mantenimiento web mensual."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
-   "h2": "Lo que nos preguntan <em>sobre diseño web en Sevilla.</em>",
-   "intro": [
-    "Guía: cuánto cuesta una página web en 2026"
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
    ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que nos preguntan <em>sobre diseño web en Sevilla.</em>",
+   "intro": [],
+   "bloques": [
     {
-     "q": "¿Trabajáis con empresas de Sevilla?",
-     "a": [
-      "Sí. Llevamos proyectos web y mantenimiento para profesionales de Sevilla, todo a distancia por videollamada, teléfono y email."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Trabajáis con empresas de Sevilla?",
+       "a": [
+        "Sí. Llevamos proyectos web y mantenimiento para profesionales de Sevilla, todo a distancia por videollamada, teléfono y email."
+       ]
+      },
+      {
+       "q": "¿Podéis posicionar mi web en Sevilla?",
+       "a": [
+        "Sí. Trabajamos el SEO local para que aparezcas cuando buscan tu servicio en Sevilla. Mira nuestro servicio de <a href=\"/posicionamiento-seo/\">posicionamiento SEO</a>."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta una página web profesional?",
+       "a": [
+        "Tenemos tres planes: Esencial (hasta 4 páginas), Crecimiento (hasta 6 páginas, blog y correo corporativo) y Avanzado (hasta 8 páginas y formación)."
+       ]
+      },
+      {
+       "q": "¿Qué tengo que aportar para empezar?",
+       "a": [
+        "Los textos, las fotos y tu logotipo. Si no tienes textos, los redactamos nosotros."
+       ]
+      },
+      {
+       "q": "¿Hacéis rediseños sin perder el posicionamiento?",
+       "a": [
+        "Sí. Conservamos lo que posiciona y redirigimos las direcciones antiguas con redirecciones 301."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Podéis posicionar mi web en Sevilla?",
-     "a": [
-      "Sí. Trabajamos el SEO local para que aparezcas cuando buscan tu servicio en Sevilla. Mira nuestro servicio de <a href=\"/posicionamiento-seo/\">posicionamiento SEO</a>."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ceuta",
+       "h": "/servicios/diseno-web/ceuta/"
+      },
+      {
+       "t": "Córdoba",
+       "h": "/servicios/diseno-web/cordoba/"
+      },
+      {
+       "t": "Sevilla",
+       "h": "/servicios/diseno-web/sevilla/"
+      },
+      {
+       "t": "Huelva",
+       "h": "/servicios/diseno-web/huelva/"
+      },
+      {
+       "t": "Barbate",
+       "h": "/servicios/diseno-web/barbate/"
+      },
+      {
+       "t": "Cádiz",
+       "h": "/servicios/diseno-web/cadiz/"
+      },
+      {
+       "t": "Málaga",
+       "h": "/servicios/diseno-web/malaga/"
+      },
+      {
+       "t": "Estepona",
+       "h": "/servicios/diseno-web/estepona/"
+      },
+      {
+       "t": "Toda España",
+       "h": "/servicios/diseno-web/"
+      }
      ]
     },
     {
-     "q": "¿Cuánto cuesta una página web profesional?",
-     "a": [
-      "Tenemos tres planes: Esencial (hasta 4 páginas), Crecimiento (hasta 6 páginas, blog y correo corporativo) y Avanzado (hasta 8 páginas y formación)."
-     ]
-    },
-    {
-     "q": "¿Qué tengo que aportar para empezar?",
-     "a": [
-      "Los textos, las fotos y tu logotipo. Si no tienes textos, los redactamos nosotros."
-     ]
-    },
-    {
-     "q": "¿Hacéis rediseños sin perder el posicionamiento?",
-     "a": [
-      "Sí. Conservamos lo que posiciona y redirigimos las direcciones antiguas con redirecciones 301.",
-      "Diseño web en",
-      "Ceuta",
-      "Córdoba",
-      "Sevilla",
-      "Huelva",
-      "Barbate",
-      "Cádiz",
-      "Málaga",
-      "Estepona",
-      "Toda España"
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Agencia de marketing digital en Sevilla",
+       "h": "/agencia-marketing-digital-sevilla/"
+      },
+      {
+       "t": "Diseño web",
+       "h": "/servicios/diseno-web/"
+      },
+      {
+       "t": "Posicionamiento SEO",
+       "h": "/posicionamiento-seo/"
+      },
+      {
+       "t": "Tiendas online",
+       "h": "/diseno-tienda-online/"
+      },
+      {
+       "t": "Mantenimiento web",
+       "h": "/mantenimiento-web/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Agencia de marketing digital en Sevilla",
-    "Diseño web",
-    "Posicionamiento SEO",
-    "Tiendas online",
-    "Mantenimiento web",
-    "Diseño web en Sevilla"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Pide el presupuesto de tu web <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

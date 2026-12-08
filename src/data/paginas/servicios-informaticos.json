@@ -1,6 +1,6 @@
 {
  "u": "/servicios-informaticos/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Mantenimiento informático para empresas | DonDigital",
   "d": "Mantenimiento informático para empresas: ordenadores, servidores, NAS, redes, copias y antivirus ThreatDown. Remoto y presencial.",
@@ -14,261 +14,353 @@
  "hero": {
   "h1": "Mantenimiento informático para empresas, <em>en remoto y sin esperas.</em>",
   "lead": "Cuidamos los ordenadores, servidores, redes y copias de seguridad de tu empresa. Soporte por teléfono y ticket, mantenimiento preventivo cada mes y ciberseguridad con ThreatDown y LastPass.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
   "img": "/wp-content/uploads/2026/11/soporte-informatico-empresas.webp",
-  "alt": "Técnico de soporte informático ayudando a una clienta frente al ordenador"
+  "alt": "Técnico de soporte informático ayudando a una clienta frente al ordenador",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "Se nos ha caído el correo y no podemos trabajar.",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Nos conectamos en remoto y lo resolvemos.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "49 opiniones en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Soporte por teléfono y ticket",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Tu informática, <em>sin sustos.</em>",
    "intro": [
     "Somos el departamento informático de empresas que no quieren tener uno propio."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Soporte remoto",
-     "d": "Incidencias resueltas por teléfono y ticket, con nuestro propio centro de soporte."
-    },
-    {
-     "t": "Mantenimiento preventivo",
-     "d": "Una revisión mensual de cada equipo para que no falle."
-    },
-    {
-     "t": "Copias de seguridad",
-     "d": "Copias fuera de la oficina y pruebas de restauración."
-    },
-    {
-     "t": "Ciberseguridad",
-     "d": "Antivirus ThreatDown gestionado y contraseñas con LastPass."
-    },
-    {
-     "t": "Servidores, NAS y redes",
-     "d": "Instalación, configuración y vigilancia."
-    },
-    {
-     "t": "Automatización de tareas*IA",
-     "d": "* Altas de usuarios, avisos y tareas repetitivas que se hacen solas; Copilot y herramientas de IA configuradas con seguridad."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Soporte remoto",
+       "d": "Incidencias resueltas por teléfono y ticket, con nuestro propio centro de soporte.",
+       "ia": false
+      },
+      {
+       "t": "Mantenimiento preventivo",
+       "d": "Una revisión mensual de cada equipo para que no falle.",
+       "ia": false
+      },
+      {
+       "t": "Copias de seguridad",
+       "d": "Copias fuera de la oficina y pruebas de restauración.",
+       "ia": false
+      },
+      {
+       "t": "Ciberseguridad",
+       "d": "Antivirus ThreatDown gestionado y contraseñas con LastPass.",
+       "ia": false
+      },
+      {
+       "t": "Servidores, NAS y redes",
+       "d": "Instalación, configuración y vigilancia.",
+       "ia": false
+      },
+      {
+       "t": "Automatización de tareas",
+       "d": "Altas de usuarios, avisos y tareas repetitivas que se hacen solas; Copilot y herramientas de IA configuradas con seguridad.",
+       "ia": true
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
   },
   {
+   "fondo": "",
    "h2": "Empresas que <em>dependen de sus equipos.</em>",
    "intro": [],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Despachos y asesorías",
-     "ps": [
-      "Datos de clientes protegidos y equipos siempre listos."
-     ]
-    },
-    {
-     "t": "Clínicas",
-     "ps": [
-      "Programas de gestión, copias y protección de datos."
-     ]
-    },
-    {
-     "t": "Asociaciones",
-     "ps": [
-      "Equipos compartidos, NAS y usuarios."
-     ]
-    },
-    {
-     "t": "Comercio y talleres",
-     "ps": [
-      "TPV, impresoras y red sin cortes."
-     ]
-    },
-    {
-     "t": "Industria",
-     "ps": [
-      "Equipos de planta, servidores y accesos remotos."
-     ]
-    },
-    {
-     "t": "Oficinas con varias sedes",
-     "ps": [
-      "Usuarios, VPN y soporte para todos.",
-      "Cuéntanos tu empresa"
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Despachos y asesorías",
+       "d": "Datos de clientes protegidos y equipos siempre listos."
+      },
+      {
+       "t": "Clínicas",
+       "d": "Programas de gestión, copias y protección de datos."
+      },
+      {
+       "t": "Asociaciones",
+       "d": "Equipos compartidos, NAS y usuarios."
+      },
+      {
+       "t": "Comercio y talleres",
+       "d": "TPV, impresoras y red sin cortes."
+      },
+      {
+       "t": "Industria",
+       "d": "Equipos de planta, servidores y accesos remotos."
+      },
+      {
+       "t": "Oficinas con varias sedes",
+       "d": "Usuarios, VPN y soporte para todos."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Cuéntanos tu empresa"
   },
   {
+   "fondo": "azul",
    "h2": "Tu informática <em>en cuatro pasos.</em>",
-   "intro": [
-    "1. 01Videollamada de 15 minutosCuántos equipos, qué programas y qué problemas tenéis.",
-    "2. 02Inventario y revisiónRevisamos cada equipo, copias y seguridad.",
-    "3. 03Puesta a puntoInstalamos la protección, las copias y el acceso remoto.",
-    "4. 04Soporte cada mesMantenimiento preventivo, soporte y avisos.",
-    "Trabajamos en remoto y vamos a la empresa solo cuando hace falta."
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Cuántos equipos, qué programas y qué problemas tenéis."
+      },
+      {
+       "t": "Inventario y revisión",
+       "d": "Revisamos cada equipo, copias y seguridad."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos la protección, las copias y el acceso remoto."
+      },
+      {
+       "t": "Soporte cada mes",
+       "d": "Mantenimiento preventivo, soporte y avisos."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa solo cuando hace falta."
+    }
    ],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "",
    "h2": "Por qué la seguridad <em>no puede esperar.</em>",
-   "intro": [
-    "122.223",
-    "incidentes de ciberseguridad gestionados por INCIBE en 2025, un 26 % más que el año anterior.",
-    "INCIBE, balance de ciberseguridad 2025",
-    "3-2-1",
-    "tres copias, en dos soportes, una fuera de la oficina.",
-    "Regla de copias que aplicamos",
-    "2FA",
-    "verificación en dos pasos en correo y accesos críticos.",
-    "Así trabajamos",
-    "Proteger mi empresa",
-    "ApascideCeuta",
-    "mantenimiento de equipos y NAS"
-   ],
-   "items": [],
-   "subs": [
+   "intro": [],
+   "bloques": [
     {
-     "t": "Soporte para una asociación",
-     "ps": [
-      "Cuidamos sus equipos y su NAS, con copias y soporte cuando lo necesitan. También llevamos la informática de empresas como el desguace CAT y Electrodomésticos Barbate.",
-      "CAT",
-      "· mantenimiento informático",
-      "Electrodomésticos Barbate",
-      "· Odoo y equipos",
-      "Despacho Buscemi",
-      "· informática, web y redes",
-      "Quiero este servicio"
+     "tipo": "datos",
+     "items": [
+      {
+       "b": "122.223",
+       "p": "incidentes de ciberseguridad gestionados por INCIBE en 2025, un 26 % más que el año anterior.",
+       "cite": "INCIBE, balance de ciberseguridad 2025"
+      },
+      {
+       "b": "3-2-1",
+       "p": "tres copias, en dos soportes, una fuera de la oficina.",
+       "cite": "Regla de copias que aplicamos"
+      },
+      {
+       "b": "2FA",
+       "p": "verificación en dos pasos en correo y accesos críticos.",
+       "cite": "Así trabajamos"
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Proteger mi empresa"
   },
   {
+   "fondo": "gris",
+   "h2": "",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "caso",
+     "dato": "ApascideCeuta",
+     "small": "mantenimiento de equipos y NAS",
+     "t": "Soporte para una asociación",
+     "p": "Cuidamos sus equipos y su NAS, con copias y soporte cuando lo necesitan. También llevamos la informática de empresas como el desguace CAT y Electrodomésticos Barbate.",
+     "href": ""
+    },
+    {
+     "tipo": "otros",
+     "items": [
+      "CAT · mantenimiento informático",
+      "Electrodomésticos Barbate · Odoo y equipos",
+      "Despacho Buscemi · informática, web y redes"
+     ]
+    }
+   ],
+   "cta": "Quiero este servicio"
+  },
+  {
+   "fondo": "azul",
    "h2": "Informática, web y protección de datos <em>con el mismo equipo.</em>",
    "intro": [
     "Si un fallo afecta a tu web o a tus datos, lo resolvemos sin pasar la pelota a otro proveedor."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado por escrito",
-     "ps": [
-      "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
-     ]
-    },
-    {
-     "t": "Partners de ThreatDown y LastPass",
-     "ps": [
-      "Seguridad y gestión de contraseñas con fabricantes de referencia."
-     ]
-    },
-    {
-     "t": "Delegado de Protección de Datos certificado",
-     "ps": [
-      "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
-     ]
-    },
-    {
-     "t": "Agentes digitalizadores del Kit Digital",
-     "ps": [
-      "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
-     ]
-    },
-    {
-     "t": "Odoo en nuestro día a día",
-     "ps": [
-      "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado por escrito",
+       "d": "Antes de empezar sabes qué incluye, cuánto cuesta y cuándo está listo."
+      },
+      {
+       "t": "Partners de ThreatDown y LastPass",
+       "d": "Seguridad y gestión de contraseñas con fabricantes de referencia."
+      },
+      {
+       "t": "Delegado de Protección de Datos certificado",
+       "d": "Certificación del Esquema AEPD-DPD: lo que hacemos cumple el RGPD."
+      },
+      {
+       "t": "Agentes digitalizadores del Kit Digital",
+       "d": "Adheridos al programa del Gobierno para digitalizar pymes y autónomos."
+      },
+      {
+       "t": "Odoo en nuestro día a día",
+       "d": "Implantamos Odoo y lo usamos nosotros: CRM, facturación y proyectos."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
    "h2": "Lo que nos preguntan <em>sobre mantenimiento informático.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "bloques": [
     {
-     "q": "¿Cuánto cuesta el mantenimiento informático?",
-     "a": [
-      "Se calcula por equipo al mes. Te damos el precio cerrado tras ver cuántos equipos y servidores tenéis."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cuánto cuesta el mantenimiento informático?",
+       "a": [
+        "Se calcula por equipo al mes. Te damos el precio cerrado tras ver cuántos equipos y servidores tenéis."
+       ]
+      },
+      {
+       "q": "¿El soporte es en remoto?",
+       "a": [
+        "Sí. La mayoría de incidencias se resuelven en remoto. Vamos a la empresa cuando es necesario."
+       ]
+      },
+      {
+       "q": "¿Qué incluye el soporte?",
+       "a": [
+        "Asistencia remota con uso responsable, una revisión preventiva mensual y contacto por teléfono y ticket."
+       ]
+      },
+      {
+       "q": "¿Incluye el antivirus?",
+       "a": [
+        "La licencia de ThreatDown y las copias de seguridad van aparte. Las instalamos y gestionamos nosotros."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con Mac y Windows?",
+       "a": [
+        "Sí, con los dos, y con servidores y NAS."
+       ]
+      },
+      {
+       "q": "¿Podéis configurar Copilot o herramientas de IA?",
+       "a": [
+        "Sí, con permisos y datos bien configurados para no exponer información de la empresa."
+       ]
+      },
+      {
+       "q": "¿Hacéis peritaje informático?",
+       "a": [
+        "Sí, a través de un perito colaborador especializado en informática forense."
+       ]
+      },
+      {
+       "q": "¿Trabajáis fuera de Ceuta?",
+       "a": [
+        "Sí. El soporte remoto llega a empresas de toda España."
+       ]
+      }
      ]
     },
     {
-     "q": "¿El soporte es en remoto?",
-     "a": [
-      "Sí. La mayoría de incidencias se resuelven en remoto. Vamos a la empresa cuando es necesario."
-     ]
-    },
-    {
-     "q": "¿Qué incluye el soporte?",
-     "a": [
-      "Asistencia remota con uso responsable, una revisión preventiva mensual y contacto por teléfono y ticket."
-     ]
-    },
-    {
-     "q": "¿Incluye el antivirus?",
-     "a": [
-      "La licencia de ThreatDown y las copias de seguridad van aparte. Las instalamos y gestionamos nosotros."
-     ]
-    },
-    {
-     "q": "¿Trabajáis con Mac y Windows?",
-     "a": [
-      "Sí, con los dos, y con servidores y NAS."
-     ]
-    },
-    {
-     "q": "¿Podéis configurar Copilot o herramientas de IA?",
-     "a": [
-      "Sí, con permisos y datos bien configurados para no exponer información de la empresa."
-     ]
-    },
-    {
-     "q": "¿Hacéis peritaje informático?",
-     "a": [
-      "Sí, a través de un perito colaborador especializado en informática forense."
-     ]
-    },
-    {
-     "q": "¿Trabajáis fuera de Ceuta?",
-     "a": [
-      "Sí. El soporte remoto llega a empresas de toda España."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad para empresas",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Delegado de Protección de Datos",
+       "h": "/delegado-proteccion-datos/"
+      },
+      {
+       "t": "Digitalización con Odoo",
+       "h": "/digitalizacion-de-empresas/"
+      },
+      {
+       "t": "IA para empresas",
+       "h": "/inteligencia-artificial-para-empresas/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Ciberseguridad para empresas",
-    "Delegado de Protección de Datos",
-    "Digitalización con Odoo",
-    "IA para empresas"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Cuéntanos cómo es tu oficina <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }

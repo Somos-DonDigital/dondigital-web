@@ -1,6 +1,6 @@
 {
  "u": "/produccion-audiovisual/",
- "tipo": "pagina",
+ "tipo": "servicio",
  "seo": {
   "t": "Vídeos para redes sociales y producción audiovisual | DonDigital",
   "d": "Vídeos para tu empresa: reels para Instagram y TikTok, vídeo corporativo, producto y eventos. Del guion a la publicación. Te llamamos.",
@@ -14,231 +14,306 @@
  "hero": {
   "h1": "Vídeos para redes sociales y producción audiovisual para empresas que quieren impactar.",
   "lead": "Una imagen vale más que mil palabras, pero un vídeo bien hecho vale más que mil imágenes. Preparamos el guion, grabamos en tu negocio, editamos y publicamos.",
-  "img": "",
-  "alt": ""
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué hacemos",
+    "h": "#planes"
+   }
+  ],
+  "img": "/wp-content/uploads/2026/06/encabezado_Servicio_Produccion_Audiovisual_DonDigital-scaled.webp",
+  "alt": "Cámara de vídeo sobre trípode con micrófono y foco durante una grabación a contraluz, fotografía del servicio de producción audiovisual realizada por DonDigital.",
+  "chips": [
+   {
+    "tipo": "cliente",
+    "quien": "Cliente",
+    "b": "",
+    "texto": "No tengo tiempo para grabar ni para publicar.",
+    "pos": "top:12%;left:4%"
+   },
+   {
+    "tipo": "respuesta",
+    "quien": "DonDigital",
+    "b": "",
+    "texto": "Grabamos un día y publicamos durante semanas.",
+    "pos": "top:44%;left:10%"
+   },
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "49 opiniones en Google",
+    "pos": "top:9%;right:4%"
+   },
+   {
+    "tipo": "check",
+    "quien": "",
+    "b": "",
+    "texto": "Grabación en tu negocio",
+    "pos": "bottom:10%;right:5%"
+   }
+  ]
  },
  "secciones": [
   {
+   "fondo": "gris",
    "h2": "Vídeos con un objetivo: <em>que tu empresa venda más.</em>",
    "intro": [
     "No grabamos por grabar. Cada vídeo tiene un uso claro: redes, web, anuncios o presentación de tu empresa."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Reels y TikTok",
-     "ps": [
-      "Vídeos verticales cortos con guion y gancho para redes sociales."
-     ]
-    },
-    {
-     "t": "Vídeo corporativo",
-     "ps": [
-      "Presenta tu empresa, tu equipo y tu forma de trabajar."
-     ]
-    },
-    {
-     "t": "Producto y servicio",
-     "ps": [
-      "Muestra lo que vendes para tu web, tu tienda o tus anuncios."
-     ]
-    },
-    {
-     "t": "Eventos y fotografía",
-     "ps": [
-      "Cobertura de eventos y sesiones de fotos para tu marca."
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Reels y TikTok",
+       "d": "Vídeos verticales cortos con guion y gancho para redes sociales."
+      },
+      {
+       "t": "Vídeo corporativo",
+       "d": "Presenta tu empresa, tu equipo y tu forma de trabajar."
+      },
+      {
+       "t": "Producto y servicio",
+       "d": "Muestra lo que vendes para tu web, tu tienda o tus anuncios."
+      },
+      {
+       "t": "Eventos y fotografía",
+       "d": "Cobertura de eventos y sesiones de fotos para tu marca."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos",
+   "id": "planes"
   },
   {
+   "fondo": "",
    "h2": "Del guion a la publicación, <em>sin que tengas que pensar en nada.</em>",
    "intro": [
     "Nos encargamos de todo el proceso para que tú solo apruebes."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "Guion",
-     "d": "Pensamos qué contar y cómo engancharlo en los primeros segundos."
-    },
-    {
-     "t": "Grabación en tu negocio",
-     "d": "Vamos a grabar con el equipo necesario para que el resultado sea profesional."
-    },
-    {
-     "t": "Edición",
-     "d": "Montaje, subtítulos, música y formatos para cada red."
-    },
-    {
-     "t": "Publicación",
-     "d": "Si quieres, los publicamos con nuestra <a href=\"/gestion-de-redes-sociales/\">gestión de redes sociales</a>."
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Guion",
+       "d": "Pensamos qué contar y cómo engancharlo en los primeros segundos.",
+       "ia": false
+      },
+      {
+       "t": "Grabación en tu negocio",
+       "d": "Vamos a grabar con el equipo necesario para que el resultado sea profesional.",
+       "ia": false
+      },
+      {
+       "t": "Edición",
+       "d": "Montaje, subtítulos, música y formatos para cada red.",
+       "ia": false
+      },
+      {
+       "t": "Publicación",
+       "d": "Si quieres, los publicamos con nuestra gestión de redes sociales.",
+       "ia": false
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Pedir presupuesto"
   },
   {
+   "fondo": "gris",
    "h2": "Trabajos de imagen <em>para otras empresas.</em>",
    "intro": [
-    "Sesiones de fotos, vídeo e identidad visual para empresas de distintos sectores.",
-    "Quiero un vídeo así"
+    "Sesiones de fotos, vídeo e identidad visual para empresas de distintos sectores."
    ],
-   "items": [
+   "bloques": [
     {
-     "t": "",
-     "d": "<a href=\"/obimasa/\">01.ObimasaObras, infraestructuras y medio ambienteDiseño web, sesión de fotos y producción audiovisual</a>"
-    },
-    {
-     "t": "",
-     "d": "<a href=\"/greennap-cbd/\">02.GreennapTienda online de CBDBranding, packaging, diseño web y desarrollo, SEO</a>"
-    },
-    {
-     "t": "",
-     "d": "03.Federación de Pádel de CeutaFederación deportivaLogotipo e identidad visual, diseño web y desarrollo, SEO"
+     "tipo": "proyectos",
+     "items": [
+      {
+       "c": "Obimasa",
+       "tipo": "Obras, infraestructuras y medio ambiente",
+       "s": "Diseño web, sesión de fotos y producción audiovisual",
+       "href": "/obimasa/",
+       "img": "/wp-content/uploads/2026/10/proyecto-obimasa-dondigital.webp"
+      },
+      {
+       "c": "Greennap",
+       "tipo": "Tienda online de CBD",
+       "s": "Branding, packaging, diseño web y desarrollo, SEO",
+       "href": "/greennap-cbd/",
+       "img": "/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp"
+      },
+      {
+       "c": "Federación de Pádel de Ceuta",
+       "tipo": "Federación deportiva",
+       "s": "Logotipo e identidad visual, diseño web y desarrollo, SEO",
+       "href": "",
+       "img": "/wp-content/uploads/2026/10/proyecto-identidad-visual-federacion-padel-ceuta-dondigital.webp"
+      }
+     ]
     }
    ],
-   "subs": [],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Quiero un vídeo así",
+   "id": "proyectos"
   },
   {
+   "fondo": "azul",
    "h2": "Tus vídeos <em>en cuatro pasos.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [
+   "bloques": [
     {
-     "t": "Videollamada de 15 minutos",
-     "d": "Nos cuentas qué quieres conseguir y dónde vas a usar los vídeos."
-    },
-    {
-     "t": "Propuesta por escrito",
-     "d": "Número de vídeos, día de grabación y precio cerrado."
-    },
-    {
-     "t": "Guion y grabación",
-     "d": "Preparamos los guiones y grabamos en tu negocio."
-    },
-    {
-     "t": "Edición y entrega",
-     "d": "Editamos, revisas y te entregamos los vídeos listos para publicar."
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Nos cuentas qué quieres conseguir y dónde vas a usar los vídeos."
+      },
+      {
+       "t": "Propuesta por escrito",
+       "d": "Número de vídeos, día de grabación y precio cerrado."
+      },
+      {
+       "t": "Guion y grabación",
+       "d": "Preparamos los guiones y grabamos en tu negocio."
+      },
+      {
+       "t": "Edición y entrega",
+       "d": "Editamos, revisas y te entregamos los vídeos listos para publicar."
+      }
+     ]
     }
    ],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Empezar ahora"
   },
   {
+   "fondo": "azul",
    "h2": "Tu productora audiovisual y agencia, todo en uno",
    "intro": [
     "No solo grabamos. Conectamos tus vídeos con tus redes, tu web y tus anuncios para que trabajen por tu negocio."
    ],
-   "items": [],
-   "subs": [
+   "bloques": [
     {
-     "t": "Presupuesto cerrado",
-     "ps": [
-      "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
-     ]
-    },
-    {
-     "t": "Vídeo con estrategia",
-     "ps": [
-      "Cada vídeo tiene un objetivo y un lugar donde publicarse."
-     ]
-    },
-    {
-     "t": "Redes y anuncios en el mismo equipo",
-     "ps": [
-      "Publicamos y promocionamos tus vídeos en Meta Ads y Google Ads."
-     ]
-    },
-    {
-     "t": "Trato cercano y directo",
-     "ps": [
-      "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
-     ]
-    },
-    {
-     "t": "Todo en el mismo equipo",
-     "ps": [
-      "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
-     ]
-    },
-    {
-     "t": "5,0 en Google",
-     "ps": [
-      "49 opiniones de clientes que ya han trabajado con nosotros."
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Presupuesto cerrado",
+       "d": "Te enviamos la propuesta por escrito, con precio y plazo, antes de empezar."
+      },
+      {
+       "t": "Vídeo con estrategia",
+       "d": "Cada vídeo tiene un objetivo y un lugar donde publicarse."
+      },
+      {
+       "t": "Redes y anuncios en el mismo equipo",
+       "d": "Publicamos y promocionamos tus vídeos en Meta Ads y Google Ads."
+      },
+      {
+       "t": "Trato cercano y directo",
+       "d": "Hablas con personas, no con departamentos ni sistemas de tickets interminables."
+      },
+      {
+       "t": "Todo en el mismo equipo",
+       "d": "Web, SEO, redes, publicidad, informática y protección de datos, sin cambiar de proveedor."
+      },
+      {
+       "t": "5,0 en Google",
+       "d": "49 opiniones de clientes que ya han trabajado con nosotros."
+      }
      ]
     }
    ],
-   "pasos": [],
-   "faq": [],
-   "imgs": [],
-   "botones": []
+   "cta": "Te llamamos"
   },
   {
+   "fondo": "",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
    "h2": "Lo que nos preguntan <em>sobre vídeos para empresas.</em>",
    "intro": [],
-   "items": [],
-   "subs": [],
-   "pasos": [],
-   "faq": [
+   "bloques": [
     {
-     "q": "¿Cuánto cuesta un vídeo para redes sociales?",
-     "a": [
-      "Depende del número de vídeos, de la grabación y de la edición. Tras una videollamada de 15 minutos te enviamos la propuesta por escrito con el precio cerrado."
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cuánto cuesta un vídeo para redes sociales?",
+       "a": [
+        "Depende del número de vídeos, de la grabación y de la edición. Tras una videollamada de 15 minutos te enviamos la propuesta por escrito con el precio cerrado."
+       ]
+      },
+      {
+       "q": "¿Venís a grabar a mi negocio?",
+       "a": [
+        "Sí. Organizamos el día de grabación y grabamos en tu negocio para que los vídeos muestren tu realidad."
+       ]
+      },
+      {
+       "q": "¿Hacéis el guion?",
+       "a": [
+        "Sí. Preparamos los guiones y los ganchos de los primeros segundos, que es lo que decide si un vídeo funciona en redes."
+       ]
+      },
+      {
+       "q": "¿Los vídeos se adaptan a cada red?",
+       "a": [
+        "Sí: vertical para reels, TikTok y stories, y horizontal para web o YouTube."
+       ]
+      },
+      {
+       "q": "¿Podéis publicarlos y promocionarlos?",
+       "a": [
+        "Sí, con nuestra <a href=\"/gestion-de-redes-sociales/\">gestión de redes sociales</a> y nuestras <a href=\"/gestion-de-campana/\">campañas en Meta Ads y Google Ads</a>."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con empresas fuera de Ceuta?",
+       "a": [
+        "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia."
+       ]
+      }
      ]
     },
     {
-     "q": "¿Venís a grabar a mi negocio?",
-     "a": [
-      "Sí. Organizamos el día de grabación y grabamos en tu negocio para que los vídeos muestren tu realidad."
-     ]
-    },
-    {
-     "q": "¿Hacéis el guion?",
-     "a": [
-      "Sí. Preparamos los guiones y los ganchos de los primeros segundos, que es lo que decide si un vídeo funciona en redes."
-     ]
-    },
-    {
-     "q": "¿Los vídeos se adaptan a cada red?",
-     "a": [
-      "Sí: vertical para reels, TikTok y stories, y horizontal para web o YouTube."
-     ]
-    },
-    {
-     "q": "¿Podéis publicarlos y promocionarlos?",
-     "a": [
-      "Sí, con nuestra <a href=\"/gestion-de-redes-sociales/\">gestión de redes sociales</a> y nuestras <a href=\"/gestion-de-campana/\">campañas en Meta Ads y Google Ads</a>."
-     ]
-    },
-    {
-     "q": "¿Trabajáis con empresas fuera de Ceuta?",
-     "a": [
-      "Sí. Trabajamos con empresas de toda España: la primera reunión es una videollamada de 15 minutos y el proyecto se lleva a distancia."
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Redes sociales",
+       "h": "/gestion-de-redes-sociales/"
+      },
+      {
+       "t": "Google Ads y Meta Ads",
+       "h": "/gestion-de-campana/"
+      },
+      {
+       "t": "Branding y logotipo",
+       "h": "/branding-e-identidad-de-marca/"
+      },
+      {
+       "t": "Diseño web",
+       "h": "/servicios/diseno-web/"
+      }
      ]
     }
    ],
-   "imgs": [],
-   "botones": [],
-   "rel": [
-    "Redes sociales",
-    "Google Ads y Meta Ads",
-    "Branding y logotipo",
-    "Diseño web",
-    "Presupuesto de vídeo"
-   ]
+   "cta": "Solicitar presupuesto"
   }
- ]
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué quieres grabar <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu proyecto."
+ }
 }
