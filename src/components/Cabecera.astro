@@ -48,7 +48,7 @@ const servicios = [
     </nav>
     <div class="menu__servicios">
       {servicios.map(([g, l]) => (
-        <div><p class="eb eb--blanco">{g}</p><ul>{l.map((s) => <li><a href={`${B}#servicios`}>{s}</a></li>)}</ul></div>
+        <div><p class="menu__g">{g}</p><ul>{l.map((s) => <li><a href={`${B}#servicios`}>{s}</a></li>)}</ul></div>
       ))}
     </div>
   </div>
@@ -85,6 +85,7 @@ const servicios = [
   .menu__principal a { color: rgba(255, 255, 255, 0.7); transition: color 0.25s, transform 0.4s var(--ease); }
   .menu__principal a:hover, .menu__principal a:focus-visible { color: #fff; transform: translateX(10px); }
   .menu__servicios { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+  .menu__g { font-size: 15px; font-weight: 700; margin-bottom: 10px; }
   .menu__servicios li a { display: block; padding: 6px 0; font-weight: 500; color: rgba(255, 255, 255, 0.85); }
   .menu__servicios li a:hover { color: #fff; }
   .menu__pie { flex: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 20px 28px; border-top: 1px solid rgba(255, 255, 255, 0.2); }

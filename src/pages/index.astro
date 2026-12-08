@@ -92,11 +92,10 @@ const B = import.meta.env.BASE_URL;
   <section class="hero" aria-labelledby="t-hero">
     <div class="hero__foto"><Foto src="bombilla" w={1215} h={1215} alt="Mano sosteniendo una bombilla con el isotipo de DonDigital" prioridad class="hero__img" /></div>
     <div class="wrap hero__cont">
-      <p class="eb" data-a="aparece">Agencia de marketing digital e informática</p>
       <h1 id="t-hero" class="h1"><span class="ln"><span data-a="linea">Impulsamos la transformación</span></span><span class="ln"><span data-a="linea">digital <em>de tu empresa.</em></span></span></h1>
       <div class="hero__pie">
         <div class="hero__texto" data-a="aparece">
-          <p>Diseño web, marketing, informática e inteligencia artificial con un solo equipo y un único interlocutor.</p>
+          <p>Somos una agencia de marketing digital e informática. Diseño web, marketing, informática e inteligencia artificial con un solo equipo y un único interlocutor.</p>
           <div class="acciones">
             <button class="btn btn--azul" type="button" data-accion="presupuesto">Pide presupuesto <Icono n="flecha" t={18} grosor={2} /></button>
             <a class="btn btn--linea" href="#servicios">Qué hacemos</a>
@@ -113,7 +112,7 @@ const B = import.meta.env.BASE_URL;
 
   <!-- LOGOS -->
   <section class="logos" aria-labelledby="t-logos">
-    <p class="eb wrap" id="t-logos" data-r>Empresas e instituciones que confían en DonDigital</p>
+    <p class="logos__t wrap" id="t-logos" data-r>Empresas e instituciones que confían en DonDigital</p>
     <div class="colab" data-r>
       <ul class="colab__pista" data-a="cinta" data-dur="44">
         {[...logos, ...logos].map(([f, w, h, n, e], i) => (
@@ -128,7 +127,6 @@ const B = import.meta.env.BASE_URL;
     <div class="wrap">
       <div class="cabeza" data-r>
         <div class="cabeza__titulo">
-          <p class="eb">Servicios</p>
           <h2 id="t-serv" class="h2">Todo lo que tu empresa necesita. <em>Con un solo equipo.</em></h2>
         </div>
         <div class="cabeza__lateral">
@@ -161,7 +159,6 @@ const B = import.meta.env.BASE_URL;
       <div class="carrusel" data-carrusel>
         <div class="carrusel__cab" data-r>
           <div>
-            <p class="eb">Proyectos</p>
             <h2 id="t-proy" class="h2">Así trabajamos. <em>Proyectos reales.</em></h2>
           </div>
           <div class="carrusel__flechas">
@@ -174,7 +171,7 @@ const B = import.meta.env.BASE_URL;
             <article class="tarjeta zoom proy" data-r>
               <div class="tarjeta__foto"><Foto src={p.img} w={p.w} h={p.h} alt={p.alt} pos={p.pos} /></div>
               <div class="tarjeta__cuerpo">
-                <p class="eb">{p.tipo}</p>
+                <p class="proy__tipo">{p.tipo}</p>
                 <h3 class="h3">{p.t}</h3>
                 <p class="tarjeta__texto">{p.d}</p>
               </div>
@@ -190,7 +187,6 @@ const B = import.meta.env.BASE_URL;
     <div class="wrap">
       <div class="kit sobre-azul" data-r>
         <div class="kit__txt">
-          <p class="eb">Kit Digital</p>
           <h2 id="t-kit" class="h2">Somos agentes digitalizadores. <em>Usa tu bono con nosotros.</em></h2>
           <div class="kit__ue"><img src={`${B}img/kd-ue.webp`} width="1000" height="77" alt="Financiado por la Unión Europea, NextGenerationEU, Gobierno de España, Red.es y Plan de Recuperación" loading="lazy" /></div>
         </div>
@@ -207,7 +203,6 @@ const B = import.meta.env.BASE_URL;
     <div class="wrap">
       <div class="cabeza" data-r>
         <div class="cabeza__titulo">
-          <p class="eb">Opiniones</p>
           <h2 id="t-op" class="h2">Lo que dicen <em>nuestros clientes.</em></h2>
         </div>
         <div class="cabeza__lateral nota">
@@ -275,7 +270,8 @@ const B = import.meta.env.BASE_URL;
 
   /* Logos: marquesina bajo el hero */
   .logos { padding-block: clamp(48px, 5vw, 80px); border-bottom: 1px solid var(--linea-suave); }
-  .logos > .eb { margin-bottom: 36px; }
+  .logos__t { margin-bottom: 36px; font-size: 15px; color: var(--tinta-2); }
+  .proy__tipo { font-size: 14px; font-weight: 600; color: var(--azul); }
   .colab { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
   .colab__pista { display: flex; align-items: center; gap: clamp(56px, 6vw, 112px); width: max-content; padding-right: clamp(56px, 6vw, 112px); }
   .colab__pista li { flex: 0 0 auto; height: 84px; display: flex; align-items: center; }
