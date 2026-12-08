@@ -83,3 +83,4 @@
 ## Home: sección partner ThreatDown
 - Nueva sección azul entre servicios y opiniones: partners de ThreatDown (y LastPass), con botón «Proteger mi empresa» a /ciberseguridad-para-empresas/ y «o llámanos».
 - El logo oficial se pone dejando el archivo en public/img/partners/threatdown.svg; mientras no esté, sale el nombre en texto.
+- Logo oficial de ThreatDown (de threatdown.com) en public/img/partners/threatdown.webp.

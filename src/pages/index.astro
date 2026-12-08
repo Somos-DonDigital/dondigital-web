@@ -78,10 +78,8 @@ const logos = [
 ] as const;
 
 const B = import.meta.env.BASE_URL;
-/* Logo oficial de partner de ThreatDown: cuando esté el archivo en
-   public/img/partners/threatdown.svg se muestra; mientras, el nombre en texto */
-import { existsSync } from 'node:fs';
-const logoThreatdown = existsSync('public/img/partners/threatdown.svg') ? `${B}img/partners/threatdown.svg` : '';
+/* Logo oficial de ThreatDown (sacado de threatdown.com, 1116×251) */
+const logoThreatdown = `${B}img/partners/threatdown.webp`;
 const nota = `${EMPRESA.resenas.total} opiniones en Google`;
 /** Máscaras para fundir la bombilla con el fondo y los extremos de la cinta de logos */
 const mascaraBombilla = '[mask-image:radial-gradient(80%_75%_at_58%_62%,#000_62%,transparent_100%)]';
@@ -182,9 +180,11 @@ const mascaraCinta = '[mask-image:linear-gradient(90deg,transparent,#000_6%,#000
         </div>
       </div>
       <div class="grid aspect-[4/3] place-items-center rounded-xl bg-white p-[clamp(32px,4vw,64px)] text-center text-tinta max-lg:aspect-[16/9]" data-r>
-        {logoThreatdown
-          ? <img class="h-auto w-full max-w-[340px]" src={logoThreatdown} alt="ThreatDown by Malwarebytes · Partner" loading="lazy" />
-          : <p><small class="block text-[14px] text-tinta-2">Partner oficial</small><b class="mt-2 block text-[clamp(28px,3vw,44px)] leading-tight font-semibold tracking-[-0.03em]">ThreatDown<br /><span class="text-tinta-2">by Malwarebytes</span></b></p>}
+        <div class="grid w-full justify-items-center gap-5">
+          <small class="text-[14px] text-tinta-2">Partner oficial</small>
+          <img class="h-auto w-full max-w-[380px]" src={logoThreatdown} width="1116" height="251" alt="ThreatDown, partner oficial de DonDigital" loading="lazy" />
+          <small class="text-[14px] text-tinta-2">by Malwarebytes</small>
+        </div>
       </div>
     </div>
   </section>
