@@ -4,7 +4,7 @@
  *   1. «¿Hablamos?» con presupuesto y videollamada (ancla #contacto del menú)
  *   2. Columnas con todos los servicios (data/servicios.js) y contacto
  *      (acordeones en móvil, ver scripts/ui.js)
- *   3. Sello AEPD-DPD y redes sociales
+ *   3. Sellos (AEPD-DPD y ENS) y redes sociales
  *   4. Logotipo a todo el ancho
  *   5. Enlaces legales y datos registrales
  * Queda por debajo del contenido y se descubre al llegar: sube más despacio que
@@ -60,12 +60,12 @@ const legales = [
       </div>
     </div>
 
-    {/* 3. Sello AEPD-DPD y redes */}
+    {/* 3. Sellos y redes */}
     <div class={`flex flex-wrap items-center justify-between gap-6 py-7 ${linea}`}>
-      <div class="flex items-center gap-[18px]">
-        <img class="size-[84px]" src={`${B}img/aepd.webp`} width="296" height="296" alt="Esquema de certificación de Delegados de Protección de Datos de la AEPD (Esquema AEPD-DPD)" />
-        <p><b class="block font-semibold">Delegado de Protección de Datos certificado</b><span class="block text-[14px] text-white/75">Esquema AEPD-DPD</span></p>
-      </div>
+      {/* Sellos juntos: AEPD-DPD y, cuando llegue la declaración firmada, el distintivo ENS (img/ens.webp) */}
+      <ul class="flex items-center gap-[clamp(20px,2.4vw,32px)]" aria-label="Certificaciones">
+        <li><img class="size-[clamp(84px,7vw,100px)]" src={`${B}img/aepd.webp`} width="296" height="296" alt="Delegado de Protección de Datos certificado por el Esquema AEPD-DPD" loading="lazy" /></li>
+      </ul>
       <ul class="flex gap-2.5" aria-label="Redes sociales">
         {redes.map(([n, u]) => <li><a class="btn btn--cristal btn--s" href={u} target="_blank" rel="noopener">{n}</a></li>)}
       </ul>
