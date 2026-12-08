@@ -98,3 +98,4 @@
 ## Home: sección DPO
 - Entre ThreatDown y opiniones, fondo gris: texto con palabras clave (DPO externo, RGPD, AEPD) y tarjeta azul «Servicio DPO · Desde 475 € al año» con el sello AEPD-DPD, lo que incluye y el botón «Quiero contratar un DPO» (abre el modal con el servicio marcado) + «o llámanos». Enlace a /delegado-proteccion-datos/.
 - Home DPO: copy de compra y SEO («Contrata tu DPO externo y cumple el RGPD desde el primer día», sanción de la AEPD, nombramiento en tu nombre, adaptación al RGPD), enlaces a «¿Es obligatorio el DPO?» y a la página del servicio, tarjeta «DPO externo para tu empresa» y botón «Contratar mi DPO».
+- Home DPO simplificado: «¿Tu empresa cumple la ley de protección de datos? Si no, la AEPD puede sancionarte.», una frase, un enlace; tarjeta «Delegado de Protección de Datos» con 3 puntos. Sin «externo».
