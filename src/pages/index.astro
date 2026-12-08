@@ -78,7 +78,7 @@ const logos = [
 ] as const;
 
 const B = import.meta.env.BASE_URL;
-/* Logo oficial de ThreatDown (sacado de threatdown.com, 1116×251) */
+/* Logo oficial de ThreatDown (sacado de threatdown.com y recortado al contenido) */
 const logoThreatdown = `${B}img/partners/threatdown.webp`;
 const nota = `${EMPRESA.resenas.total} opiniones en Google`;
 /** Máscaras para fundir la bombilla con el fondo y los extremos de la cinta de logos */
@@ -170,7 +170,7 @@ const mascaraCinta = '[mask-image:linear-gradient(90deg,transparent,#000_6%,#000
         <h2 id="t-threatdown" class="h2">Somos partners de ThreatDown. <em>Tu empresa, protegida.</em></h2>
         <p class="lead mt-6 max-w-[560px]">Protegemos los ordenadores y servidores de tu empresa con el antivirus de ThreatDown by Malwarebytes, gestionado por nosotros contra malware y ransomware.</p>
         <ul class="mt-8 grid gap-3 text-[16px]">
-          {['Antivirus ThreatDown gestionado en todos tus equipos', 'Copias de seguridad fuera de la oficina', 'Contraseñas seguras con LastPass, del que también somos partners'].map((t) => (
+          {['Antivirus ThreatDown gestionado en todos tus equipos', 'Copias de seguridad fuera de la oficina', 'Formación a tu equipo contra el phishing'].map((t) => (
             <li class="flex items-start gap-3"><span class="mt-0.5 grid size-6 flex-none place-items-center rounded-full bg-white text-azul"><Icono n="check" t={14} grosor={2.4} /></span>{t}</li>
           ))}
         </ul>
@@ -179,11 +179,11 @@ const mascaraCinta = '[mask-image:linear-gradient(90deg,transparent,#000_6%,#000
           <span>o llámanos al <a class="tel" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
         </div>
       </div>
-      <div class="grid aspect-[4/3] place-items-center rounded-xl bg-white p-[clamp(32px,4vw,64px)] text-center text-tinta max-lg:aspect-[16/9]" data-r>
-        <div class="grid w-full justify-items-center gap-5">
-          <small class="text-[14px] text-tinta-2">Partner oficial</small>
-          <img class="h-auto w-full max-w-[380px]" src={logoThreatdown} width="1116" height="251" alt="ThreatDown, partner oficial de DonDigital" loading="lazy" />
-          <small class="text-[14px] text-tinta-2">by Malwarebytes</small>
+      <div class="grid place-items-center rounded-xl bg-white px-[clamp(32px,4vw,64px)] py-[clamp(48px,5vw,80px)] text-center text-tinta" data-r>
+        <div class="grid w-full justify-items-center">
+          <small class="mb-4 text-[14px] text-tinta-2">Partner oficial</small>
+          <img class="h-auto w-full max-w-[360px]" src={logoThreatdown} width="1085" height="136" alt="ThreatDown, partner oficial de DonDigital" loading="lazy" />
+          <small class="mt-3 text-[14px] text-tinta-2">by Malwarebytes</small>
         </div>
       </div>
     </div>

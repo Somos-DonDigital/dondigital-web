@@ -84,6 +84,11 @@ const item = 'group block rounded-[14px] px-3 py-2.5 transition-colors hover:bg-
             <div class="flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-linea py-5 text-[14px]">
               <span class="text-tinta-2">Dónde trabajamos</span>
               {ZONAS.map((z) => <a class="font-medium hover:text-azul" href={url(z.u)}>{z.n}</a>)}
+              {/* Partner ThreatDown: lleva a ciberseguridad */}
+              <a class="ml-auto flex items-center gap-3 rounded-full border border-linea py-2.5 pr-5 pl-4 transition-colors hover:border-azul" href={url('/ciberseguridad-para-empresas/')}>
+                <span class="text-[13px] text-tinta-2">Partner oficial</span>
+                <img class="h-[19px] w-auto" src={url('/img/partners/threatdown.webp')} width="1085" height="136" alt="ThreatDown" loading="lazy" />
+              </a>
             </div>
           </div>
         </div>
@@ -144,6 +149,11 @@ const item = 'group block rounded-[14px] px-3 py-2.5 transition-colors hover:bg-
           ))}</ul>
         </details>
       ))}
+      {/* Partner ThreatDown: logo sobre píldora blanca para que se lea en el azul */}
+      <a class="mt-6 flex w-fit items-center gap-3 rounded-full bg-white py-3 pr-5 pl-4" href={url('/ciberseguridad-para-empresas/')} style="--i:4">
+        <span class="text-[13px] text-tinta-2">Partner oficial</span>
+        <img class="h-[18px] w-auto" src={url('/img/partners/threatdown.webp')} width="1085" height="136" alt="ThreatDown" loading="lazy" />
+      </a>
     </nav>
 
     {/* Resto de la navegación */}
