@@ -102,3 +102,4 @@
 - Home DPO: composición centrada distinta a ThreatDown (sello AEPD-DPD grande en círculo azul, titular centrado y barra blanca horizontal con precio, 3 puntos y botón).
 - Pie: solo los sellos (AEPD-DPD sin texto), en un grupo preparado para poner el distintivo ENS al lado. Home DPO: marca del Esquema original en naranja, sin fondo.
 - Home servicios: tres categorías como la web actual (Web y marca, Marketing, Tecnología), 9 servicios con icono y enlace, sin mayúsculas, «Protección de datos (DPO)», efecto azul al pasar. Menú: DPO sin «externo».
+- Pie: bloque «¿Hablamos? →» + «Si buscas un proveedor, hay muchos. Si buscas un socio digital, hablemos.» como la web actual; ambos abren el presupuesto.
