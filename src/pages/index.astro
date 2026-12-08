@@ -2,7 +2,7 @@
 /**
  * Home de dondigital.es
  * Sistema de la web del Puerto de Benalmádena (GSAP + Lenis, SweetAlert2, píldoras, ancho amplio).
- * Orden: hero → cinta → servicios → cifras → proyectos → cómo trabajamos → Kit Digital y DPO → opiniones → pie («¿Hablamos?»).
+ * Orden: hero → logos → servicios (índice) → proyectos → Kit Digital → opiniones → pie («¿Hablamos?»).
  * Title, description y JSON-LD mantienen los de la web actual (inventario del 27/11/2026).
  */
 import Base from '../layouts/Base.astro';
@@ -55,12 +55,13 @@ const jsonLd = [
 ];
 
 const servicios = [
-  { img: 'mk-arcoiris-tienda-portatil', w: 1410, h: 1000, alt: 'Tienda online de Creaciones Arcoíris en un portátil', eb: 'Diseño web y tiendas online', t: 'Webs que <em>venden.</em>', s: 'Diseño web', grande: true, pos: '50% 60%' },
-  { img: 'g-rentmacon-obra', w: 1501, h: 1000, alt: 'Maquinaria de Rentmacon en obra', eb: 'SEO y publicidad', t: 'Primeros <em>en Google</em>', s: 'Posicionamiento SEO' },
-  { img: 'g-andalus-fundas', w: 2327, h: 1000, alt: 'Fundas de gafas con la identidad de Óptica Andalus', eb: 'Branding', t: 'Marcas <em>con carácter</em>', s: 'Branding y logotipo', pos: '20% 50%' },
-  { img: 'ciberseguridad', w: 1200, h: 800, alt: 'Pantalla con un candado de seguridad', eb: 'Informática', t: 'Tu empresa, <em>siempre en marcha</em>', s: 'Informática y ciberseguridad' },
-  { img: 'tienda-ia', w: 1536, h: 1024, alt: 'Comercio atendiendo pedidos con ayuda de la IA', eb: 'Inteligencia artificial', t: 'La IA, <em>a trabajar</em>', s: 'Inteligencia artificial' },
-  { img: 'equipo', w: 1536, h: 1024, alt: 'Equipo de trabajo revisando documentación', eb: 'Protección de datos', t: 'Cumple <em>el RGPD</em>', s: 'Protección de datos (DPO)' },
+  { img: 'mk-arcoiris-tienda-portatil', w: 1410, h: 1000, t: 'Diseño web', e: 'y tiendas online', subs: ['Diseño web', 'Tiendas online', 'Mantenimiento web'], s: 'Diseño web' },
+  { img: 'g-rentmacon-obra', w: 1501, h: 1000, t: 'SEO', e: 'y publicidad', subs: ['Posicionamiento SEO', 'Google Ads', 'Meta Ads'], s: 'Posicionamiento SEO' },
+  { img: 'g-andalus-fundas', w: 2327, h: 1000, t: 'Branding', e: 'y logotipo', subs: ['Logotipo', 'Identidad visual', 'Papelería'], s: 'Branding y logotipo' },
+  { img: 'mk-fpc-camiseta', w: 897, h: 1000, t: 'Vídeo', e: 'y redes sociales', subs: ['Reels', 'Gestión de redes', 'Producción audiovisual'], s: 'Vídeos y redes sociales' },
+  { img: 'ciberseguridad', w: 1200, h: 800, t: 'Informática', e: 'y ciberseguridad', subs: ['Mantenimiento', 'Copias de seguridad', 'Soporte por tickets'], s: 'Informática y ciberseguridad' },
+  { img: 'tienda-ia', w: 1536, h: 1024, t: 'Inteligencia', e: 'artificial', subs: ['Asistentes con IA', 'Automatización', 'Formación'], s: 'Inteligencia artificial' },
+  { img: 'equipo', w: 1536, h: 1024, t: 'Protección', e: 'de datos', subs: ['DPD certificado', 'Documentación RGPD', 'Desde 475 € al año'], s: 'Protección de datos (DPO)' },
 ];
 
 const proyectos = [
@@ -72,12 +73,6 @@ const proyectos = [
   { img: 'mk-fpc-camiseta', w: 897, h: 1000, alt: 'Camiseta con la identidad de la Federación de Pádel de Ceuta', tipo: 'Identidad visual', t: 'Federación de Pádel de Ceuta', d: 'Identidad corporativa y sus aplicaciones.' },
 ];
 
-const pasos = [
-  ['Nos cuentas qué necesitas', 'Por el formulario o por teléfono.'],
-  ['Videollamada de 15 minutos', 'Conocemos tu negocio y lo que quieres conseguir.'],
-  ['Te presentamos la propuesta', 'Por videollamada, con tus dudas resueltas en el momento.'],
-  ['Empezamos', 'Y seguimos a tu lado cuando está terminado.'],
-];
 
 const opiniones = [
   { t: 'Se han encargado de todo: definir el nombre de la empresa, el logotipo, todo el material publicitario, la página web y las redes sociales.', a: 'Rentmacon Ibérica', s: 'Marca, web, redes e informática' },
@@ -85,7 +80,6 @@ const opiniones = [
   { t: 'Gabriel lleva el mantenimiento de mi ordenador, también me hace revisiones periódicas y controla la seguridad.', a: 'Eloisa Corona', s: 'Mantenimiento informático' },
 ];
 
-const cinta = ['Diseño web', 'Posicionamiento SEO', 'Branding', 'Informática', 'Inteligencia artificial', 'Protección de datos'];
 const logos = [
   ['puerto-benalmadena-muro', 400, 400, 'Puerto Deportivo de Benalmádena', 1.45], ['optica-andalus', 4893, 1488, 'Óptica Andalus', 1], ['ameller', 1632, 350, 'Ameller', 0.85],
   ['fpc', 1472, 358, 'Federación de Pádel de Ceuta', 0.95], ['rentmacon', 670, 68, 'Rentmacon', 0.5], ['greennap', 1004, 616, 'Greennap', 1.55], ['dialectia', 340, 92, 'Dialectia', 0.95],
@@ -117,14 +111,19 @@ const B = import.meta.env.BASE_URL;
     </div>
   </section>
 
-  <!-- CINTA -->
-  <div class="cinta" aria-hidden="true">
-    <div class="cinta__pista d" data-a="cinta" data-dur="40">
-      {[...cinta, ...cinta, ...cinta, ...cinta].map((t, i) => <>{i % 2 ? <em>{t}</em> : <span>{t}</span>}<span class="cinta__sep">✦</span></>)}
+  <!-- LOGOS -->
+  <section class="logos" aria-labelledby="t-logos">
+    <p class="eb wrap" id="t-logos" data-r>Empresas e instituciones que confían en DonDigital</p>
+    <div class="colab" data-r>
+      <ul class="colab__pista" data-a="cinta" data-dur="44">
+        {[...logos, ...logos].map(([f, w, h, n, e], i) => (
+          <li aria-hidden={i >= logos.length ? 'true' : undefined}><img src={`${B}img/logos/${f}.svg`} width={w} height={h} alt={i < logos.length ? n : ''} loading="lazy" style={`--e:${e}`} /></li>
+        ))}
+      </ul>
     </div>
-  </div>
+  </section>
 
-  <!-- SERVICIOS -->
+  <!-- SERVICIOS: índice numerado; al pasar el ratón aparece el trabajo -->
   <section class="sec" id="servicios" aria-labelledby="t-serv">
     <div class="wrap">
       <div class="cabeza" data-r>
@@ -133,37 +132,26 @@ const B = import.meta.env.BASE_URL;
           <h2 id="t-serv" class="h2">Todo lo que tu empresa necesita. <em>Con un solo equipo.</em></h2>
         </div>
         <div class="cabeza__lateral">
-          <p class="lead">Web, marca, posicionamiento, equipos, IA y protección de datos. Elige uno o combínalos.</p>
-          <button class="lnk" type="button" data-accion="presupuesto" style="background:none;border:0;border-bottom:2px solid var(--azul);cursor:pointer;padding:0 0 3px">Pide tu propuesta a medida</button>
+          <p class="lead">Elige un servicio o combínalos. Te preparamos una propuesta a medida.</p>
         </div>
       </div>
-      <div class="planes">
-        {servicios.map((m) => (
-          <button type="button" class:list={['plan zoom', { 'plan--grande': m.grande }]} data-accion="presupuesto" data-servicio={m.s} data-a="foto">
-            <Foto src={m.img} w={m.w} h={m.h} alt={m.alt} pos={m.pos} />
-            <span class="plan__t">
-              <span>
-                <span class="eb eb--blanco">{m.eb}</span>
-                <span class="d plan__titulo" set:html={m.t} />
-              </span>
-              <span class="plan__flecha"><Icono n="diagonal" /></span>
-            </span>
-          </button>
+      <ul class="indice">
+        {servicios.map((m, i) => (
+          <li data-r>
+            <button type="button" class="fila" data-accion="presupuesto" data-servicio={m.s}>
+              <span class="fila__n num">0{i + 1}</span>
+              <span class="fila__t d">{m.t} <em>{m.e}</em></span>
+              <span class="fila__subs">{m.subs.join(' · ')}</span>
+              <span class="fila__flecha"><Icono n="diagonal" /></span>
+              <span class="fila__img" aria-hidden="true"><Foto src={m.img} w={m.w} h={m.h} alt="" /></span>
+            </button>
+          </li>
         ))}
-      </div>
+      </ul>
       <div class="cta-fin" data-r>
         <button class="btn btn--azul" type="button" data-accion="presupuesto">Pide presupuesto <Icono n="flecha" t={18} grosor={2} /></button>
         <span>o llámanos al <a class="tel" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
       </div>
-    </div>
-  </section>
-
-  <!-- CIFRAS -->
-  <section class="cifras sec--gris" aria-label="DonDigital en cifras">
-    <div class="wrap rejilla rejilla--3">
-      <div class="caja" data-r><span class="d num cifras__n" data-cuenta="5" data-dec="1">5,0</span><span class="cifras__e">Valoración media en Google</span></div>
-      <div class="caja" data-r><span class="d num cifras__n" data-cuenta="49">49</span><span class="cifras__e">Opiniones de clientes</span></div>
-      <div class="caja" data-r><span class="d num cifras__n" data-cuenta="12">12</span><span class="cifras__e">Servicios con un único interlocutor</span></div>
     </div>
   </section>
 
@@ -197,64 +185,19 @@ const B = import.meta.env.BASE_URL;
     </div>
   </section>
 
-  <!-- CÓMO TRABAJAMOS -->
-  <section class="sec" aria-labelledby="t-como">
+  <!-- KIT DIGITAL -->
+  <section class="sec" id="kit" aria-labelledby="t-kit">
     <div class="wrap">
-      <div class="cabeza" data-r>
-        <div class="cabeza__titulo">
-          <p class="eb">Cómo trabajamos</p>
-          <h2 id="t-como" class="h2">Un solo equipo. <em>Un solo contacto.</em></h2>
+      <div class="kit sobre-azul" data-r>
+        <div class="kit__txt">
+          <p class="eb">Kit Digital</p>
+          <h2 id="t-kit" class="h2">Somos agentes digitalizadores. <em>Usa tu bono con nosotros.</em></h2>
+          <div class="kit__ue"><img src={`${B}img/kd-ue.webp`} width="1000" height="77" alt="Financiado por la Unión Europea, NextGenerationEU, Gobierno de España, Red.es y Plan de Recuperación" loading="lazy" /></div>
         </div>
-        <div class="cabeza__lateral"><p class="lead">Si buscas un proveedor, hay muchos. Si buscas un socio digital que conozca tu empresa de principio a fin, hablemos.</p></div>
-      </div>
-      <ol class="pasos rejilla rejilla--4">
-        {pasos.map(([t, d], i) => (
-          <li class="caja paso" data-r><span class="paso__n num">0{i + 1}</span><h3 class="h3">{t}</h3><p>{d}</p></li>
-        ))}
-      </ol>
-      <div class="cta-fin" data-r>
-        <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una videollamada <Icono n="flecha" t={18} grosor={2} /></button>
-        <span>o llámanos al <a class="tel" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- KIT DIGITAL Y DPO -->
-  <section class="sec sec--gris" id="kit" aria-labelledby="t-kit">
-    <div class="wrap">
-      <div class="cabeza" data-r>
-        <div class="cabeza__titulo">
-          <p class="eb">Ayudas y cumplimiento</p>
-          <h2 id="t-kit" class="h2">Aprovecha tu bono. <em>Cumple la ley sin complicaciones.</em></h2>
+        <div class="kit__opc">
+          <button type="button" class="kit__op" data-accion="presupuesto" data-servicio="Kit Digital"><b>Ya tengo el bono</b><span>Firmamos el acuerdo, hacemos el proyecto y lo justificamos. No adelantas lo que cubre el bono.</span><Icono n="diagonal" /></button>
+          <button type="button" class="kit__op" data-accion="presupuesto" data-servicio="Kit Digital"><b>Todavía no lo he pedido</b><span>Comprobamos si puedes pedirlo y te avisamos cuando se abra el plazo.</span><Icono n="diagonal" /></button>
         </div>
-      </div>
-      <div class="rejilla rejilla--2 ofertas">
-        <article class="oferta" data-r>
-          <div class="oferta__foto" data-a="foto"><Foto src="kit-digital" w={1536} h={1024} alt="Comerciante usando el ordenador en su tienda" /></div>
-          <div class="oferta__cuerpo">
-            <p class="eb">Kit Digital</p>
-            <h3 class="d oferta__t">Somos agentes digitalizadores. <em>Usa tu bono con nosotros.</em></h3>
-            <ul class="lista">
-              <li><Icono n="check" t={18} grosor={2.2} /><span><b>¿Ya tienes el bono?</b> Firmamos el acuerdo, hacemos el proyecto y lo justificamos. No adelantas lo que cubre el bono.</span></li>
-              <li><Icono n="check" t={18} grosor={2.2} /><span><b>¿Aún no lo has pedido?</b> Comprobamos si puedes pedirlo y te avisamos cuando se abra el plazo.</span></li>
-            </ul>
-            <img class="oferta__ue" src={`${B}img/kd-ue.webp`} width="1000" height="77" alt="Financiado por la Unión Europea, NextGenerationEU, Gobierno de España, Red.es y Plan de Recuperación" loading="lazy" />
-            <div class="acciones"><button class="btn btn--azul" type="button" data-accion="presupuesto" data-servicio="Kit Digital">Consultar mi bono</button></div>
-          </div>
-        </article>
-        <article class="oferta oferta--azul sobre-azul" data-r>
-          <div class="oferta__cuerpo">
-            <p class="eb">Protección de datos</p>
-            <h3 class="d oferta__t">Contrata tu DPO. <em>Cumple el RGPD sin preocuparte.</em></h3>
-            <p class="oferta__precio"><small>Desde</small><span class="d num">475 €</span><small>al año</small></p>
-            <ul class="lista">
-              <li><Icono n="check" t={18} grosor={2.2} /><span>DPD certificado (Esquema AEPD-DPD), nombrado ante la AEPD</span></li>
-              <li><Icono n="check" t={18} grosor={2.2} /><span>Toda la documentación para tu negocio y tu web</span></li>
-              <li><Icono n="check" t={18} grosor={2.2} /><span>Formación inicial y notas cada dos meses</span></li>
-            </ul>
-            <div class="acciones"><button class="btn btn--blanco" type="button" data-accion="presupuesto" data-servicio="Protección de datos (DPO)">Quiero contratar un DPO</button></div>
-          </div>
-        </article>
       </div>
     </div>
   </section>
@@ -283,18 +226,6 @@ const B = import.meta.env.BASE_URL;
       </div>
     </div>
   </section>
-
-  <!-- LOGOS -->
-  <section class="logos" aria-labelledby="t-logos">
-    <p class="eb wrap" id="t-logos" data-r>Empresas e instituciones que confían en DonDigital</p>
-    <div class="colab" data-r>
-      <ul class="colab__pista" data-a="cinta" data-dur="44">
-        {[...logos, ...logos].map(([f, w, h, n, e], i) => (
-          <li aria-hidden={i >= logos.length ? 'true' : undefined}><img src={`${B}img/logos/${f}.svg`} width={w} height={h} alt={i < logos.length ? n : ''} loading="lazy" style={`--e:${e}`} /></li>
-        ))}
-      </ul>
-    </div>
-  </section>
 </Base>
 
 <style>
@@ -320,45 +251,6 @@ const B = import.meta.env.BASE_URL;
     .hero__cont { padding-top: 120px; padding-bottom: 0; }
   }
 
-  /* Cinta */
-  .cinta { background: var(--gris); color: var(--tinta); border-bottom: 1px solid var(--linea-suave); overflow: hidden; white-space: nowrap; height: 88px; display: flex; align-items: center; }
-  .cinta__pista { display: inline-flex; align-items: center; gap: 44px; font-size: clamp(28px, 2.6vw, 42px); padding-right: 44px; }
-  .cinta__pista em { font-style: normal; color: var(--tinta-2); }
-  .cinta__sep { font-size: 16px; color: var(--azul); }
-
-  /* Servicios: panorámica a todo el ancho y cinco tarjetas */
-  .planes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
-  .plan { position: relative; aspect-ratio: 3 / 4; border: 0; padding: 0; cursor: pointer; text-align: left; font: inherit; border-radius: var(--r-xl); overflow: hidden; color: #fff; display: flex; align-items: flex-end; background: var(--oscuro); }
-  .plan--grande { grid-column: 1 / -1; aspect-ratio: auto; height: clamp(420px, 38vw, 720px); }
-  .plan :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .plan::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.74) 100%); }
-  .plan__t { position: relative; z-index: 1; width: 100%; padding: clamp(20px, 2vw, 32px); display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; }
-  .plan__t .eb { display: block; margin: 0 0 10px; }
-  .plan__titulo { display: block; font-size: clamp(21px, 1.7vw, 28px); line-height: 1.1; }
-  .plan__titulo :global(em) { color: rgba(255, 255, 255, 0.72); }
-  .plan--grande .plan__t { padding: clamp(28px, 3.4vw, 56px); }
-  .plan--grande .plan__titulo { font-size: clamp(44px, 5.6vw, 104px); }
-  .plan__flecha { flex: 0 0 48px; height: 48px; border-radius: 50%; background: #fff; color: var(--tinta); display: flex; align-items: center; justify-content: center; transition: transform 0.3s, background 0.3s, color 0.3s; }
-  .plan--grande .plan__flecha { flex-basis: 64px; height: 64px; }
-  .plan:hover .plan__flecha { transform: rotate(45deg); background: var(--azul); color: #fff; }
-  @media (max-width: 1200px) and (min-width: 901px) { .plan__flecha { display: none; } }
-  @media (max-width: 900px) {
-    .planes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-    .plan { border-radius: 22px; }
-    .plan--grande { height: 420px; }
-    .plan__t { padding: 16px; } .plan__titulo { font-size: 21px; }
-    .plan__t .eb { font-size: 10px; margin-bottom: 6px; }
-    .plan__flecha { display: none; }
-    .plan--grande .plan__titulo { font-size: 40px; }
-    .plan:last-child { grid-column: 1 / -1; aspect-ratio: 16 / 10; }
-  }
-
-  /* Cifras */
-  .cifras { padding-block: clamp(56px, 6vw, 96px) 0; }
-  .cifras__n { display: block; font-size: clamp(60px, 6.4vw, 104px); line-height: 0.9; color: var(--azul); }
-  .cifras__e { display: block; margin-top: 14px; font-size: 16px; font-weight: 600; color: var(--tinta-2); }
-  @media (max-width: 900px) { .cifras .caja { display: flex; align-items: baseline; gap: 14px; padding: 22px 24px; } .cifras__n { font-size: 52px; } .cifras__e { margin-top: 0; } }
-
   /* Proyectos: carrusel */
   .carrusel__cab { display: flex; flex-wrap: wrap; gap: 28px; justify-content: space-between; align-items: flex-end; margin-bottom: clamp(36px, 3.5vw, 48px); }
   .carrusel__flechas { display: flex; gap: 10px; }
@@ -372,31 +264,6 @@ const B = import.meta.env.BASE_URL;
   @media (max-width: 1100px) { .carrusel__pista { grid-auto-columns: calc((100% - 2 * 24px) / 2.3); } }
   @media (max-width: 700px) { .carrusel__pista { grid-auto-columns: 82%; gap: 16px; } }
 
-  /* Cómo trabajamos */
-  .paso { display: flex; flex-direction: column; gap: 12px; min-height: 260px; }
-  .paso__n { font-size: 15px; font-weight: 700; color: var(--azul); margin-bottom: auto; }
-  .paso p { color: var(--tinta-2); font-size: 15px; }
-
-  /* Kit Digital y DPO */
-  .ofertas { gap: 16px; }
-  .oferta { background: #fff; border-radius: var(--r-xl); overflow: hidden; display: flex; flex-direction: column; }
-  .oferta--azul { background: var(--azul); color: #fff; }
-  .oferta__foto { aspect-ratio: 16 / 8; overflow: hidden; }
-  .oferta__foto :global(img) { width: 100%; height: 100%; object-fit: cover; }
-  .oferta__cuerpo { padding: clamp(28px, 3.4vw, 56px); display: flex; flex-direction: column; gap: 22px; flex: 1; }
-  .oferta__cuerpo .eb { margin: 0; }
-  .oferta__t { font-size: clamp(26px, 2.4vw, 40px); line-height: 1.08; }
-  .oferta__precio { display: flex; align-items: baseline; gap: 12px; }
-  .oferta__precio span { font-size: clamp(64px, 7vw, 120px); line-height: 0.9; letter-spacing: -0.05em; }
-  .oferta__precio small { font-size: 16px; opacity: 0.85; }
-  .lista { display: grid; gap: 14px; }
-  .lista li { display: flex; gap: 12px; align-items: flex-start; line-height: 1.55; }
-  .lista :global(svg) { margin-top: 4px; color: var(--azul); }
-  .oferta--azul .lista :global(svg) { color: #fff; }
-  .oferta--azul .lista li { padding-bottom: 14px; border-bottom: 1px solid rgba(255, 255, 255, 0.25); }
-  .oferta__ue { width: min(440px, 100%); }
-  .oferta .acciones { margin-top: auto; }
-
   /* Opiniones */
   .nota { display: flex; align-items: center; gap: 18px; }
   .nota__n { font-size: clamp(64px, 6vw, 96px); line-height: 0.9; letter-spacing: -0.05em; }
@@ -406,11 +273,49 @@ const B = import.meta.env.BASE_URL;
   .op figcaption { margin-top: auto; padding-top: 8px; font-size: 15px; }
   .op figcaption span { display: block; color: var(--tinta-2); font-size: 14px; }
 
-  /* Logos: marquesina */
-  .logos { padding-block: 0 clamp(72px, 8vw, 128px); }
+  /* Logos: marquesina bajo el hero */
+  .logos { padding-block: clamp(48px, 5vw, 80px); border-bottom: 1px solid var(--linea-suave); }
   .logos > .eb { margin-bottom: 36px; }
   .colab { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
   .colab__pista { display: flex; align-items: center; gap: clamp(56px, 6vw, 112px); width: max-content; padding-right: clamp(56px, 6vw, 112px); }
   .colab__pista li { flex: 0 0 auto; height: 84px; display: flex; align-items: center; }
   .colab__pista img { height: calc(44px * var(--e)); width: auto; filter: grayscale(1); opacity: 0.65; }
+
+  /* Servicios: índice numerado. Al pasar el ratón, la fila se tiñe y aparece el trabajo */
+  .indice { border-top: 1px solid var(--linea); }
+  .indice li { border-bottom: 1px solid var(--linea); }
+  .fila { position: relative; width: 100%; display: grid; grid-template-columns: 72px minmax(0, 1.4fr) minmax(0, 1fr) 56px; align-items: center; gap: 24px; padding: clamp(22px, 2.4vw, 36px) 0; background: none; border: 0; text-align: left; cursor: pointer; color: var(--tinta); transition: padding 0.5s var(--ease); }
+  .fila__n { font-size: 14px; font-weight: 700; color: var(--azul); }
+  .fila__t { font-size: clamp(30px, 3.4vw, 60px); line-height: 1.02; transition: transform 0.5s var(--ease); }
+  .fila__subs { font-size: 15px; color: var(--tinta-2); }
+  .fila__flecha { justify-self: end; width: 56px; height: 56px; border-radius: 50%; border: 1px solid var(--linea); display: grid; place-items: center; transition: transform 0.4s var(--ease), background 0.3s, color 0.3s, border-color 0.3s; }
+  .fila__img { position: absolute; z-index: 2; right: 18%; top: 50%; width: clamp(220px, 20vw, 340px); aspect-ratio: 4 / 3; border-radius: var(--r-l); overflow: hidden; pointer-events: none; opacity: 0; transform: translate(0, -50%) rotate(-4deg) scale(0.85); transition: opacity 0.35s, transform 0.6s var(--ease); box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.45); }
+  .fila__img :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  @media (hover: hover) {
+    .fila:hover .fila__t { transform: translateX(14px); }
+    .fila:hover .fila__flecha { background: var(--azul); border-color: var(--azul); color: #fff; transform: rotate(45deg); }
+    .fila:hover .fila__img { opacity: 1; transform: translate(0, -50%) rotate(-4deg) scale(1); }
+    .fila:hover .fila__subs { opacity: 0; }
+    .fila__subs { transition: opacity 0.3s; }
+  }
+  @media (max-width: 900px) {
+    .fila { grid-template-columns: 40px minmax(0, 1fr) 44px; gap: 6px 14px; }
+    .fila__subs { grid-column: 2; grid-row: 2; font-size: 14px; }
+    .fila__flecha { grid-column: 3; grid-row: 1 / 3; width: 44px; height: 44px; }
+    .fila__img { display: none; }
+  }
+
+  /* Kit Digital: bloque azul propio */
+  .kit { background: var(--azul); color: #fff; border-radius: var(--r-xl); padding: clamp(32px, 5vw, 88px); display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 96px); align-items: center; }
+  .kit__ue { margin-top: clamp(28px, 3vw, 44px); background: #fff; border-radius: 999px; padding: 14px 24px; display: inline-flex; max-width: 100%; }
+  .kit__ue img { width: min(440px, 100%); }
+  .kit__opc { display: grid; gap: 12px; }
+  .kit__op { position: relative; display: grid; gap: 8px; text-align: left; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.25); border-radius: var(--r-m); padding: 26px 72px 26px 28px; color: #fff; cursor: pointer; transition: background 0.3s, color 0.3s; }
+  .kit__op b { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
+  .kit__op span { color: rgba(255, 255, 255, 0.82); font-size: 15px; line-height: 1.55; }
+  .kit__op :global(svg) { position: absolute; right: 26px; top: 28px; transition: transform 0.4s var(--ease); }
+  .kit__op:hover { background: #fff; color: var(--azul); }
+  .kit__op:hover span { color: var(--tinta-2); }
+  .kit__op:hover :global(svg) { transform: rotate(45deg); }
+  @media (max-width: 900px) { .kit { grid-template-columns: 1fr; } }
 </style>
