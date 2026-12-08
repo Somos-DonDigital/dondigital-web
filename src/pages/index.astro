@@ -2,7 +2,7 @@
 /**
  * Home de dondigital.es
  * Sistema de la web del Puerto de Benalmádena (GSAP + Lenis, SweetAlert2, píldoras, ancho amplio).
- * Orden: hero → logos → servicios (índice) → proyectos → opiniones → pie («¿Hablamos?»).
+ * Orden: hero → logos → servicios (índice) → opiniones → pie («¿Hablamos?»).
  * Title, description y JSON-LD mantienen los de la web actual (inventario del 27/11/2026).
  */
 import Base from '../layouts/Base.astro';
@@ -64,13 +64,6 @@ const servicios = [
   { t: 'Protección', e: 'de datos', subs: ['DPD certificado', 'Documentación RGPD', 'Desde 475 € al año'], s: 'Protección de datos (DPO)' },
 ];
 
-const proyectos = [
-  { img: 'py-arcoiris', alt: 'Tienda online de Creaciones Arcoíris en portátil y móvil', tipo: 'Tienda online', t: 'Creaciones Arcoíris', d: 'Tienda online de accesorios hechos a mano, con catálogo y pago integrado.' },
-  { img: 'py-rentmacon', alt: 'Web de Rentmacon en portátil y móvil', tipo: 'Marca, web y SEO', t: 'Rentmacon', d: 'Primeros en Google en alquiler de maquinaria en su zona.' },
-  { img: 'py-andalus', alt: 'Papelería con la identidad de Óptica Andalus', tipo: 'Identidad visual', t: 'Óptica Andalus', d: 'Logotipo, isotipo, paleta y todas sus aplicaciones.' },
-  { img: 'py-greennap', alt: 'Tienda online de Greennap en portátil y móvil', tipo: 'Tienda online y SEO', t: 'Greennap', d: 'Tienda online con mantenimiento, posicionamiento y mejoras continuas.' },
-  { img: 'py-ameller', alt: 'Papelería con el logotipo de Ameller', tipo: 'Logotipo', t: 'Ameller', d: 'Una marca con carácter propio.' },
-];
 
 
 const opiniones = [
@@ -151,35 +144,6 @@ const B = import.meta.env.BASE_URL;
     </div>
   </section>
 
-  <!-- PROYECTOS -->
-  <section class="sec sec--gris" id="proyectos" aria-labelledby="t-proy">
-    <div class="wrap">
-      <div class="carrusel" data-carrusel>
-        <div class="carrusel__cab" data-r>
-          <div>
-            <h2 id="t-proy" class="h2">Así trabajamos. <em>Proyectos reales.</em></h2>
-          </div>
-          <div class="carrusel__flechas">
-            <button type="button" class="carrusel__btn" data-dir="-1" aria-label="Anterior"><Icono n="izq" grosor={2} /></button>
-            <button type="button" class="carrusel__btn" data-dir="1" aria-label="Siguiente"><Icono n="der" grosor={2} /></button>
-          </div>
-        </div>
-        <div class="carrusel__pista" role="region" aria-label="Proyectos" tabindex="0">
-          {proyectos.map((p) => (
-            <article class="tarjeta zoom proy" data-r>
-              <div class="tarjeta__foto"><Foto src={p.img} w={1600} h={1200} alt={p.alt} /></div>
-              <div class="tarjeta__cuerpo">
-                <p class="proy__tipo">{p.tipo}</p>
-                <h3 class="h3">{p.t}</h3>
-                <p class="tarjeta__texto">{p.d}</p>
-              </div>
-            </article>
-          ))}
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- OPINIONES (texto real de Google) -->
   <section class="sec" id="opiniones" aria-labelledby="t-op">
     <div class="wrap">
@@ -227,19 +191,6 @@ const B = import.meta.env.BASE_URL;
     .hero :global(.hero__img) { max-height: 420px; margin-inline: auto; }
     .hero__cont { padding-top: 120px; padding-bottom: 0; }
   }
-
-  /* Proyectos: carrusel */
-  .carrusel__cab { display: flex; flex-wrap: wrap; gap: 28px; justify-content: space-between; align-items: flex-end; margin-bottom: clamp(36px, 3.5vw, 48px); }
-  .carrusel__flechas { display: flex; gap: 10px; }
-  .carrusel__btn { width: 56px; height: 56px; border-radius: 50%; border: 0; background: var(--oscuro); color: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: opacity 0.3s, transform 0.3s, background 0.3s; }
-  .carrusel__btn:hover { transform: scale(1.06); background: var(--azul); }
-  .carrusel__btn:disabled { opacity: 0.25; cursor: default; transform: none; background: var(--oscuro); }
-  .carrusel__pista { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 2 * 24px) / 2.4); gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 12px; margin: -12px; }
-  .carrusel__pista::-webkit-scrollbar { display: none; }
-  .carrusel__pista > :global(*) { scroll-snap-align: start; }
-  .proy .tarjeta__foto { aspect-ratio: 4 / 3; }
-  @media (max-width: 1100px) { .carrusel__pista { grid-auto-columns: calc((100% - 2 * 24px) / 2.3); } }
-  @media (max-width: 700px) { .carrusel__pista { grid-auto-columns: 82%; gap: 16px; } }
 
   /* Opiniones */
   .nota { display: flex; align-items: center; gap: 18px; }
