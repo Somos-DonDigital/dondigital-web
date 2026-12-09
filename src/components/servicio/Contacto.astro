@@ -8,7 +8,7 @@
  */
 import Formulario from '../Formulario.astro';
 import { EMPRESA } from '../../data/empresa.js';
-interface Props { h2: string; p: string; origen: string; formulario?: string }
+interface Props { h2: string; p: string; origen: string; formulario?: string; blanco?: boolean }
 const { h2, p, origen, formulario = '' } = Astro.props;
 /** Vías directas: [etiqueta, texto, enlace] */
 const vias = [
@@ -18,7 +18,7 @@ const vias = [
   ['Horario', EMPRESA.horarioVisible, ''],
 ];
 ---
-<section class="sec sec--gris" id="te-llamamos">
+<section class:list={['sec', !Astro.props.blanco && 'sec--gris']} id="te-llamamos">
   <div class="wrap grid grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] items-start gap-[clamp(32px,5vw,96px)] max-xl:grid-cols-1">
     <div data-r>
       <h2 class="h2" set:html={h2} />

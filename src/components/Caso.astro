@@ -5,6 +5,7 @@
  *
  * Cabecera con ficha (servicios del proyecto en píldoras) y el relato en bloques:
  *   { h } subtítulo · { p } párrafo · { img, alt } imagen · { b, h } botón a la web del cliente
+ *   { galeria: [urls] } fotos del proyecto a todo el ancho (la primera grande, el resto de dos en dos)
  * Datos en src/data/paginas/<slug>.json (tipo "caso").
  */
 import Icono from './Icono.astro';
@@ -12,6 +13,9 @@ import { EMPRESA } from '../data/empresa.js';
 import { img } from '../lib/contenido.js';
 interface Props { p: any }
 const { p } = Astro.props;
+const nombre = p.h1.replace(/<[^>]+>/g, '');
+/** Columna de lectura para el texto; las galerías usan todo el ancho */
+const col = 'mx-auto w-full max-w-[860px]';
 ---
 <section class="phero">
   <div class="wrap">
@@ -26,16 +30,28 @@ const { p } = Astro.props;
 </section>
 
 <section class="sec">
-  {/* Columna de lectura de 860 px */}
-  <div class="wrap grid max-w-[calc(860px+2*var(--margen))] gap-5">
+  <div class="wrap grid gap-5">
     {p.cuerpo.map((b: any) =>
-      b.b ? <p><a class="btn btn--linea" href={b.h} target="_blank" rel="noopener">{b.b} <Icono n="diagonal" t={16} /></a></p>
-      : b.h ? <h2 class="h2 mt-8 text-[clamp(26px,2.4vw,40px)]" data-r>{b.h}</h2>
-      : b.p ? <p class="text-[18px] leading-[1.7] text-prosa" data-r set:html={b.p} />
-      : b.img ? <figure class="my-4 overflow-hidden rounded-l" data-a="foto"><img src={img(b.img)} alt={b.alt} loading="lazy" /></figure>
+      b.galeria ? (
+        <div class="my-[clamp(24px,3vw,48px)] grid grid-cols-2 gap-[clamp(12px,1.4vw,20px)] max-md:grid-cols-1">
+          {b.galeria.map((u: string, i: number) => {
+            const ancha = i === 0 || (i === b.galeria.length - 1 && (b.galeria.length - 1) % 2 === 1);
+            const svg = u.endsWith('.svg');
+            return (
+              <figure class:list={['overflow-hidden rounded-l bg-gris', ancha ? 'col-span-full' : 'aspect-[4/3]', svg && 'grid place-items-center p-[6%]']} data-a="foto">
+                <img class:list={['w-full', svg ? 'max-h-[440px] object-contain' : ancha ? 'h-auto max-h-[680px] object-cover' : 'size-full object-cover']} src={img(u)} alt={`${nombre}: proyecto de DonDigital`} loading="lazy" decoding="async" />
+              </figure>
+            );
+          })}
+        </div>
+      )
+      : b.b ? <p class={col}><a class="btn btn--linea" href={b.h} target="_blank" rel="noopener">{b.b} <Icono n="diagonal" t={16} /></a></p>
+      : b.h ? <h2 class={`h2 mt-8 text-[clamp(26px,2.4vw,40px)] ${col}`} data-r>{b.h}</h2>
+      : b.p ? <p class={`text-[18px] leading-[1.7] text-prosa ${col}`} data-r set:html={b.p} />
+      : b.img ? <figure class={`my-4 overflow-hidden rounded-l ${col}`} data-a="foto"><img src={img(b.img)} alt={b.alt} loading="lazy" /></figure>
       : null)}
 
-    <div class="cta-fin" data-r>
+    <div class={`cta-fin ${col}`} data-r>
       <button class="btn btn--azul" type="button" data-accion="presupuesto">Quiero un proyecto así <Icono n="flecha" t={18} grosor={2} /></button>
       <span>o llámanos al <a class="tel" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
     </div>

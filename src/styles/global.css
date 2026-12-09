@@ -154,7 +154,7 @@
   /* Titulares: seminegra apretada. Dentro, <em> no es cursiva: pinta la segunda parte en gris */
   .d, .h1, .h2, .h3 { font-weight: 600; }
   .d { letter-spacing: -0.022em; }
-  .h1 { letter-spacing: -0.03em; font-size: clamp(44px, 6.2vw, 90px); line-height: 1; }
+  .h1 { letter-spacing: -0.03em; font-size: clamp(40px, 5.2vw, 76px); line-height: 1; }
   .h2 { letter-spacing: -0.026em; font-size: clamp(32px, 3.8vw, 56px); line-height: 1.04; }
   .h3 { letter-spacing: -0.02em; font-size: clamp(21px, 1.8vw, 26px); line-height: 1.18; }
   :is(.d, .h1, .h2, .h3) em { font-style: normal; color: var(--color-tinta-2); }

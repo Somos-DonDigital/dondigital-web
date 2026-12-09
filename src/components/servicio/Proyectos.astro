@@ -1,11 +1,12 @@
 ---
 /**
  * Proyectos hechos para el servicio, como índice de filas (mismo sistema que el
- * índice de servicios de la home, sin imágenes). Si el cliente tiene caso de
- * éxito, la fila enlaza a él.
- * items: [{ c: cliente, tipo: sector, s: servicios, href }]
+ * índice de servicios de la home) con la foto del proyecto. Si el cliente tiene
+ * caso de éxito, la fila enlaza a él.
+ * items: [{ c: cliente, tipo: sector, s: servicios, href, img }]
  */
 import Icono from '../Icono.astro';
+import { img } from '../../lib/contenido.js';
 interface Props { items: any[] }
 const { items } = Astro.props;
 ---
@@ -14,13 +15,16 @@ const { items } = Astro.props;
     const Etiqueta = p.href ? 'a' : 'div';
     return (
       <li class="border-b border-linea" data-r>
-        <Etiqueta class="group grid grid-cols-[56px_minmax(0,1.1fr)_minmax(0,1fr)_44px] items-center gap-6 py-[clamp(18px,1.8vw,28px)] max-lg:grid-cols-[36px_minmax(0,1fr)_36px] max-lg:gap-x-3 max-lg:gap-y-1" href={p.href || undefined}>
-          <span class="text-[14px] font-bold text-azul tabular-nums">{String(i + 1).padStart(2, '0')}</span>
+        <Etiqueta class="group grid grid-cols-[40px_clamp(120px,12vw,168px)_minmax(0,1.1fr)_minmax(0,1fr)_44px] items-center gap-6 py-[clamp(18px,1.8vw,28px)] max-lg:grid-cols-[88px_minmax(0,1fr)_36px] max-lg:gap-x-3 max-lg:gap-y-1" href={p.href || undefined}>
+          <span class="text-[14px] font-bold text-azul tabular-nums max-lg:hidden">{String(i + 1).padStart(2, '0')}</span>
+          <span class="block aspect-[4/3] overflow-hidden rounded-m bg-gris max-lg:row-span-2">
+            {p.img && <img class="size-full object-cover transition-transform duration-500 group-hover:scale-105" src={img(p.img)} alt={`Proyecto ${p.c} de DonDigital`} width="336" height="252" loading="lazy" decoding="async" />}
+          </span>
           <span>
             <span class="d block text-[clamp(22px,2vw,32px)] leading-[1.1] transition-colors group-hover:text-azul">{p.c}</span>
             <span class="mt-1 block text-[14px] text-tinta-2">{p.tipo}</span>
           </span>
-          <span class="text-[15px] text-tinta-2 max-lg:col-start-2 max-lg:row-start-2">{p.s}</span>
+          <span class="text-[15px] text-tinta-2 max-lg:col-start-2 max-lg:row-start-2 max-lg:text-[14px]">{p.s}</span>
           {p.href
             ? <span class="grid size-11 place-items-center justify-self-end rounded-full border border-linea transition-[transform,background-color,color] duration-300 group-hover:rotate-45 group-hover:bg-azul group-hover:text-white max-lg:col-start-3 max-lg:row-span-2 max-lg:row-start-1 max-lg:size-9"><Icono n="diagonal" t={18} /></span>
             : <span />}

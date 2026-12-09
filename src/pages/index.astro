@@ -13,6 +13,7 @@ import Foto from '../components/Foto.astro';
 import Opiniones from '../components/Opiniones.astro';
 import Formulario from '../components/Formulario.astro';
 import { EMPRESA } from '../data/empresa.js';
+import { img } from '../lib/contenido.js';
 
 /* --- SEO ------------------------------------------------------------------ */
 const title = 'Agencia de marketing digital, web e informática | DonDigital';
@@ -74,6 +75,16 @@ const logos = [
 ] as const;
 
 const B = import.meta.env.BASE_URL;
+
+/** Proyectos de la home: [cliente, qué hicimos, foto, caso] */
+const proyectos = [
+  ['Rentmacon', 'Naming, branding, web y SEO', '/wp-content/uploads/2026/10/proyecto-rentmacon-dondigital.webp', 'rentmacon/'],
+  ['Greennap CBD', 'Branding, packaging y tienda online', '/wp-content/uploads/2026/10/proyecto-greennap-cbd-dondigital.webp', 'greennap-cbd/'],
+  ['Luciano Buscemi', 'Web, SEO y blog para un abogado', '/wp-content/uploads/2026/10/buscemi-home-escritorio.avif', 'luciano-buscemi/'],
+  ['Joyería Natalia', 'Diseño web y SEO', '/wp-content/uploads/2026/10/proyecto-joyeria-natalia-dondigital.webp', 'joyeria-natalia/'],
+  ['Federación de Pádel de Ceuta', 'Identidad, web e inscripciones online', '/wp-content/uploads/2026/10/proyecto-identidad-visual-federacion-padel-ceuta-dondigital.webp', ''],
+  ['Obimasa', 'Web, fotografía y vídeo', '/wp-content/uploads/2026/10/proyecto-obimasa-dondigital.webp', 'obimasa/'],
+];
 /* Logo oficial de ThreatDown (sacado de threatdown.com y recortado al contenido) */
 const logoThreatdown = `${B}img/partners/threatdown.webp`;
 const nota = `${EMPRESA.resenas.total} opiniones en Google`;
@@ -156,6 +167,41 @@ const mascaraCinta = '[mask-image:linear-gradient(90deg,transparent,#000_6%,#000
       </div>
       <div class="cta-fin" data-r>
         <button class="btn btn--azul" type="button" data-accion="presupuesto">Pide presupuesto <Icono n="flecha" t={18} grosor={2} /></button>
+        <span>o llámanos al <a class="tel" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+      </div>
+    </div>
+  </section>
+
+  {/* PROYECTOS: trabajos reales con foto, enlazados a su caso */}
+  <section class="sec sec--gris" id="proyectos" aria-labelledby="t-proyectos">
+    <div class="wrap">
+      <div class="cabeza" data-r>
+        <div class="cabeza__titulo"><h2 id="t-proyectos" class="h2">Proyectos que ya <em>trabajan para sus clientes.</em></h2></div>
+        <div class="cabeza__lateral"><p class="lead">Marcas, webs y tiendas que hemos diseñado y seguimos llevando.</p></div>
+      </div>
+      <ul class="carril grid grid-cols-3 gap-x-[clamp(16px,2vw,28px)] gap-y-[clamp(32px,3.4vw,48px)]">
+        {proyectos.map(([c, d, f, u]) => {
+          const E = u ? 'a' : 'div';
+          return (
+            <li data-r>
+              <E class="group block" href={u ? `${B}${u}` : undefined}>
+                <span class="block aspect-[4/3] overflow-hidden rounded-l bg-white">
+                  <img class="size-full object-cover transition-transform duration-700 ease-dd group-hover:scale-[1.04]" src={img(f)} alt={`Proyecto ${c} de DonDigital`} width="800" height="600" loading="lazy" decoding="async" />
+                </span>
+                <span class="mt-4 flex items-start justify-between gap-4">
+                  <span>
+                    <span class="block text-[clamp(18px,1.5vw,21px)] font-semibold tracking-[-0.01em]">{c}</span>
+                    <span class="mt-1 block text-[15px] text-tinta-2">{d}</span>
+                  </span>
+                  {u && <span class="mt-0.5 grid size-9 flex-none place-items-center rounded-full border border-linea transition-[transform,background-color,color] duration-300 group-hover:rotate-45 group-hover:border-azul group-hover:bg-azul group-hover:text-white"><Icono n="diagonal" t={16} /></span>}
+                </span>
+              </E>
+            </li>
+          );
+        })}
+      </ul>
+      <div class="cta-fin" data-r>
+        <button class="btn btn--azul" type="button" data-accion="presupuesto">Quiero un proyecto así <Icono n="flecha" t={18} grosor={2} /></button>
         <span>o llámanos al <a class="tel" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
       </div>
     </div>

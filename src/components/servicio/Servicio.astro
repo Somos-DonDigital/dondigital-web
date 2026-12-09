@@ -59,12 +59,16 @@ const servicio = SERVICIO_POR_URL.find(([r]) => r.test(p.u))?.[1] ?? '';
 const tiene = (s: any, tipo: string) => s.bloques.some((b: any) => b.tipo === tipo);
 /** Las secciones de preguntas van en dos columnas: titular a la izquierda y acordeón a la derecha */
 const esFaq = (s: any) => tiene(s, 'faq');
+/** Dos secciones seguidas con el mismo fondo se leen como una sola: la segunda pasa a blanco */
+const fondos: string[] = [];
+p.secciones.forEach((s: any, i: number) => fondos.push(i > 0 && s.fondo && s.fondo === fondos[i - 1] ? '' : s.fondo));
 ---
 <Hero h={p.hero} />
 
-{p.secciones.map((s: any) => {
-  const azul = s.fondo === 'azul';
-  const gris = s.fondo === 'gris';
+{p.secciones.map((s: any, i: number) => {
+  const fondo = fondos[i];
+  const azul = fondo === 'azul';
+  const gris = fondo === 'gris';
   const opiniones = tiene(s, 'opiniones');
   const llamamos = /llam/i.test(s.cta);
   return (
@@ -114,4 +118,4 @@ const esFaq = (s: any) => tiene(s, 'faq');
   );
 })}
 
-<Contacto h2={p.contacto.h2} p={p.contacto.p} origen={p.u} formulario={p.contacto.formulario} />
+<Contacto h2={p.contacto.h2} p={p.contacto.p} origen={p.u} formulario={p.contacto.formulario} blanco={fondos[fondos.length - 1] === 'gris'} />

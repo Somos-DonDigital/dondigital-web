@@ -68,7 +68,7 @@ Además de lo que inviertes en anuncios, hay que diseñar las campañas, crear l
 
 Pregunta siempre si la inversión se paga directamente a la plataforma con tu tarjeta o si la agencia la factura. Lo más transparente es que la cuenta publicitaria sea tuya y pagues los anuncios a Meta o TikTok sin intermediarios.
 
-En DonDigital la inversión la pagas tú directamente a la plataforma y la gestión va con precio cerrado por escrito, sin IVA. Si además necesitas contenido, grabamos los vídeos en tu negocio: lo contamos en [cuánto cuesta un vídeo para redes sociales](/cuanto-cuesta-un-video-para-redes-sociales/).
+En DonDigital la inversión la pagas tú directamente a la plataforma y la gestión va con precio cerrado, sin IVA, y te la presentamos en directo. Si además necesitas contenido, grabamos los vídeos en tu negocio: lo contamos en [cuánto cuesta un vídeo para redes sociales](/cuanto-cuesta-un-video-para-redes-sociales/).
 ## Costes que no ves en el anuncio {#costes-ocultos}
 - **Los anuncios en sí:** fotos, vídeos y textos. Un anuncio malo encarece cada clic.
 - **La medición:** píxel de Meta, eventos de formulario, llamadas y WhatsApp. Sin medición no sabes qué funciona.
