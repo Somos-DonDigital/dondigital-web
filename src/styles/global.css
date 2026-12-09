@@ -321,6 +321,8 @@
 .prosa a { color: var(--color-azul); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .prosa strong { font-weight: 650; color: var(--color-tinta); }
 .prosa img { border-radius: var(--radius-l); width: 100%; }
+/* Sellos y logos dentro del texto (marca AEPD-DPD): tamaño de sello, no de foto */
+.prosa img[src*='marca-esquema'] { width: 140px; border-radius: 0; }
 .prosa table { width: 100%; border-collapse: collapse; font-size: 16px; display: block; overflow-x: auto; }
 .prosa :is(th, td) { padding: 12px 14px; border-bottom: 1px solid var(--color-linea); text-align: left; vertical-align: top; }
 .prosa th { font-weight: 700; background: var(--color-gris); }
