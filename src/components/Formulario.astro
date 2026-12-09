@@ -26,18 +26,24 @@ const TRAMOS = ['1 a 5', '6 a 25', '26 a 100', 'Más de 100'];
 const B = import.meta.env.BASE_URL;
 
 /** Píldora seleccionable (radio o casilla oculta + etiqueta visible) */
-const pildora = 'inline-flex h-11 cursor-pointer items-center rounded-full border border-linea px-[18px] text-[14px] font-semibold transition-all duration-200 peer-checked:border-azul peer-checked:bg-azul peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-azul';
+const pildora = 'inline-flex h-11 cursor-pointer items-center rounded-full border border-transparent bg-[#f2f4f8] px-[18px] text-[14px] font-semibold transition-all duration-200 peer-checked:border-azul peer-checked:bg-azul peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-azul';
 /** Grupo de píldoras con su título */
 const grupo = 'm-0 flex flex-wrap gap-2.5 border-0 p-0';
 const leyenda = 'mb-2.5 text-[14px] font-bold';
 ---
 <form class="grid gap-[18px] rounded-xl bg-white p-[clamp(24px,3.4vw,48px)]" id={id} data-formulario={origen} novalidate>
+  {equipos && (
+    <div class="mb-2 border-b border-linea pb-6">
+      <p class="text-[clamp(22px,1.9vw,28px)] leading-tight font-semibold tracking-[-0.02em]">Pide tu presupuesto de antivirus</p>
+      <p class="mt-2 text-[15px] text-tinta-2">Te llamamos, revisamos tus equipos y te presentamos la propuesta con las licencias que necesitas.</p>
+    </div>
+  )}
   {/* Datos de contacto en dos columnas (una en móvil) */}
   <div class="grid grid-cols-2 gap-x-[18px] gap-y-4 max-md:grid-cols-1">
-    <div class:list={['campo', corto && 'col-span-full']}><label for={`${id}-n`}>Nombre*</label><input id={`${id}-n`} name="nombre" autocomplete="name" required /></div>
-    {equipos && <div class="campo"><label for={`${id}-em`}>Empresa*</label><input id={`${id}-em`} name="marca" autocomplete="organization" required /></div>}
-    <div class="campo"><label for={`${id}-e`}>Correo electrónico*</label><input id={`${id}-e`} name="email" type="email" autocomplete="email" required /></div>
-    <div class="campo"><label for={`${id}-t`}>Teléfono*</label><input id={`${id}-t`} name="tel" type="tel" autocomplete="tel" required /></div>
+    <div class:list={['campo', corto && 'col-span-full']}><label for={`${id}-n`}>Nombre*</label><input id={`${id}-n`} name="nombre" autocomplete="name" placeholder={equipos ? 'Tu nombre' : undefined} required /></div>
+    {equipos && <div class="campo"><label for={`${id}-em`}>Empresa*</label><input id={`${id}-em`} name="marca" autocomplete="organization" placeholder="Nombre de tu empresa" required /></div>}
+    <div class="campo"><label for={`${id}-e`}>Correo electrónico*</label><input id={`${id}-e`} name="email" type="email" autocomplete="email" placeholder={equipos ? 'tu@empresa.com' : undefined} required /></div>
+    <div class="campo"><label for={`${id}-t`}>Teléfono*</label><input id={`${id}-t`} name="tel" type="tel" autocomplete="tel" placeholder={equipos ? '600 000 000' : undefined} required /></div>
     {corto || equipos ? null : servicio
       ? <div class="campo"><label for={`${id}-s`}>Servicio que te interesa*</label><input id={`${id}-s`} name="servicio" required /></div>
       : <div class="campo"><label for={`${id}-m`}>Nombre de tu marca*</label><input id={`${id}-m`} name="marca" autocomplete="organization" required /></div>}

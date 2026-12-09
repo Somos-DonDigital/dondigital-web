@@ -104,3 +104,4 @@
 - Home servicios: tres categorías como la web actual (Web y marca, Marketing, Tecnología), 9 servicios con icono y enlace, sin mayúsculas, «Protección de datos (DPO)», efecto azul al pasar. Menú: DPO sin «externo».
 - Pie: bloque «¿Hablamos? →» + «Si buscas un proveedor, hay muchos. Si buscas un socio digital, hablemos.» como la web actual; ambos abren el presupuesto.
 - Pie rehecho con la estructura de la web actual (¿Hablamos?, texto, botones, 12 servicios numerados en 3 columnas, contacto/redes/legales, datos registrales y sello AEPD-DPD) y el logo DonDigital grande abajo. «Digitalización y Odoo» → «Digitalización de empresas». Añadidos LinkedIn y ¿Cuál es mi IP?.
+- Formularios con campos rellenos en gris claro; el de antivirus con cabecera «Pide tu presupuesto de antivirus» y ejemplos en los campos. Caja del DPO en azul con texto blanco.
