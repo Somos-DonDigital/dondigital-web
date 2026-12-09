@@ -108,3 +108,4 @@
 - Vista previa en GitHub Pages: las imágenes de /wp-content se descargan en la compilación y se sirven desde la propia previa (scripts/imagenes-pages.mjs).
 - Páginas de servicio: aire bajo la imagen de cabecera antes de la siguiente sección.
 - Política de privacidad: la marca AEPD-DPD a tamaño de sello (140 px).
+- Ancho: contenido de 1160 px como el lienzo de 1440 px de Belén (antes hasta 1840 px); h1 máx. 90 px y h2 máx. 56 px; la bombilla del hero se ancla al contenido.

@@ -71,7 +71,7 @@
 
 /* 2. MEDIDAS FLUIDAS ====================================================== */
 :root {
-  --ancho: 1840px;                          /* ancho máximo del contenido */
+  --ancho: calc(1160px + 2 * var(--margen)); /* contenido de 1160 px, como el lienzo de 1440 px de Belén (140 px a cada lado) */
   --margen: clamp(20px, 4.2vw, 96px);       /* margen lateral */
   --sec: clamp(64px, 9vw, 144px);           /* aire vertical de cada sección */
   --marco: clamp(20px, 2.4vw, 36px);        /* radio inferior de la tarjeta blanca del contenido */
@@ -154,8 +154,8 @@
   /* Titulares: seminegra apretada. Dentro, <em> no es cursiva: pinta la segunda parte en gris */
   .d, .h1, .h2, .h3 { font-weight: 600; }
   .d { letter-spacing: -0.022em; }
-  .h1 { letter-spacing: -0.03em; font-size: clamp(44px, 6.2vw, 118px); line-height: 1; }
-  .h2 { letter-spacing: -0.026em; font-size: clamp(32px, 3.8vw, 68px); line-height: 1.04; }
+  .h1 { letter-spacing: -0.03em; font-size: clamp(44px, 6.2vw, 90px); line-height: 1; }
+  .h2 { letter-spacing: -0.026em; font-size: clamp(32px, 3.8vw, 56px); line-height: 1.04; }
   .h3 { letter-spacing: -0.02em; font-size: clamp(21px, 1.8vw, 26px); line-height: 1.18; }
   :is(.d, .h1, .h2, .h3) em { font-style: normal; color: var(--color-tinta-2); }
   .sobre-azul :is(.d, .h1, .h2, .h3) em { color: rgb(255 255 255 / 0.66); }
