@@ -22,6 +22,7 @@ jobs:
       - run: npm ci
       - run: npm run build:pages
       - run: rm -f dist/.htaccess   # solo sirve en LucusHost
+      - run: node scripts/imagenes-pages.mjs   # imágenes servidas desde la propia vista previa
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
   deploy:
