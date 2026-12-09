@@ -106,3 +106,4 @@
 - Pie rehecho con la estructura de la web actual (¿Hablamos?, texto, botones, 12 servicios numerados en 3 columnas, contacto/redes/legales, datos registrales y sello AEPD-DPD) y el logo DonDigital grande abajo. «Digitalización y Odoo» → «Digitalización de empresas». Añadidos LinkedIn y ¿Cuál es mi IP?.
 - Formularios con campos rellenos en gris claro; el de antivirus con cabecera «Pide tu presupuesto de antivirus» y ejemplos en los campos. Caja del DPO en azul con texto blanco.
 - Vista previa en GitHub Pages: las imágenes de /wp-content se descargan en la compilación y se sirven desde la propia previa (scripts/imagenes-pages.mjs).
+- Páginas de servicio: aire bajo la imagen de cabecera antes de la siguiente sección.

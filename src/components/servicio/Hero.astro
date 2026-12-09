@@ -21,7 +21,7 @@ const { h } = Astro.props;
 const segundo = h.botones.find((b: any) => b.h !== '#te-llamamos');
 const chip = 'absolute z-10 max-w-[300px] rounded-[18px] px-4 py-3 text-[15px] leading-[1.4] shadow-[0_12px_40px_rgb(0_0_0/0.12)]';
 ---
-<section class:list={['pt-[var(--alto-hero)]', !h.img && 'pb-[clamp(56px,6vw,96px)]']}>
+<section class="pt-[var(--alto-hero)] pb-[clamp(56px,6vw,96px)]">
   <div class="wrap">
     <div class="grid grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] items-end gap-x-[clamp(32px,5vw,96px)] gap-y-7 max-lg:grid-cols-1">
       <h1 class="h1 h1-pagina" data-a="aparece" set:html={h.h1} />
