@@ -110,3 +110,4 @@
 - Política de privacidad: la marca AEPD-DPD a tamaño de sello (140 px).
 - Ancho: contenido de 1160 px como el lienzo de 1440 px de Belén (antes hasta 1840 px); h1 máx. 90 px y h2 máx. 56 px; la bombilla del hero se ancla al contenido.
 - Revisión general tras el ancho de 1160: h1 máx. 76 px; casos de proyecto con sus galerías de fotos (sacadas de la web actual); filas de proyectos con miniatura; sección «Proyectos» con fotos en la home (carril en móvil); dos secciones seguidas del mismo color pasan la segunda a blanco; formulario de contacto en blanco con borde cuando la sección anterior es gris; «por escrito» → «en directo» en calculadora, presupuesto de tienda y blog.
+- Estilo «fino», como los documentos corporativos (mandato SEPA): títulos y botones en peso 500, campos de formulario con línea inferior en vez de caja gris, etiquetas en peso medio, píldoras con borde fino y esquinas más contenidas (8–20 px).
