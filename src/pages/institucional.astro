@@ -19,6 +19,8 @@ import Foto from '../components/Foto.astro';
 const B = import.meta.env.BASE_URL;
 const u = (r: string) => `${B}${r.replace(/^\//, '')}`;
 const r = (n: string) => `${B}img/inst/${n}.webp`;
+/** Fotos de Unsplash (licencia Unsplash, uso comercial libre). Antes de publicar en LucusHost se descargan y se sirven desde la web. */
+const us = (id: string, w = 2400) => `https://images.unsplash.com/${id}?w=${w}&q=80&auto=format&fit=crop`;
 
 /** Los 12 servicios, con su área */
 const servicios = [
@@ -94,7 +96,7 @@ const logos = [
   {/* SERVICIOS: foto a sangre y, montada sobre ella, la rejilla de servicios (como Var Group) */}
   <section class="inst-serv" aria-labelledby="t-serv">
     <div class="wrap"><h2 id="t-serv" class="inst-h2">Todo lo digital de tu empresa, en un solo equipo.</h2></div>
-    <div class="inst-serv__foto" aria-hidden="true"><img src={r('hero')} alt="" width="2880" height="1440" loading="lazy" /></div>
+    <div class="inst-serv__foto" aria-hidden="true"><img src={us('photo-1623479322729-28b25c16b011')} alt="" width="2400" height="1600" loading="lazy" /></div>
     <div class="wrap">
       <ul class="inst-serv__rejilla">
         {servicios.map(([t, a, h]) => (
@@ -147,7 +149,7 @@ const logos = [
       </div>
     </div>
     <div class="inst-empresa__img">
-      <img src={r('area-seguridad')} alt="" width="1800" height="1200" loading="lazy" />
+      <img src={us('photo-1758873268695-1b55590e507a', 1600)} alt="Equipo trabajando junto a una pantalla en una oficina" width="1600" height="1067" loading="lazy" />
     </div>
   </section>
 
@@ -190,7 +192,7 @@ const logos = [
   /* SERVICIOS: foto a sangre + rejilla blanca montada encima */
   .inst-serv { padding-bottom: clamp(88px, 10vw, 160px); }
   .inst-serv__foto { margin-top: clamp(40px, 4.5vw, 64px); height: clamp(320px, 38vw, 560px); background: #071431; }
-  .inst-serv__foto img { width: 100%; height: 100%; object-fit: cover; }
+  .inst-serv__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
   .inst-serv__rejilla { position: relative; margin-top: clamp(-200px, -12vw, -96px); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--color-linea); gap: 1px; border: 1px solid var(--color-linea); }
   .inst-serv__rejilla a { display: flex; flex-direction: column; gap: 6px; min-height: clamp(150px, 12vw, 184px); padding: clamp(18px, 1.6vw, 26px); background: #fff; position: relative; transition: background-color 0.3s, color 0.3s; }
   .inst-serv__area { font-size: 13px; color: var(--color-tinta-2); transition: color 0.3s; }
