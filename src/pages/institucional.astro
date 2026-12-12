@@ -1,13 +1,14 @@
 ---
 /**
- * PROPUESTA (vista previa): home institucional, segunda versión.
+ * PROPUESTA (vista previa): home institucional, tercera versión.
  *
- * Dirección: el isotipo de DonDigital (› / ›) es el elemento gráfico de toda la
- * página. La barra inclinada del logo se convierte en la máscara de las fotos
- * (paralelogramo con la misma inclinación) y las fotos van en bitono azul
- * marino / blanco, para que cualquier imagen parezca de la marca. Todo lo demás
- * es sobrio: tipografía en peso ligero, sin tarjetas, sin franjas de iconos y
- * sin acentos de color dentro de los titulares.
+ * Referencia de ritmo: vargroup.es. Las imágenes van a sangre (de borde a
+ * borde de la pantalla, sin esquinas ni marcos) y los anchos alternan:
+ *   hero a pantalla completa → frase estrecha → bloque partido que llega al
+ *   borde → texto en columna → bloque partido azul + imagen con caja encima.
+ * Las imágenes son renders propios en los azules de la marca (public/img/inst,
+ * generados con /home/claude/renders/gen.py). Las fotos de equipo de Fran
+ * sustituirán a las de personas cuando estén.
  */
 import Base from '../layouts/Base.astro';
 import Opiniones from '../components/Opiniones.astro';
@@ -16,36 +17,31 @@ import { img } from '../lib/contenido.js';
 
 const B = import.meta.env.BASE_URL;
 const u = (r: string) => `${B}${r.replace(/^\//, '')}`;
+const r = (n: string) => `${B}img/inst/${n}.webp`;
 
-/** Áreas (no son una secuencia: sin numerar) */
 const areas = [
   {
-    id: 'tecnologia', t: 'Tecnología y soporte',
+    id: 'tecnologia', t: 'Tecnología y soporte', f: 'area-tecnologia',
     d: 'Equipos, servidores, redes y correo funcionando, con un técnico que responde cuando lo necesitas.',
-    f: '/wp-content/uploads/2026/11/mantenimiento-web-empresa.webp',
     l: [['Soporte informático para empresas', '/servicios-informaticos/'], ['Mantenimiento web y WordPress', '/mantenimiento-web/'], ['Inteligencia artificial para empresas', '/inteligencia-artificial-para-empresas/']],
   },
   {
-    id: 'seguridad', t: 'Seguridad y cumplimiento',
+    id: 'seguridad', t: 'Seguridad y cumplimiento', f: 'area-seguridad',
     d: 'Protegemos los equipos y los datos de tu empresa y te dejamos en regla con el RGPD.',
-    f: '/wp-content/uploads/2026/11/delegado-proteccion-datos-externo.webp',
     l: [['Ciberseguridad para empresas', '/ciberseguridad-para-empresas/'], ['Antivirus ThreatDown', '/threatdown/'], ['Delegado de Protección de Datos', '/delegado-proteccion-datos/']],
   },
   {
-    id: 'digitalizacion', t: 'Digitalización',
+    id: 'digitalizacion', t: 'Digitalización', f: 'area-digitalizacion',
     d: 'Procesos, herramientas y datos ordenados para que tu equipo trabaje mejor y con menos papel.',
-    f: '/wp-content/uploads/2026/11/publicidad-negocio-local.webp',
     l: [['Digitalización de empresas', '/digitalizacion-de-empresas/'], ['Kit Digital', '/kit-digital/'], ['Agente digitalizador', '/agente-digitalizador/']],
   },
   {
-    id: 'marca', t: 'Marca y presencia digital',
+    id: 'marca', t: 'Marca y presencia digital', f: 'area-marca',
     d: 'Identidad, web y marketing para que tu empresa se vea como lo que es y la encuentren quienes la buscan.',
-    f: '/wp-content/uploads/2026/06/Encabezado_Servicio_Diseno_Web_DonDigital-scaled.webp',
     l: [['Diseño web y tiendas online', '/servicios/diseno-web/'], ['Branding e identidad visual', '/branding-e-identidad-de-marca/'], ['SEO y marketing digital', '/marketing-digital/']],
   },
 ];
 
-/** Método: sí es una secuencia */
 const metodo = [
   ['Conocemos tu empresa', 'Una primera reunión para ver tus sistemas, tus procesos y lo que quieres conseguir.'],
   ['Te presentamos el plan', 'En directo, con prioridades, plazos y presupuesto cerrado.'],
@@ -54,9 +50,8 @@ const metodo = [
 ];
 
 const casos = [
-  ['Rentmacon', 'Alquiler de maquinaria en Estepona. Nombre, identidad, web y catálogo; hoy es la primera opción en Google en su búsqueda principal.', '/wp-content/uploads/2026/10/proyecto-rentmacon-dondigital.webp', 'rentmacon/'],
-  ['Federación de Pádel de Ceuta', 'Identidad visual, web, inscripciones y pagos online para sus torneos.', '/wp-content/uploads/2026/10/proyecto-identidad-visual-federacion-padel-ceuta-dondigital.webp', ''],
-  ['Luciano Buscemi', 'Despacho laboralista en Ceuta: web, SEO y blog.', '/wp-content/uploads/2026/10/buscemi-home-escritorio.avif', 'luciano-buscemi/'],
+  ['Rentmacon', 'Alquiler de maquinaria en Estepona. Nombre, identidad, web y catálogo; hoy es la primera opción en Google en su búsqueda principal.', '/wp-content/uploads/2026/10/proyecto-rentmacon-dondigital.webp', 'rentmacon/', 'Marca y web'],
+  ['Federación de Pádel de Ceuta', 'Identidad visual, web, inscripciones y pagos online para sus torneos.', '/wp-content/uploads/2026/10/proyecto-identidad-visual-federacion-padel-ceuta-dondigital.webp', '', 'Institución'],
 ];
 
 const sectores = [
@@ -71,30 +66,24 @@ const logos = [
   ['puerto-benalmadena-muro', 400, 400, 'Puerto Deportivo de Benalmádena', 1.45], ['optica-andalus', 4893, 1488, 'Óptica Andalus', 1], ['ameller', 1632, 350, 'Ameller', 0.85],
   ['fpc', 1472, 358, 'Federación de Pádel de Ceuta', 0.95], ['rentmacon', 670, 68, 'Rentmacon', 0.5], ['greennap', 1004, 616, 'Greennap', 1.55], ['dialectia', 340, 92, 'Dialectia', 0.95],
 ] as const;
-
-const chevron = 'M0 0H4.2L10.01 8.54L4.27 17.21H0L5.65 8.6Z';
 ---
 <Base title="DonDigital · Digitalización de empresas: tecnología, seguridad y presencia digital" description="Socio tecnológico de empresas e instituciones: soporte informático, ciberseguridad, protección de datos, digitalización, web y marca, con un solo equipo.">
 <div class="inst">
 
-  {/* HERO: titular ligero y el isotipo convertido en imagen: chevrón · foto inclinada · chevrón */}
-  <section class="inst-hero wrap">
-    <h1 class="inst-h1">Digitalizamos empresas de principio a fin.</h1>
-    <div class="inst-iso" aria-hidden="true">
-      <svg class="inst-iso__chev" viewBox="0 0 10.01 17.21"><path d={chevron} /></svg>
-      <figure class="inst-foto inst-iso__foto"><img src={img('/wp-content/uploads/2026/11/soporte-informatico-empresas.webp')} alt="" width="1600" height="620" fetchpriority="high" /></figure>
-      <svg class="inst-iso__chev" viewBox="0 0 10.01 17.21"><path d={chevron} /></svg>
-    </div>
-    <div class="inst-hero__pie">
+  {/* HERO a pantalla completa */}
+  <section class="inst-hero">
+    <img class="inst-hero__fondo" src={r('hero')} alt="" width="2880" height="1440" fetchpriority="high" />
+    <div class="wrap inst-hero__txt">
+      <h1>Digitalizamos empresas de principio a fin.</h1>
       <p>Tecnología, seguridad, cumplimiento, web y marca para empresas e instituciones. Un solo equipo y un único interlocutor.</p>
       <div class="inst-acciones">
-        <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
+        <button class="btn btn--blanco !text-azul" type="button" data-accion="reunion">Agendar una reunión</button>
         <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
       </div>
     </div>
   </section>
 
-  {/* ACREDITACIONES: una frase, con los sellos dentro del texto */}
+  {/* ACREDITACIONES: frase estrecha con los sellos dentro */}
   <section class="wrap inst-acred" aria-label="Acreditaciones">
     <p>
       Somos partner oficial de <img class="inst-acred__td" src={`${B}img/partners/threatdown.webp`} width="1085" height="136" alt="ThreatDown" loading="lazy" />,
@@ -108,79 +97,73 @@ const chevron = 'M0 0H4.2L10.01 8.54L4.27 17.21H0L5.65 8.6Z';
     </ul>
   </section>
 
-  {/* ÁREAS: índice grande a la izquierda; foto y servicios del área elegida a la derecha */}
-  <section class="inst-areas" id="areas" aria-labelledby="t-areas">
-    <div class="wrap">
+  {/* ÁREAS: imagen a sangre por la izquierda, índice y servicios a la derecha */}
+  <section class="inst-areas" aria-labelledby="t-areas" data-areas>
+    <div class="inst-areas__img" aria-hidden="true">
+      {areas.map((a, i) => <img src={r(a.f)} alt="" width="1800" height="1200" loading="lazy" data-img={a.id} class={i === 0 ? 'activa' : ''} />)}
+    </div>
+    <div class="inst-areas__txt">
       <h2 id="t-areas" class="inst-h2">Todo lo digital de tu empresa, en un solo equipo.</h2>
-      <div class="inst-areas__grid" data-areas>
-        <div class="inst-areas__lista" role="tablist" aria-label="Áreas">
-          {areas.map((a, i) => (
-            <button class="inst-areas__tab" type="button" role="tab" id={`tab-${a.id}`} aria-controls={`pan-${a.id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>{a.t}</button>
-          ))}
-        </div>
-        <div class="inst-areas__paneles">
-          {areas.map((a, i) => (
-            <div class="inst-areas__panel" role="tabpanel" id={`pan-${a.id}`} aria-labelledby={`tab-${a.id}`} hidden={i !== 0}>
-              <figure class="inst-foto"><img src={img(a.f)} alt="" width="900" height="600" loading={i === 0 ? 'eager' : 'lazy'} /></figure>
-              <p>{a.d}</p>
-              <ul>{a.l.map(([t, r]) => <li><a href={u(r)}>{t}</a></li>)}</ul>
-            </div>
-          ))}
-        </div>
+      <div class="inst-areas__lista" role="tablist" aria-label="Áreas">
+        {areas.map((a, i) => (
+          <button class="inst-areas__tab" type="button" role="tab" id={`tab-${a.id}`} aria-controls={`pan-${a.id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-id={a.id}>{a.t}</button>
+        ))}
       </div>
+      {areas.map((a, i) => (
+        <div class="inst-areas__panel" role="tabpanel" id={`pan-${a.id}`} aria-labelledby={`tab-${a.id}`} hidden={i !== 0}>
+          <p>{a.d}</p>
+          <ul>{a.l.map(([t, h]) => <li><a href={u(h)}>{t}</a></li>)}</ul>
+        </div>
+      ))}
     </div>
   </section>
 
-  {/* MÉTODO: secuencia real */}
+  {/* MÉTODO: columna normal */}
   <section class="wrap inst-metodo" aria-labelledby="t-metodo">
     <h2 id="t-metodo" class="inst-h2">Cómo trabajamos.</h2>
-    <ol>
-      {metodo.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}
-    </ol>
+    <ol>{metodo.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}</ol>
   </section>
 
-  {/* CASOS: fotos con la máscara inclinada, en escalera */}
+  {/* CASOS: dos piezas grandes con la caja de texto montada encima */}
   <section class="inst-casos" aria-labelledby="t-casos">
-    <div class="wrap">
-      <h2 id="t-casos" class="inst-h2">Empresas que ya trabajan con nosotros.</h2>
-      <ul>
-        {casos.map(([c, d, f, r]) => {
-          const E = r ? 'a' : 'div';
-          return (
-            <li>
-              <E href={r ? u(r) : undefined}>
-                <figure class="inst-foto inst-foto--color"><img src={img(f)} alt={`Proyecto ${c}`} width="900" height="600" loading="lazy" /></figure>
-                <h3>{c}</h3>
-                <p>{d}</p>
-              </E>
-            </li>
-          );
-        })}
-      </ul>
+    <div class="wrap"><h2 id="t-casos" class="inst-h2">Empresas que ya trabajan con nosotros.</h2></div>
+    <div class="inst-casos__fila">
+      {casos.map(([c, d, f, h, tag], i) => {
+        const E = h ? 'a' : 'div';
+        return (
+          <E class={`inst-caso inst-caso--${i}`} href={h ? u(h) : undefined}>
+            <img src={img(f)} alt={`Proyecto ${c}`} width="720" height="540" loading="lazy" />
+            <div class="inst-caso__caja">
+              <span>{tag}</span>
+              <h3>{c}</h3>
+              <p>{d}</p>
+            </div>
+          </E>
+        );
+      })}
     </div>
   </section>
 
   {/* SECTORES */}
   <section class="wrap inst-sectores" aria-labelledby="t-sectores">
     <h2 id="t-sectores" class="inst-h2">Sectores que conocemos.</h2>
-    <dl>
-      {sectores.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}
-    </dl>
+    <dl>{sectores.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
   </section>
 
-  {/* EMPRESA: quiénes somos y datos mercantiles, como en nuestros documentos */}
-  <section class="inst-empresa sobre-azul" aria-labelledby="t-empresa">
-    <div class="wrap inst-empresa__grid">
-      <div>
-        <h2 id="t-empresa" class="inst-h2">Una empresa, no un proveedor más.</h2>
-        <p>DonDigital Sistemas es una sociedad con sede en Ceuta que trabaja con empresas e instituciones de toda España. En un solo equipo: técnicos de sistemas, seguridad y protección de datos, diseño, desarrollo y producción audiovisual.</p>
-        <div class="inst-acciones">
-          <button class="btn btn--blanco !text-azul" type="button" data-accion="reunion">Agendar una reunión</button>
-          <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
-        </div>
+  {/* EMPRESA: azul a la izquierda, imagen a sangre a la derecha con la caja de datos encima */}
+  <section class="inst-empresa" aria-labelledby="t-empresa">
+    <div class="inst-empresa__azul">
+      <h2 id="t-empresa" class="inst-h2">Una empresa, no un proveedor más.</h2>
+      <p>DonDigital Sistemas es una sociedad con sede en Ceuta que trabaja con empresas e instituciones de toda España. En un solo equipo: técnicos de sistemas, seguridad y protección de datos, diseño, desarrollo y producción audiovisual.</p>
+      <div class="inst-acciones">
+        <button class="btn btn--blanco !text-azul" type="button" data-accion="reunion">Agendar una reunión</button>
+        <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
       </div>
-      <dl>
-        {[['Razón social', EMPRESA.razonSocial], ['NIF', EMPRESA.cif], ['Domicilio social', EMPRESA.direccion], ['Registro', EMPRESA.registro], ['Ámbito', 'Toda España']].map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
+    </div>
+    <div class="inst-empresa__img">
+      <img src={r('area-seguridad')} alt="" width="1800" height="1200" loading="lazy" />
+      <dl class="inst-empresa__caja">
+        {[['Razón social', EMPRESA.razonSocial], ['NIF', EMPRESA.cif], ['Domicilio social', EMPRESA.direccion], ['Registro', EMPRESA.registro]].map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
       </dl>
     </div>
   </section>
@@ -192,10 +175,11 @@ const chevron = 'M0 0H4.2L10.01 8.54L4.27 17.21H0L5.65 8.6Z';
 </Base>
 
 <script>
-  // Pestañas de las áreas: clic, ratón encima, flechas del teclado, Inicio y Fin
+  // Pestañas de áreas: clic, ratón encima, flechas, Inicio y Fin. Cambia también la imagen.
   const raiz = document.querySelector('[data-areas]');
   if (raiz) {
     const tabs = [...raiz.querySelectorAll<HTMLButtonElement>('[role=tab]')];
+    const imgs = [...raiz.querySelectorAll<HTMLImageElement>('[data-img]')];
     const elegir = (t: HTMLButtonElement, foco = false) => {
       tabs.forEach((x) => {
         const sel = x === t;
@@ -203,6 +187,7 @@ const chevron = 'M0 0H4.2L10.01 8.54L4.27 17.21H0L5.65 8.6Z';
         x.tabIndex = sel ? 0 : -1;
         document.getElementById(x.getAttribute('aria-controls')!)!.hidden = !sel;
       });
+      imgs.forEach((im) => im.classList.toggle('activa', im.dataset.img === t.dataset.id));
       if (foco) t.focus();
     };
     tabs.forEach((t, i) => {
@@ -220,58 +205,53 @@ const chevron = 'M0 0H4.2L10.01 8.54L4.27 17.21H0L5.65 8.6Z';
 </script>
 
 <style>
-  .inst { --marino: #0d2550; }
+  /* margen hasta la columna de 1160 px: lo que separa el texto del borde de la pantalla */
+  .inst { --lado: max(var(--margen), calc((100vw - 1160px) / 2)); }
 
-  /* Fotos: máscara con la inclinación de la barra del isotipo + bitono marino/blanco */
-  .inst-foto {
-    position: relative; overflow: hidden; background: var(--marino);
-    clip-path: polygon(var(--k, 14%) 0, 100% 0, calc(100% - var(--k, 14%)) 100%, 0 100%);
-  }
-  .inst-foto img { display: block; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.08) brightness(1.04); mix-blend-mode: screen; }
-  .inst-foto--color { background: var(--color-gris); }
-  .inst-foto--color img { filter: none; mix-blend-mode: normal; }
+  /* Cabecera en blanco mientras está sobre el hero oscuro */
+  :global(body:has(.inst-hero) .cab:not(.cab--fija):not(.cab--dd)) { color: #fff; }
+  :global(body:has(.inst-hero) .cab:not(.cab--fija):not(.cab--dd) [data-cab-cont] > a img) { filter: brightness(0) invert(1); }
 
-  .inst-h1 { font-size: clamp(44px, 7.2vw, 108px); line-height: 0.98; font-weight: 300; letter-spacing: -0.045em; max-width: 13ch; }
   .inst-h2 { font-size: clamp(30px, 3.4vw, 50px); line-height: 1.06; font-weight: 300; letter-spacing: -0.03em; max-width: 20ch; }
+  .inst-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; font-size: 15px; }
+  .inst-acciones a { font-weight: 600; }
 
   /* HERO */
-  .inst-hero { padding-top: calc(var(--alto-hero) + clamp(32px, 4vw, 64px)); }
-  .inst-iso { display: flex; align-items: stretch; gap: clamp(8px, 1.2vw, 18px); margin-top: clamp(40px, 5vw, 72px); height: clamp(180px, 28vw, 400px); }
-  .inst-iso__chev { height: 100%; width: auto; flex: none; fill: var(--color-azul); }
-  .inst-iso__foto { flex: 1; --k: clamp(44px, 6.8vw, 98px); }
-  .inst-hero__pie { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: end; margin-top: clamp(32px, 3.4vw, 48px); padding-bottom: clamp(72px, 8vw, 128px); }
-  .inst-hero__pie > p { font-size: clamp(18px, 1.5vw, 22px); line-height: 1.5; color: var(--color-tinta-2); max-width: 46ch; font-weight: 300; }
-  .inst-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; font-size: 15px; color: var(--color-tinta-2); }
-  .inst-acciones a { color: var(--color-tinta); font-weight: 600; }
+  .inst-hero { position: relative; min-height: min(100svh, 920px); display: flex; align-items: flex-end; background: #071431; color: #fff; overflow: hidden; }
+  .inst-hero__fondo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 50%; }
+  .inst-hero__txt { position: relative; padding-top: calc(var(--alto-hero) + 40px); padding-bottom: clamp(64px, 8vw, 120px); }
+  .inst-hero h1 { font-size: clamp(46px, 7vw, 104px); line-height: 0.98; font-weight: 300; letter-spacing: -0.045em; max-width: 12ch; }
+  .inst-hero p { margin-top: clamp(24px, 2.4vw, 36px); font-size: clamp(18px, 1.5vw, 22px); line-height: 1.5; font-weight: 300; max-width: 42ch; color: rgb(255 255 255 / 0.82); }
+  .inst-hero .inst-acciones { margin-top: 36px; color: rgb(255 255 255 / 0.75); }
+  .inst-hero .inst-acciones a { color: #fff; }
 
-  /* ACREDITACIONES: frase con sellos */
-  .inst-acred { padding-bottom: clamp(80px, 9vw, 144px); }
+  /* ACREDITACIONES */
+  .inst-acred { padding-block: clamp(88px, 10vw, 160px); }
   .inst-acred > p { font-size: clamp(24px, 2.5vw, 36px); line-height: 1.45; font-weight: 300; letter-spacing: -0.02em; max-width: 36ch; }
   .inst-acred__td { display: inline-block; height: 0.6em; width: auto; vertical-align: 0.02em; }
   .inst-acred__sello { display: inline-block; height: 1.6em; width: auto; vertical-align: -0.52em; }
   .inst-logos { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(28px, 4vw, 60px); margin-top: clamp(48px, 5vw, 72px); }
   .inst-logos img { height: calc(32px * var(--e)); width: auto; opacity: 0.55; filter: grayscale(1); }
 
-  /* ÁREAS */
-  .inst-areas { background: var(--color-gris); padding-block: clamp(80px, 9vw, 144px); }
-  .inst-areas__grid { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(40px, 6vw, 96px); margin-top: clamp(40px, 4.5vw, 64px); align-items: start; }
-  .inst-areas__lista { display: grid; }
-  .inst-areas__tab {
-    text-align: left; padding: clamp(18px, 1.8vw, 26px) 0; border-bottom: 1px solid var(--color-linea);
-    font-size: clamp(26px, 2.6vw, 40px); line-height: 1.1; font-weight: 300; letter-spacing: -0.025em; color: #9a9aa0;
-    cursor: pointer; transition: color 0.25s;
-  }
+  /* ÁREAS: 50/50 a sangre */
+  .inst-areas { display: grid; grid-template-columns: 1fr 1fr; background: var(--color-gris); min-height: 760px; }
+  .inst-areas__img { position: relative; background: #071431; overflow: hidden; }
+  .inst-areas__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.6s; }
+  .inst-areas__img img.activa { opacity: 1; }
+  .inst-areas__txt { padding: clamp(72px, 8vw, 128px) var(--lado) clamp(72px, 8vw, 128px) clamp(40px, 6vw, 96px); }
+  .inst-areas__lista { display: grid; margin-top: clamp(36px, 4vw, 56px); }
+  .inst-areas__tab { text-align: left; padding: clamp(16px, 1.6vw, 22px) 0; border-bottom: 1px solid var(--color-linea); font-size: clamp(24px, 2.3vw, 34px); line-height: 1.1; font-weight: 300; letter-spacing: -0.025em; color: #9a9aa0; cursor: pointer; transition: color 0.25s; }
   .inst-areas__tab:first-child { border-top: 1px solid var(--color-linea); }
   .inst-areas__tab:hover { color: var(--color-tinta); }
   .inst-areas__tab[aria-selected='true'] { color: var(--color-azul); }
-  .inst-areas__panel .inst-foto { aspect-ratio: 3 / 2; --k: 15%; }
-  .inst-areas__panel > p { margin-top: 28px; font-size: 18px; line-height: 1.55; max-width: 44ch; }
-  .inst-areas__panel ul { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 28px; }
+  .inst-areas__panel { margin-top: 28px; }
+  .inst-areas__panel > p { font-size: 18px; line-height: 1.55; max-width: 44ch; }
+  .inst-areas__panel ul { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px 28px; }
   .inst-areas__panel a { color: var(--color-azul); font-weight: 500; font-size: 16px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
   .inst-areas__panel a:hover { text-decoration-thickness: 2px; }
 
   /* MÉTODO */
-  .inst-metodo { padding-block: clamp(80px, 9vw, 144px); }
+  .inst-metodo { padding-block: clamp(88px, 10vw, 160px); }
   .inst-metodo ol { counter-reset: paso; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(20px, 2.6vw, 40px); margin-top: clamp(40px, 4.5vw, 64px); }
   .inst-metodo li { counter-increment: paso; position: relative; padding-top: 76px; }
   .inst-metodo li::before { content: counter(paso); position: absolute; top: 0; left: 0; font-size: 48px; line-height: 1; font-weight: 300; color: var(--color-azul); letter-spacing: -0.03em; }
@@ -279,43 +259,55 @@ const chevron = 'M0 0H4.2L10.01 8.54L4.27 17.21H0L5.65 8.6Z';
   .inst-metodo h3 { font-size: 20px; font-weight: 500; letter-spacing: -0.01em; }
   .inst-metodo p { margin-top: 8px; font-size: 15px; line-height: 1.6; color: var(--color-tinta-2); }
 
-  /* CASOS en escalera */
-  .inst-casos { padding-bottom: clamp(80px, 9vw, 144px); }
-  .inst-casos ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 2.6vw, 40px); margin-top: clamp(40px, 4.5vw, 64px); align-items: start; }
-  .inst-casos li:nth-child(2) { margin-top: 72px; }
-  .inst-casos li:nth-child(3) { margin-top: 144px; }
-  .inst-casos .inst-foto { aspect-ratio: 4 / 3; --k: 11%; }
-  .inst-casos h3 { margin-top: 22px; font-size: 21px; font-weight: 500; letter-spacing: -0.01em; transition: color 0.25s; }
-  .inst-casos p { margin-top: 6px; font-size: 15px; line-height: 1.6; color: var(--color-tinta-2); max-width: 36ch; }
-  .inst-casos a:hover h3 { color: var(--color-azul); }
+  /* CASOS: de borde a borde, el segundo más bajo */
+  .inst-casos { padding-bottom: clamp(88px, 10vw, 160px); }
+  .inst-casos__fila { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(16px, 2vw, 32px); margin-top: clamp(40px, 4.5vw, 64px); align-items: start; }
+  .inst-caso { position: relative; display: block; overflow: hidden; background: var(--color-gris); }
+  .inst-caso img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 0.8s cubic-bezier(.2, .7, .2, 1); }
+  .inst-caso--1 { margin-top: clamp(64px, 8vw, 140px); }
+  a.inst-caso:hover img { transform: scale(1.03); }
+  .inst-caso__caja { position: absolute; left: 0; bottom: 0; width: min(440px, 82%); background: #fff; padding: clamp(20px, 2vw, 32px); }
+  .inst-caso__caja span { font-size: 13px; color: var(--color-tinta-2); }
+  .inst-caso__caja h3 { margin-top: 4px; font-size: 22px; font-weight: 500; letter-spacing: -0.01em; transition: color 0.25s; }
+  .inst-caso__caja p { margin-top: 6px; font-size: 15px; line-height: 1.55; color: var(--color-tinta-2); }
+  a.inst-caso:hover h3 { color: var(--color-azul); }
 
   /* SECTORES */
-  .inst-sectores { padding-bottom: clamp(80px, 9vw, 144px); display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(40px, 6vw, 96px); }
+  .inst-sectores { padding-bottom: clamp(88px, 10vw, 160px); display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(40px, 6vw, 96px); }
   .inst-sectores dl > div { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 24px; padding: 20px 0; border-bottom: 1px solid var(--color-linea); }
   .inst-sectores dl > div:first-child { border-top: 1px solid var(--color-linea); }
   .inst-sectores dt { font-size: 18px; font-weight: 500; }
   .inst-sectores dd { font-size: 15px; line-height: 1.6; color: var(--color-tinta-2); }
 
-  /* EMPRESA */
-  .inst-empresa { background: var(--color-azul); color: #fff; padding-block: clamp(80px, 9vw, 144px); }
-  .inst-empresa__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(40px, 6vw, 96px); }
-  .inst-empresa__grid > div > p { margin-top: 24px; font-size: 17px; line-height: 1.65; color: rgb(255 255 255 / 0.86); max-width: 50ch; }
+  /* EMPRESA: 50/50 azul + imagen a sangre con caja blanca */
+  .inst-empresa { display: grid; grid-template-columns: 1fr 1fr; min-height: 720px; }
+  .inst-empresa__azul { background: var(--color-azul); color: #fff; padding: clamp(72px, 8vw, 128px) clamp(40px, 6vw, 96px) clamp(72px, 8vw, 128px) var(--lado); display: flex; flex-direction: column; justify-content: center; }
+  .inst-empresa__azul > p { margin-top: 24px; font-size: 17px; line-height: 1.65; color: rgb(255 255 255 / 0.86); max-width: 48ch; }
   .inst-empresa .inst-acciones { margin-top: 36px; color: rgb(255 255 255 / 0.8); }
   .inst-empresa .inst-acciones a { color: #fff; }
-  .inst-empresa dl > div { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px; padding: 16px 0; border-bottom: 1px solid rgb(255 255 255 / 0.3); font-size: 15px; }
-  .inst-empresa dl > div:first-child { border-top: 1px solid rgb(255 255 255 / 0.3); }
-  .inst-empresa dt { color: rgb(255 255 255 / 0.7); }
+  .inst-empresa__img { position: relative; background: #071431; }
+  .inst-empresa__img > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .inst-empresa__caja { position: absolute; left: clamp(32px, 4vw, 64px); right: var(--lado); bottom: clamp(32px, 4vw, 64px); background: #fff; padding: clamp(20px, 2vw, 32px); }
+  .inst-empresa__caja > div { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--color-linea); font-size: 14px; }
+  .inst-empresa__caja > div:last-child { border-bottom: 0; }
+  .inst-empresa__caja dt { color: var(--color-tinta-2); }
 
   @media (max-width: 1023px) {
-    .inst-areas__grid, .inst-sectores, .inst-empresa__grid { grid-template-columns: 1fr; }
+    .inst-areas, .inst-empresa, .inst-sectores { grid-template-columns: 1fr; }
+    .inst-areas__img { aspect-ratio: 3 / 2; }
+    .inst-areas__txt { padding: 56px var(--margen); }
+    .inst-empresa__azul { padding: 72px var(--margen); }
+    .inst-empresa__img { min-height: 460px; }
+    .inst-empresa__caja { left: var(--margen); right: var(--margen); }
     .inst-metodo ol { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 48px; }
-    .inst-hero__pie { grid-template-columns: 1fr; }
   }
   @media (max-width: 640px) {
-    .inst-iso { height: 140px; }
-    .inst-iso__foto { --k: 32px; }
-    .inst-metodo ol, .inst-casos ul { grid-template-columns: 1fr; }
-    .inst-casos li:nth-child(n) { margin-top: 0; }
-    .inst-sectores dl > div, .inst-empresa dl > div { grid-template-columns: 1fr; gap: 4px; }
+    .inst-hero { min-height: 640px; }
+    .inst-hero__fondo { object-position: 80% 50%; }
+    .inst-metodo ol, .inst-casos__fila { grid-template-columns: 1fr; }
+    .inst-caso--1 { margin-top: 0; }
+    .inst-caso__caja { position: static; width: auto; }
+    .inst-sectores dl > div, .inst-empresa__caja > div { grid-template-columns: 1fr; gap: 2px; }
   }
+  @media (prefers-reduced-motion: reduce) { .inst-areas__img img, .inst-caso img { transition: none; } }
 </style>
