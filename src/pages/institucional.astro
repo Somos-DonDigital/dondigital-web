@@ -1,0 +1,240 @@
+---
+/**
+ * PROPUESTA (vista previa, sin indexar): home institucional.
+ * DonDigital como socio tecnológico que digitaliza empresas de principio a fin:
+ * primero lo que da seriedad (sistemas, seguridad, cumplimiento, digitalización)
+ * y después web, marketing e identidad. Estilo fino, como los documentos corporativos.
+ * Si se aprueba, sustituye a index.astro.
+ */
+import Base from '../layouts/Base.astro';
+import Icono from '../components/Icono.astro';
+import Opiniones from '../components/Opiniones.astro';
+import { EMPRESA } from '../data/empresa.js';
+import { img } from '../lib/contenido.js';
+
+const B = import.meta.env.BASE_URL;
+const u = (r: string) => `${B}${r.replace(/^\//, '')}`;
+
+/** Cuatro áreas de negocio, con sus servicios */
+const areas = [
+  {
+    n: '01', t: 'Tecnología y soporte', d: 'Tu informática funcionando sin que tengas que pensar en ella: equipos, servidores, redes, correo y un técnico que responde.',
+    f: '/wp-content/uploads/2026/11/mantenimiento-web-empresa.webp',
+    l: [['Soporte informático para empresas', '/servicios-informaticos/'], ['Mantenimiento web y WordPress', '/mantenimiento-web/'], ['Inteligencia artificial para empresas', '/inteligencia-artificial-para-empresas/']],
+  },
+  {
+    n: '02', t: 'Seguridad y cumplimiento', d: 'Protegemos los datos y los equipos de tu empresa y te dejamos en regla con el RGPD y la AEPD.',
+    f: '/wp-content/uploads/2026/11/delegado-proteccion-datos-externo.webp',
+    l: [['Ciberseguridad para empresas', '/ciberseguridad-para-empresas/'], ['Antivirus ThreatDown (Malwarebytes)', '/threatdown/'], ['Delegado de Protección de Datos', '/delegado-proteccion-datos/']],
+  },
+  {
+    n: '03', t: 'Digitalización', d: 'Procesos, herramientas y datos ordenados para que tu equipo trabaje mejor y con menos papel.',
+    f: '/wp-content/uploads/2026/11/proyecto-web-rentmacon.avif',
+    l: [['Digitalización de empresas', '/digitalizacion-de-empresas/'], ['Kit Digital', '/kit-digital/'], ['Agente digitalizador', '/agente-digitalizador/']],
+  },
+  {
+    n: '04', t: 'Marca y presencia digital', d: 'Identidad, web y marketing para que tu empresa se vea como lo que es y la encuentren quienes la buscan.',
+    f: '/wp-content/uploads/2026/06/Encabezado_Servicio_Diseno_Web_DonDigital-scaled.webp',
+    l: [['Diseño web y tiendas online', '/servicios/diseno-web/'], ['Branding e identidad visual', '/branding-e-identidad-de-marca/'], ['Posicionamiento SEO y marketing digital', '/marketing-digital/']],
+  },
+];
+
+/** Método de trabajo */
+const metodo = [
+  ['Análisis', 'Conocemos tu empresa, tus sistemas y tus objetivos en una primera reunión.'],
+  ['Estrategia', 'Te presentamos en directo un plan con prioridades, plazos y presupuesto cerrado.'],
+  ['Implantación', 'Lo ponemos en marcha con un solo equipo y un único interlocutor.'],
+  ['Acompañamiento', 'Mantenimiento, soporte y revisiones periódicas. No desaparecemos al entregar.'],
+];
+
+/** Sectores con los que trabajamos */
+const sectores = [
+  ['Administración e instituciones', 'Federaciones, asociaciones y organismos con requisitos de seguridad y transparencia.'],
+  ['Despachos profesionales', 'Abogados, asesorías e ingenierías: confidencialidad, RGPD y una web que transmita confianza.'],
+  ['Salud y clínicas', 'Datos de pacientes protegidos, citas online y equipos siempre operativos.'],
+  ['Industria y alquiler', 'Catálogos técnicos, gestión de pedidos y sistemas que no pueden parar.'],
+  ['Comercio y hostelería', 'Tienda online, reservas, redes y TPV conectados.'],
+];
+
+/** Casos */
+const casos = [
+  ['Rentmacon', 'Alquiler de maquinaria · Estepona', 'Naming, identidad, web, catálogo y SEO. Primera opción en Google en su búsqueda principal.', '/wp-content/uploads/2026/10/proyecto-rentmacon-dondigital.webp', 'rentmacon/'],
+  ['Federación de Pádel de Ceuta', 'Institución deportiva', 'Identidad visual, web, inscripciones y pagos online para sus torneos.', '/wp-content/uploads/2026/10/proyecto-identidad-visual-federacion-padel-ceuta-dondigital.webp', ''],
+  ['Luciano Buscemi', 'Despacho de abogados · Ceuta', 'Web, SEO y blog para un abogado laboralista.', '/wp-content/uploads/2026/10/buscemi-home-escritorio.avif', 'luciano-buscemi/'],
+];
+
+const logos = [
+  ['puerto-benalmadena-muro', 400, 400, 'Puerto Deportivo de Benalmádena', 1.45], ['optica-andalus', 4893, 1488, 'Óptica Andalus', 1], ['ameller', 1632, 350, 'Ameller', 0.85],
+  ['fpc', 1472, 358, 'Federación de Pádel de Ceuta', 0.95], ['rentmacon', 670, 68, 'Rentmacon', 0.5], ['greennap', 1004, 616, 'Greennap', 1.55], ['dialectia', 340, 92, 'Dialectia', 0.95],
+] as const;
+
+const linea = 'border-t border-linea';
+---
+<Base title="DonDigital · Digitalización de empresas: tecnología, seguridad y presencia digital" description="Socio tecnológico de empresas e instituciones: soporte informático, ciberseguridad, protección de datos, digitalización, web y marca, con un solo equipo.">
+
+  {/* HERO institucional: titular, frase y acreditaciones; foto real a todo el ancho */}
+  <section class="pt-[calc(var(--alto-hero)+clamp(24px,3vw,48px))]">
+    <div class="wrap">
+      <p class="text-[15px] text-tinta-2" data-r>DonDigital Sistemas, S.L. · Tu socio digital</p>
+      <h1 class="h1 mt-6 max-w-[16ch]" data-r>Digitalizamos empresas <em>de principio a fin.</em></h1>
+      <div class="mt-10 grid grid-cols-[minmax(0,1fr)_auto] items-end gap-10 max-lg:grid-cols-1" data-r>
+        <p class="lead !max-w-[56ch]">Tecnología, seguridad, cumplimiento normativo, web y marca con un solo equipo y un único interlocutor. Para empresas e instituciones que necesitan que todo funcione.</p>
+        <div class="flex flex-wrap items-center gap-3">
+          <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión <Icono n="flecha" t={18} grosor={2} /></button>
+          <a class="btn btn--linea" href="#areas">Qué hacemos</a>
+        </div>
+      </div>
+      <figure class="mt-[clamp(40px,4.5vw,72px)] aspect-[16/7] overflow-hidden rounded-xl bg-gris max-sm:aspect-[4/3]" data-a="foto">
+        <img class="size-full object-cover grayscale-[35%]" src={img('/wp-content/uploads/2026/11/soporte-informatico-empresas.webp')} alt="Soporte informático en una empresa" width="1600" height="700" fetchpriority="high" />
+      </figure>
+    </div>
+  </section>
+
+  {/* ACREDITACIONES: solo lo que se puede demostrar */}
+  <section class="py-[clamp(48px,5vw,80px)]" aria-label="Acreditaciones">
+    <ul class={`wrap grid grid-cols-4 max-lg:grid-cols-2 max-sm:grid-cols-1 ${linea}`}>
+      <li class="flex items-center gap-4 border-r border-linea py-7 pr-6 max-lg:border-r-0 max-lg:border-b" data-r>
+        <img class="h-4 w-auto" src={`${B}img/partners/threatdown.webp`} width="1085" height="136" alt="ThreatDown" loading="lazy" />
+        <span class="text-[14px] leading-snug text-tinta-2">Partner oficial<br />de ThreatDown</span>
+      </li>
+      <li class="flex items-center gap-4 border-r border-linea py-7 px-6 max-lg:border-r-0 max-lg:border-b max-lg:pl-0" data-r>
+        <img class="size-14" src={`${B}img/marca-esquema-aepd-dpd.webp`} width="296" height="296" alt="Esquema AEPD-DPD" loading="lazy" />
+        <span class="text-[14px] leading-snug text-tinta-2">Delegado de Protección<br />de Datos certificado</span>
+      </li>
+      <li class="flex items-center gap-4 border-r border-linea py-7 px-6 max-lg:border-r-0 max-lg:border-b max-lg:pl-0" data-r>
+        <span class="text-[22px] font-medium tracking-[-0.02em] text-azul">Kit Digital</span>
+        <span class="text-[14px] leading-snug text-tinta-2">Agentes<br />digitalizadores</span>
+      </li>
+      <li class="flex items-center gap-4 py-7 pl-6 max-lg:pl-0" data-r>
+        <span class="text-[34px] leading-none font-medium tracking-[-0.04em]">{EMPRESA.resenas.mediaVisible}</span>
+        <span class="text-[14px] leading-snug text-tinta-2"><span class="estrellas" aria-hidden="true">★★★★★</span><br />{EMPRESA.resenas.total} opiniones en Google</span>
+      </li>
+    </ul>
+  </section>
+
+  {/* CLIENTES */}
+  <section class="pb-[clamp(56px,6vw,96px)]" aria-labelledby="t-clientes">
+    <div class="wrap">
+      <p class="text-[15px] text-tinta-2" id="t-clientes" data-r>Empresas e instituciones que confían en nosotros</p>
+      <ul class="mt-8 grid grid-cols-7 items-center gap-8 max-lg:grid-cols-4 max-sm:grid-cols-3" data-r>
+        {logos.map(([f, w, h, n, e]) => (
+          <li class="flex h-16 items-center justify-center"><img class="h-[calc(36px*var(--e))] w-auto max-w-full opacity-60 grayscale" src={`${B}img/logos/${f}.svg`} width={w} height={h} alt={n} loading="lazy" style={`--e:${e}`} /></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  {/* ÁREAS: cuatro líneas de negocio, foto + texto + servicios, alternando lados */}
+  <section class="sec sec--gris" id="areas" aria-labelledby="t-areas">
+    <div class="wrap">
+      <div class="cabeza" data-r>
+        <div class="cabeza__titulo"><h2 id="t-areas" class="h2">Todo lo digital de tu empresa, <em>en un solo equipo.</em></h2></div>
+        <div class="cabeza__lateral"><p class="lead">Cuatro áreas que trabajan juntas para que no tengas que coordinar a cinco proveedores distintos.</p></div>
+      </div>
+      <div class="grid gap-[clamp(56px,6vw,96px)]">
+        {areas.map((a, i) => (
+          <article class="grid grid-cols-2 items-center gap-[clamp(32px,5vw,80px)] max-lg:grid-cols-1" data-r>
+            <figure class:list={['aspect-[4/3] overflow-hidden rounded-xl bg-white', i % 2 === 1 && 'lg:order-2']} data-a="foto">
+              <img class="size-full object-cover" src={img(a.f)} alt={a.t} width="800" height="600" loading="lazy" decoding="async" />
+            </figure>
+            <div>
+              <p class="text-[14px] font-medium text-azul tabular-nums">{a.n}</p>
+              <h3 class="mt-3 text-[clamp(28px,2.6vw,40px)] leading-[1.08] font-medium tracking-[-0.022em]">{a.t}</h3>
+              <p class="mt-5 text-[17px] leading-relaxed text-tinta-2">{a.d}</p>
+              <ul class={`mt-8 ${linea}`}>
+                {a.l.map(([t, r]) => (
+                  <li class="border-b border-linea"><a class="group flex items-center justify-between gap-4 py-4 text-[17px] transition-colors hover:text-azul" href={u(r)}>{t}<Icono n="flecha" t={18} class="text-azul transition-transform duration-300 group-hover:translate-x-1" /></a></li>
+                ))}
+              </ul>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {/* MÉTODO: números grandes y finos */}
+  <section class="sec" aria-labelledby="t-metodo">
+    <div class="wrap">
+      <div class="cabeza" data-r>
+        <div class="cabeza__titulo"><h2 id="t-metodo" class="h2">Cómo <em>trabajamos.</em></h2></div>
+        <div class="cabeza__lateral"><p class="lead">Un método claro, el mismo para una pyme que para una institución.</p></div>
+      </div>
+      <ol class="grid grid-cols-4 gap-x-[clamp(20px,2.4vw,40px)] gap-y-10 max-lg:grid-cols-2 max-sm:grid-cols-1">
+        {metodo.map(([t, d], i) => (
+          <li class={`pt-6 ${linea}`} data-r>
+            <span class="block text-[clamp(56px,5.6vw,88px)] leading-none font-light tracking-[-0.04em] text-azul tabular-nums">0{i + 1}</span>
+            <h3 class="mt-6 text-[20px] font-medium">{t}</h3>
+            <p class="mt-2 text-[15px] leading-relaxed text-tinta-2">{d}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  {/* CASOS */}
+  <section class="sec sec--gris" aria-labelledby="t-casos">
+    <div class="wrap">
+      <div class="cabeza" data-r>
+        <div class="cabeza__titulo"><h2 id="t-casos" class="h2">Casos <em>reales.</em></h2></div>
+        <div class="cabeza__lateral"><p class="lead">Empresas e instituciones a las que acompañamos hoy.</p></div>
+      </div>
+      <ul class="carril grid grid-cols-3 gap-[clamp(16px,2vw,28px)]">
+        {casos.map(([c, s, d, f, r]) => {
+          const E = r ? 'a' : 'div';
+          return (
+            <li data-r>
+              <E class="group block" href={r ? u(r) : undefined}>
+                <span class="block aspect-[4/3] overflow-hidden rounded-l bg-white"><img class="size-full object-cover transition-transform duration-700 ease-dd group-hover:scale-[1.04]" src={img(f)} alt={`Proyecto ${c}`} width="800" height="600" loading="lazy" /></span>
+                <span class="mt-5 block text-[13px] text-tinta-2">{s}</span>
+                <span class="mt-1 block text-[21px] font-medium tracking-[-0.01em]">{c}</span>
+                <span class="mt-2 block text-[15px] leading-relaxed text-tinta-2">{d}</span>
+              </E>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  </section>
+
+  {/* SECTORES */}
+  <section class="sec" aria-labelledby="t-sectores">
+    <div class="wrap grid grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] gap-[clamp(40px,6vw,96px)] max-lg:grid-cols-1">
+      <div data-r>
+        <h2 id="t-sectores" class="h2">Sectores con los que <em>trabajamos.</em></h2>
+        <p class="lead mt-6">Cada sector tiene sus obligaciones y su forma de trabajar. Las conocemos.</p>
+      </div>
+      <ul class={linea}>
+        {sectores.map(([t, d]) => (
+          <li class="grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-6 border-b border-linea py-6 max-sm:grid-cols-1 max-sm:gap-2" data-r>
+            <h3 class="text-[19px] font-medium">{t}</h3>
+            <p class="text-[15px] leading-relaxed text-tinta-2">{d}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  {/* EMPRESA: quiénes somos y datos mercantiles */}
+  <section class="sec sec--azul sobre-azul text-white" aria-labelledby="t-empresa">
+    <div class="wrap grid grid-cols-2 gap-[clamp(40px,6vw,96px)] max-lg:grid-cols-1">
+      <div data-r>
+        <h2 id="t-empresa" class="h2">Una empresa, <em>no un proveedor más.</em></h2>
+        <p class="mt-6 text-[17px] leading-relaxed text-white/85">DonDigital Sistemas es una sociedad con sede en Ceuta que trabaja con empresas e instituciones de toda España. Reunimos en un solo equipo a técnicos de sistemas, especialistas en seguridad y protección de datos, diseñadores, desarrolladores y producción audiovisual.</p>
+        <div class="cta-fin !text-white/80">
+          <button class="btn btn--blanco !text-azul" type="button" data-accion="reunion">Agendar una reunión <Icono n="flecha" t={18} grosor={2} /></button>
+          <span>o llámanos al <a class="font-bold text-white" href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+        </div>
+      </div>
+      <dl class="grid content-start border-t border-white/30 text-[15px]" data-r>
+        {[['Razón social', EMPRESA.razonSocial], ['NIF', EMPRESA.cif], ['Domicilio social', EMPRESA.direccion], ['Registro', EMPRESA.registro], ['Ámbito', 'Toda España'], ['Horario', 'L–J 9:30–18:00 · V 9:30–13:00']].map(([k, v]) => (
+          <div class="grid grid-cols-[150px_minmax(0,1fr)] gap-4 border-b border-white/30 py-4 max-sm:grid-cols-1 max-sm:gap-1"><dt class="text-white/70">{k}</dt><dd>{v}</dd></div>
+        ))}
+      </dl>
+    </div>
+  </section>
+
+  <section class="sec" id="opiniones" aria-label="Opiniones de clientes">
+    <div class="wrap"><Opiniones /></div>
+  </section>
+</Base>
