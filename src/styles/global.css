@@ -272,16 +272,18 @@
    Fuera de las capas a propósito: así mandan sobre las clases de Tailwind del
    propio elemento (p. ej. «absolute» y «h-[104px]» de la cabecera). */
 
-/* Cabecera fija en blanco al hacer scroll; entra deslizándose desde arriba */
-.cab.cab--fija {
-  /* Blanco sólido: con transparencia se leía el contenido que pasa por debajo */
-  position: fixed; top: 0; background: #fff;
-  box-shadow: 0 1px 0 var(--color-linea-suave); transform: translateY(0);
-  transition: transform 0.55s var(--ease-salida), background-color 0.3s; will-change: transform;
+/* Cabecera: siempre fija; al hacer scroll pasa a blanco y se encoge con una
+   transición suave, sin cambiar de posición (así no hay saltos) */
+.cab {
+  position: fixed; top: 0;
+  background-color: rgb(255 255 255 / 0); box-shadow: 0 1px 0 rgb(0 0 0 / 0);
+  transition: background-color 0.45s var(--ease-salida), box-shadow 0.45s var(--ease-salida);
 }
-.cab.cab--fija.cab--oculta { transform: translateY(-101%); transition-duration: 0.4s; }
-.cab.cab--sin-trans { transition: none !important; }
+.cab [data-cab-cont] { transition: height 0.45s var(--ease-salida); }
+/* Blanco sólido: con transparencia se leía el contenido que pasa por debajo */
+.cab.cab--fija { background-color: #fff; box-shadow: 0 1px 0 var(--color-linea-suave); }
 .cab--fija [data-cab-cont] { height: 76px; }
+@media (prefers-reduced-motion: reduce) { .cab, .cab [data-cab-cont] { transition: none; } }
 
 /* Menú a pantalla completa: el fondo aparece y los enlaces suben escalonados (--i) */
 @keyframes menu-fondo { from { opacity: 0; } }

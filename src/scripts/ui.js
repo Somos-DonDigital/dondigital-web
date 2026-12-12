@@ -9,27 +9,19 @@
 import { enlazarAcciones, enlazarFormularios } from './avisos.js';
 
 /**
- * Cabecera: transparente arriba. Pasado el límite se fija en blanco y entra
- * deslizándose desde arriba; al volver arriba del todo recupera su sitio.
- * Clases (estilos en global.css):
- *  .cab--fija      posición fija y fondo blanco
- *  .cab--oculta    fuera de la pantalla, para animar la entrada
- *  .cab--sin-trans quita la transición un instante para no animar el cambio de posición
+ * Cabecera: siempre fija. Arriba del todo es transparente sobre el hero; al
+ * bajar unos píxeles pasa a blanco y se encoge, todo con transición (sin saltos
+ * de posición). Al volver arriba recupera su aspecto con la misma suavidad.
+ * Clase (estilos en global.css):
+ *  .cab--fija   fondo blanco, línea inferior y altura reducida
  */
 function cabecera() {
   const cab = document.querySelector('[data-cab]');
   if (!cab) return;
-  const limite = () => (innerWidth > 900 ? 260 : 160);
   let pendiente = false;
   const actualizar = () => {
     pendiente = false;
-    const y = scrollY, fija = cab.classList.contains('cab--fija');
-    if (!fija && y > limite()) {
-      cab.classList.add('cab--sin-trans', 'cab--fija', 'cab--oculta');
-      void cab.offsetHeight; // fuerza el repintado antes de devolver la transición
-      cab.classList.remove('cab--sin-trans');
-      requestAnimationFrame(() => cab.classList.remove('cab--oculta'));
-    } else if (fija && y <= 4) cab.classList.remove('cab--fija', 'cab--oculta');
+    cab.classList.toggle('cab--fija', scrollY > 24);
   };
   // Un cálculo por fotograma como mucho
   addEventListener('scroll', () => { if (!pendiente) { pendiente = true; requestAnimationFrame(actualizar); } }, { passive: true });
