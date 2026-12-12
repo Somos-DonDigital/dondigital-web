@@ -46,8 +46,8 @@ const metodo = [
 ];
 
 const casos = [
-  ['Rentmacon', 'Alquiler de maquinaria en Estepona. Nombre, identidad, web y catálogo; hoy es la primera opción en Google en su búsqueda principal.', '/wp-content/uploads/2026/06/img_4_Rentmacon_DonDigital-scaled.webp', 'rentmacon/', 'Marca y web'],
-  ['Greennap CBD', 'Marca, packaging, fotografía y tienda online para una marca de CBD que vende en toda España.', '/wp-content/uploads/2026/06/img_11_GreennapCBD_DonDigital-scaled.webp', 'greennap-cbd/', 'Marca y tienda online'],
+  ['Rentmacon', 'Alquiler de maquinaria en Estepona. Nombre, identidad, web y catálogo.', '/wp-content/uploads/2026/06/img_4_Rentmacon_DonDigital-scaled.webp', 'rentmacon/', 'Marca y web', '1.ª posición en Google para «alquiler de maquinaria Estepona»'],
+  ['Greennap CBD', 'Marca, packaging, fotografía y tienda online para una marca de CBD que vende en toda España.', '/wp-content/uploads/2026/06/img_11_GreennapCBD_DonDigital-scaled.webp', 'greennap-cbd/', 'Marca y tienda online', ''],
 ];
 
 const sectores = [
@@ -76,6 +76,12 @@ const logos = [
         <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
         <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
       </div>
+      <ul class="inst-pruebas" aria-label="Acreditaciones">
+        <li><img src={`${B}img/distintivo-ens-basica.webp`} width="148" height="180" alt="Declaración de Conformidad con el ENS, categoría BÁSICA" class="inst-pruebas__ens" /></li>
+        <li><img src={`${B}img/marca-esquema-aepd-dpd.webp`} width="296" height="296" alt="Delegado de Protección de Datos certificado por el Esquema AEPD-DPD" class="inst-pruebas__aepd" /></li>
+        <li><img src={`${B}img/partners/threatdown.webp`} width="1085" height="136" alt="Partner oficial de ThreatDown" class="inst-pruebas__td" /></li>
+        <li class="inst-pruebas__google"><span aria-hidden="true">★★★★★</span> {EMPRESA.resenas.mediaVisible} en Google</li>
+      </ul>
     </div>
   </section>
 
@@ -129,7 +135,7 @@ const logos = [
   <section class="inst-casos" aria-labelledby="t-casos">
     <div class="wrap"><h2 id="t-casos" class="inst-h2">Empresas que ya trabajan con nosotros.</h2></div>
     <div class="inst-casos__fila">
-      {casos.map(([c, d, f, h, tag], i) => {
+      {casos.map(([c, d, f, h, tag, res], i) => {
         const E = h ? 'a' : 'div';
         return (
           <E class={`inst-caso inst-caso--${i}`} href={h ? u(h) : undefined}>
@@ -137,6 +143,7 @@ const logos = [
             <div class="inst-caso__caja">
               <span>{tag}</span>
               <h3>{c}</h3>
+              {res && <p class="inst-caso__res">{res}</p>}
               <p>{d}</p>
             </div>
           </E>
@@ -198,6 +205,13 @@ const logos = [
   .inst-hero p { margin-top: clamp(20px, 2vw, 32px); font-size: clamp(1.125rem, 0.95rem + 0.6vw, 1.5rem); line-height: 1.5; font-weight: 400; max-width: 40ch; color: var(--color-tinta-2); }
   .inst-hero .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: var(--color-tinta-2); }
   .inst-hero .inst-acciones a { color: var(--color-tinta); }
+  /* Pruebas de confianza bajo el botón: sellos oficiales, partner y reseñas */
+  .inst-pruebas { display: flex; flex-wrap: wrap; align-items: center; gap: 16px clamp(20px, 2.4vw, 36px); margin-top: clamp(28px, 3vw, 44px); }
+  .inst-pruebas__ens { height: 64px; width: auto; }
+  .inst-pruebas__aepd { height: 56px; width: auto; }
+  .inst-pruebas__td { height: 15px; width: auto; }
+  .inst-pruebas__google { font-size: 14px; color: var(--color-tinta-2); white-space: nowrap; }
+  .inst-pruebas__google span { color: #f5a623; letter-spacing: 1px; margin-right: 4px; }
 
   /* ACREDITACIONES */
   .inst-acred { padding-block: clamp(56px, 5vw, 88px) var(--sp); }
@@ -252,6 +266,7 @@ const logos = [
   .inst-caso__caja span { font-size: 13px; color: var(--color-tinta-2); }
   .inst-caso__caja h3 { margin-top: 4px; font-size: 22px; font-weight: 500; letter-spacing: -0.01em; transition: color 0.25s; }
   .inst-caso__caja p { margin-top: 6px; font-size: 15px; line-height: 1.55; color: var(--color-tinta-2); }
+  .inst-caso__caja .inst-caso__res { margin-top: 8px; font-size: 16px; font-weight: 500; color: var(--color-azul); line-height: 1.4; }
   a.inst-caso:hover h3 { color: var(--color-azul); }
 
   /* SECTORES: 50/50 con la foto a sangre por la izquierda */
