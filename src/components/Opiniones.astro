@@ -13,14 +13,14 @@ const { h2 = 'Lo que dicen <em>nuestros clientes.</em>' } = Astro.props;
 <div class="cabeza" data-r>
   <div class="cabeza__titulo"><h2 class="h2" set:html={h2} /></div>
   <div class="cabeza__lateral flex items-center gap-[18px]">
-    <span class="d text-[clamp(64px,6vw,96px)] leading-[0.9] tracking-[-0.05em]">{EMPRESA.resenas.mediaVisible}</span>
+    <span class="d text-[clamp(4rem,3.507rem_+_2.103vw,6rem)] leading-[0.9] tracking-[-0.05em]">{EMPRESA.resenas.mediaVisible}</span>
     <span><span class="estrellas" aria-hidden="true">★★★★★</span><span class="block text-[15px] text-tinta-2">{EMPRESA.resenas.total} opiniones en Google</span></span>
   </div>
 </div>
 {OPINIONES.length === 1 ? (
   <figure class="max-w-[960px]" data-r>
     <span class="estrellas" aria-hidden="true">★★★★★</span>
-    <blockquote class="mt-5 text-[clamp(26px,2.6vw,38px)] leading-[1.3] font-light tracking-[-0.02em]">«{OPINIONES[0].t}»</blockquote>
+    <blockquote class="mt-5 text-[clamp(1.625rem,1.3732rem_+_1.074vw,2.375rem)] leading-[1.3] font-light tracking-[-0.02em]">«{OPINIONES[0].t}»</blockquote>
     <figcaption class="mt-7 text-[16px]"><b class="font-medium">{OPINIONES[0].a}</b><span class="block text-[15px] text-tinta-2">{OPINIONES[0].s}</span></figcaption>
   </figure>
 ) : (
@@ -28,7 +28,7 @@ const { h2 = 'Lo que dicen <em>nuestros clientes.</em>' } = Astro.props;
   {OPINIONES.map((o) => (
     <figure class="caja flex flex-col gap-[18px]" data-r>
       <span class="estrellas" aria-hidden="true">★★★★★</span>
-      <blockquote class="text-[clamp(18px,1.35vw,21px)] leading-[1.5] tracking-[-0.01em]">«{o.t}»</blockquote>
+      <blockquote class="text-[clamp(1.125rem,1.0933rem_+_0.135vw,1.3125rem)] leading-[1.5] tracking-[-0.01em]">«{o.t}»</blockquote>
       <figcaption class="mt-auto pt-2 text-[15px]"><b>{o.a}</b><span class="block text-[14px] text-tinta-2">{o.s}</span></figcaption>
     </figure>
   ))}

@@ -141,7 +141,7 @@ const item = 'group block rounded-[14px] px-3 py-2.5 transition-colors hover:bg-
       <p class="mb-2 text-[14px] text-white/60" style="--i:0">Servicios</p>
       {AREAS.map((a, i) => (
         <details class="group border-b border-white/20" style={`--i:${i + 1}`}>
-          <summary class="d flex cursor-pointer list-none items-center justify-between py-3 text-[clamp(28px,4vw,44px)] leading-[1.1] tracking-[-0.025em] [&::-webkit-details-marker]:hidden">
+          <summary class="d flex cursor-pointer list-none items-center justify-between py-3 text-[clamp(1.75rem,1.3979rem_+_1.502vw,2.75rem)] leading-[1.1] tracking-[-0.025em] [&::-webkit-details-marker]:hidden">
             {a.area}<Icono n="abajo" t={24} grosor={1.8} class="flex-none transition-transform duration-300 group-open:rotate-180" />
           </summary>
           <ul class="grid gap-x-6 pb-4 sm:grid-cols-2">{conArea(a).map((x) => (

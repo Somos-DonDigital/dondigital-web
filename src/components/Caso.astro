@@ -46,7 +46,7 @@ const col = 'mx-auto w-full max-w-[860px]';
         </div>
       )
       : b.b ? <p class={col}><a class="btn btn--linea" href={b.h} target="_blank" rel="noopener">{b.b} <Icono n="diagonal" t={16} /></a></p>
-      : b.h ? <h2 class={`h2 mt-8 text-[clamp(26px,2.4vw,40px)] ${col}`} data-r>{b.h}</h2>
+      : b.h ? <h2 class={`h2 mt-8 text-[clamp(1.625rem,1.4366rem_+_0.804vw,2.5rem)] ${col}`} data-r>{b.h}</h2>
       : b.p ? <p class={`text-[18px] leading-[1.7] text-prosa ${col}`} data-r set:html={b.p} />
       : b.img ? <figure class={`my-4 overflow-hidden rounded-l ${col}`} data-a="foto"><img src={img(b.img)} alt={b.alt} loading="lazy" /></figure>
       : null)}

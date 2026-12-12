@@ -36,7 +36,7 @@ const planes = p.planes.map((x: any) => `${x.n}, desde ${x.precio}`);
           {x.destacado && <span class="absolute top-[22px] right-[22px] rounded-full bg-white px-3 py-1.5 text-[13px] font-bold text-azul">El más elegido</span>}
           <h2 class="h3">{x.n}</h2>
           <p class="text-[15px] text-tinta-2 group-[.destacado]:text-white/82">{x.d}</p>
-          <p class="my-1.5 flex items-baseline gap-2.5"><small>Desde</small><span class="d text-[clamp(48px,4.4vw,72px)] leading-none tracking-[-0.04em] tabular-nums">{x.precio.replace('€', ' €')}</span></p>
+          <p class="my-1.5 flex items-baseline gap-2.5"><small>Desde</small><span class="d text-[clamp(3rem,2.662rem_+_1.442vw,4.5rem)] leading-none tracking-[-0.04em] tabular-nums">{x.precio.replace('€', ' €')}</span></p>
           <p class="text-[15px] text-tinta-2 group-[.destacado]:text-white/82">{x.incl}</p>
           <ul class="grid gap-2.5 text-[15px]">
             {x.items.map((i: string) => <li class="flex items-start gap-2.5"><Icono n="check" t={16} grosor={2.2} class="mt-1 flex-none text-azul group-[.destacado]:text-white" /><span set:html={i} /></li>)}

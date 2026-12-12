@@ -180,7 +180,7 @@ const logos = [
   /* margen hasta la columna de contenido: lo que separa el texto del borde de la pantalla */
   .inst { --sp: clamp(96px, 9vw, 144px); --sp-t: clamp(40px, 4vw, 64px); --lado: max(var(--margen), calc((100vw - var(--ancho)) / 2 + var(--margen))); }
 
-  .inst-h2 { font-size: clamp(30px, 3.4vw, 50px); line-height: 1.06; font-weight: 300; letter-spacing: -0.03em; max-width: 20ch; }
+  .inst-h2 { font-size: clamp(1.875rem, 1.4577rem + 1.78vw, 3.125rem); line-height: 1.06; font-weight: 300; letter-spacing: -0.03em; max-width: 20ch; }
   .inst-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; font-size: 15px; }
   .inst-acciones a { font-weight: 600; }
 
@@ -192,14 +192,14 @@ const logos = [
   .inst-hero__bombilla { position: absolute; bottom: 0; right: max(0px, calc((100vw - var(--ancho)) / 2 - 40px)); height: 92%; width: min(52vw, 860px); display: flex; align-items: flex-end; justify-content: flex-end; }
   .inst-hero__bombilla :global(.inst-hero__foto) { width: auto; height: 100%; max-width: 100%; object-fit: contain; object-position: right bottom; mask-image: radial-gradient(80% 75% at 58% 62%, #000 62%, transparent 100%); }
   .inst-hero__txt { position: relative; z-index: 2; padding-top: max(124px, calc(var(--h) * 0.22)); padding-bottom: 64px; }
-  .inst-hero h1 { font-size: clamp(44px, 5.6vw, 88px); line-height: 0.98; font-weight: 300; letter-spacing: -0.045em; max-width: 11ch; }
-  .inst-hero p { margin-top: clamp(24px, 2.4vw, 36px); font-size: clamp(18px, 1.5vw, 22px); line-height: 1.5; font-weight: 300; max-width: 40ch; color: var(--color-tinta-2); }
+  .inst-hero h1 { font-size: clamp(2.75rem, 1.9437rem + 3.44vw, 5.5rem); line-height: 0.98; font-weight: 300; letter-spacing: -0.045em; max-width: 11ch; }
+  .inst-hero p { margin-top: clamp(24px, 2.4vw, 36px); font-size: clamp(1.125rem, 1.0458rem + 0.338vw, 1.375rem); line-height: 1.5; font-weight: 300; max-width: 40ch; color: var(--color-tinta-2); }
   .inst-hero .inst-acciones { margin-top: 36px; color: var(--color-tinta-2); }
   .inst-hero .inst-acciones a { color: var(--color-tinta); }
 
   /* ACREDITACIONES */
   .inst-acred { padding-block: var(--sp); }
-  .inst-acred > p { font-size: clamp(24px, 2.5vw, 36px); line-height: 1.45; font-weight: 300; letter-spacing: -0.02em; max-width: 44ch; }
+  .inst-acred > p { font-size: clamp(1.5rem, 1.2359rem + 1.127vw, 2.25rem); line-height: 1.45; font-weight: 300; letter-spacing: -0.02em; max-width: 44ch; }
   .inst-acred__td { display: inline-block; height: 0.6em; width: auto; vertical-align: 0.02em; }
   .inst-acred__sello { display: inline-block; height: 1.15em; width: auto; vertical-align: -0.22em; margin-block: -0.2em; }
   .inst-logos { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(28px, 4vw, 60px); margin-top: clamp(48px, 5vw, 72px); }
@@ -208,10 +208,10 @@ const logos = [
   /* SERVICIOS: foto a sangre + rejilla blanca montada encima */
   /* cabecera de sección: titular a la izquierda, entradilla a la derecha */
   .inst-cab { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px clamp(40px, 6vw, 96px); align-items: end; }
-  .inst-cab > p { font-size: clamp(17px, 1.3vw, 19px); line-height: 1.6; color: var(--color-tinta-2); max-width: 46ch; }
+  .inst-cab > p { font-size: clamp(1.0625rem, 1.0246rem + 0.162vw, 1.1875rem); line-height: 1.6; color: var(--color-tinta-2); max-width: 46ch; }
   .inst-serv { padding-bottom: var(--sp); }
   /* Opiniones con el mismo titular ligero que el resto de la página */
-  .inst #opiniones :global(.h2) { font-size: clamp(30px, 3.4vw, 50px); line-height: 1.06; font-weight: 300; letter-spacing: -0.03em; }
+  .inst #opiniones :global(.h2) { font-size: clamp(1.875rem, 1.4577rem + 1.78vw, 3.125rem); line-height: 1.06; font-weight: 300; letter-spacing: -0.03em; }
   .inst #opiniones :global(.h2 em) { font-style: normal; color: inherit; }
   .inst #opiniones { padding-block: var(--sp); }
   .inst-serv__foto { margin-top: var(--sp-t); height: clamp(320px, 38vw, 560px); background: #071431; }
@@ -220,7 +220,7 @@ const logos = [
   .inst-serv__rejilla li { display: flex; }
   .inst-serv__rejilla a { flex: 1; display: flex; flex-direction: column; gap: 6px; min-height: clamp(200px, 15vw, 236px); padding: clamp(20px, 1.8vw, 28px) clamp(20px, 1.8vw, 28px) 64px; background: #fff; position: relative; transition: background-color 0.3s, color 0.3s; }
   .inst-serv__area { font-size: 13px; color: var(--color-tinta-2); transition: color 0.3s; }
-  .inst-serv__nombre { font-size: clamp(17px, 1.35vw, 20px); line-height: 1.25; font-weight: 500; letter-spacing: -0.01em; max-width: 16ch; }
+  .inst-serv__nombre { font-size: clamp(1.0625rem, 1.0088rem + 0.229vw, 1.25rem); line-height: 1.25; font-weight: 500; letter-spacing: -0.01em; max-width: 16ch; }
   .inst-serv__desc { margin-top: 4px; font-size: 14px; line-height: 1.55; color: var(--color-tinta-2); max-width: 30ch; transition: color 0.3s; }
   .inst-serv__flecha { position: absolute; right: clamp(18px, 1.6vw, 26px); bottom: clamp(18px, 1.6vw, 26px); width: 22px; height: 22px; color: var(--color-azul); transition: transform 0.3s, color 0.3s; }
   .inst-serv__rejilla a:hover, .inst-serv__rejilla a:focus-visible { background: var(--color-azul); color: #fff; }
@@ -231,10 +231,10 @@ const logos = [
   .inst-metodo { background: var(--color-gris); padding-block: var(--sp); margin-bottom: var(--sp); }
   .inst-metodo ol { counter-reset: paso; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 48px); margin-top: var(--sp-t); }
   .inst-metodo li { counter-increment: paso; position: relative; padding-top: clamp(96px, 8vw, 120px); }
-  .inst-metodo li::before { content: counter(paso, decimal-leading-zero); position: absolute; top: 0; left: 0; font-size: clamp(56px, 5.4vw, 84px); line-height: 1; font-weight: 200; color: var(--color-azul); letter-spacing: -0.04em; }
+  .inst-metodo li::before { content: counter(paso, decimal-leading-zero); position: absolute; top: 0; left: 0; font-size: clamp(3.5rem, 3.0211rem + 2.043vw, 5.25rem); line-height: 1; font-weight: 200; color: var(--color-azul); letter-spacing: -0.04em; }
   .inst-metodo li::after { content: ''; position: absolute; top: clamp(28px, 2.7vw, 42px); left: clamp(80px, 7vw, 116px); right: calc(-1 * clamp(24px, 3vw, 48px)); height: 1px; background: var(--color-linea); }
   .inst-metodo li:last-child::after { right: 0; }
-  .inst-metodo h3 { font-size: clamp(19px, 1.5vw, 22px); font-weight: 500; letter-spacing: -0.01em; }
+  .inst-metodo h3 { font-size: clamp(1.1875rem, 1.1303rem + 0.244vw, 1.375rem); font-weight: 500; letter-spacing: -0.01em; }
   .inst-metodo li p { margin-top: 10px; font-size: 15px; line-height: 1.6; color: var(--color-tinta-2); max-width: 30ch; }
   .inst-metodo__cta { margin-top: var(--sp-t); }
 
@@ -256,11 +256,11 @@ const logos = [
   .inst-sectores__foto { position: relative; background: var(--color-gris); }
   .inst-sectores__foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
   .inst-sectores__txt { padding: clamp(24px, 3vw, 48px) var(--lado) clamp(24px, 3vw, 48px) clamp(40px, 6vw, 96px); align-self: center; }
-  .inst-sectores__lead { margin-top: 20px; font-size: clamp(17px, 1.3vw, 19px); line-height: 1.6; color: var(--color-tinta-2); max-width: 44ch; }
+  .inst-sectores__lead { margin-top: 20px; font-size: clamp(1.0625rem, 1.0246rem + 0.162vw, 1.1875rem); line-height: 1.6; color: var(--color-tinta-2); max-width: 44ch; }
   .inst-sectores dl { margin-top: var(--sp-t); }
   .inst-sectores dl > div { padding: 20px 0; border-bottom: 1px solid var(--color-linea); }
   .inst-sectores dl > div:first-child { border-top: 1px solid var(--color-linea); }
-  .inst-sectores dt { font-size: clamp(20px, 1.6vw, 24px); font-weight: 400; letter-spacing: -0.015em; }
+  .inst-sectores dt { font-size: clamp(1.25rem, 1.1831rem + 0.285vw, 1.5rem); font-weight: 400; letter-spacing: -0.015em; }
   .inst-sectores dd { margin-top: 4px; font-size: 15px; line-height: 1.6; color: var(--color-tinta-2); }
 
   /* EMPRESA: 50/50 azul + imagen a sangre con caja blanca */
