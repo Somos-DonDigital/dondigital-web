@@ -107,22 +107,21 @@ const logos = [
     </ul>
   </section>
 
-  {/* SERVICIOS: foto a sangre y, montada sobre ella, la rejilla de servicios (como Var Group) */}
-  <section class="inst-serv" aria-labelledby="t-serv">
-    <div class="wrap inst-cab">
-      <h2 id="t-serv" class="inst-h2">Soporte IT, ciberseguridad y marketing digital para empresas.</h2>
-      <p>Mantenimiento informático, protección de datos, diseño web, SEO y redes sociales: todo lo que una empresa necesita para funcionar en digital, con un mismo equipo.</p>
-    </div>
-    <div class="inst-serv__foto" aria-hidden="true"><img src={us('photo-1758691737003-2edd1be8b891')} alt="" width="2400" height="1600" loading="lazy" /></div>
+  {/* SERVICIOS: índice de las 4 áreas en grande sobre azul de marca. La barra del logo encabeza cada área. */}
+  <section class="inst-serv sobre-azul" aria-labelledby="t-serv">
     <div class="wrap">
-      <div class="inst-serv__rejilla">
+      <div class="inst-cab">
+        <h2 id="t-serv" class="inst-h2">Soporte IT, ciberseguridad y marketing digital para empresas.</h2>
+        <p>No solo hacemos webs. Llevamos todo lo digital de tu empresa: los equipos, la seguridad, la protección de datos, la web, el marketing y la marca.</p>
+      </div>
+      <div class="inst-serv__lista">
         {areasServ.map((a) => (
-          <section class="inst-serv__col" aria-label={a.t}>
-            <h3 class="inst-serv__area">/{a.t}</h3>
+          <section class="inst-serv__fila" aria-label={a.t}>
+            <h3 class="inst-serv__area"><span class="inst-serv__barra" aria-hidden="true">/</span>{a.t}</h3>
             <p class="inst-serv__desc">{a.d}</p>
             <ul>
               {a.s.map(([t, h, n]) => (
-                <li><a href={u(h)}><span>{t}{n && <small>{n}</small>}</span><svg class="inst-serv__flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
+                <li><a href={u(h)}><span>{t}</span>{n && <small>{n}</small>}</a></li>
               ))}
             </ul>
           </section>
@@ -246,18 +245,20 @@ const logos = [
   .inst #opiniones :global(.h2) { font-size: clamp(1.875rem, 1.4577rem + 1.78vw, 3.125rem); line-height: 1.06; font-weight: 500; letter-spacing: -0.03em; }
   .inst #opiniones :global(.h2 em) { font-style: normal; color: inherit; }
   .inst #opiniones { padding-block: var(--sp); }
-  .inst-serv__foto { margin-top: var(--sp-t); height: clamp(320px, 38vw, 560px); background: #071431; }
-  .inst-serv__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 8%; }
-  .inst-serv__rejilla { position: relative; margin-top: clamp(-200px, -12vw, -96px); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--color-linea); gap: 1px; border: 1px solid var(--color-linea); }
-  .inst-serv__col { background: #fff; padding: clamp(22px, 2vw, 32px); display: flex; flex-direction: column; }
-  .inst-serv__area { font-size: clamp(1.125rem, 1.05rem + 0.3vw, 1.375rem); font-weight: 500; letter-spacing: -0.015em; color: var(--color-azul); }
-  .inst-serv__desc { margin-top: 8px; font-size: 14px; line-height: 1.55; color: var(--color-tinta-2); max-width: 30ch; min-height: 3.1em; }
-  .inst-serv__col ul { margin-top: clamp(16px, 1.6vw, 24px); }
-  .inst-serv__col a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 0; font-size: 16px; font-weight: 500; line-height: 1.3; transition: color 0.25s; }
-  .inst-serv__col small { display: block; margin-top: 2px; font-size: 13px; font-weight: 400; color: var(--color-tinta-2); }
-  .inst-serv__flecha { flex: none; width: 20px; height: 20px; color: var(--color-azul); transition: transform 0.25s; }
-  .inst-serv__col a:hover, .inst-serv__col a:focus-visible { color: var(--color-azul); }
-  .inst-serv__col a:hover .inst-serv__flecha, .inst-serv__col a:focus-visible .inst-serv__flecha { transform: translateX(4px); }
+  /* Índice de áreas: nombre enorme a la izquierda, frase y servicios a la derecha */
+  .inst-serv { background: var(--color-azul); color: #fff; padding-block: var(--sp); margin-bottom: var(--sp); }
+  .inst-serv .inst-cab > p { color: rgb(255 255 255 / 0.78); }
+  .inst-serv__lista { margin-top: var(--sp-t); border-top: 1px solid rgb(255 255 255 / 0.28); }
+  .inst-serv__fila { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr) minmax(0, 1fr); gap: 16px clamp(24px, 3vw, 56px); align-items: start; padding-block: clamp(28px, 3vw, 44px); border-bottom: 1px solid rgb(255 255 255 / 0.28); }
+  .inst-serv__area { font-size: clamp(2.25rem, 1.2rem + 3.4vw, 4.75rem); line-height: 1; font-weight: 500; letter-spacing: -0.04em; }
+  .inst-serv__barra { display: inline-block; margin-right: 0.08em; color: rgb(255 255 255 / 0.45); transition: transform 0.4s var(--ease-salida), color 0.4s; }
+  .inst-serv__fila:hover .inst-serv__barra, .inst-serv__fila:focus-within .inst-serv__barra { transform: translateX(0.12em); color: #fff; }
+  .inst-serv__desc { padding-top: 0.6em; font-size: 15px; line-height: 1.55; color: rgb(255 255 255 / 0.72); max-width: 30ch; }
+  .inst-serv__fila ul { padding-top: 0.5em; display: grid; gap: 10px; }
+  .inst-serv__fila a { display: block; font-size: clamp(1rem, 0.95rem + 0.2vw, 1.125rem); font-weight: 500; }
+  .inst-serv__fila a span { text-decoration: underline; text-decoration-color: rgb(255 255 255 / 0.35); text-decoration-thickness: 1px; text-underline-offset: 5px; transition: text-decoration-color 0.25s; }
+  .inst-serv__fila a:hover span, .inst-serv__fila a:focus-visible span { text-decoration-color: #fff; }
+  .inst-serv__fila small { display: block; margin-top: 2px; font-size: 13px; font-weight: 400; color: rgb(255 255 255 / 0.62); }
 
   /* MÉTODO: gris a sangre, números grandes unidos por una línea */
   .inst-metodo { background: var(--color-gris); padding-block: var(--sp); margin-bottom: var(--sp); }
@@ -309,7 +310,7 @@ const logos = [
   .inst-empresa__img { position: relative; background: #071431; }
   .inst-empresa__img > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
-  @media (max-width: 1179px) { .inst-serv__rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 1179px) { .inst-serv__fila { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .inst-serv__area { grid-column: 1 / -1; } }
   @media (max-width: 1023px) {
     .inst-empresa, .inst-sectores, .inst-cab { grid-template-columns: 1fr; }
     .inst-sectores { min-height: 0; }
@@ -327,10 +328,9 @@ const logos = [
     .inst-hero__bombilla :global(.inst-hero__foto) { max-height: 420px; width: auto; }
     .inst-hero__txt { padding-top: 120px; padding-bottom: 0; }
     .inst-metodo ol, .inst-casos__fila { grid-template-columns: 1fr; }
-    .inst-serv__rejilla { margin-top: -64px; grid-template-columns: 1fr; }
-    .inst-serv__desc { min-height: 0; }
+    .inst-serv__fila { grid-template-columns: 1fr; }
     .inst-caso--1 { margin-top: 0; }
     .inst-caso__caja { position: static; width: auto; }
   }
-  @media (prefers-reduced-motion: reduce) { .inst-serv__col a, .inst-serv__flecha, .inst-caso img { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .inst-serv__barra, .inst-caso img { transition: none; } }
 </style>
