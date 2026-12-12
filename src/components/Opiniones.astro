@@ -20,7 +20,7 @@ const { h2 = 'Lo que dicen <em>nuestros clientes.</em>' } = Astro.props;
 {OPINIONES.length === 1 ? (
   <figure class="max-w-[960px]" data-r>
     <span class="estrellas" aria-hidden="true">★★★★★</span>
-    <blockquote class="mt-5 text-[clamp(1.625rem,1.3732rem_+_1.074vw,2.375rem)] leading-[1.3] font-light tracking-[-0.02em]">«{OPINIONES[0].t}»</blockquote>
+    <blockquote class="mt-5 text-[clamp(1.625rem,1.3732rem_+_1.074vw,2.375rem)] leading-[1.3] font-normal tracking-[-0.02em]">«{OPINIONES[0].t}»</blockquote>
     <figcaption class="mt-7 text-[16px]"><b class="font-medium">{OPINIONES[0].a}</b><span class="block text-[15px] text-tinta-2">{OPINIONES[0].s}</span></figcaption>
   </figure>
 ) : (

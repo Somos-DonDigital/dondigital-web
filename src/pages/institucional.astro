@@ -103,7 +103,7 @@ const logos = [
     <div class="wrap">
       <ul class="inst-serv__rejilla">
         {servicios.map(([t, a, h, d]) => (
-          <li><a href={u(h)}><span class="inst-serv__area">{a}</span><span class="inst-serv__nombre">{t}</span><span class="inst-serv__desc">{d}</span><svg class="inst-serv__flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
+          <li><a href={u(h)}><span class="inst-serv__area">/{a}</span><span class="inst-serv__nombre">{t}</span><span class="inst-serv__desc">{d}</span><svg class="inst-serv__flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
         ))}
       </ul>
     </div>
@@ -157,6 +157,7 @@ const logos = [
   {/* EMPRESA: azul a la izquierda, imagen a sangre a la derecha */}
   <section class="inst-empresa" aria-labelledby="t-empresa">
     <div class="inst-empresa__azul">
+      <svg class="inst-empresa__iso" viewBox="0 0 32 18" aria-hidden="true"><path d="M0 0H4.2L10.01 8.54L4.27 17.21H0L5.65 8.6Z"/><path d="M14.69 0H19.14L15.1 17.21H10.55L14.69 0Z"/><path d="M21.61 0H25.81L31.62 8.54L25.88 17.21H21.61L27.26 8.6Z"/></svg>
       <h2 id="t-empresa" class="inst-h2">Una empresa, no un proveedor más.</h2>
       <p>DonDigital Sistemas es una sociedad con sede en Ceuta que trabaja con empresas e instituciones de toda España. En un solo equipo: técnicos de sistemas, seguridad y protección de datos, diseño, desarrollo y producción audiovisual.</p>
       <div class="inst-acciones">
@@ -180,7 +181,7 @@ const logos = [
   /* margen hasta la columna de contenido: lo que separa el texto del borde de la pantalla */
   .inst { --sp: clamp(72px, 6vw, 112px); --sp-t: clamp(32px, 3vw, 52px); --lado: max(var(--margen), calc((100vw - var(--ancho)) / 2 + var(--margen))); }
 
-  .inst-h2 { font-size: clamp(1.875rem, 1.4577rem + 1.78vw, 3.125rem); line-height: 1.06; font-weight: 300; letter-spacing: -0.03em; max-width: 20ch; }
+  .inst-h2 { font-size: clamp(1.875rem, 1.4577rem + 1.78vw, 3.125rem); line-height: 1.06; font-weight: 500; letter-spacing: -0.03em; max-width: 20ch; }
   .inst-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; font-size: 15px; }
   .inst-acciones a { font-weight: 600; }
 
@@ -192,14 +193,14 @@ const logos = [
   .inst-hero__bombilla { position: absolute; bottom: 0; right: max(0px, calc((100vw - var(--ancho)) / 2 - 40px)); height: 96%; width: min(60vw, 1000px); display: flex; align-items: flex-end; justify-content: flex-end; }
   .inst-hero__bombilla :global(.inst-hero__foto) { width: auto; height: 100%; max-width: 100%; object-fit: contain; object-position: right bottom; mask-image: radial-gradient(80% 75% at 58% 62%, #000 62%, transparent 100%); }
   .inst-hero__txt { position: relative; z-index: 2; padding-top: max(124px, calc(var(--h) * 0.2)); padding-bottom: 56px; }
-  .inst-hero h1 { font-size: clamp(2.75rem, 1.2rem + 5vw, 6.75rem); line-height: 0.96; font-weight: 300; letter-spacing: -0.045em; max-width: 11ch; }
-  .inst-hero p { margin-top: clamp(20px, 2vw, 32px); font-size: clamp(1.125rem, 0.95rem + 0.6vw, 1.5rem); line-height: 1.5; font-weight: 300; max-width: 40ch; color: var(--color-tinta-2); }
+  .inst-hero h1 { font-size: clamp(2.75rem, 1.2rem + 5vw, 6.75rem); line-height: 0.98; font-weight: 500; letter-spacing: -0.04em; max-width: 11ch; }
+  .inst-hero p { margin-top: clamp(20px, 2vw, 32px); font-size: clamp(1.125rem, 0.95rem + 0.6vw, 1.5rem); line-height: 1.5; font-weight: 400; max-width: 40ch; color: var(--color-tinta-2); }
   .inst-hero .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: var(--color-tinta-2); }
   .inst-hero .inst-acciones a { color: var(--color-tinta); }
 
   /* ACREDITACIONES */
   .inst-acred { padding-block: clamp(56px, 5vw, 88px) var(--sp); }
-  .inst-acred > p { font-size: clamp(1.5rem, 1.2359rem + 1.127vw, 2.25rem); line-height: 1.45; font-weight: 300; letter-spacing: -0.02em; max-width: 44ch; }
+  .inst-acred > p { font-size: clamp(1.5rem, 1.2359rem + 1.127vw, 2.25rem); line-height: 1.45; font-weight: 400; letter-spacing: -0.02em; max-width: 44ch; }
   .inst-acred__td { display: inline-block; height: 0.6em; width: auto; vertical-align: 0.02em; }
   .inst-acred__sello { display: inline-block; height: 1.15em; width: auto; vertical-align: -0.22em; margin-block: -0.2em; }
   .inst-logos { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(28px, 4vw, 60px); margin-top: clamp(48px, 5vw, 72px); }
@@ -211,7 +212,7 @@ const logos = [
   .inst-cab > p { font-size: clamp(1.0625rem, 1.0246rem + 0.162vw, 1.1875rem); line-height: 1.6; color: var(--color-tinta-2); max-width: 46ch; }
   .inst-serv { padding-bottom: var(--sp); }
   /* Opiniones con el mismo titular ligero que el resto de la página */
-  .inst #opiniones :global(.h2) { font-size: clamp(1.875rem, 1.4577rem + 1.78vw, 3.125rem); line-height: 1.06; font-weight: 300; letter-spacing: -0.03em; }
+  .inst #opiniones :global(.h2) { font-size: clamp(1.875rem, 1.4577rem + 1.78vw, 3.125rem); line-height: 1.06; font-weight: 500; letter-spacing: -0.03em; }
   .inst #opiniones :global(.h2 em) { font-style: normal; color: inherit; }
   .inst #opiniones { padding-block: var(--sp); }
   .inst-serv__foto { margin-top: var(--sp-t); height: clamp(320px, 38vw, 560px); background: #071431; }
@@ -266,6 +267,10 @@ const logos = [
   /* EMPRESA: 50/50 azul + imagen a sangre con caja blanca */
   .inst-empresa { display: grid; grid-template-columns: 1fr 1fr; min-height: 720px; }
   .inst-empresa__azul { background: var(--color-azul); color: #fff; padding: clamp(72px, 8vw, 128px) clamp(40px, 6vw, 96px) clamp(72px, 8vw, 128px) var(--lado); display: flex; flex-direction: column; justify-content: center; }
+  /* Isotipo en grande y semitransparente, cortado por el borde, como en las piezas de la marca */
+  .inst-empresa__azul { position: relative; overflow: hidden; }
+  .inst-empresa__azul > :not(.inst-empresa__iso) { position: relative; }
+  .inst-empresa__iso { position: absolute; right: -18%; top: 50%; translate: 0 -50%; width: 78%; height: auto; fill: #fff; opacity: 0.08; pointer-events: none; }
   .inst-empresa__azul > p { margin-top: 24px; font-size: 17px; line-height: 1.65; color: rgb(255 255 255 / 0.86); max-width: 48ch; }
   .inst-empresa .inst-acciones { margin-top: 36px; color: rgb(255 255 255 / 0.8); }
   .inst-empresa .inst-acciones a { color: #fff; }
