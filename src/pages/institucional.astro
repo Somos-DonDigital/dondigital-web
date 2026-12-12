@@ -109,10 +109,19 @@ const logos = [
     </div>
   </section>
 
-  {/* MÉTODO: columna normal */}
-  <section class="wrap inst-metodo" aria-labelledby="t-metodo">
-    <h2 id="t-metodo" class="inst-h2">Cómo trabajamos.</h2>
-    <ol>{metodo.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}</ol>
+  {/* MÉTODO: secuencia real, sobre gris a todo lo ancho */}
+  <section class="inst-metodo" aria-labelledby="t-metodo">
+    <div class="wrap">
+      <div class="inst-cab">
+        <h2 id="t-metodo" class="inst-h2">Cómo trabajamos.</h2>
+        <p>Un método claro para que sepas en todo momento qué se hace, quién lo hace y cuándo.</p>
+      </div>
+      <ol>{metodo.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}</ol>
+      <div class="inst-acciones inst-metodo__cta">
+        <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
+        <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+      </div>
+    </div>
   </section>
 
   {/* CASOS: dos piezas grandes con la caja de texto montada encima */}
@@ -135,10 +144,14 @@ const logos = [
     </div>
   </section>
 
-  {/* SECTORES */}
-  <section class="wrap inst-sectores" aria-labelledby="t-sectores">
-    <h2 id="t-sectores" class="inst-h2">Sectores que conocemos.</h2>
-    <dl>{sectores.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
+  {/* SECTORES: foto a sangre por la izquierda, lista a la derecha */}
+  <section class="inst-sectores" aria-labelledby="t-sectores">
+    <div class="inst-sectores__foto"><img src={us('photo-1636191284490-fff58f369ec6', 1400)} alt="Profesional trabajando en su despacho junto a la ventana" width="1400" height="2100" loading="lazy" /></div>
+    <div class="inst-sectores__txt">
+      <h2 id="t-sectores" class="inst-h2">Sectores que conocemos.</h2>
+      <p class="inst-sectores__lead">Cada sector tiene sus obligaciones y sus prisas. Las conocemos y adaptamos el trabajo a ellas.</p>
+      <dl>{sectores.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
+    </div>
   </section>
 
   {/* EMPRESA: azul a la izquierda, imagen a sangre a la derecha */}
@@ -214,14 +227,16 @@ const logos = [
   .inst-serv__rejilla a:hover :is(.inst-serv__area, .inst-serv__desc), .inst-serv__rejilla a:focus-visible :is(.inst-serv__area, .inst-serv__desc) { color: rgb(255 255 255 / 0.75); }
   .inst-serv__rejilla a:hover .inst-serv__flecha, .inst-serv__rejilla a:focus-visible .inst-serv__flecha { color: #fff; transform: translateX(4px); }
 
-  /* MÉTODO */
-  .inst-metodo { padding-bottom: var(--sp); }
-  .inst-metodo ol { counter-reset: paso; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(20px, 2.6vw, 40px); margin-top: var(--sp-t); }
-  .inst-metodo li { counter-increment: paso; position: relative; padding-top: 76px; }
-  .inst-metodo li::before { content: counter(paso); position: absolute; top: 0; left: 0; font-size: 48px; line-height: 1; font-weight: 300; color: var(--color-azul); letter-spacing: -0.03em; }
-  .inst-metodo li::after { content: ''; position: absolute; top: 24px; left: 48px; right: 0; height: 1px; background: var(--color-linea); }
-  .inst-metodo h3 { font-size: 20px; font-weight: 500; letter-spacing: -0.01em; }
-  .inst-metodo p { margin-top: 8px; font-size: 15px; line-height: 1.6; color: var(--color-tinta-2); }
+  /* MÉTODO: gris a sangre, números grandes unidos por una línea */
+  .inst-metodo { background: var(--color-gris); padding-block: var(--sp); margin-bottom: var(--sp); }
+  .inst-metodo ol { counter-reset: paso; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 48px); margin-top: var(--sp-t); }
+  .inst-metodo li { counter-increment: paso; position: relative; padding-top: clamp(96px, 8vw, 120px); }
+  .inst-metodo li::before { content: counter(paso, decimal-leading-zero); position: absolute; top: 0; left: 0; font-size: clamp(56px, 5.4vw, 84px); line-height: 1; font-weight: 200; color: var(--color-azul); letter-spacing: -0.04em; }
+  .inst-metodo li::after { content: ''; position: absolute; top: clamp(28px, 2.7vw, 42px); left: clamp(80px, 7vw, 116px); right: calc(-1 * clamp(24px, 3vw, 48px)); height: 1px; background: var(--color-linea); }
+  .inst-metodo li:last-child::after { right: 0; }
+  .inst-metodo h3 { font-size: clamp(19px, 1.5vw, 22px); font-weight: 500; letter-spacing: -0.01em; }
+  .inst-metodo li p { margin-top: 10px; font-size: 15px; line-height: 1.6; color: var(--color-tinta-2); max-width: 30ch; }
+  .inst-metodo__cta { margin-top: var(--sp-t); }
 
   /* CASOS: de borde a borde, el segundo más bajo */
   .inst-casos { padding-bottom: var(--sp); }
@@ -236,12 +251,17 @@ const logos = [
   .inst-caso__caja p { margin-top: 6px; font-size: 15px; line-height: 1.55; color: var(--color-tinta-2); }
   a.inst-caso:hover h3 { color: var(--color-azul); }
 
-  /* SECTORES */
-  .inst-sectores { padding-bottom: var(--sp); display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(40px, 6vw, 96px); }
-  .inst-sectores dl > div { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 24px; padding: 20px 0; border-bottom: 1px solid var(--color-linea); }
+  /* SECTORES: 50/50 con la foto a sangre por la izquierda */
+  .inst-sectores { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: var(--sp); min-height: 760px; }
+  .inst-sectores__foto { position: relative; background: var(--color-gris); }
+  .inst-sectores__foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+  .inst-sectores__txt { padding: clamp(24px, 3vw, 48px) var(--lado) clamp(24px, 3vw, 48px) clamp(40px, 6vw, 96px); align-self: center; }
+  .inst-sectores__lead { margin-top: 20px; font-size: clamp(17px, 1.3vw, 19px); line-height: 1.6; color: var(--color-tinta-2); max-width: 44ch; }
+  .inst-sectores dl { margin-top: var(--sp-t); }
+  .inst-sectores dl > div { padding: 20px 0; border-bottom: 1px solid var(--color-linea); }
   .inst-sectores dl > div:first-child { border-top: 1px solid var(--color-linea); }
-  .inst-sectores dt { font-size: 18px; font-weight: 500; }
-  .inst-sectores dd { font-size: 15px; line-height: 1.6; color: var(--color-tinta-2); }
+  .inst-sectores dt { font-size: clamp(20px, 1.6vw, 24px); font-weight: 400; letter-spacing: -0.015em; }
+  .inst-sectores dd { margin-top: 4px; font-size: 15px; line-height: 1.6; color: var(--color-tinta-2); }
 
   /* EMPRESA: 50/50 azul + imagen a sangre con caja blanca */
   .inst-empresa { display: grid; grid-template-columns: 1fr 1fr; min-height: 720px; }
@@ -254,10 +274,14 @@ const logos = [
 
   @media (max-width: 1023px) {
     .inst-empresa, .inst-sectores, .inst-cab { grid-template-columns: 1fr; }
+    .inst-sectores { min-height: 0; }
+    .inst-sectores__foto { aspect-ratio: 4 / 3; }
+    .inst-sectores__txt { padding: 56px var(--margen) 0; }
     .inst-serv__rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .inst-empresa__azul { padding: 72px var(--margen); }
     .inst-empresa__img { min-height: 460px; }
       .inst-metodo ol { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 48px; }
+    .inst-metodo li::after { right: 0; }
   }
   @media (max-width: 640px) {
     .inst-hero { flex-direction: column; align-items: stretch; min-height: 0; }
@@ -270,7 +294,6 @@ const logos = [
     .inst-serv__rejilla a { min-height: 0; }
     .inst-caso--1 { margin-top: 0; }
     .inst-caso__caja { position: static; width: auto; }
-    .inst-sectores dl > div { grid-template-columns: 1fr; gap: 2px; }
   }
   @media (prefers-reduced-motion: reduce) { .inst-serv__rejilla a, .inst-serv__flecha, .inst-caso img { transition: none; } }
 </style>
