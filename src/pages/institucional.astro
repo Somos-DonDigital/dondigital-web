@@ -88,12 +88,6 @@ const logos = [
         <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
         <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
       </div>
-      <ul class="inst-pruebas" aria-label="Acreditaciones">
-        <li><img src={`${B}img/distintivo-ens-basica.webp`} width="148" height="180" alt="Declaración de Conformidad con el ENS, categoría BÁSICA" class="inst-pruebas__ens" /></li>
-        <li><img src={`${B}img/marca-esquema-aepd-dpd.webp`} width="296" height="296" alt="Delegado de Protección de Datos certificado por el Esquema AEPD-DPD" class="inst-pruebas__aepd" /></li>
-        <li><img src={`${B}img/partners/threatdown.webp`} width="1085" height="136" alt="Partner oficial de ThreatDown" class="inst-pruebas__td" /></li>
-        <li class="inst-pruebas__google"><span aria-hidden="true">★★★★★</span> {EMPRESA.resenas.mediaVisible} en Google</li>
-      </ul>
     </div>
   </section>
 
@@ -228,13 +222,6 @@ const logos = [
   .inst-hero__areas a:hover { color: var(--color-tinta); }
   .inst-hero .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: var(--color-tinta-2); }
   .inst-hero .inst-acciones a { color: var(--color-tinta); }
-  /* Pruebas de confianza bajo el botón: sellos oficiales, partner y reseñas */
-  .inst-pruebas { display: flex; flex-wrap: wrap; align-items: center; gap: 16px clamp(20px, 2.4vw, 36px); margin-top: clamp(28px, 3vw, 44px); }
-  .inst-pruebas__ens { height: 64px; width: auto; }
-  .inst-pruebas__aepd { height: 56px; width: auto; }
-  .inst-pruebas__td { height: 15px; width: auto; }
-  .inst-pruebas__google { font-size: 14px; color: var(--color-tinta-2); white-space: nowrap; }
-  .inst-pruebas__google span { color: #f5a623; letter-spacing: 1px; margin-right: 4px; }
 
   /* ACREDITACIONES */
   .inst-acred { padding-block: clamp(56px, 5vw, 88px) var(--sp); }
