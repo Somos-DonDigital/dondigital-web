@@ -34,7 +34,7 @@ const areasServ = [
     ['Ciberseguridad para empresas', '/ciberseguridad-para-empresas/', 'Antivirus gestionado ThreatDown'],
     ['Delegado de Protección de Datos (DPO)', '/delegado-proteccion-datos/'],
   ] },
-  { t: 'Marketing digital', d: 'Que te encuentren en Google y en redes, y que te contraten.', s: [
+  { t: 'Web y marketing digital', d: 'Que te encuentren en Google y en redes, y que te contraten.', s: [
     ['Diseño de páginas web y tiendas online', '/servicios/diseno-web/'],
     ['Posicionamiento SEO', '/posicionamiento-seo/'],
     ['Gestión de redes sociales', '/gestion-de-redes-sociales/'],
@@ -78,7 +78,12 @@ const logos = [
     <div class="inst-hero__bombilla"><Foto src="bombilla" w={1215} h={1215} alt="Mano sosteniendo una bombilla con el isotipo de DonDigital" prioridad class="inst-hero__foto" /></div>
     <div class="wrap inst-hero__txt">
       <h1>Digitalizamos empresas de principio a fin.</h1>
-      <p>Soporte IT, ciberseguridad, diseño web y marketing digital para empresas e instituciones. Un solo equipo y un único interlocutor.</p>
+      <ul class="inst-hero__areas" aria-label="Lo que hacemos">
+        {[['Soporte IT', '/servicios-informaticos/'], ['Ciberseguridad', '/ciberseguridad-para-empresas/'], ['Diseño web', '/servicios/diseno-web/'], ['Marketing digital', '/marketing-digital/'], ['Branding', '/branding-e-identidad-de-marca/']].map(([t, h]) => (
+          <li><a href={u(h)}><span aria-hidden="true">/</span>{t}</a></li>
+        ))}
+      </ul>
+      <p>Un solo equipo y un único interlocutor para todo lo digital de tu empresa o institución.</p>
       <div class="inst-acciones">
         <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
         <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
@@ -217,6 +222,10 @@ const logos = [
   .inst-hero__txt { position: relative; z-index: 2; padding-top: max(124px, calc(var(--h) * 0.2)); padding-bottom: 56px; }
   .inst-hero h1 { font-size: clamp(2.75rem, 1.2rem + 5vw, 6.75rem); line-height: 0.98; font-weight: 500; letter-spacing: -0.04em; max-width: 11ch; }
   .inst-hero p { margin-top: clamp(20px, 2vw, 32px); font-size: clamp(1.125rem, 0.95rem + 0.6vw, 1.5rem); line-height: 1.5; font-weight: 400; max-width: 40ch; color: var(--color-tinta-2); }
+  .inst-hero__areas { display: flex; flex-wrap: wrap; gap: 4px clamp(14px, 1.4vw, 24px); margin-top: clamp(20px, 2vw, 32px); max-width: 34ch; font-size: clamp(1.25rem, 0.85rem + 1.3vw, 2.125rem); line-height: 1.25; font-weight: 500; letter-spacing: -0.02em; }
+  .inst-hero__areas a { color: var(--color-azul); transition: color 0.25s; }
+  .inst-hero__areas span { color: rgb(55 113 203 / 0.45); margin-right: 0.06em; }
+  .inst-hero__areas a:hover { color: var(--color-tinta); }
   .inst-hero .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: var(--color-tinta-2); }
   .inst-hero .inst-acciones a { color: var(--color-tinta); }
   /* Pruebas de confianza bajo el botón: sellos oficiales, partner y reseñas */
