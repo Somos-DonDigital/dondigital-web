@@ -22,26 +22,26 @@ const r = (n: string) => `${B}img/inst/${n}.webp`;
 /** Fotos de Unsplash (licencia Unsplash, uso comercial libre). Antes de publicar en LucusHost se descargan y se sirven desde la web. */
 const us = (id: string, w = 2400) => `https://images.unsplash.com/${id}?w=${w}&q=80&auto=format&fit=crop`;
 
-/** Servicios agrupados en las 4 áreas (11 servicios; ThreatDown va dentro de Ciberseguridad) */
+/** Servicios agrupados en 4 áreas, con los nombres que la gente busca en Google (11 servicios; ThreatDown dentro de Ciberseguridad) */
 const areasServ = [
-  { t: 'Tecnología', d: 'Equipos, sistemas e inteligencia artificial funcionando para tu empresa.', s: [
-    ['Soporte informático', '/servicios-informaticos/'],
-    ['Inteligencia artificial', '/inteligencia-artificial-para-empresas/'],
+  { t: 'Soporte IT', d: 'Equipos, servidores y webs funcionando, con un técnico cuando lo necesitas.', s: [
+    ['Mantenimiento informático para empresas', '/servicios-informaticos/'],
+    ['Mantenimiento web y WordPress', '/mantenimiento-web/'],
+    ['Inteligencia artificial para empresas', '/inteligencia-artificial-para-empresas/'],
     ['Digitalización de empresas', '/digitalizacion-de-empresas/'],
   ] },
-  { t: 'Seguridad y cumplimiento', d: 'Tus datos protegidos y tu empresa en regla.', s: [
-    ['Ciberseguridad', '/ciberseguridad-para-empresas/', 'Con ThreatDown'],
-    ['Delegado de Protección de Datos', '/delegado-proteccion-datos/'],
+  { t: 'Ciberseguridad y RGPD', d: 'Tus datos protegidos y tu empresa en regla con la protección de datos.', s: [
+    ['Ciberseguridad para empresas', '/ciberseguridad-para-empresas/', 'Antivirus gestionado ThreatDown'],
+    ['Delegado de Protección de Datos (DPO)', '/delegado-proteccion-datos/'],
   ] },
-  { t: 'Presencia digital', d: 'Que te encuentren y te contraten en internet.', s: [
-    ['Diseño web y tiendas online', '/servicios/diseno-web/'],
-    ['Mantenimiento web', '/mantenimiento-web/'],
-    ['SEO y campañas', '/marketing-digital/'],
+  { t: 'Marketing digital', d: 'Que te encuentren en Google y en redes, y que te contraten.', s: [
+    ['Diseño de páginas web y tiendas online', '/servicios/diseno-web/'],
+    ['Posicionamiento SEO', '/posicionamiento-seo/'],
+    ['Gestión de redes sociales', '/gestion-de-redes-sociales/'],
   ] },
-  { t: 'Marca y contenido', d: 'Una imagen a la altura de lo que haces.', s: [
-    ['Branding e identidad visual', '/branding-e-identidad-de-marca/'],
-    ['Redes sociales', '/gestion-de-redes-sociales/'],
-    ['Producción audiovisual', '/produccion-audiovisual/'],
+  { t: 'Branding y audiovisual', d: 'Una imagen a la altura de lo que haces.', s: [
+    ['Branding e identidad corporativa', '/branding-e-identidad-de-marca/'],
+    ['Producción audiovisual', '/produccion-audiovisual/', 'Vídeo y fotografía para empresas'],
   ] },
 ];
 
@@ -70,7 +70,7 @@ const logos = [
   ['fpc', 1472, 358, 'Federación de Pádel de Ceuta', 0.95], ['rentmacon', 670, 68, 'Rentmacon', 0.5], ['greennap', 1004, 616, 'Greennap', 1.55], ['dialectia', 340, 92, 'Dialectia', 0.95],
 ] as const;
 ---
-<Base title="DonDigital · Digitalización de empresas: tecnología, seguridad y presencia digital" description="Socio tecnológico de empresas e instituciones: soporte informático, ciberseguridad, protección de datos, digitalización, web y marca, con un solo equipo.">
+<Base title="Agencia de marketing digital y soporte IT para empresas | DonDigital" description="Soporte IT y mantenimiento informático, ciberseguridad, Delegado de Protección de Datos, diseño web, SEO y marketing digital para empresas e instituciones. Un solo equipo.">
 <div class="inst">
 
   {/* HERO a pantalla completa: la bombilla con el isotipo, como en la home */}
@@ -78,7 +78,7 @@ const logos = [
     <div class="inst-hero__bombilla"><Foto src="bombilla" w={1215} h={1215} alt="Mano sosteniendo una bombilla con el isotipo de DonDigital" prioridad class="inst-hero__foto" /></div>
     <div class="wrap inst-hero__txt">
       <h1>Digitalizamos empresas de principio a fin.</h1>
-      <p>Tecnología, seguridad, cumplimiento, web y marca para empresas e instituciones. Un solo equipo y un único interlocutor.</p>
+      <p>Soporte IT, ciberseguridad, diseño web y marketing digital para empresas e instituciones. Un solo equipo y un único interlocutor.</p>
       <div class="inst-acciones">
         <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
         <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
@@ -110,8 +110,8 @@ const logos = [
   {/* SERVICIOS: foto a sangre y, montada sobre ella, la rejilla de servicios (como Var Group) */}
   <section class="inst-serv" aria-labelledby="t-serv">
     <div class="wrap inst-cab">
-      <h2 id="t-serv" class="inst-h2">Lo que hacemos por tu empresa.</h2>
-      <p>Tecnología, seguridad, cumplimiento y marca: todo lo que una empresa necesita para funcionar en digital, con un mismo equipo y un único interlocutor.</p>
+      <h2 id="t-serv" class="inst-h2">Soporte IT, ciberseguridad y marketing digital para empresas.</h2>
+      <p>Mantenimiento informático, protección de datos, diseño web, SEO y redes sociales: todo lo que una empresa necesita para funcionar en digital, con un mismo equipo.</p>
     </div>
     <div class="inst-serv__foto" aria-hidden="true"><img src={us('photo-1758691737003-2edd1be8b891')} alt="" width="2400" height="1600" loading="lazy" /></div>
     <div class="wrap">
