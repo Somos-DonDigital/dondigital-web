@@ -4,7 +4,7 @@
  *   1. «¿Hablamos? →», texto y botones (ancla #contacto)
  *   2. Nuestros servicios: 12 enlaces numerados en tres columnas
  *   3. Contacto, redes y enlaces legales
- *   4. Datos registrales y sellos (AEPD-DPD; hueco para el distintivo ENS)
+ *   4. Datos registrales y sellos (AEPD-DPD y distintivo ENS enlazado a la declaración)
  *   5. Logotipo de DonDigital a todo el ancho
  * Queda por debajo del contenido y se descubre al llegar: sube más despacio que
  * la página (data-pie, ver scripts/animaciones.js).
@@ -80,11 +80,13 @@ const enlace = 'underline-offset-4 hover:underline';
       </div>
     </div>
 
-    {/* 4. Datos registrales y sellos (el distintivo ENS va junto al AEPD-DPD cuando tengamos la declaración firmada) */}
+    {/* 4. Datos registrales y sellos. El distintivo ENS (modelo oficial CCN-STIC-809, anexo A, RD 311/2022) debe enlazar
+        a la Declaración de Conformidad firmada: subir el PDF a public/ens/declaracion-conformidad-ens.pdf antes de publicar */}
     <div class="mt-[clamp(28px,3vw,44px)] flex flex-wrap items-center justify-between gap-6">
       <p class="text-[13px]">{EMPRESA.razonSocial} · NIF: {EMPRESA.cif} · {EMPRESA.direccion} · {EMPRESA.registro}</p>
       <ul class="flex items-center gap-[clamp(20px,2.4vw,32px)]" aria-label="Certificaciones">
         <li><img class="size-[clamp(84px,7.6vw,110px)]" src={`${B}img/aepd.webp`} width="296" height="296" alt="Delegado de Protección de Datos certificado por el Esquema AEPD-DPD" loading="lazy" /></li>
+        <li><a href={`${B}ens/declaracion-conformidad-ens.pdf`} target="_blank" rel="noopener" aria-label="Declaración de Conformidad con el Esquema Nacional de Seguridad, categoría BÁSICA (PDF)"><img class="h-[clamp(84px,7.6vw,110px)] w-auto" src={`${B}img/distintivo-ens-basica.webp`} width="148" height="180" alt="Distintivo de Declaración de Conformidad con el ENS, categoría BÁSICA" loading="lazy" /></a></li>
       </ul>
     </div>
   </div>
