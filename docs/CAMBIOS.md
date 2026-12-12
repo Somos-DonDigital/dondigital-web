@@ -115,3 +115,5 @@
 ## 2026-12-12 · Institucional v3
 - Anchos alternos al estilo Var Group: hero a pantalla completa, bloques 50/50 a sangre (áreas, empresa), casos de borde a borde con caja encima.
 - Renders de marca propios en public/img/inst (generador en scripts/renders/gen.py).
+- Ancho general a 1320 px de contenido (antes 1160).
+- Institucional: servicios en rejilla sobre foto a sangre (estilo Var Group), casos con fotos de 1600 px, fuera la caja de datos mercantiles.

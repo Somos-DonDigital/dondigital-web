@@ -71,7 +71,7 @@
 
 /* 2. MEDIDAS FLUIDAS ====================================================== */
 :root {
-  --ancho: calc(1160px + 2 * var(--margen)); /* contenido de 1160 px, como el lienzo de 1440 px de Belén (140 px a cada lado) */
+  --ancho: calc(1320px + 2 * var(--margen)); /* contenido de hasta 1320 px: a 1440 px quedan unos 60 px de margen a cada lado */
   --margen: clamp(20px, 4.2vw, 96px);       /* margen lateral */
   --sec: clamp(64px, 9vw, 144px);           /* aire vertical de cada sección */
   --marco: clamp(20px, 2.4vw, 36px);        /* radio inferior de la tarjeta blanca del contenido */
