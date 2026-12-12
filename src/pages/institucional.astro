@@ -22,20 +22,27 @@ const r = (n: string) => `${B}img/inst/${n}.webp`;
 /** Fotos de Unsplash (licencia Unsplash, uso comercial libre). Antes de publicar en LucusHost se descargan y se sirven desde la web. */
 const us = (id: string, w = 2400) => `https://images.unsplash.com/${id}?w=${w}&q=80&auto=format&fit=crop`;
 
-/** Los 12 servicios, con su área */
-const servicios = [
-  ['Soporte informático para empresas', 'Tecnología', '/servicios-informaticos/', 'Equipos, servidores, redes y correo funcionando, con un técnico cuando lo necesitas.'],
-  ['Mantenimiento web', 'Tecnología', '/mantenimiento-web/', 'Actualizaciones, copias de seguridad y cambios en tu web, sin sustos.'],
-  ['Inteligencia artificial para empresas', 'Tecnología', '/inteligencia-artificial-para-empresas/', 'Automatizamos tareas y enseñamos a tu equipo a usar la IA con seguridad.'],
-  ['Ciberseguridad', 'Seguridad', '/ciberseguridad-para-empresas/', 'Protegemos equipos, correo y datos frente a ataques y fugas de información.'],
-  ['Antivirus ThreatDown', 'Seguridad', '/threatdown/', 'Protección gestionada para todos los equipos de tu empresa, vigilada por nosotros.'],
-  ['Delegado de Protección de Datos', 'Cumplimiento', '/delegado-proteccion-datos/', 'Te dejamos en regla con el RGPD y hacemos de interlocutor con la AEPD.'],
-  ['Digitalización de empresas', 'Digitalización', '/digitalizacion-de-empresas/', 'Procesos, herramientas y datos ordenados para trabajar mejor y con menos papel.'],
-  ['Diseño web y tiendas online', 'Presencia digital', '/servicios/diseno-web/', 'Webs y tiendas rápidas, fáciles de gestionar y pensadas para vender.'],
-  ['SEO y marketing digital', 'Presencia digital', '/marketing-digital/', 'Posicionamiento en Google y campañas para atraer clientes.'],
-  ['Redes sociales', 'Presencia digital', '/gestion-de-redes-sociales/', 'Gestión de tus perfiles con contenido propio y un plan claro.'],
-  ['Branding e identidad visual', 'Marca', '/branding-e-identidad-de-marca/', 'Nombre, logotipo e identidad completa para que tu marca se reconozca.'],
-  ['Producción audiovisual', 'Marca', '/produccion-audiovisual/', 'Vídeo y fotografía profesional para tu web, tus redes y tus campañas.'],
+/** Servicios agrupados en las 4 áreas (11 servicios; ThreatDown va dentro de Ciberseguridad) */
+const areasServ = [
+  { t: 'Tecnología', d: 'Equipos, sistemas e inteligencia artificial funcionando para tu empresa.', s: [
+    ['Soporte informático', '/servicios-informaticos/'],
+    ['Inteligencia artificial', '/inteligencia-artificial-para-empresas/'],
+    ['Digitalización de empresas', '/digitalizacion-de-empresas/'],
+  ] },
+  { t: 'Seguridad y cumplimiento', d: 'Tus datos protegidos y tu empresa en regla.', s: [
+    ['Ciberseguridad', '/ciberseguridad-para-empresas/', 'Con ThreatDown'],
+    ['Delegado de Protección de Datos', '/delegado-proteccion-datos/'],
+  ] },
+  { t: 'Presencia digital', d: 'Que te encuentren y te contraten en internet.', s: [
+    ['Diseño web y tiendas online', '/servicios/diseno-web/'],
+    ['Mantenimiento web', '/mantenimiento-web/'],
+    ['SEO y campañas', '/marketing-digital/'],
+  ] },
+  { t: 'Marca y contenido', d: 'Una imagen a la altura de lo que haces.', s: [
+    ['Branding e identidad visual', '/branding-e-identidad-de-marca/'],
+    ['Redes sociales', '/gestion-de-redes-sociales/'],
+    ['Producción audiovisual', '/produccion-audiovisual/'],
+  ] },
 ];
 
 const metodo = [
@@ -108,11 +115,19 @@ const logos = [
     </div>
     <div class="inst-serv__foto" aria-hidden="true"><img src={us('photo-1758691737003-2edd1be8b891')} alt="" width="2400" height="1600" loading="lazy" /></div>
     <div class="wrap">
-      <ul class="inst-serv__rejilla">
-        {servicios.map(([t, a, h, d]) => (
-          <li><a href={u(h)}><span class="inst-serv__area">/{a}</span><span class="inst-serv__nombre">{t}</span><span class="inst-serv__desc">{d}</span><svg class="inst-serv__flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
+      <div class="inst-serv__rejilla">
+        {areasServ.map((a) => (
+          <section class="inst-serv__col" aria-label={a.t}>
+            <h3 class="inst-serv__area">/{a.t}</h3>
+            <p class="inst-serv__desc">{a.d}</p>
+            <ul>
+              {a.s.map(([t, h, n]) => (
+                <li><a href={u(h)}><span>{t}{n && <small>{n}</small>}</span><svg class="inst-serv__flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
+              ))}
+            </ul>
+          </section>
         ))}
-      </ul>
+      </div>
     </div>
   </section>
 
@@ -234,15 +249,16 @@ const logos = [
   .inst-serv__foto { margin-top: var(--sp-t); height: clamp(320px, 38vw, 560px); background: #071431; }
   .inst-serv__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 8%; }
   .inst-serv__rejilla { position: relative; margin-top: clamp(-200px, -12vw, -96px); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--color-linea); gap: 1px; border: 1px solid var(--color-linea); }
-  .inst-serv__rejilla li { display: flex; }
-  .inst-serv__rejilla a { flex: 1; display: flex; flex-direction: column; gap: 6px; min-height: clamp(200px, 15vw, 236px); padding: clamp(20px, 1.8vw, 28px) clamp(20px, 1.8vw, 28px) 64px; background: #fff; position: relative; transition: background-color 0.3s, color 0.3s; }
-  .inst-serv__area { font-size: 13px; color: var(--color-tinta-2); transition: color 0.3s; }
-  .inst-serv__nombre { font-size: clamp(1.0625rem, 1.0088rem + 0.229vw, 1.25rem); line-height: 1.25; font-weight: 500; letter-spacing: -0.01em; max-width: 16ch; }
-  .inst-serv__desc { margin-top: 4px; font-size: 14px; line-height: 1.55; color: var(--color-tinta-2); max-width: 30ch; transition: color 0.3s; }
-  .inst-serv__flecha { position: absolute; right: clamp(18px, 1.6vw, 26px); bottom: clamp(18px, 1.6vw, 26px); width: 22px; height: 22px; color: var(--color-azul); transition: transform 0.3s, color 0.3s; }
-  .inst-serv__rejilla a:hover, .inst-serv__rejilla a:focus-visible { background: var(--color-azul); color: #fff; }
-  .inst-serv__rejilla a:hover :is(.inst-serv__area, .inst-serv__desc), .inst-serv__rejilla a:focus-visible :is(.inst-serv__area, .inst-serv__desc) { color: rgb(255 255 255 / 0.75); }
-  .inst-serv__rejilla a:hover .inst-serv__flecha, .inst-serv__rejilla a:focus-visible .inst-serv__flecha { color: #fff; transform: translateX(4px); }
+  .inst-serv__col { background: #fff; padding: clamp(22px, 2vw, 32px); display: flex; flex-direction: column; }
+  .inst-serv__area { font-size: clamp(1.125rem, 1.05rem + 0.3vw, 1.375rem); font-weight: 500; letter-spacing: -0.015em; color: var(--color-azul); }
+  .inst-serv__desc { margin-top: 8px; font-size: 14px; line-height: 1.55; color: var(--color-tinta-2); max-width: 30ch; min-height: 3.1em; }
+  .inst-serv__col ul { margin-top: clamp(18px, 1.8vw, 28px); border-top: 1px solid var(--color-linea); }
+  .inst-serv__col li { border-bottom: 1px solid var(--color-linea); }
+  .inst-serv__col a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; font-size: 16px; font-weight: 500; line-height: 1.3; transition: color 0.25s; }
+  .inst-serv__col small { display: block; margin-top: 2px; font-size: 13px; font-weight: 400; color: var(--color-tinta-2); }
+  .inst-serv__flecha { flex: none; width: 20px; height: 20px; color: var(--color-azul); transition: transform 0.25s; }
+  .inst-serv__col a:hover, .inst-serv__col a:focus-visible { color: var(--color-azul); }
+  .inst-serv__col a:hover .inst-serv__flecha, .inst-serv__col a:focus-visible .inst-serv__flecha { transform: translateX(4px); }
 
   /* MÉTODO: gris a sangre, números grandes unidos por una línea */
   .inst-metodo { background: var(--color-gris); padding-block: var(--sp); margin-bottom: var(--sp); }
@@ -294,12 +310,12 @@ const logos = [
   .inst-empresa__img { position: relative; background: #071431; }
   .inst-empresa__img > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
+  @media (max-width: 1179px) { .inst-serv__rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 1023px) {
     .inst-empresa, .inst-sectores, .inst-cab { grid-template-columns: 1fr; }
     .inst-sectores { min-height: 0; }
     .inst-sectores__foto { aspect-ratio: 4 / 3; }
     .inst-sectores__txt { padding: 56px var(--margen) 0; }
-    .inst-serv__rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .inst-empresa__azul { padding: 72px var(--margen); }
     .inst-empresa__img { min-height: 460px; }
       .inst-metodo ol { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 48px; }
@@ -313,9 +329,9 @@ const logos = [
     .inst-hero__txt { padding-top: 120px; padding-bottom: 0; }
     .inst-metodo ol, .inst-casos__fila { grid-template-columns: 1fr; }
     .inst-serv__rejilla { margin-top: -64px; grid-template-columns: 1fr; }
-    .inst-serv__rejilla a { min-height: 0; }
+    .inst-serv__desc { min-height: 0; }
     .inst-caso--1 { margin-top: 0; }
     .inst-caso__caja { position: static; width: auto; }
   }
-  @media (prefers-reduced-motion: reduce) { .inst-serv__rejilla a, .inst-serv__flecha, .inst-caso img { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .inst-serv__col a, .inst-serv__flecha, .inst-caso img { transition: none; } }
 </style>
