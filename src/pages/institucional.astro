@@ -24,18 +24,18 @@ const us = (id: string, w = 2400) => `https://images.unsplash.com/${id}?w=${w}&q
 
 /** Los 12 servicios, con su área */
 const servicios = [
-  ['Soporte informático para empresas', 'Tecnología', '/servicios-informaticos/'],
-  ['Mantenimiento web', 'Tecnología', '/mantenimiento-web/'],
-  ['Inteligencia artificial para empresas', 'Tecnología', '/inteligencia-artificial-para-empresas/'],
-  ['Ciberseguridad', 'Seguridad', '/ciberseguridad-para-empresas/'],
-  ['Antivirus ThreatDown', 'Seguridad', '/threatdown/'],
-  ['Delegado de Protección de Datos', 'Cumplimiento', '/delegado-proteccion-datos/'],
-  ['Digitalización de empresas', 'Digitalización', '/digitalizacion-de-empresas/'],
-  ['Kit Digital', 'Digitalización', '/kit-digital/'],
-  ['Diseño web y tiendas online', 'Presencia digital', '/servicios/diseno-web/'],
-  ['Branding e identidad visual', 'Marca', '/branding-e-identidad-de-marca/'],
-  ['SEO y marketing digital', 'Presencia digital', '/marketing-digital/'],
-  ['Producción audiovisual', 'Marca', '/produccion-audiovisual/'],
+  ['Soporte informático para empresas', 'Tecnología', '/servicios-informaticos/', 'Equipos, servidores, redes y correo funcionando, con un técnico cuando lo necesitas.'],
+  ['Mantenimiento web', 'Tecnología', '/mantenimiento-web/', 'Actualizaciones, copias de seguridad y cambios en tu web, sin sustos.'],
+  ['Inteligencia artificial para empresas', 'Tecnología', '/inteligencia-artificial-para-empresas/', 'Automatizamos tareas y enseñamos a tu equipo a usar la IA con seguridad.'],
+  ['Ciberseguridad', 'Seguridad', '/ciberseguridad-para-empresas/', 'Protegemos equipos, correo y datos frente a ataques y fugas de información.'],
+  ['Antivirus ThreatDown', 'Seguridad', '/threatdown/', 'Protección gestionada para todos los equipos de tu empresa, vigilada por nosotros.'],
+  ['Delegado de Protección de Datos', 'Cumplimiento', '/delegado-proteccion-datos/', 'Te dejamos en regla con el RGPD y hacemos de interlocutor con la AEPD.'],
+  ['Digitalización de empresas', 'Digitalización', '/digitalizacion-de-empresas/', 'Procesos, herramientas y datos ordenados para trabajar mejor y con menos papel.'],
+  ['Diseño web y tiendas online', 'Presencia digital', '/servicios/diseno-web/', 'Webs y tiendas rápidas, fáciles de gestionar y pensadas para vender.'],
+  ['SEO y marketing digital', 'Presencia digital', '/marketing-digital/', 'Posicionamiento en Google y campañas para atraer clientes.'],
+  ['Redes sociales', 'Presencia digital', '/gestion-de-redes-sociales/', 'Gestión de tus perfiles con contenido propio y un plan claro.'],
+  ['Branding e identidad visual', 'Marca', '/branding-e-identidad-de-marca/', 'Nombre, logotipo e identidad completa para que tu marca se reconozca.'],
+  ['Producción audiovisual', 'Marca', '/produccion-audiovisual/', 'Vídeo y fotografía profesional para tu web, tus redes y tus campañas.'],
 ];
 
 const metodo = [
@@ -95,12 +95,15 @@ const logos = [
 
   {/* SERVICIOS: foto a sangre y, montada sobre ella, la rejilla de servicios (como Var Group) */}
   <section class="inst-serv" aria-labelledby="t-serv">
-    <div class="wrap"><h2 id="t-serv" class="inst-h2">Lo que hacemos por tu empresa.</h2></div>
+    <div class="wrap inst-cab">
+      <h2 id="t-serv" class="inst-h2">Lo que hacemos por tu empresa.</h2>
+      <p>Tecnología, seguridad, cumplimiento y marca: todo lo que una empresa necesita para funcionar en digital, con un mismo equipo y un único interlocutor.</p>
+    </div>
     <div class="inst-serv__foto" aria-hidden="true"><img src={us('photo-1758691737003-2edd1be8b891')} alt="" width="2400" height="1600" loading="lazy" /></div>
     <div class="wrap">
       <ul class="inst-serv__rejilla">
-        {servicios.map(([t, a, h]) => (
-          <li><a href={u(h)}><span class="inst-serv__area">{a}</span><span class="inst-serv__nombre">{t}</span><svg class="inst-serv__flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
+        {servicios.map(([t, a, h, d]) => (
+          <li><a href={u(h)}><span class="inst-serv__area">{a}</span><span class="inst-serv__nombre">{t}</span><span class="inst-serv__desc">{d}</span><svg class="inst-serv__flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
         ))}
       </ul>
     </div>
@@ -162,7 +165,7 @@ const logos = [
 
 <style>
   /* margen hasta la columna de 1320 px: lo que separa el texto del borde de la pantalla */
-  .inst { --lado: max(var(--margen), calc((100vw - 1320px) / 2)); }
+  .inst { --sp: clamp(96px, 9vw, 144px); --sp-t: clamp(40px, 4vw, 64px); --lado: max(var(--margen), calc((100vw - 1320px) / 2)); }
 
   .inst-h2 { font-size: clamp(30px, 3.4vw, 50px); line-height: 1.06; font-weight: 300; letter-spacing: -0.03em; max-width: 20ch; }
   .inst-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; font-size: 15px; }
@@ -182,7 +185,7 @@ const logos = [
   .inst-hero .inst-acciones a { color: var(--color-tinta); }
 
   /* ACREDITACIONES */
-  .inst-acred { padding-block: clamp(88px, 10vw, 160px); }
+  .inst-acred { padding-block: var(--sp); }
   .inst-acred > p { font-size: clamp(24px, 2.5vw, 36px); line-height: 1.45; font-weight: 300; letter-spacing: -0.02em; max-width: 44ch; }
   .inst-acred__td { display: inline-block; height: 0.6em; width: auto; vertical-align: 0.02em; }
   .inst-acred__sello { display: inline-block; height: 1.15em; width: auto; vertical-align: -0.22em; margin-block: -0.2em; }
@@ -190,21 +193,30 @@ const logos = [
   .inst-logos img { height: calc(32px * var(--e)); width: auto; opacity: 0.55; filter: grayscale(1); }
 
   /* SERVICIOS: foto a sangre + rejilla blanca montada encima */
-  .inst-serv { padding-bottom: clamp(88px, 10vw, 160px); }
-  .inst-serv__foto { margin-top: clamp(40px, 4.5vw, 64px); height: clamp(320px, 38vw, 560px); background: #071431; }
+  /* cabecera de sección: titular a la izquierda, entradilla a la derecha */
+  .inst-cab { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px clamp(40px, 6vw, 96px); align-items: end; }
+  .inst-cab > p { font-size: clamp(17px, 1.3vw, 19px); line-height: 1.6; color: var(--color-tinta-2); max-width: 46ch; }
+  .inst-serv { padding-bottom: var(--sp); }
+  /* Opiniones con el mismo titular ligero que el resto de la página */
+  .inst #opiniones :global(.h2) { font-size: clamp(30px, 3.4vw, 50px); line-height: 1.06; font-weight: 300; letter-spacing: -0.03em; }
+  .inst #opiniones :global(.h2 em) { font-style: normal; color: inherit; }
+  .inst #opiniones { padding-block: var(--sp); }
+  .inst-serv__foto { margin-top: var(--sp-t); height: clamp(320px, 38vw, 560px); background: #071431; }
   .inst-serv__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 8%; }
   .inst-serv__rejilla { position: relative; margin-top: clamp(-200px, -12vw, -96px); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--color-linea); gap: 1px; border: 1px solid var(--color-linea); }
-  .inst-serv__rejilla a { display: flex; flex-direction: column; gap: 6px; min-height: clamp(150px, 12vw, 184px); padding: clamp(18px, 1.6vw, 26px); background: #fff; position: relative; transition: background-color 0.3s, color 0.3s; }
+  .inst-serv__rejilla li { display: flex; }
+  .inst-serv__rejilla a { flex: 1; display: flex; flex-direction: column; gap: 6px; min-height: clamp(200px, 15vw, 236px); padding: clamp(20px, 1.8vw, 28px) clamp(20px, 1.8vw, 28px) 64px; background: #fff; position: relative; transition: background-color 0.3s, color 0.3s; }
   .inst-serv__area { font-size: 13px; color: var(--color-tinta-2); transition: color 0.3s; }
   .inst-serv__nombre { font-size: clamp(17px, 1.35vw, 20px); line-height: 1.25; font-weight: 500; letter-spacing: -0.01em; max-width: 16ch; }
+  .inst-serv__desc { margin-top: 4px; font-size: 14px; line-height: 1.55; color: var(--color-tinta-2); max-width: 30ch; transition: color 0.3s; }
   .inst-serv__flecha { position: absolute; right: clamp(18px, 1.6vw, 26px); bottom: clamp(18px, 1.6vw, 26px); width: 22px; height: 22px; color: var(--color-azul); transition: transform 0.3s, color 0.3s; }
   .inst-serv__rejilla a:hover, .inst-serv__rejilla a:focus-visible { background: var(--color-azul); color: #fff; }
-  .inst-serv__rejilla a:hover .inst-serv__area, .inst-serv__rejilla a:focus-visible .inst-serv__area { color: rgb(255 255 255 / 0.75); }
+  .inst-serv__rejilla a:hover :is(.inst-serv__area, .inst-serv__desc), .inst-serv__rejilla a:focus-visible :is(.inst-serv__area, .inst-serv__desc) { color: rgb(255 255 255 / 0.75); }
   .inst-serv__rejilla a:hover .inst-serv__flecha, .inst-serv__rejilla a:focus-visible .inst-serv__flecha { color: #fff; transform: translateX(4px); }
 
   /* MÉTODO */
-  .inst-metodo { padding-block: clamp(88px, 10vw, 160px); }
-  .inst-metodo ol { counter-reset: paso; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(20px, 2.6vw, 40px); margin-top: clamp(40px, 4.5vw, 64px); }
+  .inst-metodo { padding-bottom: var(--sp); }
+  .inst-metodo ol { counter-reset: paso; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(20px, 2.6vw, 40px); margin-top: var(--sp-t); }
   .inst-metodo li { counter-increment: paso; position: relative; padding-top: 76px; }
   .inst-metodo li::before { content: counter(paso); position: absolute; top: 0; left: 0; font-size: 48px; line-height: 1; font-weight: 300; color: var(--color-azul); letter-spacing: -0.03em; }
   .inst-metodo li::after { content: ''; position: absolute; top: 24px; left: 48px; right: 0; height: 1px; background: var(--color-linea); }
@@ -212,8 +224,8 @@ const logos = [
   .inst-metodo p { margin-top: 8px; font-size: 15px; line-height: 1.6; color: var(--color-tinta-2); }
 
   /* CASOS: de borde a borde, el segundo más bajo */
-  .inst-casos { padding-bottom: clamp(88px, 10vw, 160px); }
-  .inst-casos__fila { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(16px, 2vw, 32px); margin-top: clamp(40px, 4.5vw, 64px); align-items: start; }
+  .inst-casos { padding-bottom: var(--sp); }
+  .inst-casos__fila { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(16px, 2vw, 32px); margin-top: var(--sp-t); align-items: start; }
   .inst-caso { position: relative; display: block; overflow: hidden; background: var(--color-gris); }
   .inst-caso img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 0.8s cubic-bezier(.2, .7, .2, 1); }
   .inst-caso--1 { margin-top: clamp(64px, 8vw, 140px); }
@@ -225,7 +237,7 @@ const logos = [
   a.inst-caso:hover h3 { color: var(--color-azul); }
 
   /* SECTORES */
-  .inst-sectores { padding-bottom: clamp(88px, 10vw, 160px); display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(40px, 6vw, 96px); }
+  .inst-sectores { padding-bottom: var(--sp); display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(40px, 6vw, 96px); }
   .inst-sectores dl > div { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 24px; padding: 20px 0; border-bottom: 1px solid var(--color-linea); }
   .inst-sectores dl > div:first-child { border-top: 1px solid var(--color-linea); }
   .inst-sectores dt { font-size: 18px; font-weight: 500; }
@@ -241,7 +253,7 @@ const logos = [
   .inst-empresa__img > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
   @media (max-width: 1023px) {
-    .inst-empresa, .inst-sectores { grid-template-columns: 1fr; }
+    .inst-empresa, .inst-sectores, .inst-cab { grid-template-columns: 1fr; }
     .inst-serv__rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .inst-empresa__azul { padding: 72px var(--margen); }
     .inst-empresa__img { min-height: 460px; }
@@ -254,8 +266,8 @@ const logos = [
     .inst-hero__bombilla :global(.inst-hero__foto) { max-height: 420px; width: auto; }
     .inst-hero__txt { padding-top: 120px; padding-bottom: 0; }
     .inst-metodo ol, .inst-casos__fila { grid-template-columns: 1fr; }
-    .inst-serv__rejilla { margin-top: -64px; }
-    .inst-serv__rejilla a { min-height: 132px; }
+    .inst-serv__rejilla { margin-top: -64px; grid-template-columns: 1fr; }
+    .inst-serv__rejilla a { min-height: 0; }
     .inst-caso--1 { margin-top: 0; }
     .inst-caso__caja { position: static; width: auto; }
     .inst-sectores dl > div { grid-template-columns: 1fr; gap: 2px; }
