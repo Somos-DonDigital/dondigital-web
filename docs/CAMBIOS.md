@@ -117,3 +117,4 @@
 - Renders de marca propios en public/img/inst (generador en scripts/renders/gen.py).
 - Ancho general a 1320 px de contenido (antes 1160).
 - Institucional: servicios en rejilla sobre foto a sangre (estilo Var Group), casos con fotos de 1600 px, fuera la caja de datos mercantiles.
+- Ancho fluido (estilo Astro + GSAP): margen lateral clamp(20px, 2.8vw, 56px) y tope de 1760 px de contenido.

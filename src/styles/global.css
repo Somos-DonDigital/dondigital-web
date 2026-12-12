@@ -71,8 +71,8 @@
 
 /* 2. MEDIDAS FLUIDAS ====================================================== */
 :root {
-  --ancho: calc(1320px + 2 * var(--margen)); /* contenido de hasta 1320 px: a 1440 px quedan unos 60 px de margen a cada lado */
-  --margen: clamp(20px, 4.2vw, 96px);       /* margen lateral */
+  --ancho: calc(1760px + 2 * var(--margen)); /* ancho fluido, como las webs en Astro + GSAP: casi toda la pantalla, tope de 1760 px de contenido */
+  --margen: clamp(20px, 2.8vw, 56px);       /* margen lateral: 40 px a 1440 px */
   --sec: clamp(64px, 9vw, 144px);           /* aire vertical de cada sección */
   --marco: clamp(20px, 2.4vw, 36px);        /* radio inferior de la tarjeta blanca del contenido */
   --alto-hero: clamp(140px, 13vw, 200px);   /* hueco superior de las cabeceras de página (bajo la cabecera fija) */

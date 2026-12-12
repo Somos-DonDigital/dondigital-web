@@ -177,8 +177,8 @@ const logos = [
 
 
 <style>
-  /* margen hasta la columna de 1320 px: lo que separa el texto del borde de la pantalla */
-  .inst { --sp: clamp(96px, 9vw, 144px); --sp-t: clamp(40px, 4vw, 64px); --lado: max(var(--margen), calc((100vw - 1320px) / 2)); }
+  /* margen hasta la columna de contenido: lo que separa el texto del borde de la pantalla */
+  .inst { --sp: clamp(96px, 9vw, 144px); --sp-t: clamp(40px, 4vw, 64px); --lado: max(var(--margen), calc((100vw - var(--ancho)) / 2 + var(--margen))); }
 
   .inst-h2 { font-size: clamp(30px, 3.4vw, 50px); line-height: 1.06; font-weight: 300; letter-spacing: -0.03em; max-width: 20ch; }
   .inst-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; font-size: 15px; }
