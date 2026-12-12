@@ -82,9 +82,9 @@ const logos = [
   {/* ACREDITACIONES: frase estrecha con los sellos dentro */}
   <section class="wrap inst-acred" aria-label="Acreditaciones">
     <p>
-      Somos partner oficial de <img class="inst-acred__td" src={`${B}img/partners/threatdown.webp`} width="1085" height="136" alt="ThreatDown" loading="lazy" />,
-      Delegado de Protección de Datos certificado por el <img class="inst-acred__sello" src={`${B}img/marca-esquema-aepd-dpd.webp`} width="296" height="296" alt="" loading="lazy" /> Esquema AEPD-DPD
-      y agentes digitalizadores del Kit Digital. Nuestros clientes nos valoran con un {EMPRESA.resenas.mediaVisible} en Google.
+      Somos partner oficial de <img class="inst-acred__td" src={`${B}img/partners/threatdown.webp`} width="1085" height="136" alt="ThreatDown" loading="lazy" />.
+      Nuestro Delegado de Protección de Datos está certificado por el <img class="inst-acred__sello" src={`${B}img/marca-esquema-aepd-dpd.webp`} width="296" height="296" alt="" loading="lazy" /> Esquema AEPD-DPD.
+      Hemos sido agente digitalizador del Kit Digital y nuestros clientes nos valoran con un {EMPRESA.resenas.mediaVisible} en Google.
     </p>
     <ul class="inst-logos">
       {logos.map(([f, w, h, n, e]) => (
@@ -183,9 +183,9 @@ const logos = [
 
   /* ACREDITACIONES */
   .inst-acred { padding-block: clamp(88px, 10vw, 160px); }
-  .inst-acred > p { font-size: clamp(24px, 2.5vw, 36px); line-height: 1.45; font-weight: 300; letter-spacing: -0.02em; max-width: 36ch; }
+  .inst-acred > p { font-size: clamp(24px, 2.5vw, 36px); line-height: 1.45; font-weight: 300; letter-spacing: -0.02em; max-width: 44ch; }
   .inst-acred__td { display: inline-block; height: 0.6em; width: auto; vertical-align: 0.02em; }
-  .inst-acred__sello { display: inline-block; height: 1.6em; width: auto; vertical-align: -0.52em; }
+  .inst-acred__sello { display: inline-block; height: 1.15em; width: auto; vertical-align: -0.22em; margin-block: -0.2em; }
   .inst-logos { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(28px, 4vw, 60px); margin-top: clamp(48px, 5vw, 72px); }
   .inst-logos img { height: calc(32px * var(--e)); width: auto; opacity: 0.55; filter: grayscale(1); }
 
