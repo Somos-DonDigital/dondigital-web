@@ -198,7 +198,7 @@ const logos = [
   .inst-logos { display: flex; flex-shrink: 0; align-items: center; gap: clamp(48px, 6vw, 112px); padding-right: clamp(48px, 6vw, 112px); }
   @keyframes inst-marq { to { transform: translateX(-50%); } }
   @media (prefers-reduced-motion: reduce) { .inst-marq__pista { animation: none; } .inst-marq { overflow-x: auto; } }
-  .inst-logos img { height: calc(32px * var(--e)); width: auto; opacity: 0.55; filter: grayscale(1); }
+  .inst-logos img { height: calc(clamp(40px, 3.4vw, 60px) * var(--e)); width: auto; opacity: 0.6; filter: grayscale(1); }
 
   /* SERVICIOS: foto a sangre + rejilla blanca montada encima */
   /* cabecera de sección: titular a la izquierda, entradilla a la derecha */
