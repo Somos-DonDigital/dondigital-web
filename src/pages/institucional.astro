@@ -81,7 +81,7 @@ const logos = [
   </section>
 
   {/* SERVICIOS: índice de las 4 áreas en grande sobre azul de marca. La barra del logo encabeza cada área. */}
-  <section class="inst-serv sobre-azul" aria-labelledby="t-serv">
+  <section class="inst-serv" aria-labelledby="t-serv">
     <div class="wrap">
       <div class="inst-cab">
         <h2 id="t-serv" class="inst-h2">Soporte IT, ciberseguridad y marketing digital para empresas.</h2>
@@ -210,19 +210,18 @@ const logos = [
   .inst #opiniones :global(.h2 em) { font-style: normal; color: inherit; }
   .inst #opiniones { padding-block: var(--sp); }
   /* Índice de áreas: nombre enorme a la izquierda, frase y servicios a la derecha */
-  .inst-serv { background: var(--color-azul); color: #fff; padding-block: var(--sp); margin-bottom: var(--sp); }
-  .inst-serv .inst-h2, .inst-empresa .inst-h2 { color: #fff; }
-  .inst-serv .inst-cab > p { color: rgb(255 255 255 / 0.78); }
-  /* Catálogo: 6 columnas, encabezado con barra y flecha, servicios concretos debajo */
-  .inst-serv__cat { display: grid; grid-template-columns: repeat(6, auto); justify-content: space-between; gap: 40px clamp(24px, 2.6vw, 48px); margin-top: var(--sp-t); padding-top: var(--sp-t); border-top: 1px solid rgb(255 255 255 / 0.28); }
-  .inst-serv__cat h3 a { display: inline-flex; align-items: center; gap: 8px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.025em; }
-  .inst-serv__cat h3 span { color: rgb(255 255 255 / 0.45); margin-right: -4px; transition: color 0.3s; }
+  .inst-serv { padding-block: var(--sp-t) var(--sp); }
+  .inst-empresa .inst-h2 { color: #fff; }
+    /* Catálogo: 6 columnas, encabezado con barra y flecha, servicios concretos debajo */
+  .inst-serv__cat { display: grid; grid-template-columns: repeat(6, auto); justify-content: space-between; gap: 40px clamp(24px, 2.6vw, 48px); margin-top: var(--sp-t); padding-top: var(--sp-t); border-top: 1px solid var(--color-linea, #dcdfe5); }
+  .inst-serv__cat h3 a { display: inline-flex; align-items: center; gap: 8px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.025em; color: var(--color-azul); }
+  .inst-serv__cat h3 span { color: rgb(55 113 203 / 0.45); margin-right: -4px; transition: color 0.3s; }
   .inst-serv__cat h3 svg { width: 0.7em; height: 0.7em; transition: transform 0.3s; }
-  .inst-serv__cat h3 a:hover span, .inst-serv__cat h3 a:focus-visible span { color: #fff; }
+  .inst-serv__cat h3 a:hover span, .inst-serv__cat h3 a:focus-visible span { color: var(--color-azul); }
   .inst-serv__cat h3 a:hover svg, .inst-serv__cat h3 a:focus-visible svg { transform: translateX(4px); }
   .inst-serv__cat ul { margin-top: 16px; display: grid; gap: 8px; }
-  .inst-serv__cat li a { font-size: var(--t-sm); color: rgb(255 255 255 / 0.82); transition: color 0.2s; }
-  .inst-serv__cat li a:hover, .inst-serv__cat li a:focus-visible { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+  .inst-serv__cat li a { font-size: var(--t-sm); color: var(--color-tinta-2); transition: color 0.2s; }
+  .inst-serv__cat li a:hover, .inst-serv__cat li a:focus-visible { color: var(--color-tinta); text-decoration: underline; text-underline-offset: 4px; }
 
   /* MÉTODO: gris a sangre, números grandes unidos por una línea */
   .inst-metodo { background: var(--color-gris); padding-block: var(--sp); margin-bottom: var(--sp); }
