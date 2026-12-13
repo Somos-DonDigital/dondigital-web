@@ -14,6 +14,7 @@ import Base from '../layouts/Base.astro';
 import Opiniones from '../components/Opiniones.astro';
 import { EMPRESA } from '../data/empresa.js';
 import { AREAS as areasServ } from '../data/areas.js';
+import { LD_EMPRESA, LD_WEB } from '../data/ld.js';
 import { img } from '../lib/contenido.js';
 import Foto from '../components/Foto.astro';
 
@@ -37,7 +38,7 @@ const casos = [
 ];
 
 const sectores = [
-  ['Instituciones y asociaciones', 'Seguridad, transparencia y gestión de socios e inscripciones.'],
+  ['Instituciones y asociaciones', 'Esquema Nacional de Seguridad, protección de datos, accesibilidad y gestión de socios e inscripciones.'],
   ['Despachos profesionales', 'Confidencialidad, RGPD y una web que transmita confianza.'],
   ['Salud y clínicas', 'Datos de pacientes protegidos y equipos siempre operativos.'],
   ['Industria y alquiler', 'Catálogos técnicos y sistemas que no pueden parar.'],
@@ -49,15 +50,15 @@ const logos = [
   ['fpc', 1472, 358, 'Federación de Pádel de Ceuta', 0.95], ['rentmacon', 670, 68, 'Rentmacon', 0.5], ['greennap', 1004, 616, 'Greennap', 1.55], ['dialectia', 340, 92, 'Dialectia', 0.95],
 ] as const;
 ---
-<Base title="Agencia de marketing digital y soporte IT para empresas | DonDigital" description="Soporte IT y mantenimiento informático, ciberseguridad, Delegado de Protección de Datos, diseño web, SEO y marketing digital para empresas e instituciones. Un solo equipo.">
+<Base title="Agencia de marketing digital, informática y ciberseguridad | DonDigital" description="Soporte IT, ciberseguridad, Delegado de Protección de Datos, diseño web, SEO y marketing digital para empresas e instituciones. Un solo equipo." jsonLd={[LD_EMPRESA, LD_WEB]}>
 <div class="inst">
 
   {/* HERO a pantalla completa: la bombilla con el isotipo, como en la home */}
   <section class="inst-hero">
     <div class="inst-hero__bombilla"><Foto src="bombilla" w={1215} h={1215} alt="Mano sosteniendo una bombilla con el isotipo de DonDigital" prioridad class="inst-hero__foto" /></div>
     <div class="wrap inst-hero__txt">
-      <h1>Digitalizamos empresas de principio a fin.</h1>
-      <p class="inst-hero__lead">Nos ocupamos de la <a href={u('/servicios-informaticos/')}>informática</a>, la <a href={u('/ciberseguridad-para-empresas/')}>ciberseguridad</a>, la <a href={u('/servicios/diseno-web/')}>web</a>, el <a href={u('/marketing-digital/')}>marketing</a>, la <a href={u('/branding-e-identidad-de-marca/')}>marca</a> y el <a href={u('/produccion-audiovisual/')}>vídeo</a> de tu empresa. Un solo equipo y un único interlocutor.</p>
+      <h1>Informática y marketing digital para empresas e instituciones.</h1>
+      <p class="inst-hero__lead"><a href={u('/servicios-informaticos/')}>Soporte IT</a>, <a href={u('/ciberseguridad-para-empresas/')}>ciberseguridad</a>, <a href={u('/delegado-proteccion-datos/')}>protección de datos</a>, <a href={u('/servicios/diseno-web/')}>web</a>, <a href={u('/marketing-digital/')}>marketing</a>, <a href={u('/branding-e-identidad-de-marca/')}>marca</a> y <a href={u('/produccion-audiovisual/')}>vídeo</a>. Un solo equipo y un único interlocutor, de principio a fin.</p>
       <div class="inst-acciones">
         <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
         <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
@@ -183,8 +184,8 @@ const logos = [
   .inst-hero__bombilla { position: absolute; bottom: 0; right: max(0px, calc((100vw - var(--ancho)) / 2 - 40px)); height: 96%; width: min(46vw, 960px); display: flex; align-items: flex-end; justify-content: flex-end; }
   .inst-hero__bombilla :global(.inst-hero__foto) { width: auto; height: 100%; max-width: 100%; object-fit: contain; object-position: right bottom; mask-image: radial-gradient(80% 75% at 58% 62%, #000 62%, transparent 100%); }
   .inst-hero__txt { position: relative; z-index: 2; padding-top: max(124px, calc(var(--h) * 0.2)); padding-bottom: 56px; }
-  .inst-hero h1 { font-size: clamp(2.5rem, 1.1rem + 4.2vw, 5.75rem); line-height: 1.02; font-weight: 500; letter-spacing: -0.03em; max-width: 21ch; text-wrap: balance; }
-  .inst-hero p { margin-top: clamp(20px, 2vw, 32px); font-size: var(--t-entr); line-height: 1.5; font-weight: 400; max-width: 50ch; color: var(--color-tinta-2); }
+  .inst-hero h1 { font-size: clamp(2.375rem, 1rem + 3.4vw, 5rem); line-height: 1.02; font-weight: 500; letter-spacing: -0.03em; max-width: 21ch; text-wrap: balance; }
+  .inst-hero p { margin-top: clamp(20px, 2vw, 32px); font-size: var(--t-entr); line-height: 1.5; font-weight: 400; max-width: 50ch; text-wrap: pretty; color: var(--color-tinta-2); }
   .inst-hero__lead a { color: var(--color-tinta); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; text-decoration-color: currentColor; transition: color 0.2s; }
   .inst-hero__lead a:hover { color: var(--color-azul); }
   .inst-hero .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: var(--color-tinta-2); }
