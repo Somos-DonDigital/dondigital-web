@@ -61,6 +61,7 @@ const logos = [
         <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
         <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
       </div>
+      <p class="inst-hero__nota"><span class="estrellas" aria-hidden="true">★★★★★</span><span><b>{EMPRESA.resenas.mediaVisible}</b> en Google · {EMPRESA.resenas.total} opiniones</span></p>
     </div>
   </section>
 
@@ -141,7 +142,7 @@ const logos = [
     <dl>{sectores.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
   </section>
 
-  {/* EMPRESA: azul a la izquierda, imagen a sangre a la derecha */}
+  {/* EMPRESA: bloque azul a todo lo ancho con el isotipo de marca de agua, como el cierre de los briefings */}
   <section class="inst-empresa" aria-labelledby="t-empresa">
     <div class="inst-empresa__azul">
       <svg class="inst-empresa__iso" viewBox="0 0 32 18" aria-hidden="true"><path d="M0 0H4.2L10.01 8.54L4.27 17.21H0L5.65 8.6Z"/><path d="M14.69 0H19.14L15.1 17.21H10.55L14.69 0Z"/><path d="M21.61 0H25.81L31.62 8.54L25.88 17.21H21.61L27.26 8.6Z"/></svg>
@@ -151,9 +152,6 @@ const logos = [
         <button class="btn btn--blanco !text-azul" type="button" data-accion="reunion">Agendar una reunión</button>
         <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
       </div>
-    </div>
-    <div class="inst-empresa__img">
-      <img src={img('/wp-content/uploads/2026/06/img_4_JoyeriaNatalia_DonDigital-scaled.webp')} alt="Tienda online de Joyería Natalia, diseñada por DonDigital, en un portátil" width="1600" height="2400" loading="lazy" />
     </div>
   </section>
 
@@ -176,10 +174,12 @@ const logos = [
   /* --h: alto del hero. No ocupa toda la pantalla, para que asome la sección siguiente.
      La bombilla ocupa el 92 % del alto, apoyada abajo; su isotipo queda entre el 25 % y el 49 % del hero,
      así que el titular empieza en el 22 %, un poco por encima del isotipo. */
-  .inst-hero { --h: clamp(600px, 82svh, 860px); position: relative; min-height: var(--h); display: flex; align-items: flex-start; background: var(--color-gris-hero); overflow: hidden; }
+  .inst-hero { --h: clamp(600px, 82svh, 860px); position: relative; min-height: var(--h); display: flex; align-items: center; background: var(--color-gris-hero); overflow: hidden; }
   .inst-hero__bombilla { position: absolute; bottom: 0; right: max(0px, calc((100vw - var(--ancho)) / 2 - 40px)); height: 96%; width: min(46vw, 960px); display: flex; align-items: flex-end; justify-content: flex-end; }
   .inst-hero__bombilla :global(.inst-hero__foto) { width: auto; height: 100%; max-width: 100%; object-fit: contain; object-position: right bottom; mask-image: radial-gradient(80% 75% at 58% 62%, #000 62%, transparent 100%); }
-  .inst-hero__txt { position: relative; z-index: 2; padding-top: max(124px, calc(var(--h) * 0.2)); padding-bottom: 56px; }
+  .inst-hero__txt { position: relative; z-index: 2; padding-block: 120px 64px; }
+  .inst-hero__nota { display: flex; align-items: center; gap: 10px; margin-top: clamp(28px, 2.6vw, 40px); font-size: var(--t-sm); color: var(--color-tinta-2); }
+  .inst-hero__nota b { color: var(--color-tinta); font-weight: 600; }
   .inst-hero h1 { font-size: clamp(2.375rem, 1rem + 3.4vw, 5rem); line-height: 1.02; font-weight: 500; letter-spacing: -0.03em; max-width: 21ch; text-wrap: balance; }
   .inst-hero p { margin-top: clamp(20px, 2vw, 32px); font-size: var(--t-entr); line-height: 1.5; font-weight: 400; max-width: 50ch; text-wrap: pretty; color: var(--color-tinta-2); }
   .inst-hero__lead a { color: var(--color-tinta); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; text-decoration-color: currentColor; transition: color 0.2s; }
@@ -253,24 +253,21 @@ const logos = [
   .inst-sectores dd { margin-top: 4px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
 
   /* EMPRESA: 50/50 azul + imagen a sangre con caja blanca */
-  .inst-empresa { display: grid; grid-template-columns: 1fr 1fr; min-height: 720px; }
-  .inst-empresa__azul { background: var(--color-azul); color: #fff; padding: clamp(72px, 8vw, 128px) clamp(40px, 6vw, 96px) clamp(72px, 8vw, 128px) var(--lado); display: flex; flex-direction: column; justify-content: center; }
+  .inst-empresa { display: grid; }
+  .inst-empresa__azul { background: var(--color-azul); color: #fff; padding: clamp(80px, 9vw, 144px) var(--lado); display: flex; flex-direction: column; justify-content: center; }
   /* Isotipo en grande y semitransparente, cortado por el borde, como en las piezas de la marca */
   .inst-empresa__azul { position: relative; overflow: hidden; }
   .inst-empresa__azul > :not(.inst-empresa__iso) { position: relative; }
-  .inst-empresa__iso { position: absolute; right: -18%; top: 50%; translate: 0 -50%; width: 78%; height: auto; fill: #fff; opacity: 0.08; pointer-events: none; }
+  .inst-empresa__iso { position: absolute; right: var(--lado); top: 50%; translate: 0 -50%; width: min(46%, 820px); height: auto; fill: #fff; opacity: 0.08; pointer-events: none; }
   .inst-empresa__azul > p { margin-top: 24px; font-size: var(--t-lead); line-height: 1.6; color: rgb(255 255 255 / 0.86); max-width: var(--ancho-txt); }
   .inst-empresa .inst-acciones { margin-top: 36px; color: rgb(255 255 255 / 0.8); }
   .inst-empresa .inst-acciones a { color: #fff; }
-  .inst-empresa__img { position: relative; background: #071431; }
-  .inst-empresa__img > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-
+  
   @media (max-width: 1279px) { .inst-serv__cat { grid-template-columns: repeat(3, minmax(0, 1fr)); justify-content: stretch; } }
   @media (max-width: 1023px) {
     .inst-empresa, .inst-sectores, .inst-cab { grid-template-columns: 1fr; }
     .inst-sectores__txt { position: static; }
     .inst-empresa__azul { padding: 72px var(--margen); }
-    .inst-empresa__img { min-height: 460px; }
       .inst-metodo ol { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 48px; }
   }
   @media (max-width: 640px) {
@@ -288,9 +285,10 @@ const logos = [
   .inst-hero h1 { animation: inst-sube 0.9s cubic-bezier(.2, .7, .2, 1) both; }
   .inst-hero__lead { animation: inst-sube 0.9s 0.12s cubic-bezier(.2, .7, .2, 1) both; }
   .inst-hero .inst-acciones { animation: inst-sube 0.9s 0.24s cubic-bezier(.2, .7, .2, 1) both; }
+  .inst-hero__nota { animation: inst-sube 0.9s 0.36s cubic-bezier(.2, .7, .2, 1) both; }
   .inst-hero__bombilla { animation: inst-entra 1.2s 0.1s cubic-bezier(.2, .7, .2, 1) both; }
   @media (prefers-reduced-motion: reduce) {
     .inst-serv__cat svg, .inst-caso img { transition: none; }
-    .inst-hero h1, .inst-hero__lead, .inst-hero .inst-acciones, .inst-hero__bombilla { animation: none; }
+    .inst-hero h1, .inst-hero__lead, .inst-hero .inst-acciones, .inst-hero__nota, .inst-hero__bombilla { animation: none; }
   }
 </style>
