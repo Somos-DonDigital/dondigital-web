@@ -2,7 +2,7 @@
 /**
  * Pie común en azul de marca, con la misma estructura que la web actual:
  *   1. «¿Hablamos? →», texto y botones (ancla #contacto)
- *   2. Nuestros servicios: 12 enlaces numerados en tres columnas
+ *   2. Catálogo de servicios en 6 áreas (data/areas.js): encabezado con su página y servicios debajo
  *   3. Contacto, redes y enlaces legales
  *   4. Datos registrales y sellos (AEPD-DPD y distintivo ENS enlazado a la declaración)
  *   5. Logotipo de DonDigital a todo el ancho
@@ -10,16 +10,10 @@
  * la página (data-pie, ver scripts/animaciones.js).
  */
 import { EMPRESA } from '../data/empresa.js';
+import { AREAS } from '../data/areas.js';
 const B = import.meta.env.BASE_URL;
 const anio = new Date().getFullYear();
 
-/** Servicios del pie, en el orden de la web actual */
-const servicios = [
-  ['Diseño web', 'servicios/diseno-web/'], ['Tiendas online', 'diseno-tienda-online/'], ['Mantenimiento web', 'mantenimiento-web/'], ['Branding y logotipo', 'branding-e-identidad-de-marca/'],
-  ['Posicionamiento SEO', 'posicionamiento-seo/'], ['Redes sociales', 'gestion-de-redes-sociales/'], ['Google Ads y Meta Ads', 'gestion-de-campana/'], ['Vídeos para redes', 'produccion-audiovisual/'],
-  ['Mantenimiento informático', 'servicios-informaticos/'], ['Ciberseguridad', 'ciberseguridad-para-empresas/'], ['Digitalización de empresas', 'digitalizacion-de-empresas/'], ['Delegado de Protección de Datos', 'delegado-proteccion-datos/'],
-];
-const columnas = [servicios.slice(0, 4), servicios.slice(4, 8), servicios.slice(8)];
 const redes = [
   ['Instagram', 'https://www.instagram.com/somosdondigital/'],
   ['Facebook', 'https://www.facebook.com/somosdondigital/'],
@@ -48,16 +42,16 @@ const enlace = 'underline-offset-4 hover:underline';
       </div>
     </div>
 
-    {/* 2. Nuestros servicios */}
-    <nav class="mt-[clamp(32px,3vw,44px)]" aria-label="Nuestros servicios">
-      <p class="border-b border-white/60 pb-1">Nuestros servicios</p>
-      <div class="grid grid-cols-3 gap-x-8 gap-y-2.5 py-6 max-md:grid-cols-1">
-        {columnas.map((col, c) => (
-          <ul class={`grid gap-2.5 ${c === 2 ? 'text-right max-md:text-left' : ''}`}>
-            {col.map(([n, u], i) => <li><a class={enlace} href={`${B}${u}`}>{String(c * 4 + i + 1).padStart(2, '0')}. {n}</a></li>)}
+    {/* 2. Catálogo de servicios por áreas */}
+    <nav class="mt-[clamp(40px,4vw,64px)] grid grid-cols-6 gap-x-[clamp(20px,2.4vw,40px)] gap-y-9 border-t border-white/60 pt-[clamp(28px,3vw,44px)] pb-[clamp(32px,3.4vw,52px)] max-xl:grid-cols-3 max-md:grid-cols-2" aria-label="Servicios">
+      {AREAS.map((a) => (
+        <div>
+          <a class="group inline-flex items-center text-[clamp(1.125rem,1rem_+_0.4vw,1.375rem)] font-medium tracking-[-0.015em]" href={`${B}${a.h.replace(/^\//, '')}`}><span class="text-white/50" aria-hidden="true">/</span>{a.t}<svg class="ml-1.5 size-[0.75em] transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+          <ul class="mt-3 grid gap-1.5 text-[15px] text-white/80">
+            {a.s.map(([t, h]) => <li><a class={enlace} href={`${B}${h.replace(/^\//, '')}`}>{t}</a></li>)}
           </ul>
-        ))}
-      </div>
+        </div>
+      ))}
     </nav>
 
     {/* 3. Contacto, redes y legales */}
