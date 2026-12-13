@@ -21,8 +21,6 @@ import Foto from '../components/Foto.astro';
 const B = import.meta.env.BASE_URL;
 const u = (r: string) => `${B}${r.replace(/^\//, '')}`;
 const r = (n: string) => `${B}img/inst/${n}.webp`;
-/** Fotos de Unsplash (licencia Unsplash, uso comercial libre). Antes de publicar en LucusHost se descargan y se sirven desde la web. */
-const us = (id: string, w = 2400) => `https://images.unsplash.com/${id}?w=${w}&q=80&auto=format&fit=crop`;
 
 
 const metodo = [
@@ -35,6 +33,8 @@ const metodo = [
 const casos = [
   ['Rentmacon', 'Alquiler de maquinaria en Estepona. Nombre, identidad, web y catálogo.', '/wp-content/uploads/2026/06/img_4_Rentmacon_DonDigital-scaled.webp', 'rentmacon/', 'Marca y web', '1.ª posición en Google para «alquiler de maquinaria Estepona»'],
   ['Greennap CBD', 'Marca, packaging, fotografía y tienda online para una marca de CBD que vende en toda España.', '/wp-content/uploads/2026/06/img_11_GreennapCBD_DonDigital-scaled.webp', 'greennap-cbd/', 'Marca y tienda online', ''],
+  ['Ricardo Corzo', 'Web del despacho de un abogado corporativo de Sevilla: imagen seria, servicios claros y contacto directo.', '/wp-content/uploads/2026/06/img_2_RicardoCorzo_DonDigital-scaled.webp', 'ricardo-corzo/', 'Diseño web', ''],
+  ['Lucía Hoyos', 'Web de una logopeda pensada para que los pacientes encuentren lo que buscan y pidan cita.', '/wp-content/uploads/2026/06/img_4_LuciaHoyos_DonDigital-scaled.webp', 'lucia-hoyos/', 'Diseño web', ''],
 ];
 
 const sectores = [
@@ -114,35 +114,33 @@ const logos = [
     </div>
   </section>
 
-  {/* CASOS: dos piezas grandes con la caja de texto montada encima */}
+  {/* CASOS: rejilla de 2 × 2, foto arriba y texto debajo */}
   <section class="inst-casos" aria-labelledby="t-casos">
-    <div class="wrap"><h2 id="t-casos" class="inst-h2">Empresas que ya trabajan con nosotros.</h2></div>
-    <div class="inst-casos__fila">
-      {casos.map(([c, d, f, h, tag, res], i) => {
-        const E = h ? 'a' : 'div';
-        return (
-          <E class={`inst-caso inst-caso--${i}`} href={h ? u(h) : undefined}>
-            <img src={img(f)} alt={`Proyecto ${c}`} width="1600" height="1067" loading="lazy" />
-            <div class="inst-caso__caja">
-              <span>{tag}</span>
+    <div class="wrap">
+      <h2 id="t-casos" class="inst-h2">Empresas que ya trabajan con nosotros.</h2>
+      <ul class="inst-casos__rejilla">
+        {casos.map(([c, d, f, h, tag, res]) => (
+          <li>
+            <a class="inst-caso" href={u(h)}>
+              <span class="inst-caso__foto"><img src={img(f)} alt={`Proyecto de ${c}`} width="1600" height="1200" loading="lazy" /></span>
+              <span class="inst-caso__tag">{tag}</span>
               <h3>{c}</h3>
               {res && <p class="inst-caso__res">{res}</p>}
               <p>{d}</p>
-            </div>
-          </E>
-        );
-      })}
+            </a>
+          </li>
+        ))}
+      </ul>
     </div>
   </section>
 
-  {/* SECTORES: foto a sangre por la izquierda, lista a la derecha */}
-  <section class="inst-sectores" aria-labelledby="t-sectores">
-    <div class="inst-sectores__foto"><img src={us('photo-1636191284490-fff58f369ec6', 1400)} alt="Profesional trabajando en su despacho junto a la ventana" width="1400" height="2100" loading="lazy" /></div>
+  {/* SECTORES: titular a la izquierda (fijo al hacer scroll), lista a la derecha */}
+  <section class="wrap inst-sectores" aria-labelledby="t-sectores">
     <div class="inst-sectores__txt">
       <h2 id="t-sectores" class="inst-h2">Sectores que conocemos.</h2>
       <p class="inst-sectores__lead">Cada sector tiene sus obligaciones y sus prisas. Las conocemos y adaptamos el trabajo a ellas.</p>
-      <dl>{sectores.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
     </div>
+    <dl>{sectores.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
   </section>
 
   {/* EMPRESA: azul a la izquierda, imagen a sangre a la derecha */}
@@ -157,7 +155,7 @@ const logos = [
       </div>
     </div>
     <div class="inst-empresa__img">
-      <img src={us('photo-1758873268695-1b55590e507a', 1600)} alt="Equipo trabajando junto a una pantalla en una oficina" width="1600" height="1067" loading="lazy" />
+      <img src={img('/wp-content/uploads/2026/06/img_4_JoyeriaNatalia_DonDigital-scaled.webp')} alt="Tienda online de Joyería Natalia, diseñada por DonDigital, en un portátil" width="1600" height="2400" loading="lazy" />
     </div>
   </section>
 
@@ -207,7 +205,7 @@ const logos = [
   .inst-cab > p { font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); max-width: var(--ancho-txt); }
   .inst-serv { padding-bottom: var(--sp); }
   /* Opiniones con el mismo titular ligero que el resto de la página */
-  .inst #opiniones :global(.h2) { font-size: clamp(1.875rem, 1.4577rem + 1.78vw, 3.125rem); line-height: 1.06; font-weight: 500; letter-spacing: -0.03em; }
+  .inst #opiniones :global(.h2) { color: var(--color-azul); font-size: clamp(1.875rem, 1.4577rem + 1.78vw, 3.125rem); line-height: 1.06; font-weight: 500; letter-spacing: -0.03em; }
   .inst #opiniones :global(.h2 em) { font-style: normal; color: inherit; }
   .inst #opiniones { padding-block: var(--sp); }
   /* Índice de áreas: nombre enorme a la izquierda, frase y servicios a la derecha */
@@ -234,27 +232,23 @@ const logos = [
   .inst-metodo li p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); max-width: 34ch; }
   .inst-metodo__cta { margin-top: var(--sp-t); }
 
-  /* CASOS: de borde a borde, el segundo más bajo */
+  /* CASOS: rejilla 2 × 2 dentro del ancho de la página */
   .inst-casos { padding-bottom: var(--sp); }
-  .inst-casos__fila { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(16px, 2vw, 32px); margin-top: var(--sp-t); align-items: start; }
-  .inst-caso { position: relative; display: block; overflow: hidden; background: var(--color-gris); }
+  .inst-casos__rejilla { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(40px, 4vw, 72px) clamp(16px, 2vw, 32px); margin-top: var(--sp-t); }
+  .inst-caso { display: block; }
+  .inst-caso__foto { display: block; overflow: hidden; background: var(--color-gris); }
   .inst-caso img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 0.8s cubic-bezier(.2, .7, .2, 1); }
-  .inst-caso--1 { margin-top: clamp(64px, 8vw, 140px); }
-  a.inst-caso:hover img { transform: scale(1.03); }
-  .inst-caso__caja { position: absolute; left: 0; bottom: 0; width: min(440px, 82%); background: #fff; padding: clamp(20px, 2vw, 32px); }
-  .inst-caso__caja span { font-size: 14px; color: var(--color-tinta-2); }
-  .inst-caso__caja h3 { margin-top: 4px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.01em; transition: color 0.25s; }
-  .inst-caso__caja p { margin-top: 6px; font-size: var(--t-sm); line-height: 1.55; color: var(--color-tinta-2); }
-  .inst-caso__caja .inst-caso__res { margin-top: 8px; font-size: var(--t-sm); font-weight: 500; color: var(--color-azul); line-height: 1.4; }
-  a.inst-caso:hover h3 { color: var(--color-azul); }
+  .inst-caso:hover img { transform: scale(1.03); }
+  .inst-caso__tag { display: block; margin-top: 20px; font-size: 14px; color: var(--color-tinta-2); }
+  .inst-caso h3 { margin-top: 4px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.01em; transition: color 0.25s; }
+  .inst-caso p { margin-top: 6px; font-size: var(--t-sm); line-height: 1.55; color: var(--color-tinta-2); max-width: var(--ancho-txt); }
+  .inst-caso .inst-caso__res { margin-top: 8px; font-weight: 500; color: var(--color-azul); }
+  .inst-caso:hover h3, .inst-caso:focus-visible h3 { color: var(--color-azul); }
 
-  /* SECTORES: 50/50 con la foto a sangre por la izquierda */
-  .inst-sectores { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: var(--sp); min-height: 760px; }
-  .inst-sectores__foto { position: relative; background: var(--color-gris); }
-  .inst-sectores__foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
-  .inst-sectores__txt { padding: clamp(24px, 3vw, 48px) var(--lado) clamp(24px, 3vw, 48px) clamp(40px, 6vw, 96px); align-self: center; }
+  /* SECTORES: dos columnas de texto; el titular acompaña al hacer scroll */
+  .inst-sectores { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px clamp(40px, 6vw, 96px); padding-bottom: var(--sp); align-items: start; }
+  .inst-sectores__txt { position: sticky; top: 120px; }
   .inst-sectores__lead { margin-top: 20px; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); max-width: var(--ancho-txt); }
-  .inst-sectores dl { margin-top: var(--sp-t); }
   .inst-sectores dl > div { padding: 20px 0; border-bottom: 1px solid var(--color-linea); }
   .inst-sectores dl > div:first-child { border-top: 1px solid var(--color-linea); }
   .inst-sectores dt { font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; }
@@ -276,9 +270,7 @@ const logos = [
   @media (max-width: 1279px) { .inst-serv__cat { grid-template-columns: repeat(3, minmax(0, 1fr)); justify-content: stretch; } }
   @media (max-width: 1023px) {
     .inst-empresa, .inst-sectores, .inst-cab { grid-template-columns: 1fr; }
-    .inst-sectores { min-height: 0; }
-    .inst-sectores__foto { aspect-ratio: 4 / 3; }
-    .inst-sectores__txt { padding: 56px var(--margen) 0; }
+    .inst-sectores__txt { position: static; }
     .inst-empresa__azul { padding: 72px var(--margen); }
     .inst-empresa__img { min-height: 460px; }
       .inst-metodo ol { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 48px; }
@@ -289,10 +281,18 @@ const logos = [
     .inst-hero__bombilla { position: relative; order: 2; width: 100%; height: auto; right: auto; justify-content: center; }
     .inst-hero__bombilla :global(.inst-hero__foto) { max-height: 420px; width: auto; }
     .inst-hero__txt { padding-top: 120px; padding-bottom: 0; }
-    .inst-metodo ol, .inst-casos__fila { grid-template-columns: 1fr; }
+    .inst-metodo ol, .inst-casos__rejilla { grid-template-columns: 1fr; }
     .inst-serv__cat { grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; }
-    .inst-caso--1 { margin-top: 0; }
-    .inst-caso__caja { position: static; width: auto; }
   }
-  @media (prefers-reduced-motion: reduce) { .inst-serv__cat svg, .inst-caso img { transition: none; } }
+  /* ENTRADA DEL HERO: un único momento de movimiento al cargar (titular, texto, botón y bombilla) */
+  @keyframes inst-sube { from { opacity: 0; transform: translateY(24px); } }
+  @keyframes inst-entra { from { opacity: 0; transform: translateX(48px); } }
+  .inst-hero h1 { animation: inst-sube 0.9s cubic-bezier(.2, .7, .2, 1) both; }
+  .inst-hero__lead { animation: inst-sube 0.9s 0.12s cubic-bezier(.2, .7, .2, 1) both; }
+  .inst-hero .inst-acciones { animation: inst-sube 0.9s 0.24s cubic-bezier(.2, .7, .2, 1) both; }
+  .inst-hero__bombilla { animation: inst-entra 1.2s 0.1s cubic-bezier(.2, .7, .2, 1) both; }
+  @media (prefers-reduced-motion: reduce) {
+    .inst-serv__cat svg, .inst-caso img { transition: none; }
+    .inst-hero h1, .inst-hero__lead, .inst-hero .inst-acciones, .inst-hero__bombilla { animation: none; }
+  }
 </style>
