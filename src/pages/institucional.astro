@@ -34,6 +34,7 @@ const metodo = [
 const puerto = (n: string) => `${B}img/proyectos/puerto-benalmadena/${n}`;
 const videoPuerto = `${B}video/puerto-benalmadena/`;
 const fotosPuerto = [
+  ['sede', 'Edificio de capitanía del Puerto Deportivo de Benalmádena con la sierra al fondo'],
   ['pantalan', 'Entrada al pantalán 3 del Puerto Deportivo de Benalmádena con la noria detrás'],
   ['pasarela', 'Pasarela entre barcos amarrados en el Puerto Deportivo de Benalmádena'],
 ];
@@ -121,33 +122,62 @@ const logos = [
     </div>
   </section>
 
-  {/* CASOS: rejilla de dos columnas, foto arriba y texto debajo */}
+  {/* PROYECTOS: el puerto como proyecto destacado y, debajo, más casos en dos columnas */}
   <section class="inst-casos" aria-labelledby="t-casos">
     <div class="wrap">
-      <h2 id="t-casos" class="inst-h2">Empresas e instituciones que ya trabajan con nosotros.</h2>
-      <article class="inst-destacado">
-        <div class="inst-destacado__fotos">
-          {/* Vídeo corporativo en bucle, sin sonido; arranca al verse en pantalla y no se mueve con «reducir movimiento» */}
-          <div class="inst-destacado__video">
-            <video data-bucle muted loop playsinline preload="none" poster={`${videoPuerto}portada-1280.webp`} aria-label="Vídeo corporativo del Puerto Deportivo de Benalmádena, sin sonido">
-              <source src={`${videoPuerto}bucle-720.mp4`} type="video/mp4" />
-            </video>
-            <button class="inst-destacado__play" type="button" data-abre-video>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
-              Ver el vídeo completo
-            </button>
+      <div class="inst-cab">
+        <h2 id="t-casos" class="inst-h2">Últimos proyectos.</h2>
+        <p>Empresas e instituciones que ya confían en nosotros para su web, su marca, su imagen y su día a día digital.</p>
+      </div>
+      {/* PROYECTO DESTACADO: el Puerto Deportivo de Benalmádena contado con las tres piezas que hicimos (vídeo, web y fotos) */}
+      <article class="inst-dest" aria-labelledby="t-puerto">
+        <div class="inst-dest__video">
+          {/* Vídeo en bucle, sin sonido; arranca al verse en pantalla y no se mueve con «reducir movimiento» */}
+          <video data-bucle muted loop playsinline preload="none" poster={`${videoPuerto}portada-1280.webp`} aria-label="Vídeo corporativo del Puerto Deportivo de Benalmádena">
+            <source src={`${videoPuerto}bucle-720.mp4`} type="video/mp4" />
+          </video>
+          <div class="inst-dest__titulo">
+            <span>Proyecto destacado</span>
+            <h3 id="t-puerto">Puerto Deportivo de Benalmádena</h3>
           </div>
+          <button class="inst-destacado__play" type="button" data-abre-video>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
+            Ver el vídeo completo
+          </button>
+        </div>
+
+        <div class="inst-dest__info">
+          <p>Para el Puerto Deportivo de Benalmádena hemos hecho la nueva web, el reportaje fotográfico y el vídeo corporativo, con tomas aéreas.</p>
+          <ul>
+            <li><b>Web</b>en cuatro idiomas, con servicios, tarifas, locales, empleo y cámara en directo</li>
+            <li><b>Fotografía</b>reportaje de las instalaciones, los pantalanes y el entorno</li>
+            <li><b>Vídeo</b>pieza corporativa con tomas aéreas para la web y las redes</li>
+          </ul>
+        </div>
+
+        <div class="inst-dest__web">
+          <figure class="inst-dest__escritorio">
+            <span class="inst-dest__barra" aria-hidden="true"><i></i><i></i><i></i></span>
+            <picture>
+              <source type="image/avif" srcset={`${puerto('web-escritorio')}-1400.avif 1400w, ${puerto('web-escritorio')}-2400.avif 2400w`} sizes="(max-width: 767px) 100vw, 66vw" />
+              <img src={`${puerto('web-escritorio')}-1400.webp`} srcset={`${puerto('web-escritorio')}-1400.webp 1400w, ${puerto('web-escritorio')}-2400.webp 2400w`} sizes="(max-width: 767px) 100vw, 66vw" width="2400" height="1500" alt="Página de inicio de la nueva web del Puerto Deportivo de Benalmádena en ordenador" loading="lazy" decoding="async" />
+            </picture>
+          </figure>
+          <figure class="inst-dest__movil">
+            <picture>
+              <source type="image/avif" srcset={`${puerto('web-movil')}-400.avif 400w, ${puerto('web-movil')}-780.avif 780w`} sizes="(max-width: 767px) 45vw, 18vw" />
+              <img src={`${puerto('web-movil')}-400.webp`} srcset={`${puerto('web-movil')}-400.webp 400w, ${puerto('web-movil')}-780.webp 780w`} sizes="(max-width: 767px) 45vw, 18vw" width="780" height="1688" alt="La misma web del puerto vista en el móvil" loading="lazy" decoding="async" />
+            </picture>
+          </figure>
+        </div>
+
+        <div class="inst-dest__fotos">
           {fotosPuerto.map(([n, alt]) => (
             <picture>
-              <source type="image/avif" srcset={`${puerto(n)}-1200.avif 1200w, ${puerto(n)}-2400.avif 2400w`} sizes="(max-width: 767px) 100vw, 60vw" />
-              <img src={`${puerto(n)}-1200.webp`} srcset={`${puerto(n)}-1200.webp 1200w, ${puerto(n)}-2400.webp 2400w`} sizes="(max-width: 767px) 100vw, 60vw" width="2400" height="1603" alt={alt} loading="lazy" decoding="async" />
+              <source type="image/avif" srcset={`${puerto(n)}-1200.avif 1200w, ${puerto(n)}-2400.avif 2400w`} sizes="(max-width: 767px) 100vw, 33vw" />
+              <img src={`${puerto(n)}-1200.webp`} srcset={`${puerto(n)}-1200.webp 1200w, ${puerto(n)}-2400.webp 2400w`} sizes="(max-width: 767px) 100vw, 33vw" width="2400" height="1603" alt={alt} loading="lazy" decoding="async" />
             </picture>
           ))}
-        </div>
-        <div class="inst-destacado__txt">
-          <span class="inst-caso__tag">Web, fotografía y vídeo corporativo</span>
-          <h3>Puerto Deportivo de Benalmádena</h3>
-          <p>Nueva web, reportaje fotográfico y vídeo corporativo para el puerto deportivo de Benalmádena, en la Costa del Sol.</p>
         </div>
       </article>
       <dialog class="inst-video" data-video-dialogo aria-label="Vídeo corporativo del Puerto Deportivo de Benalmádena">
@@ -165,6 +195,7 @@ const logos = [
               <h3>{c}</h3>
               {res && <p class="inst-caso__res">{res}</p>}
               <p>{d}</p>
+              <span class="inst-caso__ver">Ver proyecto <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
             </a>
           </li>
         ))}
@@ -290,25 +321,37 @@ const logos = [
   .inst-casos { padding-bottom: var(--sp); }
   .inst-casos__rejilla { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(40px, 4vw, 72px) clamp(16px, 2vw, 32px); margin-top: var(--sp-t); }
   .inst-caso { display: block; }
-  /* Caso destacado: foto grande a la izquierda y dos apiladas a la derecha */
-  .inst-destacado { margin-top: var(--sp-t); }
-  .inst-destacado__fotos { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); grid-template-rows: 1fr 1fr; gap: clamp(8px, 1vw, 16px); aspect-ratio: 2.1 / 1; }
-  .inst-destacado__fotos picture { display: block; overflow: hidden; background: var(--color-gris); }
-  .inst-destacado__video { position: relative; grid-row: 1 / 3; overflow: hidden; background: #0b1c3a; }
-  .inst-destacado__video video { display: block; width: 100%; height: 100%; object-fit: cover; }
-  .inst-destacado__play { position: absolute; left: 20px; bottom: 20px; display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px 12px 14px; border-radius: 999px; background: rgb(255 255 255 / 0.92); color: var(--color-tinta); font-size: 15px; font-weight: 500; backdrop-filter: blur(8px); transition: background 0.25s; }
+  /* PROYECTO DESTACADO */
+  .inst-dest { margin-top: var(--sp-t); }
+  .inst-dest__video { position: relative; aspect-ratio: 21 / 9; overflow: hidden; background: #0b1c3a; color: #fff; }
+  .inst-dest__video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .inst-dest__video::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgb(4 14 34 / 0.72), rgb(4 14 34 / 0) 55%); pointer-events: none; }
+  .inst-dest__titulo { position: absolute; z-index: 1; left: clamp(20px, 3vw, 48px); bottom: clamp(20px, 3vw, 44px); max-width: 60%; }
+  .inst-dest__titulo span { font-size: var(--t-sm); color: rgb(255 255 255 / 0.8); }
+  .inst-dest__titulo h3 { margin-top: 6px; font-size: clamp(1.75rem, 1.2rem + 2.2vw, 3.5rem); font-weight: 500; letter-spacing: -0.03em; line-height: 1.02; }
+  .inst-destacado__play { position: absolute; z-index: 1; right: clamp(20px, 3vw, 48px); bottom: clamp(20px, 3vw, 44px); display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px 12px 14px; border-radius: 999px; background: rgb(255 255 255 / 0.92); color: var(--color-tinta); font-size: 15px; font-weight: 500; backdrop-filter: blur(8px); transition: background 0.25s; }
   .inst-destacado__play:hover, .inst-destacado__play:focus-visible { background: #fff; }
   .inst-destacado__play svg { width: 22px; height: 22px; padding: 4px; border-radius: 50%; background: var(--color-azul); fill: #fff; }
-  .inst-video { margin: auto; width: min(92vw, 1280px, calc((100svh - 140px) * 16 / 9)); max-width: none; max-height: none; padding: 0; border: 0; background: #000; overflow: visible; }
-  .inst-video::backdrop { background: rgb(4 12 28 / 0.85); }
-  .inst-video video { display: block; width: 100%; aspect-ratio: 16 / 9; }
-  .inst-video__cerrar { position: absolute; top: -48px; right: 0; width: 40px; height: 40px; border-radius: 50%; background: #fff; color: var(--color-tinta); font-size: 26px; line-height: 1; }
-  .inst-destacado__fotos img { display: block; width: 100%; height: 100%; object-fit: cover; }
-  .inst-destacado__txt { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px clamp(24px, 4vw, 64px); margin-top: 20px; align-items: start; }
-  .inst-destacado__txt .inst-caso__tag { margin-top: 0; grid-column: 1 / -1; }
-  .inst-destacado__txt h3 { font-size: clamp(1.5rem, 1.3rem + 0.8vw, 2.125rem); font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; }
-  .inst-destacado__txt p { font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); max-width: var(--ancho-txt); }
-  .inst-destacado + .inst-casos__rejilla { margin-top: clamp(48px, 5vw, 80px); }
+  .inst-dest__info { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px clamp(40px, 6vw, 96px); padding-block: clamp(32px, 3.4vw, 56px); }
+  .inst-dest__info > p { font-size: var(--t-entr); line-height: 1.45; max-width: 34ch; }
+  .inst-dest__info ul { border-top: 1px solid var(--color-linea, #dcdfe5); }
+  .inst-dest__info li { display: grid; grid-template-columns: 7.5em 1fr; gap: 16px; padding-block: 14px; border-bottom: 1px solid var(--color-linea, #dcdfe5); font-size: var(--t-sm); line-height: 1.5; color: var(--color-tinta-2); }
+  .inst-dest__info li b { font-weight: 500; color: var(--color-azul); }
+  /* La web: ordenador y móvil sobre fondo gris, como en una presentación */
+  .inst-dest__web { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) clamp(150px, 17vw, 280px); align-items: end; gap: clamp(20px, 3vw, 56px); padding: clamp(28px, 4vw, 72px); background: var(--color-gris-hero, #eef0f3); }
+  .inst-dest__escritorio { overflow: hidden; border-radius: 10px; background: #fff; box-shadow: 0 30px 60px -30px rgb(10 30 60 / 0.35); }
+  .inst-dest__barra { display: flex; gap: 6px; padding: 10px 12px; background: #f3f4f6; border-bottom: 1px solid #e5e7eb; }
+  .inst-dest__barra i { width: 9px; height: 9px; border-radius: 50%; background: #d1d5db; }
+  .inst-dest__escritorio img { display: block; width: 100%; height: auto; }
+  .inst-dest__movil { overflow: hidden; border: 6px solid #111; border-radius: 30px; background: #111; box-shadow: 0 30px 60px -30px rgb(10 30 60 / 0.45); }
+  .inst-dest__movil img { display: block; width: 100%; height: auto; border-radius: 24px; }
+  .inst-dest__fotos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(8px, 1vw, 16px); margin-top: clamp(8px, 1vw, 16px); }
+  .inst-dest__fotos picture { display: block; overflow: hidden; aspect-ratio: 3 / 2; background: var(--color-gris); }
+  .inst-dest__fotos img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .inst-dest + .inst-video + .inst-casos__rejilla, .inst-dest ~ .inst-casos__rejilla { margin-top: clamp(56px, 6vw, 96px); }
+  .inst-caso__ver { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; font-size: var(--t-sm); font-weight: 500; color: var(--color-azul); }
+  .inst-caso__ver svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: transform 0.25s; }
+  .inst-caso:hover .inst-caso__ver svg { transform: translateX(4px); }
   .inst-caso__foto { display: block; overflow: hidden; background: var(--color-gris); }
   .inst-caso img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 0.8s cubic-bezier(.2, .7, .2, 1); }
   .inst-caso:hover img { transform: scale(1.03); }
@@ -352,11 +395,15 @@ const logos = [
     .inst-hero__bombilla :global(.inst-hero__foto) { max-height: 420px; width: auto; }
     .inst-hero__txt { padding-top: 120px; padding-bottom: 0; }
     .inst-metodo ol, .inst-casos__rejilla { grid-template-columns: 1fr; }
-    .inst-destacado__fotos { grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; aspect-ratio: auto; }
-    .inst-destacado__video { grid-row: auto; grid-column: 1 / -1; aspect-ratio: 16 / 9; }
-    .inst-destacado__fotos picture { aspect-ratio: 1 / 1; }
-    .inst-destacado__play { left: 12px; bottom: 12px; font-size: 14px; padding: 10px 16px 10px 12px; }
-    .inst-destacado__txt { grid-template-columns: 1fr; }
+    .inst-dest__video { aspect-ratio: 4 / 5; }
+    .inst-dest__titulo { max-width: none; right: 20px; bottom: 84px; }
+    .inst-destacado__play { left: 20px; right: auto; bottom: 20px; font-size: 14px; padding: 10px 16px 10px 12px; }
+    .inst-dest__info { grid-template-columns: 1fr; }
+    .inst-dest__web { grid-template-columns: minmax(0, 1fr) 30%; gap: 14px; padding: 16px; }
+    .inst-dest__movil { border-width: 4px; border-radius: 18px; }
+    .inst-dest__movil img { border-radius: 14px; }
+    .inst-dest__fotos { grid-template-columns: 1fr 1fr; }
+    .inst-dest__fotos picture:first-child { grid-column: 1 / -1; }
     .inst-serv__cat { grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; }
   }
   /* ENTRADA DEL HERO: un único momento de movimiento al cargar (titular, texto, botón y bombilla) */
