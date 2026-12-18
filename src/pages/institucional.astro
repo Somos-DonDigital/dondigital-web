@@ -134,7 +134,7 @@ const logos = [
             </video>
             <button class="inst-destacado__play" type="button" data-abre-video>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
-              Ver el vídeo con sonido
+              Ver el vídeo completo
             </button>
           </div>
           {fotosPuerto.map(([n, alt]) => (
@@ -152,7 +152,7 @@ const logos = [
       </article>
       <dialog class="inst-video" data-video-dialogo aria-label="Vídeo corporativo del Puerto Deportivo de Benalmádena">
         <button class="inst-video__cerrar" type="button" data-cierra-video aria-label="Cerrar el vídeo">×</button>
-        <video controls playsinline preload="none" poster={`${videoPuerto}portada-1280.webp`}>
+        <video controls muted playsinline preload="none" poster={`${videoPuerto}portada-1280.webp`}>
           <source src={`${videoPuerto}completo-1080.mp4`} type="video/mp4" />
         </video>
       </dialog>
@@ -203,7 +203,7 @@ const logos = [
 
 <script>
   // Vídeo del caso destacado: el bucle solo se reproduce cuando se ve y si no se ha pedido reducir el movimiento;
-  // el botón abre el vídeo completo con sonido en un diálogo nativo.
+  // el botón abre el vídeo completo (sin música) en un diálogo nativo.
   const bucle = document.querySelector<HTMLVideoElement>('[data-bucle]');
   const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (bucle && !quieto && 'IntersectionObserver' in window) {
