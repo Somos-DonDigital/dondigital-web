@@ -202,17 +202,6 @@ const logos = [
     <div class="wrap"><Opiniones /></div>
   </section>
 
-  {/* CIERRE: banda azul con la llamada a la acción */}
-  <section class="inst-cierre" aria-labelledby="t-cierre">
-    <div class="wrap">
-      <h2 id="t-cierre" class="inst-h2">Hablemos de tu empresa.</h2>
-      <p>Te llamamos, vemos tu caso y te presentamos la propuesta en una reunión.</p>
-      <div class="inst-acciones">
-        <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
-        <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
-      </div>
-    </div>
-  </section>
 </div>
 </Base>
 
@@ -320,13 +309,6 @@ const logos = [
   .inst-pieza__btn svg { width: 22px; height: 22px; padding: 4px; border-radius: 50%; background: var(--color-azul); fill: #fff; }
   .inst-pieza__ver svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; transition: transform 0.25s; }
   .inst-pieza:hover .inst-pieza__ver svg { transform: translateX(4px); }
-
-  /* CIERRE: banda azul */
-  .inst-cierre { background: var(--color-azul); color: #fff; padding-block: var(--sp); }
-  .inst-cierre .inst-h2 { color: #fff; }
-  .inst-cierre p { margin-top: 16px; font-size: var(--t-lead); line-height: 1.6; color: rgb(255 255 255 / 0.85); max-width: 46ch; }
-  .inst-cierre .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: rgb(255 255 255 / 0.85); }
-  .inst-cierre .inst-acciones a { color: #fff; }
 
   /* PROYECTO DESTACADO */
   /* La web: ordenador y móvil sobre fondo gris, como en una presentación */
