@@ -45,15 +45,13 @@ const casos = [
   ['Greennap CBD', 'Marca, packaging, fotografía y tienda online para una marca de CBD que vende en toda España.', '/wp-content/uploads/2026/06/img_11_GreennapCBD_DonDigital-scaled.webp', 'greennap-cbd/', 'Marca y tienda online', ''],
 ];
 
-/** PARA QUIÉN: cada perfil que nos contrata, con su foto recortada en la forma de la «/» del isotipo.
- *  PRUEBA: fotos de Unsplash enlazadas; antes de producción, alojarlas o cambiarlas por fotos de Fran. */
-const us = (id: string, w: number) => `https://images.unsplash.com/${id}?w=${w}&q=80&auto=format&fit=crop`;
+/** PARA QUIÉN: cada perfil que nos contrata, con lo que le resolvemos y sus servicios */
 const perfiles = [
-  { rol: 'Dirección y gerencia', t: 'Un solo equipo para todo lo digital de tu empresa.', d: 'Dejas de coordinar proveedores: un interlocutor, un plan y un presupuesto.', foto: 'photo-1764084052074-be067f5fedd3', pos: '50% 25%', alt: 'Directivo trabajando con su portátil en la oficina',
+  { rol: 'Dirección y gerencia', t: 'Un solo equipo para todo lo digital de tu empresa.', d: 'Dejas de coordinar proveedores: un interlocutor, un plan y un presupuesto.',
     s: [['Digitalización y CRM', '/digitalizacion-de-empresas/'], ['Delegado de Protección de Datos', '/delegado-proteccion-datos/'], ['Branding e identidad', '/branding-e-identidad-de-marca/']] },
-  { rol: 'Responsable de informática', t: 'Equipos, redes y seguridad que no te quitan el sueño.', d: 'Soporte cuando lo necesitas y mantenimiento para que no lo necesites.', foto: 'photo-1737573477556-ac3ed2db618c', pos: '45% 35%', alt: 'Técnico sonriendo en su puesto de trabajo',
+  { rol: 'Responsable de informática', t: 'Equipos, redes y seguridad que no te quitan el sueño.', d: 'Soporte cuando lo necesitas y mantenimiento para que no lo necesites.',
     s: [['Soporte IT y mantenimiento', '/servicios-informaticos/'], ['Ciberseguridad', '/ciberseguridad-para-empresas/'], ['Antivirus ThreatDown', '/threatdown/']] },
-  { rol: 'Responsable de marketing', t: 'Más clientes desde internet, con datos que lo demuestran.', d: 'Web, posicionamiento y campañas pensadas para vender, no solo para verse bien.', foto: 'photo-1616769364512-1e50e8266907', pos: '50% 25%', alt: 'Profesional de marketing sonriendo mientras trabaja con su portátil',
+  { rol: 'Responsable de marketing', t: 'Más clientes desde internet, con datos que lo demuestran.', d: 'Web, posicionamiento y campañas pensadas para vender, no solo para verse bien.',
     s: [['Diseño web', '/servicios/diseno-web/'], ['Posicionamiento SEO', '/posicionamiento-seo/'], ['Google Ads y Meta Ads', '/gestion-de-campana/']] },
 ];
 
@@ -103,7 +101,7 @@ const logos = [
     </div>
   </section>
 
-  {/* PARA QUIÉN: tres perfiles; la foto va recortada con la inclinación de la barra del isotipo */}
+  {/* PARA QUIÉN: tres tarjetas, una por perfil, encabezadas por la barra del isotipo (sin fotos de banco) */}
   <section class="inst-quien" aria-labelledby="t-quien">
     <div class="wrap">
       <div class="inst-cab">
@@ -113,9 +111,7 @@ const logos = [
       <ul class="inst-quien__lista">
         {perfiles.map((p) => (
           <li class="inst-quien__item">
-            <figure class="inst-barra-foto">
-              <img src={us(p.foto, 900)} srcset={`${us(p.foto, 600)} 600w, ${us(p.foto, 900)} 900w, ${us(p.foto, 1300)} 1300w`} sizes="(max-width: 767px) 90vw, 30vw" width="900" height="1125" alt={p.alt} loading="lazy" decoding="async" style={`object-position:${p.pos}`} />
-            </figure>
+            <span class="inst-quien__barra" aria-hidden="true">/</span>
             <span class="inst-quien__rol">{p.rol}</span>
             <h3>{p.t}</h3>
             <p>{p.d}</p>
@@ -291,7 +287,7 @@ const logos = [
 
 <style>
   /* margen hasta la columna de contenido: lo que separa el texto del borde de la pantalla */
-  .inst { --t-entr: clamp(1.25rem, 1.1rem + 0.6vw, 1.625rem); --t-lead: clamp(1.0625rem, 1.0246rem + 0.162vw, 1.1875rem); --t-h3: clamp(1.25rem, 1.18rem + 0.3vw, 1.5rem); --t-sm: 16px; --ancho-txt: 60ch; --sp: clamp(72px, 6vw, 112px); --sp-t: clamp(32px, 3vw, 52px); --lado: max(var(--margen), calc((100vw - var(--ancho)) / 2 + var(--margen))); }
+  .inst { --t-entr: clamp(1.25rem, 1.1rem + 0.6vw, 1.625rem); --t-lead: clamp(1.0625rem, 1.0246rem + 0.162vw, 1.1875rem); --t-h3: clamp(1.25rem, 1.18rem + 0.3vw, 1.5rem); --t-sm: 16px; --ancho-txt: 60ch; --sp: clamp(56px, 6vw, 112px); --sp-t: clamp(32px, 3vw, 52px); --lado: max(var(--margen), calc((100vw - var(--ancho)) / 2 + var(--margen))); }
 
   .inst-h2 { color: var(--color-azul); font-size: clamp(1.875rem, 1.4577rem + 1.78vw, 3.125rem); line-height: 1.06; font-weight: 500; letter-spacing: -0.03em; max-width: 24ch; }
   .inst-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; font-size: var(--t-sm); }
@@ -408,32 +404,12 @@ const logos = [
   }
   @media (max-width: 640px) {
     .inst-quien__lista, .inst-porque__lista { grid-template-columns: 1fr; }
-    .inst-barra-foto { --incl: 14%; }
-    .inst-hero { flex-direction: column; align-items: stretch; min-height: 0; }
-    .inst-hero__bombilla :global(.inst-hero__foto) { height: auto; }
-    .inst-hero__bombilla { position: relative; order: 2; width: 100%; height: auto; right: auto; justify-content: center; }
-    .inst-hero__bombilla :global(.inst-hero__foto) { max-height: 420px; width: auto; }
-    .inst-hero__txt { padding-top: 120px; padding-bottom: 0; }
-    .inst-metodo ol, .inst-casos__rejilla { grid-template-columns: 1fr; }
-    .inst-dest__video { aspect-ratio: 4 / 5; }
-    .inst-dest__titulo { max-width: none; right: 20px; bottom: 84px; }
-    .inst-destacado__play { left: 20px; right: auto; bottom: 20px; font-size: 14px; padding: 10px 16px 10px 12px; }
-    .inst-dest__info { grid-template-columns: 1fr; }
-    .inst-dest__web { grid-template-columns: minmax(0, 1fr) 30%; gap: 14px; padding: 16px; }
-    .inst-dest__movil { border-width: 4px; border-radius: 18px; }
-    .inst-dest__movil img { border-radius: 14px; }
-    .inst-dest__fotos { grid-template-columns: 1fr 1fr; }
-    .inst-dest__fotos picture:first-child { grid-column: 1 / -1; }
-    .inst-serv__cat { grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; }
-  }
-
-  /* PARA QUIÉN: tres columnas; foto recortada con la inclinación de la «/» del isotipo */
-  .inst-quien { padding-block: var(--sp); }
-  .inst-quien__lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(32px, 3.4vw, 64px); margin-top: var(--sp-t); }
-  .inst-barra-foto { --incl: 18%; aspect-ratio: 4 / 5; overflow: hidden; background: var(--color-gris); clip-path: polygon(var(--incl) 0, 100% 0, calc(100% - var(--incl)) 100%, 0 100%); }
-  .inst-barra-foto img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.9s cubic-bezier(.2, .7, .2, 1); }
-  .inst-quien__item:hover .inst-barra-foto img { transform: scale(1.04); }
-  .inst-quien__rol { display: block; margin-top: 24px; font-size: var(--t-sm); font-weight: 500; color: var(--color-azul); }
+    .inst-quien__item { display: flex; flex-direction: column; padding: clamp(24px, 2.4vw, 40px); border: 1px solid var(--color-linea, #dcdfe5); border-radius: 16px; background: #fff; transition: border-color 0.25s, box-shadow 0.25s; }
+  .inst-quien__item:hover { border-color: var(--color-azul); box-shadow: 0 24px 48px -32px rgb(20 50 110 / 0.35); }
+  .inst-quien__barra { font-size: clamp(2.5rem, 2rem + 2vw, 4rem); font-weight: 500; line-height: 0.9; color: var(--color-azul); }
+  .inst-quien__serv { margin-top: auto !important; padding-top: 0; }
+  .inst-quien__item > p { margin-bottom: 24px; }
+  .inst-quien__rol { display: block; margin-top: 20px; font-size: var(--t-sm); font-weight: 500; color: var(--color-azul); }
   .inst-quien__item h3 { margin-top: 6px; font-size: var(--t-h3); font-weight: 500; line-height: 1.25; letter-spacing: -0.015em; }
   .inst-quien__item > p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
   .inst-quien__serv { margin-top: 18px; border-top: 1px solid var(--color-linea, #dcdfe5); }
@@ -467,7 +443,7 @@ const logos = [
   }
   @media (max-width: 640px) {
     .inst-quien__lista, .inst-porque__lista { grid-template-columns: 1fr; }
-    .inst-barra-foto { --incl: 14%; }
+    .inst-dest__fotos { display: none; }
   }
 
   /* ENTRADA DEL HERO: un único momento de movimiento al cargar (titular, texto, botón y bombilla) */
