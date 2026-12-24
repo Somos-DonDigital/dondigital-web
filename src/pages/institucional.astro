@@ -14,6 +14,7 @@ import Base from '../layouts/Base.astro';
 import Opiniones from '../components/Opiniones.astro';
 import { EMPRESA } from '../data/empresa.js';
 import { AREAS as areasServ } from '../data/areas.js';
+import { TECNOLOGIA } from '../data/tecnologia.js';
 import { LD_EMPRESA, LD_WEB } from '../data/ld.js';
 import { img } from '../lib/contenido.js';
 import Foto from '../components/Foto.astro';
@@ -175,16 +176,50 @@ const logos = [
     </div>
   </section>
 
-  {/* POR QUÉ DONDIGITAL: banda oscura con cuatro razones; la barra del logo encabeza cada una */}
+  {/* POR QUÉ DONDIGITAL: fondo gris con trama de puntos (el de la firma del mandato en Mados) y tarjetas blancas */}
   <section class="inst-porque" aria-labelledby="t-porque">
     <div class="wrap">
-      <div class="inst-cab">
-        <h2 id="t-porque" class="inst-h2">Por qué DonDigital.</h2>
-        <p>Empresas e instituciones nos confían su día a día digital por cuatro razones.</p>
-      </div>
+      <h2 id="t-porque" class="inst-h2 inst-porque__h2">Por qué marcas y administraciones públicas confían en DonDigital.</h2>
       <ul class="inst-porque__lista">
         {razones.map(([t, d]) => <li><span class="inst-porque__barra" aria-hidden="true">/</span><h3>{t}</h3><p>{d}</p></li>)}
       </ul>
+    </div>
+  </section>
+
+  {/* TECNOLOGÍA: herramientas con las que trabajamos, en gris y del mismo tamaño */}
+  <section class="inst-tec" aria-labelledby="t-tec">
+    <div class="wrap">
+      <h2 id="t-tec" class="inst-tec__t">Trabajamos con las herramientas líderes del sector.</h2>
+      <ul class="inst-tec__lista">
+        <li><img src={`${B}img/partners/threatdown.webp`} width="1085" height="136" alt="ThreatDown" loading="lazy" class="inst-tec__img" /></li>
+        {TECNOLOGIA.map((t) => <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d={t.p} /></svg><span>{t.n}</span></li>)}
+      </ul>
+    </div>
+  </section>
+
+  {/* IA: foto de una profesional con la «/» del isotipo y fichas de interfaz propias encima (como la referencia, con nuestra identidad) */}
+  <section class="inst-ia" aria-labelledby="t-ia">
+    <div class="wrap">
+      <div class="inst-ia__panel">
+        <div class="inst-ia__foto">
+          <img src="https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=1800&q=80&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=900&q=80&auto=format&fit=crop 900w, https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=1800&q=80&auto=format&fit=crop 1800w, https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=2600&q=80&auto=format&fit=crop 2600w" sizes="(max-width: 767px) 100vw, 90vw" width="1800" height="1200" alt="Profesional con camisa blanca y gafas, de brazos cruzados" loading="lazy" decoding="async" />
+          <svg class="inst-ia__barra" viewBox="0 0 100 160" aria-hidden="true"><path d="M38 0h62L62 160H0z" /></svg>
+          <ul class="inst-ia__fichas" aria-hidden="true">
+            <li class="f1"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z" /></svg>Atención al cliente con IA</li>
+            <li class="f2"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6" /></svg>Automatización de tareas</li>
+            <li class="f3"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z" /><path d="m9 12 2 2 4-4" /></svg>Datos protegidos con RGPD</li>
+            <li class="f4"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10" /></svg>Integración con tu CRM</li>
+          </ul>
+        </div>
+        <div class="inst-ia__txt">
+          <h2 id="t-ia" class="inst-h2">¿Listo para implementar la IA en tu empresa?</h2>
+          <p>Te ayudamos a usar la <a href={u('/inteligencia-artificial-para-empresas/')}>inteligencia artificial</a> donde de verdad ahorra tiempo: atención al cliente, documentos, presupuestos y tareas repetitivas. Con tus datos protegidos.</p>
+          <div class="inst-acciones">
+            <button class="btn btn--azul" type="button" data-accion="reunion">Hablemos de tu proyecto</button>
+            <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -344,23 +379,66 @@ const logos = [
   .inst-quien__item > p { margin-top: 10px; margin-bottom: 24px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
 
   /* POR QUÉ: banda azul marino con cuatro razones */
-  .inst-porque { background: #0b1c3a; color: #fff; padding-block: var(--sp); }
-  .inst-porque .inst-h2 { color: #fff; }
-  .inst-porque .inst-cab > p { color: rgb(255 255 255 / 0.72); }
-  .inst-porque__lista { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 56px); margin-top: var(--sp-t); }
-  .inst-porque__lista li { padding-top: 20px; border-top: 1px solid rgb(255 255 255 / 0.2); }
-  .inst-porque__barra { display: block; font-size: clamp(2rem, 1.6rem + 1.6vw, 3.25rem); font-weight: 500; line-height: 1; color: var(--color-azul); }
+  .inst-porque { padding-block: var(--sp); background-color: #F8F9FA; background-image: radial-gradient(rgb(0 0 0 / 0.11) 1px, transparent 1.2px); background-size: 12px 12px; }
+  .inst-porque__h2 { max-width: 22ch; }
+  .inst-porque__lista { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.2vw, 20px); margin-top: var(--sp-t); }
+  .inst-porque__lista li { padding: clamp(24px, 2.2vw, 36px); background: #fff; border: 1px solid #E3E6EA; border-radius: 8px; box-shadow: 0 1px 2px rgb(15 27 45 / 0.06), 0 4px 16px rgb(15 27 45 / 0.06); }
+  .inst-porque__barra { display: block; font-size: clamp(2rem, 1.6rem + 1.6vw, 3.25rem); font-weight: 500; line-height: 1; color: #1A73E8; }
   .inst-porque__lista h3 { margin-top: 16px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; }
-  .inst-porque__lista p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: rgb(255 255 255 / 0.72); }
+  .inst-porque__lista p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
+
+  /* TECNOLOGÍA */
+  .inst-tec { padding-block: clamp(40px, 4vw, 64px); border-bottom: 1px solid var(--color-linea, #dcdfe5); }
+  .inst-tec__t { font-size: var(--t-sm); font-weight: 500; color: var(--color-tinta-2); text-align: center; }
+  .inst-tec__lista { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: clamp(20px, 2.6vw, 48px) clamp(28px, 3.6vw, 64px); margin-top: clamp(20px, 2vw, 32px); color: #6b7280; }
+  .inst-tec__lista li { display: flex; align-items: center; gap: 8px; font-size: clamp(1rem, 0.9rem + 0.4vw, 1.25rem); font-weight: 600; letter-spacing: -0.01em; }
+  .inst-tec__lista svg { width: 1.3em; height: 1.3em; fill: currentColor; }
+  .inst-tec__img { height: 1.05em; width: auto; filter: grayscale(1) contrast(0.8) brightness(1.15); opacity: 0.85; }
+
+  /* IA: panel con foto, «/» del isotipo y fichas */
+  .inst-ia { padding-block: var(--sp); }
+  .inst-ia__panel { position: relative; overflow: hidden; border-radius: 16px; background: #e9eaec; }
+  .inst-ia__foto { position: relative; aspect-ratio: 16 / 8; }
+  .inst-ia__foto > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
+  .inst-ia__foto::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #eceef0 0%, rgb(236 238 240 / 0.92) 34%, rgb(236 238 240 / 0) 58%); }
+  .inst-ia__barra { position: absolute; z-index: 1; right: 30%; top: -6%; height: 112%; width: auto; fill: none; stroke: #1A73E8; stroke-width: 1.4; vector-effect: non-scaling-stroke; opacity: 0.9; }
+  .inst-ia__barra path { vector-effect: non-scaling-stroke; }
+  .inst-ia__fichas { position: absolute; inset: 0; z-index: 2; }
+  .inst-ia__fichas li { position: absolute; display: flex; align-items: center; gap: 10px; padding: 10px 16px 10px 12px; border: 1px solid rgb(255 255 255 / 0.8); border-radius: 8px; background: rgb(255 255 255 / 0.82); backdrop-filter: blur(10px); box-shadow: 0 10px 30px -12px rgb(15 27 45 / 0.35); font-size: 14px; font-weight: 500; color: var(--color-tinta); white-space: nowrap; }
+  .inst-ia__fichas svg { width: 26px; height: 26px; padding: 5px; border-radius: 6px; background: #1A73E8; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .inst-ia__fichas .f1 { right: 34%; top: 18%; }
+  .inst-ia__fichas .f2 { right: 6%; top: 12%; }
+  .inst-ia__fichas .f3 { right: 4%; bottom: 22%; }
+  .inst-ia__fichas .f4 { right: 36%; bottom: 14%; }
+  .inst-ia__txt { position: absolute; z-index: 3; left: clamp(24px, 4vw, 72px); top: 50%; transform: translateY(-50%); max-width: min(44%, 560px); }
+  .inst-ia__txt > p { margin-top: 18px; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); }
+  .inst-ia__txt > p a { color: var(--color-tinta); text-decoration: underline; text-underline-offset: 3px; }
+  .inst-ia__txt .inst-acciones { margin-top: clamp(22px, 2.2vw, 32px); color: var(--color-tinta-2); }
+  @media (prefers-reduced-motion: no-preference) {
+    .inst-ia__fichas li { animation: inst-ficha 6s ease-in-out infinite alternate; }
+    .inst-ia__fichas .f2 { animation-delay: -1.5s; } .inst-ia__fichas .f3 { animation-delay: -3s; } .inst-ia__fichas .f4 { animation-delay: -4.5s; }
+  }
+  @keyframes inst-ficha { to { translate: 0 -8px; } }
 
   /* CIERRE: texto a la izquierda y formulario a la derecha, sobre gris */
 
   @media (max-width: 1023px) {
     .inst-cab { grid-template-columns: 1fr; align-items: start; }
     .inst-quien__lista, .inst-porque__lista { grid-template-columns: 1fr 1fr; }
+    .inst-ia__foto { aspect-ratio: 4 / 3; }
+    .inst-ia__foto > img { object-position: 78% 30%; }
+    .inst-ia__foto::after { display: none; }
+    .inst-ia__barra { right: 22%; }
+    .inst-ia__fichas .f1 { right: auto; left: 5%; top: 10%; } .inst-ia__fichas .f4 { right: auto; left: 5%; bottom: 10%; }
+    .inst-ia__txt { position: static; transform: none; max-width: none; padding: clamp(24px, 4vw, 48px); background: #fff; }
   }
   @media (max-width: 640px) {
     .inst-quien__lista, .inst-porque__lista { grid-template-columns: 1fr; }
+    .inst-ia__foto { aspect-ratio: 4 / 5; }
+    .inst-ia__barra { right: 14%; }
+    .inst-ia__fichas .f1, .inst-ia__fichas .f4 { display: none; }
+    .inst-ia__fichas .f2 { right: auto; left: 5%; top: 6%; } .inst-ia__fichas .f3 { right: 5%; bottom: 6%; }
+    .inst-tec__lista { gap: 18px 28px; }
     .inst-hero .inst-acciones { align-items: stretch; }
     .inst-hero .inst-acciones .btn { width: 100%; justify-content: center; }
     .inst-hero__txt { padding-top: 104px; }
