@@ -17,6 +17,7 @@ import { AREAS as areasServ } from '../data/areas.js';
 import { LD_EMPRESA, LD_WEB } from '../data/ld.js';
 import { img } from '../lib/contenido.js';
 import Foto from '../components/Foto.astro';
+import Formulario from '../components/Formulario.astro';
 
 const B = import.meta.env.BASE_URL;
 const u = (r: string) => `${B}${r.replace(/^\//, '')}`;
@@ -44,13 +45,26 @@ const casos = [
   ['Greennap CBD', 'Marca, packaging, fotografía y tienda online para una marca de CBD que vende en toda España.', '/wp-content/uploads/2026/06/img_11_GreennapCBD_DonDigital-scaled.webp', 'greennap-cbd/', 'Marca y tienda online', ''],
 ];
 
-const sectores = [
-  ['Instituciones y asociaciones', 'Esquema Nacional de Seguridad, protección de datos, accesibilidad y gestión de socios e inscripciones.'],
-  ['Despachos profesionales', 'Confidencialidad, RGPD y una web que transmita confianza.'],
-  ['Salud y clínicas', 'Datos de pacientes protegidos y equipos siempre operativos.'],
-  ['Industria y alquiler', 'Catálogos técnicos y sistemas que no pueden parar.'],
-  ['Comercio y hostelería', 'Tienda online, reservas y redes conectadas.'],
+/** PARA QUIÉN: cada perfil que nos contrata, con su foto recortada en la forma de la «/» del isotipo.
+ *  PRUEBA: fotos de Unsplash enlazadas; antes de producción, alojarlas o cambiarlas por fotos de Fran. */
+const us = (id: string, w: number) => `https://images.unsplash.com/${id}?w=${w}&q=80&auto=format&fit=crop`;
+const perfiles = [
+  { rol: 'Dirección y gerencia', t: 'Un solo equipo para todo lo digital de tu empresa.', d: 'Dejas de coordinar proveedores: un interlocutor, un plan y un presupuesto.', foto: 'photo-1640531005077-ea1edfa38c23', pos: '50% 20%', alt: 'Directivo trabajando con su portátil en una oficina luminosa',
+    s: [['Digitalización y CRM', '/digitalizacion-de-empresas/'], ['Delegado de Protección de Datos', '/delegado-proteccion-datos/'], ['Branding e identidad', '/branding-e-identidad-de-marca/']] },
+  { rol: 'Responsable de informática', t: 'Equipos, redes y seguridad que no te quitan el sueño.', d: 'Soporte cuando lo necesitas y mantenimiento para que no lo necesites.', foto: 'photo-1573748616237-0ae070127575', pos: '40% 30%', alt: 'Técnico sonriendo en su puesto de trabajo',
+    s: [['Soporte IT y mantenimiento', '/servicios-informaticos/'], ['Ciberseguridad', '/ciberseguridad-para-empresas/'], ['Antivirus ThreatDown', '/threatdown/']] },
+  { rol: 'Responsable de marketing', t: 'Más clientes desde internet, con datos que lo demuestran.', d: 'Web, posicionamiento y campañas pensadas para vender, no solo para verse bien.', foto: 'photo-1651145263871-303048b2d3e7', pos: '35% 15%', alt: 'Profesional de marketing sonriendo mientras trabaja con su portátil',
+    s: [['Diseño web', '/servicios/diseno-web/'], ['Posicionamiento SEO', '/posicionamiento-seo/'], ['Google Ads y Meta Ads', '/gestion-de-campana/']] },
 ];
+
+/** POR QUÉ DONDIGITAL */
+const razones = [
+  ['Un solo interlocutor', 'Informática, seguridad, web y marketing con el mismo equipo. Sin pasarte la pelota entre proveedores.'],
+  ['Seguridad y ley incluidas', 'Delegado de Protección de Datos certificado, sistemas conforme al Esquema Nacional de Seguridad y partner oficial de ThreatDown.'],
+  ['Cerca, estés donde estés', 'Sede en Ceuta y clientes en toda España: soporte en remoto en el momento y visitas cuando hacen falta.'],
+  ['Resultados que se pueden medir', 'Posiciones en Google, contactos, incidencias resueltas. Te enseñamos los números, no solo el trabajo.'],
+];
+
 
 const logos = [
   ['puerto-benalmadena-muro', 400, 400, 'Puerto Deportivo de Benalmádena', 1.45], ['optica-andalus', 4893, 1488, 'Óptica Andalus', 1], ['ameller', 1632, 350, 'Ameller', 0.85],
@@ -89,6 +103,29 @@ const logos = [
     </div>
   </section>
 
+  {/* PARA QUIÉN: tres perfiles; la foto va recortada con la inclinación de la barra del isotipo */}
+  <section class="inst-quien" aria-labelledby="t-quien">
+    <div class="wrap">
+      <div class="inst-cab">
+        <h2 id="t-quien" class="inst-h2">Para quién trabajamos.</h2>
+        <p>Llevamos todo lo digital de empresas e instituciones. Según quién nos llame, esto es lo que resolvemos.</p>
+      </div>
+      <ul class="inst-quien__lista">
+        {perfiles.map((p) => (
+          <li class="inst-quien__item">
+            <figure class="inst-barra-foto">
+              <img src={us(p.foto, 900)} srcset={`${us(p.foto, 600)} 600w, ${us(p.foto, 900)} 900w, ${us(p.foto, 1300)} 1300w`} sizes="(max-width: 767px) 90vw, 30vw" width="900" height="1125" alt={p.alt} loading="lazy" decoding="async" style={`object-position:${p.pos}`} />
+            </figure>
+            <span class="inst-quien__rol">{p.rol}</span>
+            <h3>{p.t}</h3>
+            <p>{p.d}</p>
+            <ul class="inst-quien__serv">{p.s.map(([t, h]) => <li><a href={u(h)}>{t}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg></a></li>)}</ul>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
   {/* SERVICIOS: índice de las 4 áreas en grande sobre azul de marca. La barra del logo encabeza cada área. */}
   <section class="inst-serv" aria-labelledby="t-serv">
     <div class="wrap">
@@ -103,21 +140,6 @@ const logos = [
             <ul>{a.s.map(([t, h]) => <li><a href={u(h)}>{t}</a></li>)}</ul>
           </section>
         ))}
-      </div>
-    </div>
-  </section>
-
-  {/* MÉTODO: secuencia real, sobre gris a todo lo ancho */}
-  <section class="inst-metodo" aria-labelledby="t-metodo">
-    <div class="wrap">
-      <div class="inst-cab">
-        <h2 id="t-metodo" class="inst-h2">Cómo trabajamos.</h2>
-        <p>Un método claro para que sepas en todo momento qué se hace, quién lo hace y cuándo.</p>
-      </div>
-      <ol>{metodo.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}</ol>
-      <div class="inst-acciones inst-metodo__cta">
-        <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
-        <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
       </div>
     </div>
   </section>
@@ -203,35 +225,48 @@ const logos = [
     </div>
   </section>
 
-  {/* SECTORES: titular a la izquierda (fijo al hacer scroll), lista a la derecha */}
-  <section class="wrap inst-sectores" aria-labelledby="t-sectores">
-    <div class="inst-sectores__txt">
-      <h2 id="t-sectores" class="inst-h2">Sectores que conocemos.</h2>
-      <p class="inst-sectores__lead">Cada sector tiene sus obligaciones y sus prisas. Las conocemos y adaptamos el trabajo a ellas.</p>
+  {/* POR QUÉ DONDIGITAL: banda oscura con cuatro razones; la barra del logo encabeza cada una */}
+  <section class="inst-porque" aria-labelledby="t-porque">
+    <div class="wrap">
+      <div class="inst-cab">
+        <h2 id="t-porque" class="inst-h2">Por qué DonDigital.</h2>
+        <p>Empresas e instituciones nos confían su día a día digital por cuatro razones.</p>
+      </div>
+      <ul class="inst-porque__lista">
+        {razones.map(([t, d]) => <li><span class="inst-porque__barra" aria-hidden="true">/</span><h3>{t}</h3><p>{d}</p></li>)}
+      </ul>
     </div>
-    <dl>{sectores.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
   </section>
 
-  {/* EMPRESA: azul con el texto a la izquierda y, a la derecha, una foto de persona con la barra «/» del isotipo
-       en línea blanca fina encima (recurso gráfico de marca para todas las fotos de personas de la web).
-       PRUEBA: foto de Unsplash enlazada; antes de producción, alojarla en el servidor o cambiarla por una de Fran. */}
-  <section class="inst-empresa" aria-labelledby="t-empresa">
-    <div class="inst-empresa__azul">
-      <h2 id="t-empresa" class="inst-h2">Una empresa, no un proveedor más.</h2>
-      <p>DonDigital Sistemas es una sociedad con sede en Ceuta que trabaja con empresas e instituciones de toda España. En un solo equipo: técnicos de sistemas, seguridad y protección de datos, diseño, desarrollo y producción audiovisual.</p>
-      <div class="inst-acciones">
-        <button class="btn btn--blanco !text-azul" type="button" data-accion="reunion">Agendar una reunión</button>
+  {/* MÉTODO: secuencia real, sobre gris a todo lo ancho */}
+  <section class="inst-metodo" aria-labelledby="t-metodo">
+    <div class="wrap">
+      <div class="inst-cab">
+        <h2 id="t-metodo" class="inst-h2">Cómo trabajamos.</h2>
+        <p>Un método claro para que sepas en todo momento qué se hace, quién lo hace y cuándo.</p>
+      </div>
+      <ol>{metodo.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}</ol>
+      <div class="inst-acciones inst-metodo__cta">
+        <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
         <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
       </div>
     </div>
-    <figure class="inst-marca-foto inst-empresa__foto">
-      <img src="https://images.unsplash.com/photo-1651145263871-303048b2d3e7?w=1400&q=80&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1651145263871-303048b2d3e7?w=900&q=80&auto=format&fit=crop 900w, https://images.unsplash.com/photo-1651145263871-303048b2d3e7?w=1400&q=80&auto=format&fit=crop 1400w" sizes="(max-width: 1023px) 100vw, 50vw" width="1400" height="1750" alt="Profesional sonriendo mientras trabaja con su portátil" loading="lazy" decoding="async" />
-      <svg class="inst-marca-foto__barra" viewBox="-0.5 -0.5 9.6 18.2" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M4.14 0H8.59L4.55 17.21H0Z" /></svg>
-    </figure>
   </section>
 
   <section class="sec" id="opiniones" aria-label="Opiniones de clientes">
     <div class="wrap"><Opiniones /></div>
+  </section>
+
+  {/* CIERRE: azul con el formulario en la propia página (como en las páginas interiores de la referencia) */}
+  <section class="inst-cierre" aria-labelledby="t-cierre">
+    <div class="wrap inst-cierre__rejilla">
+      <div class="inst-cierre__txt">
+        <h2 id="t-cierre" class="inst-h2">Hablemos de tu empresa.</h2>
+        <p>Cuéntanos qué necesitas. Te llamamos, vemos tu caso y te presentamos la propuesta en una reunión.</p>
+        <p class="inst-cierre__tel">O llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
+      </div>
+      <Formulario id="f-home" origen="/" servicio boton="Enviar" />
+    </div>
   </section>
 </div>
 </Base>
@@ -299,8 +334,7 @@ const logos = [
   .inst #opiniones :global(.h2 em) { font-style: normal; color: inherit; }
   .inst #opiniones { padding-block: var(--sp); }
   /* Índice de áreas: nombre enorme a la izquierda, frase y servicios a la derecha */
-  .inst-serv { padding-block: var(--sp-t) var(--sp); }
-  .inst-empresa .inst-h2 { color: #fff; }
+  .inst-serv { background: var(--color-gris); padding-block: var(--sp); }
     /* Catálogo: 6 columnas, encabezado con barra y flecha, servicios concretos debajo */
   .inst-serv__cat { display: grid; grid-template-columns: repeat(6, auto); justify-content: space-between; gap: 40px clamp(24px, 2.6vw, 48px); margin-top: var(--sp-t); padding-top: var(--sp-t); border-top: 1px solid var(--color-linea, #dcdfe5); }
   .inst-serv__cat h3 a { display: inline-flex; align-items: center; gap: 8px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.025em; color: var(--color-azul); }
@@ -313,7 +347,7 @@ const logos = [
   .inst-serv__cat li a:hover, .inst-serv__cat li a:focus-visible { color: var(--color-tinta); text-decoration: underline; text-underline-offset: 4px; }
 
   /* MÉTODO: gris a sangre, números grandes unidos por una línea */
-  .inst-metodo { background: var(--color-gris); padding-block: var(--sp); margin-bottom: var(--sp); }
+  .inst-metodo { padding-block: var(--sp); }
   .inst-metodo ol { counter-reset: paso; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 48px); margin-top: var(--sp-t); }
   .inst-metodo li { counter-increment: paso; position: relative; padding-top: clamp(88px, 7.4vw, 124px); }
   .inst-metodo li::before { content: counter(paso, decimal-leading-zero) '.'; position: absolute; top: 0; left: 0; font-size: clamp(3.5rem, 3.0211rem + 2.043vw, 5.25rem); line-height: 1; font-weight: 700; color: var(--color-azul); letter-spacing: -0.04em; }
@@ -366,40 +400,15 @@ const logos = [
   .inst-caso .inst-caso__res { margin-top: 8px; font-weight: 500; color: var(--color-azul); }
   .inst-caso:hover h3, .inst-caso:focus-visible h3 { color: var(--color-azul); }
 
-  /* SECTORES: dos columnas de texto; el titular acompaña al hacer scroll */
-  .inst-sectores { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px clamp(40px, 6vw, 96px); padding-bottom: var(--sp); align-items: start; }
-  .inst-sectores__txt { position: sticky; top: 120px; }
-  .inst-sectores__lead { margin-top: 20px; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); max-width: var(--ancho-txt); }
-  .inst-sectores dl > div { padding: 20px 0; border-bottom: 1px solid var(--color-linea); }
-  .inst-sectores dl > div:first-child { border-top: 1px solid var(--color-linea); }
-  .inst-sectores dt { font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; }
-  .inst-sectores dd { margin-top: 4px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
 
-  /* EMPRESA: 50/50 azul + imagen a sangre con caja blanca */
-  .inst-empresa { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  /* Recurso de marca para fotos de personas: la barra del isotipo en línea blanca fina, enmarcando la cara */
-  .inst-marca-foto { position: relative; overflow: hidden; background: var(--color-gris); --bx: 50%; --by: 40%; --bh: 58%; }
-  .inst-marca-foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
-  .inst-marca-foto__barra { position: absolute; left: var(--bx); top: var(--by); height: var(--bh); width: auto; translate: -50% -50%; fill: none; stroke: #fff; stroke-width: 1.5px; pointer-events: none; overflow: visible; }
-  .inst-marca-foto__barra path { vector-effect: non-scaling-stroke; }
-  .inst-empresa__foto { min-height: 560px; --bx: 46%; --by: 43%; --bh: 52%; }
-  .inst-empresa__foto img { object-position: 30% 0%; }
-  .inst-empresa__azul { background: var(--color-azul); color: #fff; padding: clamp(64px, 6vw, 104px) clamp(40px, 5vw, 96px) clamp(64px, 6vw, 104px) var(--lado); display: flex; flex-direction: column; justify-content: center; }
-  /* Isotipo en grande y semitransparente, cortado por el borde, como en las piezas de la marca */
-  .inst-empresa__azul { position: relative; overflow: hidden; }
-  .inst-empresa__azul > p { margin-top: 24px; font-size: var(--t-lead); line-height: 1.6; color: rgb(255 255 255 / 0.86); max-width: var(--ancho-txt); }
-  .inst-empresa .inst-acciones { margin-top: 36px; color: rgb(255 255 255 / 0.8); }
-  .inst-empresa .inst-acciones a { color: #fff; }
   
   @media (max-width: 1279px) { .inst-serv__cat { grid-template-columns: repeat(3, minmax(0, 1fr)); justify-content: stretch; } }
   @media (max-width: 1023px) {
-    .inst-empresa, .inst-sectores, .inst-cab { grid-template-columns: 1fr; }
-    .inst-sectores__txt { position: static; }
-    .inst-empresa__azul { padding: 72px var(--margen); }
-    .inst-empresa__foto { min-height: 0; aspect-ratio: 4 / 5; }
       .inst-metodo ol { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 48px; }
   }
   @media (max-width: 640px) {
+    .inst-quien__lista, .inst-porque__lista { grid-template-columns: 1fr; }
+    .inst-barra-foto { --incl: 14%; }
     .inst-hero { flex-direction: column; align-items: stretch; min-height: 0; }
     .inst-hero__bombilla :global(.inst-hero__foto) { height: auto; }
     .inst-hero__bombilla { position: relative; order: 2; width: 100%; height: auto; right: auto; justify-content: center; }
@@ -417,6 +426,40 @@ const logos = [
     .inst-dest__fotos picture:first-child { grid-column: 1 / -1; }
     .inst-serv__cat { grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; }
   }
+
+  /* PARA QUIÉN: tres columnas; foto recortada con la inclinación de la «/» del isotipo */
+  .inst-quien { padding-block: var(--sp); }
+  .inst-quien__lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(32px, 3.4vw, 64px); margin-top: var(--sp-t); }
+  .inst-barra-foto { --incl: 18%; aspect-ratio: 4 / 5; overflow: hidden; background: var(--color-gris); clip-path: polygon(var(--incl) 0, 100% 0, calc(100% - var(--incl)) 100%, 0 100%); }
+  .inst-barra-foto img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.9s cubic-bezier(.2, .7, .2, 1); }
+  .inst-quien__item:hover .inst-barra-foto img { transform: scale(1.04); }
+  .inst-quien__rol { display: block; margin-top: 24px; font-size: var(--t-sm); font-weight: 500; color: var(--color-azul); }
+  .inst-quien__item h3 { margin-top: 6px; font-size: var(--t-h3); font-weight: 500; line-height: 1.25; letter-spacing: -0.015em; }
+  .inst-quien__item > p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
+  .inst-quien__serv { margin-top: 18px; border-top: 1px solid var(--color-linea, #dcdfe5); }
+  .inst-quien__serv a { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--color-linea, #dcdfe5); font-size: var(--t-sm); font-weight: 500; transition: color 0.2s; }
+  .inst-quien__serv a:hover, .inst-quien__serv a:focus-visible { color: var(--color-azul); }
+  .inst-quien__serv svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; transition: transform 0.25s; }
+  .inst-quien__serv a:hover svg { transform: translateX(4px); }
+
+  /* POR QUÉ: banda azul marino con cuatro razones */
+  .inst-porque { background: #0b1c3a; color: #fff; padding-block: var(--sp); }
+  .inst-porque .inst-h2 { color: #fff; }
+  .inst-porque .inst-cab > p { color: rgb(255 255 255 / 0.72); }
+  .inst-porque__lista { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 56px); margin-top: var(--sp-t); }
+  .inst-porque__lista li { padding-top: 20px; border-top: 1px solid rgb(255 255 255 / 0.2); }
+  .inst-porque__barra { display: block; font-size: clamp(2rem, 1.6rem + 1.6vw, 3.25rem); font-weight: 500; line-height: 1; color: var(--color-azul); }
+  .inst-porque__lista h3 { margin-top: 16px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; }
+  .inst-porque__lista p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: rgb(255 255 255 / 0.72); }
+
+  /* CIERRE: texto a la izquierda y formulario a la derecha, sobre gris */
+  .inst-cierre { background: var(--color-gris); padding-block: var(--sp); }
+  .inst-cierre__rejilla { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 96px); align-items: start; }
+  .inst-cierre__txt { position: sticky; top: 120px; }
+  .inst-cierre__txt > p { margin-top: 20px; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); max-width: 40ch; }
+  .inst-cierre__tel { font-size: var(--t-sm) !important; }
+  .inst-cierre__tel a { font-weight: 600; color: var(--color-tinta); }
+
   /* ENTRADA DEL HERO: un único momento de movimiento al cargar (titular, texto, botón y bombilla) */
   @keyframes inst-sube { from { opacity: 0; transform: translateY(24px); } }
   @keyframes inst-entra { from { opacity: 0; transform: translateX(48px); } }
