@@ -460,6 +460,16 @@ const logos = [
   .inst-cierre__tel { font-size: var(--t-sm) !important; }
   .inst-cierre__tel a { font-weight: 600; color: var(--color-tinta); }
 
+  @media (max-width: 1023px) {
+    .inst-quien__lista, .inst-porque__lista { grid-template-columns: 1fr 1fr; }
+    .inst-cierre__rejilla { grid-template-columns: 1fr; }
+    .inst-cierre__txt { position: static; }
+  }
+  @media (max-width: 640px) {
+    .inst-quien__lista, .inst-porque__lista { grid-template-columns: 1fr; }
+    .inst-barra-foto { --incl: 14%; }
+  }
+
   /* ENTRADA DEL HERO: un único momento de movimiento al cargar (titular, texto, botón y bombilla) */
   @keyframes inst-sube { from { opacity: 0; transform: translateY(24px); } }
   @keyframes inst-entra { from { opacity: 0; transform: translateX(48px); } }
