@@ -25,7 +25,7 @@ const r = (n: string) => `${B}img/inst/${n}.webp`;
 
 
 const metodo = [
-  ['Conocemos tu empresa', 'Una primera reunión para ver tus sistemas, tus procesos y lo que quieres conseguir.'],
+  ['Nos conocemos', 'Una videollamada de 15 minutos para entender tu empresa y lo que quieres conseguir.'],
   ['Te presentamos el plan', 'En directo, con prioridades, plazos y presupuesto cerrado.'],
   ['Lo ponemos en marcha', 'Un solo equipo y un único interlocutor durante todo el proyecto.'],
   ['Seguimos a tu lado', 'Soporte, mantenimiento y revisiones periódicas.'],
@@ -40,12 +40,13 @@ const casos = [
   ['Greennap CBD', 'Marca, packaging, fotografía y tienda online para una marca de CBD que vende en toda España.', '/wp-content/uploads/2026/06/img_11_GreennapCBD_DonDigital-scaled.webp', 'greennap-cbd/', 'Marca y tienda online', ''],
 ];
 
-/** ÁREAS CLAVE (como las tarjetas Data & Analytics / IT / Marketing de la referencia):
- *  título con la palabra clave, texto con los servicios que se buscan y enlace a la página principal del área */
-const perfiles = [
-  { t: 'Informática y ciberseguridad', d: 'Soporte informático y mantenimiento de equipos, servidores y redes, ciberseguridad y copias de seguridad para que tu empresa no se pare.', h: '/servicios-informaticos/', l: 'Servicios informáticos' },
-  { t: 'Marketing digital y diseño web', d: 'Diseño de páginas web, posicionamiento SEO y campañas en Google Ads y Meta Ads para conseguir más clientes desde internet.', h: '/marketing-digital/', l: 'Marketing digital' },
-  { t: 'Digitalización y protección de datos', d: 'Digitalización de empresas, CRM, Delegado de Protección de Datos y adecuación al RGPD y al Esquema Nacional de Seguridad.', h: '/digitalizacion-de-empresas/', l: 'Digitalización' },
+
+/** PROBLEMA: situaciones que nos cuentan los clientes */
+const dolores = [
+  ['Demasiados proveedores', 'El informático, la agencia, el de la web… y nadie responde de todo cuando algo falla.'],
+  ['Una web que no trae clientes', 'Está bien, pero no aparece en Google y apenas genera contactos.'],
+  ['Miedo a un ataque o a una sanción', 'Copias, antivirus, protección de datos… sin saber si de verdad estás cubierto.'],
+  ['La IA, sin saber por dónde empezar', 'Todo el mundo habla de ella, pero no sabes qué te sirve ni cómo usarla con seguridad.'],
 ];
 
 /** IA: usos concretos, cada uno enlaza a su guía del blog */
@@ -114,6 +115,42 @@ const logos = [
     </div>
   </section>
 
+  {/* PROBLEMA: lo que le pasa al cliente antes de llamarnos (guía hacia la solución) */}
+  <section class="inst-dolor" aria-labelledby="t-dolor">
+    <div class="wrap">
+      <div class="inst-cab">
+        <h2 id="t-dolor" class="inst-h2">¿Te suena alguna de estas situaciones?</h2>
+        <p>Es lo que más nos cuentan las empresas y las instituciones en la primera reunión.</p>
+      </div>
+      <ul class="inst-dolor__lista">
+        {dolores.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}
+      </ul>
+      <p class="inst-dolor__puente">Lo resolvemos con un solo equipo y un único interlocutor. <a href="#servicios">Mira cómo</a></p>
+    </div>
+  </section>
+
+  {/* SERVICIOS: la solución, una sola vez; las seis áreas con sus servicios y la llamada a la acción */}
+  <section class="inst-serv" id="servicios" aria-labelledby="t-serv">
+    <div class="wrap">
+      <div class="inst-cab">
+        <h2 id="t-serv" class="inst-h2">Un solo equipo para todo lo digital de tu empresa.</h2>
+        <p>Soporte IT, ciberseguridad, protección de datos, diseño web, marketing digital, marca y vídeo. Elige lo que necesitas o déjanos todo.</p>
+      </div>
+      <div class="inst-serv__cat">
+        {areasServ.map((a) => (
+          <section aria-label={a.t}>
+            <h3><a href={u(a.h)}><span aria-hidden="true">/</span>{a.t}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></h3>
+            <ul>{a.s.map(([t, h]) => <li><a href={u(h)}>{t}</a></li>)}</ul>
+          </section>
+        ))}
+      </div>
+      <div class="inst-acciones inst-serv__cta">
+        <button class="btn btn--azul" type="button" data-accion="reunion">Cuéntanos qué necesitas</button>
+        <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+      </div>
+    </div>
+  </section>
+
   {/* IA: foto de una profesional con la «/» del isotipo y fichas de interfaz propias encima (como la referencia, con nuestra identidad) */}
   <section class="inst-ia" id="ia" aria-labelledby="t-ia">
     <div class="wrap">
@@ -143,43 +180,7 @@ const logos = [
     </div>
   </section>
 
-  {/* PARA QUIÉN: tres tarjetas, una por perfil, encabezadas por la barra del isotipo (sin fotos de banco) */}
-  <section class="inst-quien" aria-labelledby="t-quien">
-    <div class="wrap">
-      <div class="inst-cab">
-        <h2 id="t-quien" class="inst-h2">Informática, marketing y cumplimiento en un solo equipo.</h2>
-        <p>Llevamos el día a día digital de empresas e instituciones: que todo funcione, que te encuentren y que cumplas la ley.</p>
-      </div>
-      <ul class="inst-quien__lista">
-        {perfiles.map((p) => (
-          <li class="inst-quien__item">
-            <span class="inst-quien__barra" aria-hidden="true">/</span>
-            <h3>{p.t}</h3>
-            <p>{p.d}</p>
-            <a class="btn btn--linea btn--s inst-quien__btn" href={u(p.h)} aria-label={`Más información sobre ${p.t.toLowerCase()}`}>Más información</a>
-          </li>
-        ))}
-      </ul>
-    </div>
-  </section>
 
-  {/* SERVICIOS: índice de las 4 áreas en grande sobre azul de marca. La barra del logo encabeza cada área. */}
-  <section class="inst-serv" aria-labelledby="t-serv">
-    <div class="wrap">
-      <div class="inst-cab">
-        <h2 id="t-serv" class="inst-h2">Soporte IT, ciberseguridad y marketing digital para empresas.</h2>
-        <p>No solo hacemos webs. Llevamos todo lo digital de tu empresa: los equipos, la seguridad, la protección de datos, la web, el marketing, la marca y el vídeo.</p>
-      </div>
-      <div class="inst-serv__cat">
-        {areasServ.map((a) => (
-          <section aria-label={a.t}>
-            <h3><a href={u(a.h)}><span aria-hidden="true">/</span>{a.t}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></h3>
-            <ul>{a.s.map(([t, h]) => <li><a href={u(h)}>{t}</a></li>)}</ul>
-          </section>
-        ))}
-      </div>
-    </div>
-  </section>
 
   {/* PROYECTOS: el puerto como proyecto destacado y, debajo, más casos en dos columnas */}
   <section class="inst-casos" aria-labelledby="t-casos">
@@ -251,10 +252,14 @@ const logos = [
   <section class="inst-metodo" aria-labelledby="t-metodo">
     <div class="wrap">
       <div class="inst-cab">
-        <h2 id="t-metodo" class="inst-h2">Cómo trabajamos.</h2>
-        <p>Un método claro para que sepas en todo momento qué se hace, quién lo hace y cuándo.</p>
+        <h2 id="t-metodo" class="inst-h2">Así empezamos a trabajar juntos.</h2>
+        <p>Sin letra pequeña: sabes en todo momento qué se hace, quién lo hace y cuándo.</p>
       </div>
       <ol>{metodo.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}</ol>
+      <div class="inst-acciones inst-metodo__cta">
+        <button class="btn btn--azul" type="button" data-accion="reunion">Agendar la primera reunión</button>
+        <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+      </div>
     </div>
   </section>
 
@@ -405,14 +410,6 @@ const logos = [
   }
 
   /* PARA QUIÉN: tres tarjetas encabezadas por la «/» del isotipo */
-  .inst-quien { padding-block: var(--sp); }
-  .inst-quien__lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 32px); margin-top: var(--sp-t); }
-  .inst-quien__item { display: flex; flex-direction: column; padding: clamp(24px, 2.4vw, 40px); border: 1px solid var(--color-linea, #dcdfe5); border-radius: 16px; background: #fff; transition: border-color 0.25s, box-shadow 0.25s; }
-  .inst-quien__item:hover { border-color: var(--color-azul); box-shadow: 0 24px 48px -32px rgb(20 50 110 / 0.35); }
-  .inst-quien__barra { font-size: clamp(2.5rem, 2rem + 2vw, 4rem); font-weight: 500; line-height: 0.9; color: var(--color-azul); }
-  .inst-quien__btn { margin-top: auto; align-self: flex-start; }
-  .inst-quien__item h3 { margin-top: 20px; font-size: var(--t-h3); font-weight: 500; line-height: 1.25; letter-spacing: -0.015em; }
-  .inst-quien__item > p { margin-top: 10px; margin-bottom: 24px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
 
   /* POR QUÉ: banda azul marino con cuatro razones */
   .inst-porque { padding-block: var(--sp); background-color: #F8F9FA; background-image: radial-gradient(rgb(0 0 0 / 0.11) 1px, transparent 1.2px); background-size: 12px 12px; }
@@ -463,6 +460,18 @@ const logos = [
   .inst-ia__ver svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
   .inst-ia__usos a:hover .inst-ia__ver svg { translate: 4px 0; }
 
+  #servicios, #ia { scroll-margin-top: 80px; }
+
+  /* PROBLEMA */
+  .inst-dolor { padding-block: var(--sp); }
+  .inst-dolor__lista { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 56px); margin-top: var(--sp-t); }
+  .inst-dolor__lista li { padding-top: 20px; border-top: 2px solid #1A73E8; }
+  .inst-dolor__lista h3 { font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; line-height: 1.25; }
+  .inst-dolor__lista p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
+  .inst-dolor__puente { margin-top: var(--sp-t); font-size: var(--t-entr); line-height: 1.4; font-weight: 500; letter-spacing: -0.01em; }
+  .inst-dolor__puente a { color: #1A73E8; text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+  .inst-serv__cta, .inst-metodo__cta { margin-top: var(--sp-t); color: var(--color-tinta-2); }
+
   /* TECNOLOGÍA */
   .inst-tec { padding-block: clamp(40px, 4vw, 64px); border-bottom: 1px solid var(--color-linea, #dcdfe5); }
   .inst-tec__t { font-size: var(--t-sm); font-weight: 500; color: var(--color-tinta-2); text-align: center; }
@@ -494,7 +503,7 @@ const logos = [
 
   @media (max-width: 1023px) {
     .inst-cab { grid-template-columns: 1fr; align-items: start; }
-    .inst-quien__lista, .inst-porque__lista { grid-template-columns: 1fr 1fr; }
+    .inst-dolor__lista, .inst-porque__lista { grid-template-columns: 1fr 1fr; }
     .inst-ia__usos { grid-template-columns: 1fr 1fr; }
     .inst-hero__fichas .h3f, .inst-hero__fichas .h4f { display: none; }
     .inst-ia__foto { aspect-ratio: 4 / 3; }
@@ -505,7 +514,7 @@ const logos = [
     .inst-ia__txt { position: static; transform: none; max-width: none; padding: clamp(24px, 4vw, 48px); background: #fff; }
   }
   @media (max-width: 640px) {
-    .inst-quien__lista, .inst-porque__lista { grid-template-columns: 1fr; }
+    .inst-dolor__lista, .inst-porque__lista { grid-template-columns: 1fr; }
     .inst-ia__foto { aspect-ratio: 4 / 5; }
     .inst-ia__barra { left: 6%; top: 24%; height: 52%; }
     .inst-ia__fichas .f1, .inst-ia__fichas .f4 { display: none; }
