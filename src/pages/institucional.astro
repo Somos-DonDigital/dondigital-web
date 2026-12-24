@@ -403,16 +403,35 @@ const logos = [
       .inst-metodo ol { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 48px; }
   }
   @media (max-width: 640px) {
-    .inst-quien__lista, .inst-porque__lista { grid-template-columns: 1fr; }
-    .inst-quien__item { display: flex; flex-direction: column; padding: clamp(24px, 2.4vw, 40px); border: 1px solid var(--color-linea, #dcdfe5); border-radius: 16px; background: #fff; transition: border-color 0.25s, box-shadow 0.25s; }
+    .inst-hero { flex-direction: column; align-items: stretch; min-height: 0; }
+    .inst-hero__bombilla :global(.inst-hero__foto) { height: auto; }
+    .inst-hero__bombilla { position: relative; order: 2; width: 100%; height: auto; right: auto; justify-content: center; }
+    .inst-hero__bombilla :global(.inst-hero__foto) { max-height: 420px; width: auto; }
+    .inst-hero__txt { padding-top: 120px; padding-bottom: 0; }
+    .inst-metodo ol, .inst-casos__rejilla { grid-template-columns: 1fr; }
+    .inst-dest__video { aspect-ratio: 4 / 5; }
+    .inst-dest__titulo { max-width: none; right: 20px; bottom: 84px; }
+    .inst-destacado__play { left: 20px; right: auto; bottom: 20px; font-size: 14px; padding: 10px 16px 10px 12px; }
+    .inst-dest__info { grid-template-columns: 1fr; }
+    .inst-dest__web { grid-template-columns: minmax(0, 1fr) 30%; gap: 14px; padding: 16px; }
+    .inst-dest__movil { border-width: 4px; border-radius: 18px; }
+    .inst-dest__movil img { border-radius: 14px; }
+    .inst-dest__fotos { grid-template-columns: 1fr 1fr; }
+    .inst-dest__fotos picture:first-child { grid-column: 1 / -1; }
+    .inst-serv__cat { grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; }
+  }
+
+  /* PARA QUIÉN: tres tarjetas encabezadas por la «/» del isotipo */
+  .inst-quien { padding-block: var(--sp); }
+  .inst-quien__lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 32px); margin-top: var(--sp-t); }
+  .inst-quien__item { display: flex; flex-direction: column; padding: clamp(24px, 2.4vw, 40px); border: 1px solid var(--color-linea, #dcdfe5); border-radius: 16px; background: #fff; transition: border-color 0.25s, box-shadow 0.25s; }
   .inst-quien__item:hover { border-color: var(--color-azul); box-shadow: 0 24px 48px -32px rgb(20 50 110 / 0.35); }
   .inst-quien__barra { font-size: clamp(2.5rem, 2rem + 2vw, 4rem); font-weight: 500; line-height: 0.9; color: var(--color-azul); }
-  .inst-quien__serv { margin-top: auto !important; padding-top: 0; }
-  .inst-quien__item > p { margin-bottom: 24px; }
+  .inst-quien__serv { margin-top: auto; }
   .inst-quien__rol { display: block; margin-top: 20px; font-size: var(--t-sm); font-weight: 500; color: var(--color-azul); }
   .inst-quien__item h3 { margin-top: 6px; font-size: var(--t-h3); font-weight: 500; line-height: 1.25; letter-spacing: -0.015em; }
-  .inst-quien__item > p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
-  .inst-quien__serv { margin-top: 18px; border-top: 1px solid var(--color-linea, #dcdfe5); }
+  .inst-quien__item > p { margin-top: 10px; margin-bottom: 24px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
+  .inst-quien__serv { border-top: 1px solid var(--color-linea, #dcdfe5); }
   .inst-quien__serv a { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--color-linea, #dcdfe5); font-size: var(--t-sm); font-weight: 500; transition: color 0.2s; }
   .inst-quien__serv a:hover, .inst-quien__serv a:focus-visible { color: var(--color-azul); }
   .inst-quien__serv svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; transition: transform 0.25s; }
