@@ -212,10 +212,11 @@ const logos = [
     <dl>{sectores.map(([t, d]) => <div><dt>{t}</dt><dd>{d}</dd></div>)}</dl>
   </section>
 
-  {/* EMPRESA: bloque azul a todo lo ancho con el isotipo de marca de agua, como el cierre de los briefings */}
+  {/* EMPRESA: azul con el texto a la izquierda y, a la derecha, una foto de persona con la barra «/» del isotipo
+       en línea blanca fina encima (recurso gráfico de marca para todas las fotos de personas de la web).
+       PRUEBA: foto de Unsplash enlazada; antes de producción, alojarla en el servidor o cambiarla por una de Fran. */}
   <section class="inst-empresa" aria-labelledby="t-empresa">
     <div class="inst-empresa__azul">
-      <svg class="inst-empresa__iso" viewBox="0 0 32 18" aria-hidden="true"><path d="M0 0H4.2L10.01 8.54L4.27 17.21H0L5.65 8.6Z"/><path d="M14.69 0H19.14L15.1 17.21H10.55L14.69 0Z"/><path d="M21.61 0H25.81L31.62 8.54L25.88 17.21H21.61L27.26 8.6Z"/></svg>
       <h2 id="t-empresa" class="inst-h2">Una empresa, no un proveedor más.</h2>
       <p>DonDigital Sistemas es una sociedad con sede en Ceuta que trabaja con empresas e instituciones de toda España. En un solo equipo: técnicos de sistemas, seguridad y protección de datos, diseño, desarrollo y producción audiovisual.</p>
       <div class="inst-acciones">
@@ -223,6 +224,10 @@ const logos = [
         <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
       </div>
     </div>
+    <figure class="inst-marca-foto inst-empresa__foto">
+      <img src="https://images.unsplash.com/photo-1588026193712-31163b26c043?w=1400&q=80&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1588026193712-31163b26c043?w=900&q=80&auto=format&fit=crop 900w, https://images.unsplash.com/photo-1588026193712-31163b26c043?w=1400&q=80&auto=format&fit=crop 1400w" sizes="(max-width: 1023px) 100vw, 50vw" width="1400" height="1750" alt="Profesional trabajando con su portátil en la oficina" loading="lazy" decoding="async" />
+      <svg class="inst-marca-foto__barra" viewBox="-0.5 -0.5 9.6 18.2" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M4.14 0H8.59L4.55 17.21H0Z" /></svg>
+    </figure>
   </section>
 
   <section class="sec" id="opiniones" aria-label="Opiniones de clientes">
@@ -371,12 +376,15 @@ const logos = [
   .inst-sectores dd { margin-top: 4px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
 
   /* EMPRESA: 50/50 azul + imagen a sangre con caja blanca */
-  .inst-empresa { display: grid; }
-  .inst-empresa__azul { background: var(--color-azul); color: #fff; padding: clamp(64px, 6vw, 104px) var(--lado); display: flex; flex-direction: column; justify-content: center; }
+  .inst-empresa { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  /* Recurso de marca para fotos de personas: la barra del isotipo en línea blanca fina, enmarcando la cara */
+  .inst-marca-foto { position: relative; overflow: hidden; background: var(--color-gris); --bx: 50%; --by: 40%; --bh: 58%; }
+  .inst-marca-foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .inst-marca-foto__barra { position: absolute; left: var(--bx); top: var(--by); height: var(--bh); width: auto; translate: -50% -50%; fill: none; stroke: #fff; stroke-width: 1.5px; vector-effect: non-scaling-stroke; pointer-events: none; }
+  .inst-empresa__foto { min-height: 560px; --bx: 49%; --by: 33%; --bh: 52%; }
+  .inst-empresa__azul { background: var(--color-azul); color: #fff; padding: clamp(64px, 6vw, 104px) clamp(40px, 5vw, 96px) clamp(64px, 6vw, 104px) var(--lado); display: flex; flex-direction: column; justify-content: center; }
   /* Isotipo en grande y semitransparente, cortado por el borde, como en las piezas de la marca */
   .inst-empresa__azul { position: relative; overflow: hidden; }
-  .inst-empresa__azul > :not(.inst-empresa__iso) { position: relative; }
-  .inst-empresa__iso { position: absolute; right: var(--lado); top: 50%; translate: 0 -50%; width: auto; height: 72%; fill: #fff; opacity: 0.08; pointer-events: none; }
   .inst-empresa__azul > p { margin-top: 24px; font-size: var(--t-lead); line-height: 1.6; color: rgb(255 255 255 / 0.86); max-width: var(--ancho-txt); }
   .inst-empresa .inst-acciones { margin-top: 36px; color: rgb(255 255 255 / 0.8); }
   .inst-empresa .inst-acciones a { color: #fff; }
@@ -386,6 +394,7 @@ const logos = [
     .inst-empresa, .inst-sectores, .inst-cab { grid-template-columns: 1fr; }
     .inst-sectores__txt { position: static; }
     .inst-empresa__azul { padding: 72px var(--margen); }
+    .inst-empresa__foto { min-height: 0; aspect-ratio: 4 / 5; }
       .inst-metodo ol { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 48px; }
   }
   @media (max-width: 640px) {
