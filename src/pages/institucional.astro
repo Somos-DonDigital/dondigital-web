@@ -13,7 +13,6 @@
 import Base from '../layouts/Base.astro';
 import Opiniones from '../components/Opiniones.astro';
 import { EMPRESA } from '../data/empresa.js';
-import { AREAS as areasServ } from '../data/areas.js';
 import { TECNOLOGIA } from '../data/tecnologia.js';
 import { LD_EMPRESA, LD_WEB } from '../data/ld.js';
 import { img } from '../lib/contenido.js';
@@ -43,18 +42,10 @@ const casos = [
 
 /** PROBLEMA: situaciones que nos cuentan los clientes */
 const dolores = [
-  ['Demasiados proveedores', 'El informático, la agencia, el de la web… y nadie responde de todo cuando algo falla.'],
-  ['Una web que no trae clientes', 'Está bien, pero no aparece en Google y apenas genera contactos.'],
-  ['Miedo a un ataque o a una sanción', 'Copias, antivirus, protección de datos… sin saber si de verdad estás cubierto.'],
-  ['La IA, sin saber por dónde empezar', 'Todo el mundo habla de ella, pero no sabes qué te sirve ni cómo usarla con seguridad.'],
-];
-
-/** IA: usos concretos, cada uno enlaza a su guía del blog */
-const usosIA = [
-  ['Atención al cliente', 'Respuestas rápidas a las preguntas de siempre, sin sonar a robot y con una persona detrás cuando hace falta.', '/atencion-al-cliente-con-ia/'],
-  ['Presupuestos en minutos', 'La respuesta a cada solicitud preparada con tus tarifas y tu tono, lista para revisar y enviar.', '/responder-presupuestos-con-ia/'],
-  ['Tareas que se hacen solas', 'Resúmenes, revisiones e informes programados que llegan cada semana sin que nadie los prepare.', '/tareas-programadas-con-ia/'],
-  ['IA cumpliendo el RGPD', 'Qué datos no compartir, cómo usarla dentro de la ley y qué exige el Reglamento europeo de IA.', '/ia-y-proteccion-de-datos/'],
+  ['Ordenadores que fallan y nadie responde', 'Equipos lentos, correos que no llegan, copias que nadie revisa.', 'Soporte informático', '/servicios-informaticos/'],
+  ['Una web que no trae clientes', 'Está bien, pero no aparece en Google y apenas genera contactos.', 'Diseño web y SEO', '/servicios/diseno-web/'],
+  ['Miedo a un ataque o a una sanción', 'Antivirus, copias y protección de datos sin saber si de verdad estás cubierto.', 'Ciberseguridad y RGPD', '/ciberseguridad-para-empresas/'],
+  ['La IA, sin saber por dónde empezar', 'Todo el mundo habla de ella, pero no sabes qué te sirve ni cómo usarla con seguridad.', 'Inteligencia artificial', '/inteligencia-artificial-para-empresas/'],
 ];
 
 /** POR QUÉ DONDIGITAL */
@@ -86,7 +77,7 @@ const logos = [
     </div>
     <div class="wrap inst-hero__txt">
       <h1>Informática, marketing digital e IA para <span class="inst-rota-linea"><span class="inst-rota" data-rota="empresas|instituciones|ayuntamientos|despachos|comercios" aria-hidden="true"><span>empresas</span></span><span class="sr-only">empresas e instituciones</span>.</span></h1>
-      <p class="inst-hero__lead"><a href={u('/servicios-informaticos/')}>Soporte IT</a>, <a href={u('/ciberseguridad-para-empresas/')}>ciberseguridad</a>, <a href={u('/delegado-proteccion-datos/')}>protección de datos</a>, <a href={u('/servicios/diseno-web/')}>web</a>, <a href={u('/marketing-digital/')}>marketing</a>, <a href={u('/branding-e-identidad-de-marca/')}>marca</a> y <a href={u('/produccion-audiovisual/')}>vídeo</a>. Un solo equipo y un único interlocutor, de principio a fin.</p>
+      <p class="inst-hero__lead">Un solo equipo para que tu empresa funcione, se vea y venda. Y para que empieces con la IA con seguridad.</p>
       <div class="inst-acciones">
         <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
         <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
@@ -123,30 +114,14 @@ const logos = [
         <p>Es lo que más nos cuentan las empresas y las instituciones en la primera reunión.</p>
       </div>
       <ul class="inst-dolor__lista">
-        {dolores.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}
+        {dolores.map(([t, d, sol, h]) => <li><h3>{t}</h3><p>{d}</p><a href={u(h)}><span>La solución:</span> {sol}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></li>)}
       </ul>
-      <p class="inst-dolor__puente">Lo resolvemos con un solo equipo y un único interlocutor. <a href="#servicios">Mira cómo</a></p>
-    </div>
-  </section>
-
-  {/* SERVICIOS: la solución, una sola vez; las seis áreas con sus servicios y la llamada a la acción */}
-  <section class="inst-serv" id="servicios" aria-labelledby="t-serv">
-    <div class="wrap">
-      <div class="inst-cab">
-        <h2 id="t-serv" class="inst-h2">Un solo equipo para todo lo digital de tu empresa.</h2>
-        <p>Soporte IT, ciberseguridad, protección de datos, diseño web, marketing digital, marca y vídeo. Elige lo que necesitas o déjanos todo.</p>
-      </div>
-      <div class="inst-serv__cat">
-        {areasServ.map((a) => (
-          <section aria-label={a.t}>
-            <h3><a href={u(a.h)}><span aria-hidden="true">/</span>{a.t}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></h3>
-            <ul>{a.s.map(([t, h]) => <li><a href={u(h)}>{t}</a></li>)}</ul>
-          </section>
-        ))}
-      </div>
-      <div class="inst-acciones inst-serv__cta">
-        <button class="btn btn--azul" type="button" data-accion="reunion">Cuéntanos qué necesitas</button>
-        <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+      <div class="inst-dolor__cierre">
+        <p>Y todo con un solo equipo y un único interlocutor.</p>
+        <div class="inst-acciones">
+          <button class="btn btn--azul" type="button" data-accion="reunion">Cuéntanos tu caso</button>
+          <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+        </div>
       </div>
     </div>
   </section>
@@ -174,9 +149,6 @@ const logos = [
           </div>
         </div>
       </div>
-      <ul class="inst-ia__usos">
-        {usosIA.map(([t, d, h]) => <li><a href={u(h)}><h3>{t}</h3><p>{d}</p><span class="inst-ia__ver">Leer más <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span></a></li>)}
-      </ul>
     </div>
   </section>
 
@@ -339,23 +311,12 @@ const logos = [
   /* cabecera de sección: titular a la izquierda, entradilla a la derecha */
   .inst-cab { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px clamp(40px, 6vw, 96px); align-items: end; }
   .inst-cab > p { font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); max-width: var(--ancho-txt); }
-  .inst-serv { padding-bottom: var(--sp); }
   /* Opiniones con el mismo titular ligero que el resto de la página */
   .inst #opiniones :global(.h2) { color: var(--color-azul); font-size: clamp(1.875rem, 1.4577rem + 1.78vw, 3.125rem); line-height: 1.06; font-weight: 500; letter-spacing: -0.03em; }
   .inst #opiniones :global(.h2 em) { font-style: normal; color: inherit; }
   .inst #opiniones { padding-block: var(--sp); }
   /* Índice de áreas: nombre enorme a la izquierda, frase y servicios a la derecha */
-  .inst-serv { background: var(--color-gris); padding-block: var(--sp); }
     /* Catálogo: 6 columnas, encabezado con barra y flecha, servicios concretos debajo */
-  .inst-serv__cat { display: grid; grid-template-columns: repeat(6, auto); justify-content: space-between; gap: 40px clamp(24px, 2.6vw, 48px); margin-top: var(--sp-t); padding-top: var(--sp-t); border-top: 1px solid var(--color-linea, #dcdfe5); }
-  .inst-serv__cat h3 a { display: inline-flex; align-items: center; gap: 8px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.025em; color: var(--color-azul); }
-  .inst-serv__cat h3 span { color: rgb(55 113 203 / 0.45); margin-right: -4px; transition: color 0.3s; }
-  .inst-serv__cat h3 svg { width: 0.7em; height: 0.7em; transition: transform 0.3s; }
-  .inst-serv__cat h3 a:hover span, .inst-serv__cat h3 a:focus-visible span { color: var(--color-azul); }
-  .inst-serv__cat h3 a:hover svg, .inst-serv__cat h3 a:focus-visible svg { transform: translateX(4px); }
-  .inst-serv__cat ul { margin-top: 16px; display: grid; gap: 8px; }
-  .inst-serv__cat li a { font-size: var(--t-sm); color: var(--color-tinta-2); transition: color 0.2s; }
-  .inst-serv__cat li a:hover, .inst-serv__cat li a:focus-visible { color: var(--color-tinta); text-decoration: underline; text-underline-offset: 4px; }
 
   /* MÉTODO: gris a sangre, números grandes unidos por una línea */
   .inst-metodo { padding-block: var(--sp); }
@@ -392,7 +353,6 @@ const logos = [
 
 
   
-  @media (max-width: 1279px) { .inst-serv__cat { grid-template-columns: repeat(3, minmax(0, 1fr)); justify-content: stretch; } }
   @media (max-width: 1023px) {
       .inst-metodo ol { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 48px; }
   }
@@ -406,18 +366,17 @@ const logos = [
     .inst-mosaico { grid-template-columns: 1fr; grid-template-rows: none; height: auto; }
     .inst-pieza--grande { grid-row: auto; aspect-ratio: 4 / 5; }
     .inst-pieza { aspect-ratio: 1 / 1; }
-    .inst-serv__cat { grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; }
-  }
+    }
 
   /* PARA QUIÉN: tres tarjetas encabezadas por la «/» del isotipo */
 
   /* POR QUÉ: banda azul marino con cuatro razones */
   .inst-porque { padding-block: var(--sp); background-color: #F8F9FA; background-image: radial-gradient(rgb(0 0 0 / 0.11) 1px, transparent 1.2px); background-size: 12px 12px; }
   .inst-porque__h2 { max-width: 22ch; }
-  .inst-porque__lista { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.2vw, 20px); margin-top: var(--sp-t); }
-  .inst-porque__lista li { padding: clamp(24px, 2.2vw, 36px); background: #fff; border: 1px solid #E3E6EA; border-radius: 8px; box-shadow: 0 1px 2px rgb(15 27 45 / 0.06), 0 4px 16px rgb(15 27 45 / 0.06); }
-  .inst-porque__barra { display: block; font-size: clamp(2rem, 1.6rem + 1.6vw, 3.25rem); font-weight: 500; line-height: 1; color: #1A73E8; }
-  .inst-porque__lista h3 { margin-top: 16px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; }
+  .inst-porque__lista { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 56px); margin-top: var(--sp-t); }
+  .inst-porque__lista li { padding-top: 20px; border-top: 1px solid #cfd4da; }
+  .inst-porque__barra { display: none; }
+  .inst-porque__lista h3 { margin-top: 0; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; }
   .inst-porque__lista p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
 
 
@@ -451,16 +410,8 @@ const logos = [
   .inst-acred__t b { font-weight: 600; color: var(--color-tinta); }
 
   /* IA: usos */
-  .inst-ia__usos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.2vw, 20px); margin-top: clamp(12px, 1.2vw, 20px); }
-  .inst-ia__usos a { display: flex; flex-direction: column; height: 100%; padding: clamp(20px, 2vw, 32px); border: 1px solid #E3E6EA; border-radius: 8px; background: #fff; transition: border-color 0.25s; }
-  .inst-ia__usos a:hover, .inst-ia__usos a:focus-visible { border-color: #1A73E8; }
-  .inst-ia__usos h3 { font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; }
-  .inst-ia__usos p { margin-top: 8px; margin-bottom: 18px; font-size: var(--t-sm); line-height: 1.55; color: var(--color-tinta-2); }
-  .inst-ia__ver { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; font-size: var(--t-sm); font-weight: 500; color: #1A73E8; }
-  .inst-ia__ver svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
-  .inst-ia__usos a:hover .inst-ia__ver svg { translate: 4px 0; }
 
-  #servicios, #ia { scroll-margin-top: 80px; }
+  #ia { scroll-margin-top: 80px; }
 
   /* PROBLEMA */
   .inst-dolor { padding-block: var(--sp); }
@@ -468,9 +419,15 @@ const logos = [
   .inst-dolor__lista li { padding-top: 20px; border-top: 2px solid #1A73E8; }
   .inst-dolor__lista h3 { font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; line-height: 1.25; }
   .inst-dolor__lista p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
-  .inst-dolor__puente { margin-top: var(--sp-t); font-size: var(--t-entr); line-height: 1.4; font-weight: 500; letter-spacing: -0.01em; }
-  .inst-dolor__puente a { color: #1A73E8; text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
-  .inst-serv__cta, .inst-metodo__cta { margin-top: var(--sp-t); color: var(--color-tinta-2); }
+  .inst-dolor__lista li { display: flex; flex-direction: column; }
+  .inst-dolor__lista p { margin-bottom: 20px; }
+  .inst-dolor__lista a { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; font-size: var(--t-sm); font-weight: 500; color: #1A73E8; }
+  .inst-dolor__lista a span { color: var(--color-tinta-2); font-weight: 400; }
+  .inst-dolor__lista a svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
+  .inst-dolor__lista a:hover svg { translate: 4px 0; }
+  .inst-dolor__cierre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; margin-top: var(--sp-t); padding-top: var(--sp-t); border-top: 1px solid var(--color-linea, #dcdfe5); }
+  .inst-dolor__cierre > p { font-size: var(--t-entr); line-height: 1.4; font-weight: 500; letter-spacing: -0.01em; }
+  .inst-dolor__cierre .inst-acciones { color: var(--color-tinta-2); }
 
   /* TECNOLOGÍA */
   .inst-tec { padding-block: clamp(40px, 4vw, 64px); border-bottom: 1px solid var(--color-linea, #dcdfe5); }
@@ -504,8 +461,7 @@ const logos = [
   @media (max-width: 1023px) {
     .inst-cab { grid-template-columns: 1fr; align-items: start; }
     .inst-dolor__lista, .inst-porque__lista { grid-template-columns: 1fr 1fr; }
-    .inst-ia__usos { grid-template-columns: 1fr 1fr; }
-    .inst-hero__fichas .h3f, .inst-hero__fichas .h4f { display: none; }
+      .inst-hero__fichas .h3f, .inst-hero__fichas .h4f { display: none; }
     .inst-ia__foto { aspect-ratio: 4 / 3; }
     .inst-ia__foto > img { object-position: 78% 30%; }
     .inst-ia__foto::after { display: none; }
@@ -520,8 +476,7 @@ const logos = [
     .inst-ia__fichas .f1, .inst-ia__fichas .f4 { display: none; }
     .inst-ia__fichas .f2 { right: auto; left: 5%; top: 6%; } .inst-ia__fichas .f3 { right: 5%; bottom: 6%; }
     .inst-tec__lista { gap: 20px 28px; }
-    .inst-ia__usos { grid-template-columns: 1fr; }
-    .inst-hero__fichas { display: none; }
+      .inst-hero__fichas { display: none; }
     .inst-hero__ia { padding: 14px 16px; }
     .inst-hero .inst-acciones { align-items: stretch; }
     .inst-hero .inst-acciones .btn { width: 100%; justify-content: center; }
@@ -538,7 +493,6 @@ const logos = [
   .inst-hero__ia { animation: inst-sube 0.9s 0.36s cubic-bezier(.2, .7, .2, 1) both; }
   .inst-hero__bombilla { animation: inst-entra 1.2s 0.1s cubic-bezier(.2, .7, .2, 1) both; }
   @media (prefers-reduced-motion: reduce) {
-    .inst-serv__cat svg, .inst-pieza > img, .inst-pieza > video { transition: none; }
-    .inst-hero h1, .inst-hero__lead, .inst-hero .inst-acciones, .inst-hero__ia, .inst-hero__bombilla { animation: none; }
+      .inst-hero h1, .inst-hero__lead, .inst-hero .inst-acciones, .inst-hero__ia, .inst-hero__bombilla { animation: none; }
   }
 </style>
