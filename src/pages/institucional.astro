@@ -511,7 +511,7 @@ const logos = [
   // Titular del hero: cada línea sube desde su máscara al cargar, como en la web del puerto.
   // Se parte en líneas visuales midiendo las palabras y, al terminar, se devuelve el HTML original (así se adapta al redimensionar)
   const pinta = document.querySelector<HTMLElement>('[data-pinta]');
-  if (pinta && !quieto) {
+  if (pinta && !quieto) (document.fonts?.ready ?? Promise.resolve()).then(() => {
     const original = pinta.innerHTML;
     const palabras: HTMLElement[] = [];
     const envolver = (n: Node, negrita: boolean) => {
@@ -545,7 +545,7 @@ const logos = [
     });
     pinta.classList.add('partida');
     setTimeout(() => { pinta.innerHTML = original; pinta.classList.remove('partida'); pinta.classList.add('hecha'); }, 1300 + lineas.length * 120 + 200);
-  }
+  });
 
   // Pestañas del hero: clic o flechas; el vídeo del puerto se pausa al cambiar
   const tabs = document.querySelector<HTMLElement>('[data-tabs]');
