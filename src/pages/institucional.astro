@@ -16,10 +16,8 @@ import { EMPRESA } from '../data/empresa.js';
 import { TECNOLOGIA } from '../data/tecnologia.js';
 import IconoGeo from '../components/IconoGeo.astro';
 import { LD_EMPRESA, LD_WEB } from '../data/ld.js';
-import { img, entradas, fechaLarga } from '../lib/contenido.js';
-const ultimas = entradas().slice(0, 3);
+import { img } from '../lib/contenido.js';
 import Foto from '../components/Foto.astro';
-import Faq from '../components/Faq.astro';
 
 const B = import.meta.env.BASE_URL;
 /** Titular del hero: se pinta palabra a palabra al hacer scroll */
@@ -323,35 +321,22 @@ const logos = [
   </section>
 
 
-  {/* BLOG: los tres últimos artículos (diseño de Belén: «Novedades») */}
-  <section class="inst-blog" aria-labelledby="t-blog">
-    <div class="wrap">
-      <div class="inst-cab" data-r>
-        <h2 id="t-blog" class="inst-h2">Aprende y mejora tu negocio digital.</h2>
-        <p>Hablamos claro de SEO, tecnología, diseño, marketing e inteligencia artificial para que tomes mejores decisiones. <a href={u('/blog/')}>Ver todos los artículos</a></p>
-      </div>
-      <ul class="inst-blog__lista">
-        {ultimas.map((e: any) => (
-          <li data-r>
-            <a href={e.url}>
-              <span class="inst-blog__foto">{e.imagen && <img src={img(e.imagen)} alt={e.alt || ''} loading="lazy" decoding="async" width="1800" height="1200" />}</span>
-              <span class="inst-blog__fecha">{fechaLarga(e.fecha)}</span>
-              <span class="inst-blog__t">{e.h1}</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </div>
-  </section>
-
-  {/* PREGUNTAS FRECUENTES */}
+  {/* PREGUNTAS FRECUENTES: título fijo a la izquierda y las preguntas a la derecha, con líneas azules finas */}
   <section class="inst-faq" aria-labelledby="t-faq">
-    <div class="wrap">
-      <div class="inst-cab" data-r>
+    <div class="wrap inst-faq__rejilla">
+      <div class="inst-faq__cab" data-r>
         <h2 id="t-faq" class="inst-h2">Preguntas frecuentes.</h2>
         <p>Lo que más nos preguntan antes de empezar a trabajar juntos.</p>
+        <p class="inst-faq__otra">¿Tienes otra duda? <a href={EMPRESA.whatsapp} target="_blank" rel="noopener">Escríbenos por WhatsApp</a> o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a>.</p>
       </div>
-      <div class="inst-faq__hoja" data-r><Faq items={faqs} /></div>
+      <div class="inst-faq__lista" data-r>
+        {faqs.map((f) => (
+          <details>
+            <summary>{f.q}</summary>
+            <div class="inst-faq__a">{f.a.map((t) => <p set:html={t} />)}</div>
+          </details>
+        ))}
+      </div>
     </div>
   </section>
 
@@ -798,10 +783,6 @@ const logos = [
   .inst-sit__res svg { flex: none; width: 16px; height: 16px; margin-top: 2px; fill: none; stroke: #1A73E8; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
   /* Preguntas frecuentes sobre hoja blanca */
-  .inst-faq { padding-block: 0 var(--sp); }
-  .inst-faq__hoja { margin-top: var(--sp-t); padding: clamp(8px, 1.2vw, 20px) clamp(20px, 3vw, 56px); background: #fff; }
-  .inst-faq__hoja :global(.faq) { max-width: none; border-top: 0; }
-  .inst-faq__hoja :global(.faq__i:last-child) { border-bottom: 0; }
 
   /* WhatsApp */
   .inst-fin__wa { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-size: var(--t-sm); font-weight: 500; color: var(--color-tinta); }
@@ -935,4 +916,27 @@ const logos = [
   .inst-fin__der > p { max-width: 44ch; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); }
   .inst-fin__der .inst-acciones { margin-top: clamp(20px, 2vw, 28px); color: var(--color-tinta-2); }
   @media (max-width: 1023px) { .inst-fin__rejilla { grid-template-columns: 1fr; align-items: start; } }
+  /* PREGUNTAS FRECUENTES */
+  .inst-faq { padding-block: var(--sp); }
+  .inst-faq__rejilla { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(32px, 6vw, 120px); align-items: start; }
+  .inst-faq__cab { position: sticky; top: 120px; }
+  .inst-faq__cab > p { margin-top: 18px; max-width: 36ch; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); }
+  .inst-faq__cab .inst-faq__otra { font-size: var(--t-sm); }
+  .inst-faq__otra a { font-weight: 600; color: var(--color-tinta); text-decoration: underline; text-decoration-color: rgb(55 113 203 / 0.4); text-underline-offset: 3px; }
+  .inst-faq__lista { border-top: 1px solid var(--color-azul); }
+  .inst-faq__lista details { border-bottom: 1px solid rgb(55 113 203 / 0.3); }
+  .inst-faq__lista summary { list-style: none; display: flex; align-items: baseline; gap: 16px; padding-block: clamp(20px, 2vw, 28px); cursor: pointer; font-size: clamp(1.125rem, 1rem + 0.45vw, 1.5rem); font-weight: 500; line-height: 1.3; letter-spacing: -0.015em; color: var(--color-tinta); transition: color 0.2s; }
+  .inst-faq__lista summary::-webkit-details-marker { display: none; }
+  .inst-faq__lista summary::before { content: '+'; flex: none; width: 1ch; font-weight: 400; color: var(--color-azul); transition: rotate 0.25s; }
+  .inst-faq__lista details[open] > summary::before { rotate: 45deg; }
+  .inst-faq__lista summary:hover { color: var(--color-azul); }
+  .inst-faq__lista summary:focus-visible { outline: 2px solid var(--color-azul); outline-offset: 4px; }
+  .inst-faq__a { display: grid; gap: 10px; padding: 0 0 clamp(22px, 2vw, 30px) calc(1ch + 16px); max-width: 64ch; font-size: var(--t-sm); line-height: 1.65; color: var(--color-tinta-2); }
+  .inst-faq__a :global(a) { color: var(--color-azul); font-weight: 600; }
+  .inst-faq__lista details::details-content { interpolate-size: allow-keywords; overflow: clip; contain: layout; }
+  .inst-faq__lista details:not([open])::details-content { block-size: 0; }
+  @media (prefers-reduced-motion: no-preference) {
+    .inst-faq__lista details::details-content { transition: block-size 0.3s ease-in-out, content-visibility 0.3s allow-discrete; }
+  }
+  @media (max-width: 1023px) { .inst-faq__rejilla { grid-template-columns: 1fr; } .inst-faq__cab { position: static; } }
 </style>
