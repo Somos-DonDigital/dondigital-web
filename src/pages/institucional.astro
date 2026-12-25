@@ -520,8 +520,9 @@ const logos = [
       let pend = false, ultimo = -1;
       const pintar = () => {
         pend = false;
-        // De arriba del todo hasta que el titular ha subido ~60 % de la pantalla; las primeras palabras salen ya pintadas
-        const t = Math.min(1, Math.max(0, scrollY / (innerHeight * 0.6)));
+        // Termina de pintarse antes de que la última línea se esconda bajo la cabecera; las primeras palabras salen ya pintadas
+        const fin = Math.max(140, pinta.getBoundingClientRect().bottom + scrollY - 140);
+        const t = Math.min(1, Math.max(0, scrollY / fin));
         const n = Math.round(4 + t * (ws.length - 4));
         if (n === ultimo) return; ultimo = n;
         ws.forEach((w, k) => w.classList.toggle('on', k < n));
