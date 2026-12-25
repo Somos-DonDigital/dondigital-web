@@ -428,8 +428,9 @@ const logos = [
   }
   @keyframes inst-aparece { from { opacity: 0; scale: 0.9; } }
   @keyframes inst-flota { to { transform: translateY(-6px); } }
+  @media (max-width: 1279px) { .inst-hero__fichas { display: none; } }
   @media (max-width: 1023px) {
-      .inst-hero__bombilla { container-type: normal; }
+    .inst-hero__bombilla { container-type: normal; }
     .inst-bulbo { width: min(100%, 420px); margin-inline: auto; }
   }
   @media (max-width: 640px) { .inst-bulbo { width: min(100%, 300px); } }
