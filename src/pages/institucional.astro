@@ -76,6 +76,8 @@ const logos = [
 <div class="inst">
 
   {/* HERO a pantalla completa: la bombilla con el isotipo, como en la home */}
+  {/* PRUEBA: con ?hero=b se ve el hero B (estilo Anthropic) en lugar del de la bombilla */}
+  <script is:inline>if (new URLSearchParams(location.search).get('hero') === 'b') document.documentElement.dataset.hero = 'b';</script>
   <section class="inst-hero">
     <div class="inst-hero__bombilla"><div class="inst-bulbo"><Foto src="bombilla" w={1215} h={1215} alt="Mano sosteniendo una bombilla con el isotipo de DonDigital" prioridad class="inst-hero__foto" />
       <ul class="inst-fichas inst-hero__fichas">
@@ -96,6 +98,28 @@ const logos = [
         <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
         <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
       </div>
+    </div>
+  </section>
+
+  {/* HERO B (prueba): frase grande, primera parte en negrita, y debajo el vídeo del puerto a todo el ancho */}
+  <section class="inst-heroB" aria-labelledby="t-heroB">
+    <div class="wrap">
+      <h1 id="t-heroB" class="inst-heroB__frase"><b>Informática, marketing digital e IA para empresas e instituciones.</b> Un solo equipo que hace que tu empresa funcione, se vea y venda, sin terceros.</h1>
+    </div>
+    <div class="wrap">
+      <div class="inst-heroB__media">
+        <video data-hero-b data-hls="https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/132dab648b0fe372bd696074ab64b9ac/manifest/video.m3u8" data-local={`${videoPuerto}bucle-720.mp4`} muted loop playsinline preload="none" poster={`${videoPuerto}stream-poster.jpg`} aria-hidden="true"></video>
+        <div class="inst-heroB__sobre">
+          <p class="inst-heroB__proy">Proyecto reciente</p>
+          <p class="inst-heroB__titulo">Puerto Deportivo de Benalmádena</p>
+          <p class="inst-heroB__sub">Web en cuatro idiomas, fotografía y vídeo corporativo.</p>
+          <div class="inst-heroB__botones">
+            <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
+            <a class="btn inst-heroB__btn2" href="#proyectos">Ver proyectos</a>
+          </div>
+        </div>
+      </div>
+      <p class="inst-heroB__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a> <span class="estrellas" aria-hidden="true">★★★★★</span> 5,0 en Google</p>
     </div>
   </section>
 
@@ -204,7 +228,7 @@ const logos = [
   </section>
 
   {/* PROYECTOS: el puerto como proyecto destacado y, debajo, más casos en dos columnas */}
-  <section class="inst-casos" aria-labelledby="t-casos">
+  <section class="inst-casos" id="proyectos" aria-labelledby="t-casos">
     <div class="wrap">
       <div class="inst-cab">
         <h2 id="t-casos" class="inst-h2">Últimos proyectos.</h2>
@@ -305,6 +329,24 @@ const logos = [
   // el botón abre el vídeo completo (sin música) en un diálogo nativo.
   const bucle = document.querySelector<HTMLVideoElement>('[data-bucle]');
   const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Hero B: el mismo streaming del puerto, a la calidad más alta, en cuanto carga la página
+  const videoB = document.querySelector<HTMLVideoElement>('[data-hero-b]');
+  if (videoB && document.documentElement.dataset.hero === 'b' && !quieto) {
+    const lb = () => { videoB.src = videoB.dataset.local || ''; videoB.play().catch(() => {}); };
+    import('hls.js').then(({ default: Hls }) => {
+      if (Hls.isSupported()) {
+        const h = new Hls({ capLevelToPlayerSize: false, startFragPrefetch: true });
+        h.on(Hls.Events.MANIFEST_PARSED, (_ev, d) => {
+          let top = 0; d.levels.forEach((l, i) => { if ((l.height || 0) >= (d.levels[top].height || 0)) top = i; });
+          h.autoLevelCapping = -1; h.currentLevel = top; videoB.play().catch(() => {});
+        });
+        h.on(Hls.Events.ERROR, (_ev, d) => { if (d.fatal) { h.destroy(); lb(); } });
+        h.loadSource(videoB.dataset.hls!); h.attachMedia(videoB);
+      } else if (videoB.canPlayType('application/vnd.apple.mpegurl')) { videoB.src = videoB.dataset.hls!; videoB.play().catch(() => {}); }
+      else lb();
+    }).catch(lb);
+  }
+
   if (bucle && !quieto && 'IntersectionObserver' in window) {
     const verEnPantalla = () => new IntersectionObserver(([e]) => { e.isIntersecting ? bucle.play().catch(() => {}) : bucle.pause(); }, { threshold: 0.25 }).observe(bucle);
     const local = () => { if (!bucle.src) { bucle.src = bucle.dataset.local || ''; verEnPantalla(); } };
@@ -383,6 +425,27 @@ const logos = [
   .inst-hero__bombilla :global(.inst-hero__foto) { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; mask-image: radial-gradient(80% 75% at 58% 62%, #000 62%, transparent 100%); }
   .inst-hero__txt { position: relative; z-index: 2; padding-block: 120px 64px; }
   .inst-hero__bombilla { z-index: 1; }
+  /* HERO B (prueba) */
+  .inst-heroB { display: none; padding-block: clamp(112px, 9vw, 150px) clamp(40px, 4vw, 64px); background: var(--color-gris-hero); }
+  :global(html[data-hero='b']) .inst-hero { display: none; }
+  :global(html[data-hero='b']) .inst-heroB { display: block; }
+  .inst-heroB__frase { max-width: 30ch; font-size: clamp(2rem, 1.1rem + 3vw, 4.25rem); font-weight: 400; line-height: 1.08; letter-spacing: -0.035em; color: var(--color-tinta); text-wrap: pretty; }
+  .inst-heroB__frase b { font-weight: 600; }
+  .inst-heroB__media { position: relative; margin-top: clamp(32px, 3.4vw, 56px); aspect-ratio: 16 / 8; overflow: hidden; background: #0b1c3a; }
+  .inst-heroB__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .inst-heroB__media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgb(4 14 34 / 0.6), rgb(4 14 34 / 0.1) 55%, rgb(4 14 34 / 0.25)); }
+  .inst-heroB__sobre { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; text-align: center; color: #fff; }
+  .inst-heroB__proy { font-size: 14px; color: rgb(255 255 255 / 0.8); }
+  .inst-heroB__titulo { margin-top: 8px; font-size: clamp(2rem, 1.2rem + 2.8vw, 4rem); font-weight: 500; line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance; }
+  .inst-heroB__sub { margin-top: 14px; font-size: var(--t-lead); color: rgb(255 255 255 / 0.9); }
+  .inst-heroB__botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: clamp(20px, 2vw, 32px); }
+  .inst-heroB__btn2 { background: rgb(255 255 255 / 0.14); color: #fff; backdrop-filter: blur(8px); }
+  .inst-heroB__btn2:hover { background: rgb(255 255 255 / 0.24); }
+  .inst-heroB__tel { margin-top: 18px; font-size: var(--t-sm); color: var(--color-tinta-2); }
+  .inst-heroB__tel a { font-weight: 600; color: var(--color-tinta); }
+  .inst-heroB__tel .estrellas { margin-left: 18px; }
+  @media (max-width: 640px) { .inst-heroB__media { aspect-ratio: 4 / 5; } }
+
   /* Nieve: el lienzo va al fondo de cada sección y el contenido por encima */
   :global(.con-nieve) { position: relative; isolation: isolate; }
   :global(canvas.nieve) { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; pointer-events: none; }
