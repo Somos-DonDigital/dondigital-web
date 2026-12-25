@@ -21,6 +21,9 @@ import Foto from '../components/Foto.astro';
 import Faq from '../components/Faq.astro';
 
 const B = import.meta.env.BASE_URL;
+/** Titular del hero: se pinta palabra a palabra al hacer scroll */
+const heroNegrita = 'Informática, marketing digital e IA para empresas e instituciones.';
+const heroResto = 'Un solo equipo que hace que tu empresa funcione, se vea y venda, sin terceros.';
 /** Icono de WhatsApp (simple-icons) */
 const WA = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z';
 const u = (r: string) => `${B}${r.replace(/^\//, '')}`;
@@ -121,7 +124,7 @@ const logos = [
       (el mismo efecto «recorte» de la web del Puerto de Benalmádena). */}
   <section class="inst-hero" aria-labelledby="t-hero">
     <div class="wrap">
-      <h1 id="t-hero" class="inst-hero__frase" data-pinta><b>Informática, marketing digital e IA para empresas e instituciones.</b> Un solo equipo que hace que tu empresa funcione, se vea y venda, sin terceros.</h1>
+      <h1 id="t-hero" class="inst-hero__frase" data-pinta><b>{heroNegrita.split(' ').map((w, i) => <><span class="pw">{w}</span>{i < heroNegrita.split(' ').length - 1 ? ' ' : ''}</>)}</b> {heroResto.split(' ').map((w, i) => <><span class="pw">{w}</span>{i < heroResto.split(' ').length - 1 ? ' ' : ''}</>)}</h1>
     </div>
     {/* Pestañas de proyectos dentro de la imagen (como las de ElevenLabs): cada una enseña un trabajo */}
     <div class="inst-hero__media" data-abre>
@@ -508,44 +511,25 @@ const logos = [
   const chat = document.querySelector('[data-chat]');
   if (chat) new IntersectionObserver(([e], o) => { if (e.isIntersecting) { chat.classList.add('visto'); o.disconnect(); } }, { threshold: 0.4 }).observe(chat);
 
-  // Titular del hero: cada línea sube desde su máscara al cargar, como en la web del puerto.
-  // Se parte en líneas visuales midiendo las palabras y, al terminar, se devuelve el HTML original (así se adapta al redimensionar)
+  // Titular del hero: las palabras pasan de gris a negro según bajas (con «reducir movimiento», ya pintado)
   const pinta = document.querySelector<HTMLElement>('[data-pinta]');
-  if (pinta && !quieto) (document.fonts?.ready ?? Promise.resolve()).then(() => {
-    const original = pinta.innerHTML;
-    const palabras: HTMLElement[] = [];
-    const envolver = (n: Node, negrita: boolean) => {
-      [...n.childNodes].forEach((c) => {
-        if (c.nodeType === 3) {
-          const frag = document.createDocumentFragment();
-          (c.textContent || '').split(/(\s+)/).forEach((t) => {
-            if (!t) return;
-            if (/^\s+$/.test(t)) { frag.append(' '); return; }
-            const w = document.createElement('span'); w.className = 'w'; if (negrita) w.dataset.b = '1'; w.textContent = t; frag.append(w); palabras.push(w);
-          });
-          c.replaceWith(frag);
-        } else if (c.nodeType === 1) envolver(c, negrita || (c as Element).tagName === 'B');
-      });
-    };
-    envolver(pinta, false);
-    const lineas: HTMLElement[][] = [];
-    // Cambio de línea cuando el centro de la palabra baja más de media altura de letra respecto a la anterior
-    const umbral = parseFloat(getComputedStyle(pinta).fontSize) * 0.5;
-    let prev: number | null = null;
-    palabras.forEach((w) => { const r = w.getBoundingClientRect(); const c = (r.top + r.bottom) / 2; if (prev === null || c - prev > umbral) lineas.push([]); prev = c; lineas[lineas.length - 1].push(w); });
-    pinta.innerHTML = '';
-    lineas.forEach((ws, i) => {
-      const ln = document.createElement('span'); ln.className = 'ln';
-      const sp = document.createElement('span'); sp.style.setProperty('--i', String(i));
-      ws.forEach((w, k) => {
-        const el = w.dataset.b ? Object.assign(document.createElement('b'), { textContent: w.textContent }) : document.createTextNode(w.textContent || '');
-        sp.append(el); if (k < ws.length - 1) sp.append(' ');
-      });
-      ln.append(sp); pinta.append(ln);
-    });
-    pinta.classList.add('partida');
-    setTimeout(() => { pinta.innerHTML = original; pinta.classList.remove('partida'); pinta.classList.add('hecha'); }, 1300 + lineas.length * 120 + 200);
-  });
+  if (pinta) {
+    const ws = [...pinta.querySelectorAll<HTMLElement>('.pw')];
+    if (quieto) pinta.classList.add('pintado');
+    else {
+      let pend = false, ultimo = -1;
+      const pintar = () => {
+        pend = false;
+        // De arriba del todo hasta que el titular ha subido ~60 % de la pantalla; las primeras palabras salen ya pintadas
+        const t = Math.min(1, Math.max(0, scrollY / (innerHeight * 0.6)));
+        const n = Math.round(4 + t * (ws.length - 4));
+        if (n === ultimo) return; ultimo = n;
+        ws.forEach((w, k) => w.classList.toggle('on', k < n));
+      };
+      pintar();
+      addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(pintar); } }, { passive: true });
+    }
+  }
 
   // Pestañas del hero: clic o flechas; el vídeo del puerto se pausa al cambiar
   const tabs = document.querySelector<HTMLElement>('[data-tabs]');
@@ -992,12 +976,9 @@ const logos = [
     .inst-lista__mini[src$='.svg'] { object-fit: contain; padding: 12px; }
     .inst-lista__fila:hover { padding-left: 0; }
   }
-  /* Titular del hero: líneas que suben desde su máscara (como en la web del puerto) */
-  :global(html.anim) .inst-hero__frase:not(.partida):not(.hecha) { opacity: 0; }
-  .inst-hero__frase.partida, .inst-hero__frase.hecha { animation: none; }
-  .inst-hero__frase :global(.ln) { display: block; overflow: hidden; padding: 0.1em 0 0.14em; margin: -0.1em 0 -0.14em; }
-  .inst-hero__frase :global(.ln > span) { display: block; animation: inst-linea 1.3s cubic-bezier(.16, 1, .3, 1) both; animation-delay: calc(0.1s + var(--i) * 0.12s); }
-  @keyframes inst-linea { from { transform: translateY(110%); } }
+  /* Titular del hero: cada palabra se pinta de gris claro a negro al hacer scroll */
+  .inst-hero__frase .pw { color: #b9bec7; transition: color 0.45s ease; }
+  .inst-hero__frase .pw.on, .inst-hero__frase.pintado .pw { color: var(--color-tinta); }
   /* Pestañas con foto: el texto abajo, para no tapar el trabajo */
   .inst-hero__panel--foto::after { background: linear-gradient(to top, rgb(4 14 34 / 0.8), rgb(4 14 34 / 0.2) 45%, rgb(4 14 34 / 0) 65%); }
   .inst-hero__panel--foto .inst-hero__sobre { justify-content: flex-end; padding-bottom: clamp(32px, 4vw, 64px); }
