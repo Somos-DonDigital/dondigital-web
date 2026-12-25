@@ -132,8 +132,6 @@ const logos = [
         <button type="button" role="tab" id="ht-puerto" aria-selected="true" tabindex="0">Puerto de Benalmádena</button>
         <button type="button" role="tab" id="ht-fpc" aria-selected="false" tabindex="-1">Federación de Pádel</button>
         <button type="button" role="tab" id="ht-obimasa" aria-selected="false" tabindex="-1">Obimasa</button>
-        <button type="button" role="tab" id="ht-greennap" aria-selected="false" tabindex="-1">Greennap</button>
-        <button type="button" role="tab" id="ht-rentmacon" aria-selected="false" tabindex="-1">Rentmacon</button>
       </div>
       <div class="inst-hero__panel" role="tabpanel" aria-labelledby="ht-puerto">
         <video data-hero-video data-hls="https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/132dab648b0fe372bd696074ab64b9ac/manifest/video.m3u8" data-local={`${videoPuerto}bucle-720.mp4`} muted loop playsinline preload="none" poster={`${videoPuerto}stream-poster.jpg`} aria-hidden="true"></video>
@@ -170,32 +168,6 @@ const logos = [
           <div class="inst-hero__botones">
             <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
             <a class="btn inst-hero__btn2" href={u('obimasa/')}>Ver el proyecto</a>
-          </div>
-          <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
-        </div>
-      </div>
-      <div class="inst-hero__panel inst-hero__panel--foto" role="tabpanel" aria-labelledby="ht-greennap" hidden>
-        <img src={trabajo('greennap-tienda')} srcset={trabajoSet('greennap-tienda')} sizes="100vw" alt="Tienda online de Greennap en un móvil" width="2400" height="1600" loading="lazy" decoding="async" />
-        <div class="inst-hero__sobre">
-          <p class="inst-hero__proy">Marca, packaging y tienda online</p>
-          <p class="inst-hero__titulo">Greennap CBD</p>
-          <p class="inst-hero__sub">Una marca de CBD que vende en toda España.</p>
-          <div class="inst-hero__botones">
-            <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
-            <a class="btn inst-hero__btn2" href={u('greennap-cbd/')}>Ver el proyecto</a>
-          </div>
-          <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
-        </div>
-      </div>
-      <div class="inst-hero__panel inst-hero__panel--foto" role="tabpanel" aria-labelledby="ht-rentmacon" hidden>
-        <img src={trabajo('rentmacon')} srcset={trabajoSet('rentmacon')} sizes="100vw" alt="Maquinaria de Rentmacon con su rotulación" width="2400" height="1600" loading="lazy" decoding="async" />
-        <div class="inst-hero__sobre">
-          <p class="inst-hero__proy">Naming, identidad, web y catálogo</p>
-          <p class="inst-hero__titulo">Rentmacon</p>
-          <p class="inst-hero__sub">1.ª posición en Google para «alquiler de maquinaria Estepona».</p>
-          <div class="inst-hero__botones">
-            <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
-            <a class="btn inst-hero__btn2" href={u('rentmacon/')}>Ver el proyecto</a>
           </div>
           <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
         </div>
