@@ -433,9 +433,9 @@ const logos = [
   .inst-heroB__frase b { font-weight: 600; }
   .inst-heroB__media { position: relative; margin-top: clamp(32px, 3.4vw, 56px); aspect-ratio: 16 / 8; overflow: hidden; background: #0b1c3a; }
   .inst-heroB__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .inst-heroB__media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgb(4 14 34 / 0.6), rgb(4 14 34 / 0.1) 55%, rgb(4 14 34 / 0.25)); }
+  .inst-heroB__media::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 55%, rgb(4 14 34 / 0.55), rgb(4 14 34 / 0.25) 70%), linear-gradient(to top, rgb(4 14 34 / 0.4), transparent 50%); }
   .inst-heroB__sobre { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; text-align: center; color: #fff; }
-  .inst-heroB__proy { font-size: 14px; color: rgb(255 255 255 / 0.8); }
+  .inst-heroB__proy { font-size: 15px; color: rgb(255 255 255 / 0.9); }
   .inst-heroB__titulo { margin-top: 8px; font-size: clamp(2rem, 1.2rem + 2.8vw, 4rem); font-weight: 500; line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance; }
   .inst-heroB__sub { margin-top: 14px; font-size: var(--t-lead); color: rgb(255 255 255 / 0.9); }
   .inst-heroB__botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: clamp(20px, 2vw, 32px); }
