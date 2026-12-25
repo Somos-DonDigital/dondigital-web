@@ -68,11 +68,11 @@ const logos = [
   {/* HERO a pantalla completa: la bombilla con el isotipo, como en la home */}
   <section class="inst-hero">
     <div class="inst-hero__bombilla"><Foto src="bombilla" w={1215} h={1215} alt="Mano sosteniendo una bombilla con el isotipo de DonDigital" prioridad class="inst-hero__foto" />
-      <ul class="inst-fichas inst-hero__fichas" aria-hidden="true">
-        <li class="h1f"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /></svg>Soporte informático</li>
-        <li class="h2f"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z" /><path d="m9 12 2 2 4-4" /></svg>Ciberseguridad</li>
-        <li class="h3f"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z" /></svg>Inteligencia artificial</li>
-        <li class="h4f"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" /></svg>Posicionamiento SEO</li>
+      <ul class="inst-fichas inst-hero__fichas">
+        <li class="h1f" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /></svg>Soporte informático</li>
+        <li class="h2f" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z" /><path d="m9 12 2 2 4-4" /></svg>Ciberseguridad</li>
+        <li class="h3f"><a href="#ia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z" /></svg>¿Listo para la IA?</a></li>
+        <li class="h4f" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" /></svg>Posicionamiento SEO</li>
       </ul>
     </div>
     <div class="wrap inst-hero__txt">
@@ -82,11 +82,6 @@ const logos = [
         <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
         <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
       </div>
-      <a class="inst-hero__ia" href="#ia">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z" /><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z" /></svg>
-        <span><b>¿Listo para implementar la IA en tu empresa?</b>Te enseñamos dónde te ahorra tiempo y la ponemos en marcha.</span>
-        <svg class="inst-hero__ia-flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-      </a>
     </div>
   </section>
 
@@ -386,14 +381,10 @@ const logos = [
   .inst-rota > span { display: inline-block; transition: opacity 0.35s, translate 0.35s; }
   .inst-rota.fuera > span { opacity: 0; translate: 0 0.25em; }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-  .inst-hero__ia { display: flex; align-items: center; gap: 16px; margin-top: clamp(28px, 2.8vw, 44px); max-width: 560px; padding: 16px 20px; border-radius: 8px; background: #1A73E8; color: #fff; box-shadow: 0 18px 40px -24px rgb(26 115 232 / 0.8); transition: background 0.25s; }
-  .inst-hero__ia:hover, .inst-hero__ia:focus-visible { background: #1557B0; }
-  .inst-hero__ia > svg:first-child { flex: none; width: 36px; height: 36px; padding: 7px; border-radius: 8px; background: rgb(255 255 255 / 0.16); fill: #fff; }
-  .inst-hero__ia span { display: flex; flex-direction: column; gap: 2px; font-size: 15px; line-height: 1.4; color: rgb(255 255 255 / 0.85); }
-  .inst-hero__ia b { font-size: 17px; font-weight: 600; color: #fff; }
-  .inst-hero__ia-flecha { flex: none; width: 20px; height: 20px; margin-left: auto; fill: none; stroke: #fff; stroke-width: 2; transition: translate 0.25s; }
-  .inst-hero__ia:hover .inst-hero__ia-flecha { translate: 4px 0; }
   .inst-hero__fichas { position: absolute; inset: 0; z-index: 2; }
+  .inst-hero__fichas a { display: contents; color: inherit; }
+  .inst-hero__fichas .h3f { cursor: pointer; transition: box-shadow 0.25s; }
+  .inst-hero__fichas .h3f:hover { box-shadow: 0 0 0 2px #1A73E8, 0 10px 30px -12px rgb(15 27 45 / 0.35); }
   .inst-hero__fichas .h1f { left: 4%; top: 30%; } .inst-hero__fichas .h2f { right: 8%; top: 20%; }
   .inst-hero__fichas .h3f { left: 10%; top: 56%; } .inst-hero__fichas .h4f { right: 4%; top: 48%; }
 
@@ -478,7 +469,6 @@ const logos = [
     .inst-ia__fichas .f2 { right: auto; left: 5%; top: 6%; } .inst-ia__fichas .f3 { right: 5%; bottom: 6%; }
     .inst-tec__lista { gap: 20px 28px; }
       .inst-hero__fichas { display: none; }
-    .inst-hero__ia { padding: 14px 16px; }
     .inst-hero .inst-acciones { align-items: stretch; }
     .inst-hero .inst-acciones .btn { width: 100%; justify-content: center; }
     .inst-hero__txt { padding-top: 104px; }
@@ -491,9 +481,7 @@ const logos = [
   .inst-hero h1 { animation: inst-sube 0.9s cubic-bezier(.2, .7, .2, 1) both; }
   .inst-hero__lead { animation: inst-sube 0.9s 0.12s cubic-bezier(.2, .7, .2, 1) both; }
   .inst-hero .inst-acciones { animation: inst-sube 0.9s 0.24s cubic-bezier(.2, .7, .2, 1) both; }
-  .inst-hero__ia { animation: inst-sube 0.9s 0.36s cubic-bezier(.2, .7, .2, 1) both; }
   .inst-hero__bombilla { animation: inst-entra 1.2s 0.1s cubic-bezier(.2, .7, .2, 1) both; }
   @media (prefers-reduced-motion: reduce) {
-      .inst-hero h1, .inst-hero__lead, .inst-hero .inst-acciones, .inst-hero__ia, .inst-hero__bombilla { animation: none; }
   }
 </style>
