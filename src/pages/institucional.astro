@@ -46,29 +46,20 @@ const casos = [
 
 /** PROBLEMA: situaciones que nos cuentan los clientes */
 const dolores = [
-  { t: 'Ordenadores que fallan y nadie responde', d: 'Equipos lentos, correos que no llegan y copias que nadie revisa.', i: 'mon', a: 'Soporte IT', h: '/servicios-informaticos/',
+  { a: 'Soporte informático', h: '/servicios-informaticos/', q: '¿Ordenadores que fallan y nadie responde?', d: 'Soporte remoto en el momento, mantenimiento preventivo y copias de seguridad.',
     s: [['Soporte remoto', '/servicios-informaticos/'], ['Mantenimiento preventivo', '/servicios-informaticos/'], ['Copias de seguridad', '/servicios-informaticos/'], ['Servidores, NAS y redes', '/servicios-informaticos/']] },
-  { t: 'Miedo a un ataque o a una sanción', d: 'Antivirus, correo y protección de datos sin saber si de verdad estás cubierto.', i: 'esc', a: 'Ciberseguridad y RGPD', h: '/ciberseguridad-para-empresas/',
+  { a: 'Ciberseguridad y protección de datos', h: '/ciberseguridad-para-empresas/', q: '¿Miedo a un ataque o a una sanción?', d: 'Protegemos equipos, correo y web, y cumples el RGPD con un DPD certificado.',
     s: [['Antivirus ThreatDown', '/threatdown/'], ['Protección de equipos y correo', '/ciberseguridad-para-empresas/'], ['Seguridad web', '/ciberseguridad-para-empresas/'], ['Delegado de Protección de Datos', '/delegado-proteccion-datos/']] },
-  { t: 'Una web que no trae clientes', d: 'Se ve bien, pero no genera contactos ni ventas.', i: 'web', a: 'Diseño web', h: '/servicios/diseno-web/',
+  { a: 'Diseño web y tiendas online', h: '/servicios/diseno-web/', q: '¿Una web que no trae clientes?', d: 'Webs y tiendas online a medida, rápidas y pensadas para vender.',
     s: [['Páginas web', '/servicios/diseno-web/'], ['Tienda online', '/diseno-tienda-online/'], ['Web en WordPress', '/diseno-web-wordpress/'], ['Mantenimiento web', '/mantenimiento-web/']] },
-  { t: 'Nadie te encuentra en Google', d: 'Tu competencia aparece antes y se lleva los clientes que te buscan.', i: 'seo', a: 'Marketing digital', h: '/marketing-digital/', r: 'Rentmacon, 1.ª posición en Google para «alquiler de maquinaria Estepona».',
+  { a: 'Marketing digital y SEO', h: '/marketing-digital/', q: '¿Nadie te encuentra en Google?', d: 'SEO, campañas en Google y Meta y redes sociales para que te encuentren y te elijan.', r: 'Rentmacon, 1.ª posición en Google para «alquiler de maquinaria Estepona».',
     s: [['Posicionamiento SEO', '/posicionamiento-seo/'], ['Google Ads y Meta Ads', '/gestion-de-campana/'], ['Redes sociales', '/gestion-de-redes-sociales/']] },
-  { t: 'La IA, sin saber por dónde empezar', d: 'Todo el mundo habla de ella, pero no sabes qué te sirve ni cómo usarla con seguridad.', i: 'ia', a: 'IA y digitalización', h: '/inteligencia-artificial-para-empresas/',
-    s: [['Inteligencia artificial', '/inteligencia-artificial-para-empresas/'], ['Digitalización y CRM', '/digitalizacion-de-empresas/']] },
-  { t: 'Una imagen que no está a tu altura', d: 'Logotipo anticuado, fotos de móvil y redes sin un estilo propio.', i: 'vid', a: 'Marca y vídeo', h: '/branding-e-identidad-de-marca/',
-    s: [['Logotipo e identidad visual', '/branding-e-identidad-de-marca/'], ['Vídeo corporativo', '/produccion-audiovisual/'], ['Reels y TikTok', '/produccion-audiovisual/'], ['Eventos y fotografía', '/produccion-audiovisual/']] },
+  { a: 'Inteligencia artificial', h: '/inteligencia-artificial-para-empresas/', q: '¿La IA, sin saber por dónde empezar?', d: 'Asistentes, automatizaciones y formación a medida, con tus datos protegidos.',
+    s: [['IA para empresas', '/inteligencia-artificial-para-empresas/'], ['Digitalización', '/digitalizacion-de-empresas/']] },
+  { a: 'Branding y vídeo', h: '/branding-e-identidad-de-marca/', q: '¿Una imagen que no está a tu altura?', d: 'Logotipo, identidad visual, vídeo corporativo y vídeos para redes sociales.',
+    s: [['Logotipo e identidad visual', '/branding-e-identidad-de-marca/'], ['Vídeo corporativo', '/produccion-audiovisual/'], ['Vídeos para redes sociales', '/produccion-audiovisual/']] },
 ];
 
-/** Iconos de las situaciones (trazos sobre cuadrado azul, como las fichas de interfaz) */
-const ICO: Record<string, string> = {
-  mon: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
-  esc: '<path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
-  web: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/>',
-  seo: '<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>',
-  ia: '<path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/>',
-  vid: '<rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3z"/>',
-};
 
 /** PREGUNTAS FRECUENTES (también van como FAQPage en los datos estructurados) */
 const faqs = [
@@ -148,31 +139,27 @@ const logos = [
   <section class="inst-dolor" aria-labelledby="t-dolor">
     <div class="wrap">
       <div class="inst-cab" data-r>
-        <h2 id="t-dolor" class="inst-h2">¿Te suena alguna de estas situaciones?</h2>
-        <p>Es lo que más nos cuentan las empresas y las instituciones en la primera reunión.</p>
+        <h2 id="t-dolor" class="inst-h2">Lo que hacemos por tu empresa.</h2>
+        <p>Informática, seguridad, web, marketing, inteligencia artificial y marca. Todo con nosotros, sin terceros.</p>
       </div>
       {/* Las seis situaciones, cada una en su recuadro blanco y separadas, como el recuadro blanco del mandato SEPA:
           problema a la izquierda, explicación en medio y la solución con sus servicios a la derecha. */}
+      {/* Seis servicios en recuadros blancos separados: nombre con la «/», el problema que resuelve y sus servicios enlazados */}
       <ul class="inst-sit">
         {dolores.map((x) => (
           <li data-r>
-            <div class="inst-sit__cab">
-              <h3><span aria-hidden="true">/</span>{x.t}</h3>
-            </div>
-            <div class="inst-sit__txt">
-              <p>{x.d}</p>
-              {x.r && <p class="inst-sit__res"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" /></svg>{x.r}</p>}
-            </div>
-            <div class="inst-sit__sol">
-              <a class="inst-sit__area" href={u(x.h)}>{x.a}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
-              <ul>{x.s.map(([t, h]) => <li><a href={u(h)}>{t}</a></li>)}</ul>
-            </div>
+            <h3><a href={u(x.h)}><span aria-hidden="true">/</span>{x.a}</a></h3>
+            <p class="inst-sit__q">{x.q}</p>
+            <p class="inst-sit__d">{x.d}</p>
+            {x.r && <p class="inst-sit__res"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" /></svg>{x.r}</p>}
+            <ul class="inst-sit__links">{x.s.map(([t, h]) => <li><a href={u(h)}>{t}</a></li>)}</ul>
+            <a class="inst-sit__area" href={u(x.h)} aria-label={`Ver ${x.a}`}>Ver el servicio<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
           </li>
         ))}
       </ul>
       <p class="inst-desliza" aria-hidden="true">Desliza para ver más<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></p>
       <div class="inst-dolor__cierre" data-r>
-        <p>Y todo con nosotros, sin terceros.</p>
+        <p>¿No sabes cuál necesitas? Te ayudamos a decidir.</p>
         <div class="inst-acciones">
           <button class="btn btn--azul" type="button" data-accion="reunion">Cuéntanos tu caso</button>
           <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
@@ -585,19 +572,21 @@ const logos = [
   /* PROBLEMA */
   .inst-dolor { padding-block: var(--sp); }
   /* Situaciones: filas sobre una hoja blanca (el recuadro del mandato), separadas por líneas azules finas */
-  .inst-sit { display: grid; gap: clamp(10px, 1vw, 16px); margin-top: var(--sp-t); }
-  .inst-sit > li { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1.05fr); gap: 12px clamp(24px, 3.4vw, 64px); align-items: baseline; padding: clamp(20px, 2vw, 32px) clamp(20px, 3vw, 48px); background: #fff; }
-  .inst-sit h3 { display: flex; gap: 12px; font-size: clamp(1.25rem, 1.05rem + 0.6vw, 1.625rem); font-weight: 500; line-height: 1.2; letter-spacing: -0.02em; }
+  .inst-sit { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1vw, 16px); margin-top: var(--sp-t); }
+  .inst-sit > li { display: flex; flex-direction: column; padding: clamp(24px, 2.4vw, 40px); background: #fff; }
+  .inst-sit h3 { font-size: clamp(1.375rem, 1.15rem + 0.7vw, 1.875rem); font-weight: 500; line-height: 1.15; letter-spacing: -0.025em; }
+  .inst-sit h3 a { display: flex; gap: 12px; color: var(--color-tinta); transition: color 0.2s; }
+  .inst-sit h3 a:hover { color: var(--color-azul); }
   .inst-sit h3 span { color: var(--color-azul); }
-  .inst-sit > li > p { font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); max-width: 40ch; }
-  .inst-sit__area { display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-sm); font-weight: 600; color: var(--color-azul); }
+  .inst-sit__q { margin-top: clamp(16px, 1.6vw, 24px); font-size: var(--t-lead); line-height: 1.4; font-weight: 500; color: var(--color-tinta); }
+  .inst-sit__d { margin-top: 8px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); max-width: 40ch; }
+  .inst-sit__links { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 18px; padding-top: 16px; border-top: 1px solid rgb(55 113 203 / 0.25); }
+  .inst-sit__links a { font-size: 14px; color: var(--color-tinta-2); text-decoration: underline; text-decoration-color: rgb(55 113 203 / 0.35); text-underline-offset: 3px; transition: color 0.2s, text-decoration-color 0.2s; }
+  .inst-sit__links a:hover { color: var(--color-tinta); text-decoration-color: currentColor; }
+  .inst-sit__area { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; padding-top: 20px; font-size: var(--t-sm); font-weight: 600; color: var(--color-azul); }
   .inst-sit__area svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
   .inst-sit__area:hover svg { translate: 4px 0; }
-  .inst-sit__sol ul { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 8px; }
-  .inst-sit__sol ul a { font-size: 14px; color: var(--color-tinta-2); text-decoration: underline; text-decoration-color: rgb(55 113 203 / 0.35); text-underline-offset: 3px; transition: color 0.2s, text-decoration-color 0.2s; }
-  .inst-sit__sol ul a:hover { color: var(--color-tinta); text-decoration-color: currentColor; }
-  @media (max-width: 1023px) { .inst-sit > li { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .inst-sit h3 { grid-column: 1 / -1; } }
-  @media (max-width: 640px) { .inst-sit > li { grid-template-columns: 1fr; } }
+  @media (max-width: 1023px) { .inst-sit { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   .inst-dolor__cierre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; margin-top: var(--sp-t); }
   .inst-dolor__cierre > p { font-size: var(--t-entr); line-height: 1.4; font-weight: 500; letter-spacing: -0.01em; }
   .inst-dolor__cierre .inst-acciones { color: var(--color-tinta-2); }
@@ -713,13 +702,8 @@ const logos = [
   /* Situaciones: icono, resultado real y respuesta al pasar el ratón */
   .inst-sit > li { transition: translate 0.35s cubic-bezier(.2, .7, .2, 1), box-shadow 0.35s; }
   .inst-sit > li:hover { translate: 0 -3px; box-shadow: 0 22px 44px -28px rgb(15 27 45 / 0.28); }
-  .inst-sit__cab { display: flex; align-items: flex-start; gap: 16px; }
-  .inst-sit__ico { flex: none; display: grid; place-items: center; width: 44px; height: 44px; background: #1A73E8; transition: background 0.3s; }
-  .inst-sit__ico svg { width: 22px; height: 22px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-  .inst-sit > li:hover .inst-sit__ico { background: var(--color-azul); }
-  .inst-sit__res { display: flex; gap: 8px; margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--color-tinta); font-weight: 500; max-width: 40ch; }
+  .inst-sit__res { display: flex; gap: 8px; margin-top: 14px; font-size: 14px; line-height: 1.5; color: var(--color-tinta); font-weight: 500; max-width: 40ch; }
   .inst-sit__res svg { flex: none; width: 16px; height: 16px; margin-top: 2px; fill: none; stroke: #1A73E8; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-  @media (max-width: 1023px) { .inst-sit__cab { grid-column: 1 / -1; } }
 
   /* Preguntas frecuentes sobre hoja blanca */
   .inst-faq { padding-block: 0 var(--sp); }
@@ -740,9 +724,7 @@ const logos = [
     .inst-sit, .inst-porque__lista, .inst-metodo ol { display: flex; gap: 12px; margin-inline: calc(-1 * var(--margen)); padding-inline: var(--margen); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--margen); scrollbar-width: none; overscroll-behavior-x: contain; }
     .inst-sit::-webkit-scrollbar, .inst-porque__lista::-webkit-scrollbar, .inst-metodo ol::-webkit-scrollbar { display: none; }
     .inst-sit > li, .inst-porque__lista > li, .inst-metodo ol > li { flex: 0 0 84%; scroll-snap-align: start; }
-    .inst-sit > li { display: flex; flex-direction: column; gap: 14px; }
     .inst-sit > li:hover { translate: none; box-shadow: none; }
-    .inst-sit__sol { margin-top: auto; }
     .inst-porque__lista > li { padding: 24px; background: #fff; }
     .inst-metodo ol > li { padding: 24px; padding-top: 112px; background: #fff; }
     .inst-metodo li::before { top: 24px; left: 24px; }
