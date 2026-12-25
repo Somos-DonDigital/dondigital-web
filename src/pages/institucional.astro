@@ -52,10 +52,10 @@ const casos = [
 const proyectos = [
   ['Greennap', 'Productos de CBD', 'Branding, packaging, diseño web y SEO', 'greennap-cbd/', 'greennap-tienda-1200'],
   ['Rentmacon', 'Alquiler de maquinaria de construcción', 'Naming, identidad, web y catálogo', 'rentmacon/', 'rentmacon-1200'],
-  ['Federación de Pádel de Ceuta', 'Federación deportiva', 'Identidad visual, logotipo y web', '', 'fpc-web-600'],
+  ['Federación de Pádel de Ceuta', 'Federación deportiva', 'Identidad visual, logotipo y web', '', 'logo:fpc'],
   ['Obimasa', 'Obras, infraestructuras y medio ambiente', 'Diseño web, sesión de fotos y producción audiovisual', 'obimasa/', 'obimasa-1200'],
   ['Dialectia', 'Academia de inglés', 'Naming y branding', '', 'dialectia-identidad-1200'],
-  ['Óptica Andalus', 'Óptica', 'Identidad visual', '', ''],
+  ['Óptica Andalus', 'Óptica', 'Identidad visual', '', 'logo:optica-andalus'],
 ] as const;
 
 /** Identidades de marca (sin fotos del trabajo todavía): logo a color sobre blanco y lo que hicimos */
@@ -278,14 +278,15 @@ const logos = [
       <ul class="inst-lista" data-lista>
         {proyectos.map(([n, sector, hecho, h, f]) => {
           const Tag = h ? 'a' : 'div';
+          const foto = f.startsWith('logo:') ? `${B}img/logos/${f.slice(5)}.svg` : `${B}img/proyectos/trabajos/${f}.webp`;
           return (
             <li data-r>
-              <Tag class="inst-lista__fila" href={h ? u(h) : undefined} data-img={f ? `${B}img/proyectos/trabajos/${f}.webp` : `${B}img/logos/optica-andalus.svg`}>
+              <Tag class="inst-lista__fila" href={h ? u(h) : undefined} data-img={foto}>
                 <h3>{n}</h3>
                 <span class="inst-lista__sector">{sector}</span>
                 <span class="inst-lista__hecho">{hecho}</span>
                 <span class="inst-lista__ver" aria-hidden="true">{h && <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>}</span>
-                <img class="inst-lista__mini" src={f ? `${B}img/proyectos/trabajos/${f}.webp` : `${B}img/logos/optica-andalus.svg`} alt="" loading="lazy" decoding="async" width="600" height="450" />
+                <img class="inst-lista__mini" src={foto} alt="" loading="lazy" decoding="async" width="600" height="450" />
               </Tag>
             </li>
           );
