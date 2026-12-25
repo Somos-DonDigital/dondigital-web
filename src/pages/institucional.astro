@@ -75,52 +75,31 @@ const logos = [
 <Base title="Agencia de marketing digital, informática y ciberseguridad | DonDigital" description="Soporte IT, ciberseguridad, Delegado de Protección de Datos, diseño web, SEO y marketing digital para empresas e instituciones. Un solo equipo." jsonLd={[LD_EMPRESA, LD_WEB]}>
 <div class="inst">
 
-  {/* HERO a pantalla completa: la bombilla con el isotipo, como en la home */}
-  {/* PRUEBA: con ?hero=b se ve el hero B (estilo Anthropic) en lugar del de la bombilla */}
-  <script is:inline>if (new URLSearchParams(location.search).get('hero') === 'b') document.documentElement.dataset.hero = 'b';</script>
-  <section class="inst-hero">
-    <div class="inst-hero__bombilla"><div class="inst-bulbo"><Foto src="bombilla" w={1215} h={1215} alt="Mano sosteniendo una bombilla con el isotipo de DonDigital" prioridad class="inst-hero__foto" />
-      <ul class="inst-fichas inst-hero__fichas">
-        <li class="h1f" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /></svg>Soporte informático</li>
-        <li class="h2f" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z" /><path d="m9 12 2 2 4-4" /></svg>Ciberseguridad</li>
-        <li class="h3f"><a href="#ia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z" /></svg>¿Listo para la IA?</a></li>
-        <li class="h4f" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" /></svg>Posicionamiento SEO</li>
-        <li class="h5f" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M3 9h18M7 6.5h.01M10 6.5h.01" /></svg>Diseño web</li>
-        <li class="h6f" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z" /></svg>Branding</li>
-        <li class="h7f" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2" /><path d="m16 10 5-3v10l-5-3z" /></svg>Vídeo</li>
-        <li class="h8f" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z" /><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" /></svg>Marketing digital</li>
-      </ul>
-    </div></div>
-    <div class="wrap inst-hero__txt">
-      <h1>Informática, marketing digital e IA para <span class="inst-rota-linea"><span class="inst-rota" data-rota="empresas|instituciones|ayuntamientos|despachos|comercios" aria-hidden="true"><span>empresas</span></span><span class="sr-only">empresas e instituciones</span>.</span></h1>
-      <p class="inst-hero__lead">Un solo equipo para que tu empresa funcione, se vea y venda. Y para que empieces con la IA con seguridad.</p>
-      <div class="inst-acciones">
-        <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
-        <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
-      </div>
-    </div>
-  </section>
-
-  {/* HERO B (prueba): frase grande, primera parte en negrita, y debajo el vídeo del puerto a todo el ancho */}
-  <section class="inst-heroB" aria-labelledby="t-heroB">
+  {/* HERO: frase grande y, debajo, el vídeo del puerto. Al hacer scroll el vídeo se abre de borde a borde
+      (el mismo efecto «recorte» de la web del Puerto de Benalmádena). */}
+  <section class="inst-hero" aria-labelledby="t-hero">
     <div class="wrap">
-      <h1 id="t-heroB" class="inst-heroB__frase"><b>Informática, marketing digital e IA para empresas e instituciones.</b> Un solo equipo que hace que tu empresa funcione, se vea y venda, sin terceros.</h1>
+      <h1 id="t-hero" class="inst-hero__frase"><b>Informática, marketing digital e IA para empresas e instituciones.</b> Un solo equipo que hace que tu empresa funcione, se vea y venda, sin terceros.</h1>
     </div>
-    <div class="wrap">
-      <div class="inst-heroB__media">
-        <video data-hero-b data-hls="https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/132dab648b0fe372bd696074ab64b9ac/manifest/video.m3u8" data-local={`${videoPuerto}bucle-720.mp4`} muted loop playsinline preload="none" poster={`${videoPuerto}stream-poster.jpg`} aria-hidden="true"></video>
-        <div class="inst-heroB__sobre">
-          <p class="inst-heroB__proy">Proyecto reciente</p>
-          <p class="inst-heroB__titulo">Puerto Deportivo de Benalmádena</p>
-          <p class="inst-heroB__sub">Web en cuatro idiomas, fotografía y vídeo corporativo.</p>
-          <div class="inst-heroB__botones">
-            <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
-            <a class="btn inst-heroB__btn2" href="#proyectos">Ver proyectos</a>
-          </div>
+    <div class="inst-hero__media" data-abre>
+      <video data-hero-video data-hls="https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/132dab648b0fe372bd696074ab64b9ac/manifest/video.m3u8" data-local={`${videoPuerto}bucle-720.mp4`} muted loop playsinline preload="none" poster={`${videoPuerto}stream-poster.jpg`} aria-hidden="true"></video>
+      <div class="inst-hero__sobre">
+        <p class="inst-hero__proy">Proyecto reciente</p>
+        <p class="inst-hero__titulo">Puerto Deportivo de Benalmádena</p>
+        <p class="inst-hero__sub">Web en cuatro idiomas, fotografía y vídeo corporativo.</p>
+        <div class="inst-hero__botones">
+          <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
+          <button class="btn inst-hero__btn2" type="button" data-abre-video><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Ver el vídeo</button>
         </div>
+        <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
       </div>
-      <p class="inst-heroB__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a> <span class="estrellas" aria-hidden="true">★★★★★</span> 5,0 en Google</p>
     </div>
+    <dialog class="inst-video" data-video-dialogo aria-label="Vídeo corporativo del Puerto Deportivo de Benalmádena">
+      <button class="inst-video__cerrar" type="button" data-cierra-video aria-label="Cerrar el vídeo">×</button>
+      <video controls muted playsinline preload="none" poster={`${videoPuerto}portada-1280.webp`}>
+        <source src={`${videoPuerto}completo-1080.mp4`} type="video/mp4" />
+      </video>
+    </dialog>
   </section>
 
   {/* CLIENTES: marquesina de logos (la segunda copia solo sirve para el bucle) */}
@@ -146,15 +125,17 @@ const logos = [
         <h2 id="t-dolor" class="inst-h2">¿Te suena alguna de estas situaciones?</h2>
         <p>Es lo que más nos cuentan las empresas y las instituciones en la primera reunión.</p>
       </div>
-      {/* Las seis situaciones a la vista, sin cajas: columnas con una línea fina arriba (como las listas
-          editoriales de Anthropic). Cada una lleva su solución y los servicios enlazados. */}
+      {/* Las seis situaciones en filas sobre una hoja blanca, como el recuadro blanco del mandato SEPA:
+          problema a la izquierda, explicación en medio y la solución con sus servicios a la derecha. */}
       <ul class="inst-sit">
         {dolores.map((x) => (
           <li>
             <h3><span aria-hidden="true">/</span>{x.t}</h3>
             <p>{x.d}</p>
-            <a class="inst-sit__area" href={u(x.h)}><span>La solución:</span> {x.a}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
-            <ul>{x.s.map(([t, h]) => <li><a href={u(h)}>{t}</a></li>)}</ul>
+            <div class="inst-sit__sol">
+              <a class="inst-sit__area" href={u(x.h)}>{x.a}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+              <ul>{x.s.map(([t, h]) => <li><a href={u(h)}>{t}</a></li>)}</ul>
+            </div>
           </li>
         ))}
       </ul>
@@ -170,7 +151,7 @@ const logos = [
 
   {/* IA: foto de una profesional con la «/» del isotipo y fichas de interfaz propias encima (como la referencia, con nuestra identidad) */}
   <section class="inst-ia" id="ia" aria-labelledby="t-ia">
-    <div class="wrap">
+    <div>
       <div class="inst-ia__panel">
         <div class="inst-ia__foto">
           <img src="https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=1800&q=80&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=900&q=80&auto=format&fit=crop 900w, https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=1800&q=80&auto=format&fit=crop 1800w, https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=2600&q=80&auto=format&fit=crop 2600w" sizes="(max-width: 767px) 100vw, 90vw" width="1800" height="1200" alt="Profesional con camisa blanca y gafas, de brazos cruzados" loading="lazy" decoding="async" />
@@ -199,7 +180,7 @@ const logos = [
   {/* DPD: la sección que mejor convertía en la web anterior — texto a la izquierda y tarjeta de precio a la derecha.
       Siempre «desde 475 € al año»; nunca «precio cerrado». */}
   <section class="inst-dpd" id="dpo" aria-labelledby="t-dpd">
-    <div class="wrap inst-dpd__rejilla">
+    <div class="wrap"><div class="inst-dpd__rejilla">
       <div class="inst-dpd__txt">
         <h2 id="t-dpd" class="inst-h2">Contrata tu DPO y cumple con la protección de datos. <span>Desde 475 € al año.</span></h2>
         <p>Si tratas datos de clientes, pacientes o alumnos, el RGPD te exige tenerlos protegidos y, en muchos sectores, nombrar un Delegado de Protección de Datos. Nos encargamos nosotros: un DPD certificado para tu empresa.</p>
@@ -224,33 +205,18 @@ const logos = [
         </ul>
         <a class="inst-dpd__mas" href={u('/delegado-proteccion-datos/')}>Ver el servicio completo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
       </div>
-    </div>
+    </div></div>
   </section>
 
-  {/* PROYECTOS: el puerto como proyecto destacado y, debajo, más casos en dos columnas */}
+  {/* PROYECTOS */}
   <section class="inst-casos" id="proyectos" aria-labelledby="t-casos">
     <div class="wrap">
       <div class="inst-cab">
         <h2 id="t-casos" class="inst-h2">Últimos proyectos.</h2>
         <p>Empresas e instituciones que ya confían en nosotros para su web, su marca, su imagen y su día a día digital.</p>
       </div>
-      {/* PROYECTOS: mosaico; el puerto ocupa la pieza grande con el vídeo en bucle, los otros dos a su lado */}
+      {/* PROYECTOS: el puerto ya va en el hero; aquí el resto, en dos piezas de distinto ancho */}
       <div class="inst-mosaico">
-        <article class="inst-pieza inst-pieza--grande">
-          {/* Vídeo aéreo del puerto desde Cloudflare Stream (HLS), fijado a la máxima resolución (4K), como en la web del puerto.
-              Si el streaming no se puede reproducir, se usa el bucle local. */}
-          <video data-bucle data-hls="https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/132dab648b0fe372bd696074ab64b9ac/manifest/video.m3u8" data-local={`${videoPuerto}bucle-720.mp4`} muted loop playsinline preload="none" poster={`${videoPuerto}stream-poster.jpg`} aria-hidden="true">
-          </video>
-          <div class="inst-pieza__txt">
-            <span>Web, fotografía y vídeo</span>
-            <h3>Puerto Deportivo de Benalmádena</h3>
-            <p>Nueva web en cuatro idiomas, reportaje fotográfico y vídeo corporativo con tomas aéreas.</p>
-            <button class="inst-pieza__btn" type="button" data-abre-video>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
-              Ver el vídeo
-            </button>
-          </div>
-        </article>
         {casos.map(([c, d, f, h, tag]) => (
           <a class="inst-pieza" href={u(h)}>
             <img src={img(f)} alt="" width="1600" height="1200" loading="lazy" decoding="async" />
@@ -263,12 +229,6 @@ const logos = [
           </a>
         ))}
       </div>
-      <dialog class="inst-video" data-video-dialogo aria-label="Vídeo corporativo del Puerto Deportivo de Benalmádena">
-        <button class="inst-video__cerrar" type="button" data-cierra-video aria-label="Cerrar el vídeo">×</button>
-        <video controls muted playsinline preload="none" poster={`${videoPuerto}portada-1280.webp`}>
-          <source src={`${videoPuerto}completo-1080.mp4`} type="video/mp4" />
-        </video>
-      </dialog>
     </div>
   </section>
 
@@ -327,58 +287,50 @@ const logos = [
   import { iniciarNieve } from '../scripts/nieve';
   // Vídeo del caso destacado: el bucle solo se reproduce cuando se ve y si no se ha pedido reducir el movimiento;
   // el botón abre el vídeo completo (sin música) en un diálogo nativo.
-  const bucle = document.querySelector<HTMLVideoElement>('[data-bucle]');
   const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // Hero B: el mismo streaming del puerto, a la calidad más alta, en cuanto carga la página
-  const videoB = document.querySelector<HTMLVideoElement>('[data-hero-b]');
-  if (videoB && document.documentElement.dataset.hero === 'b' && !quieto) {
-    const lb = () => { videoB.src = videoB.dataset.local || ''; videoB.play().catch(() => {}); };
-    import('hls.js').then(({ default: Hls }) => {
+  const ahorro = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+
+  // Vídeo del hero: streaming de Cloudflare fijado al nivel más alto; si falla, el bucle local
+  const video = document.querySelector<HTMLVideoElement>('[data-hero-video]');
+  if (video && !quieto) {
+    const local = () => { video.src = video.dataset.local || ''; video.play().catch(() => {}); };
+    if (ahorro) local();
+    else import('hls.js').then(({ default: Hls }) => {
       if (Hls.isSupported()) {
         const h = new Hls({ capLevelToPlayerSize: false, startFragPrefetch: true });
         h.on(Hls.Events.MANIFEST_PARSED, (_ev, d) => {
           let top = 0; d.levels.forEach((l, i) => { if ((l.height || 0) >= (d.levels[top].height || 0)) top = i; });
-          h.autoLevelCapping = -1; h.currentLevel = top; videoB.play().catch(() => {});
+          h.autoLevelCapping = -1; h.currentLevel = top; video.play().catch(() => {});
         });
-        h.on(Hls.Events.ERROR, (_ev, d) => { if (d.fatal) { h.destroy(); lb(); } });
-        h.loadSource(videoB.dataset.hls!); h.attachMedia(videoB);
-      } else if (videoB.canPlayType('application/vnd.apple.mpegurl')) { videoB.src = videoB.dataset.hls!; videoB.play().catch(() => {}); }
-      else lb();
-    }).catch(lb);
+        h.on(Hls.Events.ERROR, (_ev, d) => { if (d.fatal) { if (d.type === Hls.ErrorTypes.MEDIA_ERROR) h.recoverMediaError(); else { h.destroy(); local(); } } });
+        h.loadSource(video.dataset.hls!); h.attachMedia(video);
+      } else if (video.canPlayType('application/vnd.apple.mpegurl')) { video.src = video.dataset.hls!; video.play().catch(() => {}); }
+      else local();
+    }).catch(local);
+    // Pausa cuando no se ve
+    new IntersectionObserver(([e]) => { if (video.src || video.currentSrc) e.isIntersecting ? video.play().catch(() => {}) : video.pause(); }).observe(video);
   }
 
-  if (bucle && !quieto && 'IntersectionObserver' in window) {
-    const verEnPantalla = () => new IntersectionObserver(([e]) => { e.isIntersecting ? bucle.play().catch(() => {}) : bucle.pause(); }, { threshold: 0.25 }).observe(bucle);
-    const local = () => { if (!bucle.src) { bucle.src = bucle.dataset.local || ''; verEnPantalla(); } };
-    const hls = bucle.dataset.hls;
-    const ahorro = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
-    if (hls && !ahorro) {
-      // Se carga cuando el mosaico se acerca a la pantalla, para no penalizar la carga inicial
-      new IntersectionObserver(([e], o) => {
-        if (!e.isIntersecting) return; o.disconnect();
-        import('hls.js').then(({ default: Hls }) => {
-          if (Hls.isSupported()) {
-            // Chrome / Firefox / Edge: siempre al nivel más alto (4K), sin adaptativo
-            const h = new Hls({ capLevelToPlayerSize: false, startFragPrefetch: true });
-            h.on(Hls.Events.MANIFEST_PARSED, (_ev, d) => {
-              let top = 0;
-              d.levels.forEach((l, i) => { if ((l.height || 0) >= (d.levels[top].height || 0)) top = i; });
-              h.autoLevelCapping = -1; h.currentLevel = top; verEnPantalla();
-            });
-            h.on(Hls.Events.ERROR, (_ev, d) => { if (d.fatal) { if (d.type === Hls.ErrorTypes.MEDIA_ERROR) h.recoverMediaError(); else { h.destroy(); local(); } } });
-            h.loadSource(hls); h.attachMedia(bucle);
-          } else if (bucle.canPlayType('application/vnd.apple.mpegurl')) {
-            // Safari / iOS: HLS nativo
-            bucle.src = hls; verEnPantalla();
-          } else local();
-        }).catch(local);
-      }, { rootMargin: '600px' }).observe(bucle);
-    } else local();
+  // Apertura del vídeo al hacer scroll: --p va de 0 (ancho de la página) a 1 (de borde a borde)
+  const abre = document.querySelector<HTMLElement>('[data-abre]');
+  if (abre && !quieto) {
+    let pend = false;
+    const calc = () => {
+      pend = false;
+      const r = abre.getBoundingClientRect();
+      const ini = innerHeight * 0.95, fin = innerHeight * 0.12;
+      const p = Math.min(1, Math.max(0, (ini - r.top) / (ini - fin) - 0.35) / 0.65);
+      abre.style.setProperty('--p', p.toFixed(4));
+    };
+    calc();
+    addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(calc); } }, { passive: true });
+    addEventListener('resize', calc);
   }
+
   const dialogo = document.querySelector<HTMLDialogElement>('[data-video-dialogo]');
   const completo = dialogo?.querySelector('video');
-  document.querySelector('[data-abre-video]')?.addEventListener('click', () => { dialogo?.showModal(); bucle?.pause(); completo?.play().catch(() => {}); });
-  const cerrar = () => { completo?.pause(); dialogo?.close(); };
+  document.querySelector('[data-abre-video]')?.addEventListener('click', () => { dialogo?.showModal(); video?.pause(); completo?.play().catch(() => {}); });
+  const cerrar = () => { completo?.pause(); dialogo?.close(); video?.play().catch(() => {}); };
   document.querySelector('[data-cierra-video]')?.addEventListener('click', cerrar);
   dialogo?.addEventListener('click', (ev) => { if (ev.target === dialogo) cerrar(); });
   dialogo?.addEventListener('close', () => completo?.pause());
@@ -391,17 +343,6 @@ const logos = [
   // Nieve de temporada en toda la página, detrás del contenido de cada sección y del pie
   iniciarNieve('.inst > section, footer[data-pie]');
 
-  // Palabra que rota en el titular del hero (no rota con «reducir movimiento»)
-  const rota = document.querySelector<HTMLElement>('[data-rota]');
-  if (rota && !quieto) {
-    const palabras = (rota.dataset.rota || '').split('|');
-    const hueco = rota.firstElementChild as HTMLElement;
-    let i = 0;
-    setInterval(() => {
-      rota.classList.add('fuera');
-      setTimeout(() => { i = (i + 1) % palabras.length; hueco.textContent = palabras[i]; rota.classList.remove('fuera'); }, 350);
-    }, 2600);
-  }
 </script>
 
 <style>
@@ -412,52 +353,48 @@ const logos = [
   .inst-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; font-size: var(--t-sm); }
   .inst-acciones a { font-weight: 600; }
 
-  /* HERO: gris de la foto a sangre, bombilla abajo a la derecha */
-  /* --h: alto del hero. No ocupa toda la pantalla, para que asome la sección siguiente.
-     La bombilla ocupa el 92 % del alto, apoyada abajo; su isotipo queda entre el 25 % y el 49 % del hero,
-     así que el titular empieza en el 22 %, un poco por encima del isotipo. */
-  .inst-hero { --h: clamp(600px, 82svh, 860px); position: relative; min-height: var(--h); display: flex; align-items: center; background: var(--color-gris-hero); overflow: hidden; }
-  .inst-hero__bombilla { position: absolute; bottom: 0; right: max(0px, calc((100vw - var(--ancho)) / 2 - 40px)); height: 96%; width: min(46vw, 960px); display: flex; align-items: flex-end; justify-content: flex-end; }
-  /* La foto va dentro de un cuadrado del tamaño exacto de la imagen: así el halo y la órbita caen siempre sobre el cristal */
-  .inst-hero__bombilla { container-type: size; }
-  .inst-bulbo { position: relative; width: min(100cqw, 100cqh); aspect-ratio: 1; }
-  .inst-bulbo > :global(picture) { display: block; width: 100%; height: 100%; }
-  .inst-hero__bombilla :global(.inst-hero__foto) { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; mask-image: radial-gradient(80% 75% at 58% 62%, #000 62%, transparent 100%); }
-  .inst-hero__txt { position: relative; z-index: 2; padding-block: 120px 64px; }
-  .inst-hero__bombilla { z-index: 1; }
-  /* HERO B (prueba) */
-  .inst-heroB { display: none; padding-block: clamp(112px, 9vw, 150px) clamp(40px, 4vw, 64px); background: var(--color-gris-hero); }
-  :global(html[data-hero='b']) .inst-hero { display: none; }
-  :global(html[data-hero='b']) .inst-heroB { display: block; }
-  .inst-heroB__frase { max-width: 30ch; font-size: clamp(2rem, 1.1rem + 3vw, 4.25rem); font-weight: 400; line-height: 1.08; letter-spacing: -0.035em; color: var(--color-tinta); text-wrap: pretty; }
-  .inst-heroB__frase b { font-weight: 600; }
-  .inst-heroB__media { position: relative; margin-top: clamp(32px, 3.4vw, 56px); aspect-ratio: 16 / 8; overflow: hidden; background: #0b1c3a; }
-  .inst-heroB__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .inst-heroB__media::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 55%, rgb(4 14 34 / 0.55), rgb(4 14 34 / 0.25) 70%), linear-gradient(to top, rgb(4 14 34 / 0.4), transparent 50%); }
-  .inst-heroB__sobre { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; text-align: center; color: #fff; }
-  .inst-heroB__proy { font-size: 15px; color: rgb(255 255 255 / 0.9); }
-  .inst-heroB__titulo { margin-top: 8px; font-size: clamp(2rem, 1.2rem + 2.8vw, 4rem); font-weight: 500; line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance; }
-  .inst-heroB__sub { margin-top: 14px; font-size: var(--t-lead); color: rgb(255 255 255 / 0.9); }
-  .inst-heroB__botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: clamp(20px, 2vw, 32px); }
-  .inst-heroB__btn2 { background: rgb(255 255 255 / 0.14); color: #fff; backdrop-filter: blur(8px); }
-  .inst-heroB__btn2:hover { background: rgb(255 255 255 / 0.24); }
-  .inst-heroB__tel { margin-top: 18px; font-size: var(--t-sm); color: var(--color-tinta-2); }
-  .inst-heroB__tel a { font-weight: 600; color: var(--color-tinta); }
-  .inst-heroB__tel .estrellas { margin-left: 18px; }
-  @media (max-width: 640px) { .inst-heroB__media { aspect-ratio: 4 / 5; } }
+  /* Toda la página sobre gris, como los documentos de DonDigital (mandato SEPA): sin alternar blanco y gris */
+  .inst { background: var(--color-gris); }
+
+  /* HERO: frase grande arriba y el vídeo debajo, que se abre de borde a borde al hacer scroll.
+     --p (0 → 1) lo pone el script; el recorte lateral empieza en el margen de la página (--lado). */
+  .inst-hero { padding-top: clamp(128px, 11vw, 176px); }
+  .inst-hero__frase { max-width: 29ch; font-size: clamp(2rem, 1.1rem + 3vw, 4.25rem); font-weight: 400; line-height: 1.08; letter-spacing: -0.035em; color: var(--color-tinta); text-wrap: pretty; }
+  .inst-hero__frase b { font-weight: 600; }
+  .inst-hero__media { --p: 0; --q: calc(1 - var(--p)); position: relative; margin-top: clamp(36px, 3.6vw, 60px); height: clamp(460px, 88svh, 940px); overflow: hidden; background: #0b1c3a; clip-path: inset(0 calc(var(--q) * var(--lado)) 0 calc(var(--q) * var(--lado))); }
+  .inst-hero__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; scale: calc(1.12 - 0.12 * var(--p)); }
+  .inst-hero__media::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 60% 55% at 50% 52%, rgb(4 14 34 / 0.5), rgb(4 14 34 / 0.15) 100%); }
+  .inst-hero__sobre { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px calc(var(--lado) + 16px); text-align: center; color: #fff; }
+  .inst-hero__proy { font-size: 14px; color: rgb(255 255 255 / 0.85); }
+  .inst-hero__titulo { margin-top: 6px; font-size: clamp(1.625rem, 1.2rem + 1.4vw, 2.5rem); font-weight: 500; line-height: 1.1; letter-spacing: -0.025em; text-wrap: balance; }
+  .inst-hero__sub { margin-top: 10px; font-size: var(--t-sm); color: rgb(255 255 255 / 0.88); }
+  .inst-hero__botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: clamp(20px, 1.8vw, 28px); }
+  .inst-hero__btn2 { gap: 8px; background: rgb(255 255 255 / 0.14); color: #fff; backdrop-filter: blur(8px); }
+  .inst-hero__btn2 svg { width: 16px; height: 16px; fill: currentColor; }
+  .inst-hero__btn2:hover { background: rgb(255 255 255 / 0.24); }
+  .inst-hero__tel { margin-top: 14px; font-size: 14px; color: rgb(255 255 255 / 0.8); }
+  .inst-hero__tel a { font-weight: 600; color: #fff; }
+  @media (max-width: 640px) {
+    .inst-hero__media { height: min(78svh, 620px); }
+    .inst-hero__botones .btn { width: 100%; justify-content: center; }
+    .inst-hero__botones { width: 100%; max-width: 320px; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .inst-hero__frase { animation: inst-sube 0.9s cubic-bezier(.2, .7, .2, 1) both; }
+    .inst-hero__media { animation: inst-sube 1s 0.15s cubic-bezier(.2, .7, .2, 1) both; }
+  }
+  @keyframes inst-sube { from { opacity: 0; transform: translateY(24px); } }
+
+  /* Diálogo del vídeo completo */
+  .inst-video { width: min(92vw, 1280px); max-width: none; padding: 0; border: 0; background: #000; overflow: visible; }
+  .inst-video::backdrop { background: rgb(4 14 34 / 0.85); }
+  .inst-video video { display: block; width: 100%; height: auto; }
+  .inst-video__cerrar { position: absolute; right: 0; bottom: calc(100% + 10px); width: 40px; height: 40px; border-radius: 50%; background: #fff; color: var(--color-tinta); font-size: 24px; line-height: 1; cursor: pointer; }
 
   /* Nieve: el lienzo va al fondo de cada sección y el contenido por encima */
   :global(.con-nieve) { position: relative; isolation: isolate; }
   :global(canvas.nieve) { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; pointer-events: none; }
   :global(.inst > section.con-nieve:not(.inst-hero) > :not(canvas)), :global(footer.con-nieve > :not(canvas)) { position: relative; z-index: 1; }
-  .inst-hero__nota-x { display: flex; align-items: center; gap: 10px; margin-top: clamp(28px, 2.6vw, 40px); font-size: var(--t-sm); color: var(--color-tinta-2); }
-  .inst-hero__nota b { color: var(--color-tinta); font-weight: 600; }
-  .inst-hero h1 { font-size: clamp(2.375rem, 1rem + 3.4vw, 5rem); line-height: 1.02; font-weight: 500; letter-spacing: -0.03em; max-width: 21ch; text-wrap: balance; }
-  .inst-hero p { margin-top: clamp(20px, 2vw, 32px); font-size: var(--t-entr); line-height: 1.5; font-weight: 400; max-width: 50ch; text-wrap: pretty; color: var(--color-tinta-2); }
-  .inst-hero__lead a { color: var(--color-tinta); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; text-decoration-color: currentColor; transition: color 0.2s; }
-  .inst-hero__lead a:hover { color: var(--color-azul); }
-  .inst-hero .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: var(--color-tinta-2); }
-  .inst-hero .inst-acciones a { color: var(--color-tinta); }
 
   /* ACREDITACIONES */
   .inst-acred { padding-block: clamp(48px, 4.5vw, 80px); }
@@ -481,7 +418,7 @@ const logos = [
     /* Catálogo: 6 columnas, encabezado con barra y flecha, servicios concretos debajo */
 
   /* MÉTODO: gris a sangre, números grandes unidos por una línea */
-  .inst-metodo { padding-block: var(--sp); background: var(--color-gris); }
+  .inst-metodo { padding-block: var(--sp); }
   .inst-metodo ol { counter-reset: paso; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 48px); margin-top: var(--sp-t); }
   .inst-metodo li { counter-increment: paso; position: relative; padding-top: clamp(88px, 7.4vw, 124px); }
   .inst-metodo li::before { content: counter(paso, decimal-leading-zero) '.'; position: absolute; top: 0; left: 0; font-size: clamp(3.5rem, 3.0211rem + 2.043vw, 5.25rem); line-height: 1; font-weight: 700; color: var(--color-azul); letter-spacing: -0.04em; }
@@ -491,9 +428,10 @@ const logos = [
   .inst-metodo__cta { margin-top: var(--sp-t); }
 
   /* CASOS: rejilla 2 × 2 dentro del ancho de la página */
-  .inst-casos { padding-block: var(--sp); background: var(--color-gris); }
+  .inst-casos { padding-block: var(--sp); }
   /* PROYECTOS: mosaico, pieza grande a la izquierda y dos a la derecha */
-  .inst-mosaico { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-rows: 1fr 1fr; gap: clamp(12px, 1.2vw, 20px); margin-top: var(--sp-t); height: clamp(560px, 52vw, 820px); }
+  .inst-mosaico { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(12px, 1.2vw, 20px); margin-top: var(--sp-t); height: clamp(460px, 40vw, 680px); }
+  .inst-mosaico > :last-child { margin-top: clamp(40px, 6vw, 120px); }
   .inst-pieza { position: relative; display: flex; align-items: flex-end; overflow: hidden; border-radius: 0; background: #0b1c3a; color: #fff; isolation: isolate; }
   .inst-pieza--grande { grid-row: 1 / 3; }
   .inst-pieza > img, .inst-pieza > video { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; transition: transform 0.9s cubic-bezier(.2, .7, .2, 1); }
@@ -517,15 +455,12 @@ const logos = [
   
   @media (max-width: 1023px) {
     .inst-metodo ol { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 48px; }
-    .inst-hero { flex-direction: column; align-items: stretch; min-height: 0; }
-    .inst-hero__bombilla { position: relative; order: 2; width: 100%; height: auto; right: auto; justify-content: center; }
-    .inst-hero__txt { padding-top: 120px; padding-bottom: 0; }
   }
   @media (max-width: 640px) {
     .inst-metodo ol { grid-template-columns: 1fr; }
     .inst-mosaico { grid-template-columns: 1fr; grid-template-rows: none; height: auto; }
-    .inst-pieza--grande { grid-row: auto; aspect-ratio: 4 / 5; }
-    .inst-pieza { aspect-ratio: 1 / 1; }
+    .inst-pieza { aspect-ratio: 4 / 5; }
+    .inst-mosaico > :last-child { margin-top: 0; }
     }
 
   /* PARA QUIÉN: tres tarjetas encabezadas por la «/» del isotipo */
@@ -540,52 +475,7 @@ const logos = [
   .inst-porque__lista p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
 
 
-  /* HERO: palabra que rota, fichas sobre la bombilla y tarjeta de IA */
-  .inst-rota-linea { display: block; }
-  .inst-rota { color: var(--color-azul); }
-  .inst-rota > span { display: inline-block; transition: opacity 0.35s, translate 0.35s; }
-  .inst-rota.fuera > span { opacity: 0; translate: 0 0.25em; }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-  /* Bombilla que se enciende: halo de luz suave que parpadea al cargar y se queda encendido */
-  .inst-bulbo { --cx: 50.5%; --cy: 34%; --rx: 36%; --ry: 23%; }
-  .inst-bulbo::before { content: ''; position: absolute; z-index: 1; left: 50.5%; top: 27%; width: 56%; aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: radial-gradient(circle, rgb(255 255 255 / 0.95) 0%, rgb(214 230 255 / 0.7) 22%, rgb(26 115 232 / 0.18) 48%, transparent 70%); mix-blend-mode: screen; pointer-events: none; opacity: 0; }
-  @media (prefers-reduced-motion: no-preference) {
-    .inst-bulbo::before { animation: inst-enciende 2.6s 0.9s ease-out forwards, inst-respira 5s 3.5s ease-in-out infinite alternate; }
-  }
-  @media (prefers-reduced-motion: reduce) { .inst-bulbo::before { opacity: 1; } }
-  @keyframes inst-enciende { 0% { opacity: 0; } 12% { opacity: 0.7; } 18% { opacity: 0.1; } 28% { opacity: 0.85; } 34% { opacity: 0.3; } 100% { opacity: 1; } }
-  @keyframes inst-respira { from { opacity: 1; } to { opacity: 0.82; } }
-  /* Fichas alrededor del cristal */
-  .inst-hero__fichas { position: absolute; inset: 0; z-index: 2; }
-  .inst-hero__fichas li { left: var(--l); top: var(--t); }
-  /* Ocho fichas en cascada a la izquierda de la bombilla (como las fichas de interfaz de la referencia):
-     las de arriba pegadas al borde para no pisar el isotipo y las de abajo escalonadas junto a la mano */
-  .inst-hero__fichas .h5f { --l: -2%; --t: 10%; }
-  .inst-hero__fichas .h6f { --l: -4%; --t: 19%; }
-  .inst-hero__fichas .h1f { --l: -6%; --t: 28%; }
-  .inst-hero__fichas .h2f { --l: -4%; --t: 37%; }
-  .inst-hero__fichas .h4f { --l: -1%; --t: 46%; }
-  .inst-hero__fichas .h8f { --l: 3%; --t: 55%; }
-  .inst-hero__fichas .h7f { --l: 7%; --t: 64%; }
-  .inst-hero__fichas .h3f { --l: 11%; --t: 73%; }
-  .inst-hero__fichas a { display: contents; color: inherit; }
-  .inst-hero__fichas .h3f { cursor: pointer; transition: box-shadow 0.25s; }
-  .inst-hero__fichas .h3f:hover { box-shadow: 0 0 0 2px #1A73E8, 0 10px 30px -12px rgb(15 27 45 / 0.35); }
-  @media (prefers-reduced-motion: no-preference) {
-      .inst-hero__fichas li { animation: inst-aparece 0.7s cubic-bezier(.2, .7, .2, 1) both, inst-flota 6s 1.5s ease-in-out infinite alternate; }
-    .inst-hero__fichas .h5f { animation-delay: 1.1s, 2s; } .inst-hero__fichas .h2f { animation-delay: 1.2s, 2.4s; }
-    .inst-hero__fichas .h4f { animation-delay: 1.3s, 2.8s; } .inst-hero__fichas .h8f { animation-delay: 1.4s, 3.2s; }
-    .inst-hero__fichas .h7f { animation-delay: 1.5s, 3.6s; } .inst-hero__fichas .h3f { animation-delay: 1.6s, 4s; }
-    .inst-hero__fichas .h1f { animation-delay: 1.7s, 4.4s; } .inst-hero__fichas .h6f { animation-delay: 1.8s, 4.8s; }
-  }
-  @keyframes inst-aparece { from { opacity: 0; scale: 0.9; } }
-  @keyframes inst-flota { to { transform: translateY(-6px); } }
-  @media (max-width: 1279px) { .inst-hero__fichas { display: none; } }
-  @media (max-width: 1023px) {
-    .inst-hero__bombilla { container-type: normal; }
-    .inst-bulbo { width: min(100%, 420px); margin-inline: auto; }
-  }
-  @media (max-width: 640px) { .inst-bulbo { width: min(100%, 300px); } }
 
   /* Fichas de interfaz (hero e IA) */
   .inst-fichas li { position: absolute; display: flex; align-items: center; gap: 10px; padding: 10px 16px 10px 12px; border: 0; border-radius: 0; background: #fff; backdrop-filter: blur(10px); box-shadow: 0 10px 30px -12px rgb(15 27 45 / 0.35); font-size: 14px; font-weight: 500; color: var(--color-tinta); white-space: nowrap; }
@@ -604,29 +494,29 @@ const logos = [
   #ia { scroll-margin-top: 80px; }
 
   /* PROBLEMA */
-  .inst-dolor { padding-block: var(--sp); background: var(--color-gris); }
-  /* Situaciones: tres columnas por fila, sin cajas */
-  .inst-sit { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(36px, 3.6vw, 56px) clamp(24px, 2.6vw, 44px); margin-top: var(--sp-t); }
-  .inst-sit > li { display: flex; flex-direction: column; padding-top: 18px; border-top: 1px solid rgb(55 113 203 / 0.45); }
-  .inst-sit h3 { display: flex; gap: 10px; font-size: var(--t-h3); font-weight: 600; line-height: 1.25; letter-spacing: -0.015em; }
-  .inst-sit h3 span { color: var(--color-azul); font-weight: 500; }
-  .inst-sit > li > p { margin-top: 10px; margin-bottom: 18px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); max-width: 38ch; }
-  .inst-sit__area { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; font-size: var(--t-sm); font-weight: 600; color: var(--color-azul); }
-  .inst-sit__area span { font-weight: 400; color: var(--color-tinta-2); }
+  .inst-dolor { padding-block: var(--sp); }
+  /* Situaciones: filas sobre una hoja blanca (el recuadro del mandato), separadas por líneas azules finas */
+  .inst-sit { margin-top: var(--sp-t); padding: clamp(8px, 1vw, 16px) clamp(20px, 3vw, 56px); background: #fff; }
+  .inst-sit > li { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1.05fr); gap: 12px clamp(24px, 3.4vw, 64px); align-items: baseline; padding-block: clamp(22px, 2.2vw, 34px); }
+  .inst-sit > li + li { border-top: 1px solid rgb(55 113 203 / 0.3); }
+  .inst-sit h3 { display: flex; gap: 12px; font-size: clamp(1.25rem, 1.05rem + 0.75vw, 1.875rem); font-weight: 500; line-height: 1.2; letter-spacing: -0.02em; }
+  .inst-sit h3 span { color: var(--color-azul); }
+  .inst-sit > li > p { font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); max-width: 40ch; }
+  .inst-sit__area { display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-sm); font-weight: 600; color: var(--color-azul); }
   .inst-sit__area svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
   .inst-sit__area:hover svg { translate: 4px 0; }
-  .inst-sit li ul { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 10px; }
-  .inst-sit li ul a { font-size: 14px; color: var(--color-tinta-2); text-decoration: underline; text-decoration-color: rgb(55 113 203 / 0.35); text-underline-offset: 3px; transition: color 0.2s, text-decoration-color 0.2s; }
-  .inst-sit li ul a:hover { color: var(--color-tinta); text-decoration-color: currentColor; }
-  @media (max-width: 1023px) { .inst-sit { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 640px) { .inst-sit { grid-template-columns: 1fr; } }
-  .inst-dolor__cierre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; margin-top: var(--sp-t); padding-top: var(--sp-t); border-top: 1px solid var(--color-linea, #dcdfe5); }
+  .inst-sit__sol ul { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 8px; }
+  .inst-sit__sol ul a { font-size: 14px; color: var(--color-tinta-2); text-decoration: underline; text-decoration-color: rgb(55 113 203 / 0.35); text-underline-offset: 3px; transition: color 0.2s, text-decoration-color 0.2s; }
+  .inst-sit__sol ul a:hover { color: var(--color-tinta); text-decoration-color: currentColor; }
+  @media (max-width: 1023px) { .inst-sit > li { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .inst-sit h3 { grid-column: 1 / -1; } }
+  @media (max-width: 640px) { .inst-sit > li { grid-template-columns: 1fr; } }
+  .inst-dolor__cierre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; margin-top: var(--sp-t); }
   .inst-dolor__cierre > p { font-size: var(--t-entr); line-height: 1.4; font-weight: 500; letter-spacing: -0.01em; }
   .inst-dolor__cierre .inst-acciones { color: var(--color-tinta-2); }
 
   /* DPD */
-  .inst-dpd { padding-block: var(--sp); background: var(--color-azul); color: #fff; }
-  .inst-dpd__rejilla { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(32px, 5.5vw, 96px); align-items: center; }
+  .inst-dpd { padding-block: var(--sp); color: #fff; }
+  .inst-dpd__rejilla { padding: clamp(32px, 5vw, 96px); background: var(--color-azul); display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(32px, 5.5vw, 96px); align-items: center; }
   .inst-dpd__txt .inst-h2 { color: #fff; text-wrap: balance; }
   .inst-dpd__txt .inst-h2 span { opacity: 0.75; }
   .inst-dpd__txt > p { margin-top: 20px; font-size: var(--t-lead); line-height: 1.5; color: rgb(255 255 255 / 0.9); max-width: 34em; }
@@ -661,6 +551,7 @@ const logos = [
 
   /* IA: panel con foto, «/» del isotipo y fichas */
   .inst-ia { padding-block: var(--sp); }
+  .inst-ia__foto { max-height: 86svh; }
   .inst-ia__panel { position: relative; overflow: hidden; border-radius: 0; background: #e9eaec; }
   .inst-ia__foto { position: relative; aspect-ratio: 16 / 8; }
   .inst-ia__foto > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
@@ -696,18 +587,6 @@ const logos = [
     .inst-ia__barra { left: 6%; top: 24%; height: 52%; }
     .inst-ia__fichas .f1, .inst-ia__fichas .f4 { display: none; }
     .inst-ia__fichas .f2 { right: auto; left: 5%; top: 6%; } .inst-ia__fichas .f3 { right: 5%; bottom: 6%; }
-    .inst-hero .inst-acciones { align-items: stretch; }
-    .inst-hero .inst-acciones .btn { width: 100%; justify-content: center; }
-    .inst-hero__txt { padding-top: 104px; }
   }
 
-  /* ENTRADA DEL HERO: un único momento de movimiento al cargar (titular, texto, botón y bombilla) */
-  @keyframes inst-sube { from { opacity: 0; transform: translateY(24px); } }
-  @keyframes inst-entra { from { opacity: 0; transform: translateX(48px); } }
-  .inst-hero h1 { animation: inst-sube 0.9s cubic-bezier(.2, .7, .2, 1) both; }
-  .inst-hero__lead { animation: inst-sube 0.9s 0.12s cubic-bezier(.2, .7, .2, 1) both; }
-  .inst-hero .inst-acciones { animation: inst-sube 0.9s 0.24s cubic-bezier(.2, .7, .2, 1) both; }
-  .inst-hero__bombilla { animation: inst-entra 1.2s 0.1s cubic-bezier(.2, .7, .2, 1) both; }
-  @media (prefers-reduced-motion: reduce) {
-  }
 </style>
