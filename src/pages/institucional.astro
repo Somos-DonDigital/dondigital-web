@@ -529,8 +529,8 @@ const logos = [
     };
     envolver(pinta, false);
     const lineas: HTMLElement[][] = [];
-    let top = -1;
-    palabras.forEach((w) => { if (Math.abs(w.offsetTop - top) > 4) { lineas.push([]); top = w.offsetTop; } lineas[lineas.length - 1].push(w); });
+    let top: number | null = null;
+    palabras.forEach((w) => { if (top === null || Math.abs(w.offsetTop - top) > 4) { lineas.push([]); top = w.offsetTop; } lineas[lineas.length - 1].push(w); });
     pinta.innerHTML = '';
     lineas.forEach((ws, i) => {
       const ln = document.createElement('span'); ln.className = 'ln';
