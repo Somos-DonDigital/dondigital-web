@@ -122,19 +122,26 @@ const logos = [
         <h2 id="t-dolor" class="inst-h2">¿Te suena alguna de estas situaciones?</h2>
         <p>Es lo que más nos cuentan las empresas y las instituciones en la primera reunión.</p>
       </div>
-      <ul class="inst-dolor__lista">
-        {dolores.map((x) => (
-          <li>
-            <span class="inst-dolor__barra" aria-hidden="true">/</span>
+      {/* Pestañas: a la izquierda la situación, a la derecha su solución con los servicios enlazados.
+          Todo el contenido está en el HTML (los paneles ocultos también los lee Google). */}
+      <div class="inst-tabs" data-tabs>
+        <div class="inst-tabs__lista" role="tablist" aria-label="Situaciones">
+          {dolores.map((x, i) => (
+            <button type="button" role="tab" id={`tab-d${i}`} aria-controls={`pan-d${i}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1}>
+              <span aria-hidden="true">/</span>{x.t}
+            </button>
+          ))}
+        </div>
+        {dolores.map((x, i) => (
+          <div class="inst-tabs__panel" role="tabpanel" id={`pan-d${i}`} aria-labelledby={`tab-d${i}`} hidden={i !== 0}>
+            <span class="inst-tabs__barra" aria-hidden="true">/</span>
             <h3>{x.t}</h3>
             <p>{x.d}</p>
-            <div class="inst-dolor__sol">
-              <a class="inst-dolor__area" href={u(x.h)}><span>La solución:</span> {x.a}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
-              <ul>{x.s.map(([t, h]) => <li><a href={u(h)}>{t}</a></li>)}</ul>
-            </div>
-          </li>
+            <a class="inst-tabs__area" href={u(x.h)}><span>La solución:</span> {x.a}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+            <ul>{x.s.map(([t, h]) => <li><a href={u(h)}>{t}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></li>)}</ul>
+          </div>
         ))}
-      </ul>
+      </div>
       <div class="inst-dolor__cierre">
         <p>Y todo con nosotros, sin terceros.</p>
         <div class="inst-acciones">
@@ -316,6 +323,31 @@ const logos = [
   dialogo?.addEventListener('click', (ev) => { if (ev.target === dialogo) cerrar(); });
   dialogo?.addEventListener('close', () => completo?.pause());
 
+  // Pestañas de situaciones (teclado: flechas, Inicio y Fin)
+  document.querySelectorAll<HTMLElement>('[data-tabs]').forEach((caja) => {
+    const tabs = [...caja.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+    const activa = (t: HTMLButtonElement, foco = false) => {
+      tabs.forEach((b) => {
+        const si = b === t;
+        b.setAttribute('aria-selected', String(si)); b.tabIndex = si ? 0 : -1;
+        const p = document.getElementById(b.getAttribute('aria-controls')!);
+        if (p) p.hidden = !si;
+      });
+      if (foco) t.focus();
+      t.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => activa(t));
+      t.addEventListener('keydown', (e) => {
+        const k = e.key; let n = -1;
+        if (k === 'ArrowDown' || k === 'ArrowRight') n = (i + 1) % tabs.length;
+        if (k === 'ArrowUp' || k === 'ArrowLeft') n = (i - 1 + tabs.length) % tabs.length;
+        if (k === 'Home') n = 0; if (k === 'End') n = tabs.length - 1;
+        if (n >= 0) { e.preventDefault(); activa(tabs[n], true); }
+      });
+    });
+  });
+
   // Iconos geométricos: se animan al entrar en pantalla
   const geos = document.querySelectorAll('.geo');
   const ioGeo = new IntersectionObserver((es) => es.forEach((e) => { e.target.classList.toggle('visto', e.isIntersecting); }), { threshold: 0.3 });
@@ -469,16 +501,17 @@ const logos = [
   @keyframes inst-respira { from { opacity: 1; } to { opacity: 0.82; } }
   /* Fichas alrededor del cristal */
   .inst-hero__fichas { position: absolute; inset: 0; z-index: 2; }
-  .inst-hero__fichas li { left: calc(var(--cx) + var(--rx) * var(--x)); top: calc(var(--cy) + var(--ry) * var(--y)); translate: -50% -50%; }
-  /* Ocho fichas repartidas cada 45° alrededor del cristal */
-  .inst-hero__fichas .h2f { --x: 0.92; --y: -0.38; }
-  .inst-hero__fichas .h4f { --x: 0.92; --y: 0.38; }
-  .inst-hero__fichas .h8f { --x: 0.38; --y: 0.92; }
-  .inst-hero__fichas .h7f { --x: -0.38; --y: 0.92; }
-  .inst-hero__fichas .h3f { --x: -0.92; --y: 0.38; }
-  .inst-hero__fichas .h1f { --x: -0.92; --y: -0.38; }
-  .inst-hero__fichas .h6f { --x: -0.38; --y: -0.92; }
-  .inst-hero__fichas .h5f { --x: 0.38; --y: -0.92; }
+  .inst-hero__fichas li { left: var(--l); top: var(--t); }
+  /* Ocho fichas en cascada a la izquierda de la bombilla (como las fichas de interfaz de la referencia):
+     las de arriba pegadas al borde para no pisar el isotipo y las de abajo escalonadas junto a la mano */
+  .inst-hero__fichas .h5f { --l: -2%; --t: 10%; }
+  .inst-hero__fichas .h6f { --l: -4%; --t: 19%; }
+  .inst-hero__fichas .h1f { --l: -6%; --t: 28%; }
+  .inst-hero__fichas .h2f { --l: -4%; --t: 37%; }
+  .inst-hero__fichas .h4f { --l: -1%; --t: 46%; }
+  .inst-hero__fichas .h8f { --l: 3%; --t: 55%; }
+  .inst-hero__fichas .h7f { --l: 7%; --t: 64%; }
+  .inst-hero__fichas .h3f { --l: 11%; --t: 73%; }
   .inst-hero__fichas a { display: contents; color: inherit; }
   .inst-hero__fichas .h3f { cursor: pointer; transition: box-shadow 0.25s; }
   .inst-hero__fichas .h3f:hover { box-shadow: 0 0 0 2px #1A73E8, 0 10px 30px -12px rgb(15 27 45 / 0.35); }
@@ -516,19 +549,36 @@ const logos = [
 
   /* PROBLEMA */
   .inst-dolor { padding-block: var(--sp); background: var(--color-gris); }
-  .inst-dolor__lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 1.2vw, 20px); margin-top: var(--sp-t); }
-  .inst-dolor__lista > li { display: flex; flex-direction: column; padding: clamp(24px, 2.4vw, 40px); background: #fff; }
-  .inst-dolor__barra { font-size: clamp(2.25rem, 1.8rem + 1.6vw, 3.5rem); font-weight: 500; line-height: 0.9; color: #1A73E8; }
-  .inst-dolor__lista h3 { margin-top: 18px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; line-height: 1.25; }
-  .inst-dolor__lista p { margin-top: 10px; margin-bottom: 24px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
-  .inst-dolor__sol { margin-top: auto; padding-top: 18px; border-top: 1px solid rgb(55 113 203 / 0.45); }
-  .inst-dolor__area { display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-sm); font-weight: 600; color: #1A73E8; }
-  .inst-dolor__area span { font-weight: 400; color: var(--color-tinta-2); }
-  .inst-dolor__area svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
-  .inst-dolor__area:hover svg { translate: 4px 0; }
-  .inst-dolor__sol ul { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 12px; }
-  .inst-dolor__sol ul a { font-size: 14px; color: var(--color-tinta-2); text-decoration: underline; text-decoration-color: #cfd4da; text-underline-offset: 3px; transition: color 0.2s, text-decoration-color 0.2s; }
-  .inst-dolor__sol ul a:hover { color: var(--color-tinta); text-decoration-color: currentColor; }
+  /* Pestañas de situaciones */
+  .inst-tabs { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 4vw, 72px); margin-top: var(--sp-t); align-items: start; }
+  .inst-tabs__lista { display: grid; }
+  .inst-tabs__lista button { display: flex; align-items: baseline; gap: 14px; padding: clamp(14px, 1.3vw, 20px) 0; border-bottom: 1px solid rgb(55 113 203 / 0.3); text-align: left; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; color: var(--color-tinta-2); transition: color 0.25s, padding-left 0.25s; cursor: pointer; }
+  .inst-tabs__lista button span { color: rgb(55 113 203 / 0.45); transition: color 0.25s; }
+  .inst-tabs__lista button:hover { color: var(--color-tinta); }
+  .inst-tabs__lista button[aria-selected='true'] { color: var(--color-azul); padding-left: 8px; }
+  .inst-tabs__lista button[aria-selected='true'] span { color: var(--color-azul); }
+  .inst-tabs__lista button:focus-visible { outline: 2px solid var(--color-azul); outline-offset: 2px; }
+  .inst-tabs__panel { padding: clamp(28px, 3.4vw, 56px); background: #fff; animation: inst-panel 0.45s cubic-bezier(.2, .7, .2, 1); }
+  .inst-tabs__barra { display: block; font-size: clamp(3rem, 2.4rem + 2.4vw, 5rem); font-weight: 500; line-height: 0.85; color: var(--color-azul); }
+  .inst-tabs__panel h3 { margin-top: 20px; font-size: var(--t-entr); font-weight: 500; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+  .inst-tabs__panel > p { margin-top: 12px; font-size: var(--t-lead); line-height: 1.55; color: var(--color-tinta-2); max-width: 40ch; }
+  .inst-tabs__area { display: inline-flex; align-items: center; gap: 8px; margin-top: clamp(24px, 2.4vw, 36px); font-size: var(--t-sm); font-weight: 600; color: var(--color-azul); }
+  .inst-tabs__area span { font-weight: 400; color: var(--color-tinta-2); }
+  .inst-tabs__area svg, .inst-tabs__panel ul svg { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
+  .inst-tabs__area:hover svg, .inst-tabs__panel ul a:hover svg { translate: 4px 0; }
+  .inst-tabs__panel ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; margin-top: 14px; border-top: 1px solid rgb(55 113 203 / 0.3); }
+  .inst-tabs__panel ul a { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 13px 0; border-bottom: 1px solid rgb(55 113 203 / 0.3); font-size: var(--t-sm); color: var(--color-tinta); transition: color 0.2s; }
+  .inst-tabs__panel ul a:hover { color: var(--color-azul); }
+  @keyframes inst-panel { from { opacity: 0; translate: 0 10px; } }
+  @media (prefers-reduced-motion: reduce) { .inst-tabs__panel { animation: none; } }
+  @media (max-width: 1023px) {
+    .inst-tabs { grid-template-columns: 1fr; }
+    .inst-tabs__lista { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin-inline: calc(var(--margen) * -1); padding-inline: var(--margen); }
+    .inst-tabs__lista button { flex: none; padding: 10px 16px; border: 1px solid rgb(55 113 203 / 0.35); border-radius: 999px; font-size: 15px; background: #fff; }
+    .inst-tabs__lista button[aria-selected='true'] { padding-left: 16px; background: var(--color-azul); border-color: var(--color-azul); color: #fff; }
+    .inst-tabs__lista button[aria-selected='true'] span { color: #fff; }
+  }
+  @media (max-width: 640px) { .inst-tabs__panel ul { grid-template-columns: 1fr; } }
   .inst-dolor__cierre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; margin-top: var(--sp-t); padding-top: var(--sp-t); border-top: 1px solid var(--color-linea, #dcdfe5); }
   .inst-dolor__cierre > p { font-size: var(--t-entr); line-height: 1.4; font-weight: 500; letter-spacing: -0.01em; }
   .inst-dolor__cierre .inst-acciones { color: var(--color-tinta-2); }
@@ -591,8 +641,7 @@ const logos = [
 
   @media (max-width: 1023px) {
     .inst-cab { grid-template-columns: 1fr; align-items: start; }
-    .inst-dolor__lista { grid-template-columns: 1fr 1fr; }
-    .inst-porque__lista { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .inst-porque__lista { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .inst-ia__foto { aspect-ratio: 4 / 3; }
     .inst-ia__foto > img { object-position: 78% 30%; }
     .inst-ia__foto::after { display: none; }
@@ -601,8 +650,7 @@ const logos = [
     .inst-ia__txt { position: static; transform: none; max-width: none; padding: clamp(24px, 4vw, 48px); background: #fff; }
   }
   @media (max-width: 640px) {
-    .inst-dolor__lista { grid-template-columns: 1fr; }
-    .inst-porque__lista { grid-template-columns: 1fr 1fr; }
+      .inst-porque__lista { grid-template-columns: 1fr 1fr; }
     .inst-ia__foto { aspect-ratio: 4 / 5; }
     .inst-ia__barra { left: 6%; top: 24%; height: 52%; }
     .inst-ia__fichas .f1, .inst-ia__fichas .f4 { display: none; }
