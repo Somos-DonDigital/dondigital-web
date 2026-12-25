@@ -167,17 +167,33 @@ const logos = [
 
 
 
-  {/* DPD: banner azul con el servicio de Delegado de Protección de Datos */}
-  <section class="inst-dpd" aria-labelledby="t-dpd">
+  {/* DPD: la sección que mejor convertía en la web anterior — texto a la izquierda y tarjeta de precio a la derecha.
+      Siempre «desde 475 € al año»; nunca «precio cerrado». */}
+  <section class="inst-dpd" id="dpo" aria-labelledby="t-dpd">
     <div class="wrap inst-dpd__rejilla">
-      <img src={`${B}img/marca-esquema-aepd-dpd.webp`} width="296" height="296" alt="Marca del Esquema de Certificación de Delegados de Protección de Datos de la AEPD" loading="lazy" class="inst-dpd__sello" />
       <div class="inst-dpd__txt">
-        <h2 id="t-dpd">Delegado de Protección de Datos, desde 475 € al año.</h2>
-        <p>Cumple el RGPD con un DPD certificado: nombramiento, documentación, formación para tu equipo y seguimiento cada dos meses.</p>
+        <h2 id="t-dpd" class="inst-h2">Contrata tu DPO y cumple con la protección de datos. <span>Desde 475 € al año.</span></h2>
+        <p>Si tratas datos de clientes, pacientes o alumnos, el RGPD te exige tenerlos protegidos y, en muchos sectores, nombrar un Delegado de Protección de Datos. Nos encargamos nosotros: un DPD certificado para tu empresa.</p>
+        <div class="inst-acciones">
+          <button class="btn btn--blanco" type="button" data-accion="presupuesto" data-servicio="Protección de datos (DPO)">Quiero contratar un DPO</button>
+          <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+        </div>
       </div>
-      <div class="inst-acciones inst-dpd__cta">
-        <a class="btn btn--blanco" href={u('/delegado-proteccion-datos/')}>Ver el servicio</a>
-        <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+      <div class="inst-dpd__precio">
+        <div class="inst-dpd__top">
+          <div>
+            <span class="inst-dpd__desde">Desde</span>
+            <p class="inst-dpd__num"><b>475 €</b><span>/año</span></p>
+            <span class="inst-dpd__iva">Sin IVA: facturamos desde Ceuta.</span>
+          </div>
+          <img src={`${B}img/marca-esquema-aepd-dpd-blanca.webp`} width="592" height="592" alt="Marca del Esquema de Certificación AEPD-DPD" loading="lazy" decoding="async" />
+        </div>
+        <ul>
+          {['Nombramiento de un Delegado de Protección de Datos certificado (Esquema AEPD-DPD) ante la AEPD', 'Toda la documentación de protección de datos para tu negocio físico y tu web', 'Una formación al inicio para explicarte el servicio', 'Notas informativas cada dos meses', 'Marca del Esquema AEPD-DPD para tu negocio y tu web'].map((t) => (
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" /></svg><span>{t}</span></li>
+          ))}
+        </ul>
+        <a class="inst-dpd__mas" href={u('/delegado-proteccion-datos/')}>Ver el servicio completo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
       </div>
     </div>
   </section>
@@ -485,15 +501,27 @@ const logos = [
   .inst-dolor__cierre .inst-acciones { color: var(--color-tinta-2); }
 
   /* DPD */
-  .inst-dpd { padding-block: clamp(40px, 4.4vw, 72px); background: var(--color-azul); color: #fff; }
-  .inst-dpd__rejilla { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(24px, 3vw, 56px); }
-  .inst-dpd__sello { width: clamp(96px, 8.4vw, 136px); height: auto; }
-  .inst-dpd__txt h2 { font-size: var(--t-entr); font-weight: 500; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
-  .inst-dpd__txt p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: rgb(255 255 255 / 0.85); max-width: 62ch; }
-  .inst-dpd__cta { color: rgb(255 255 255 / 0.85); }
-  .inst-dpd__cta a:not(.btn) { color: #fff; }
-  @media (max-width: 1023px) { .inst-dpd__rejilla { grid-template-columns: auto minmax(0, 1fr); } .inst-dpd__cta { grid-column: 1 / -1; } }
-  @media (max-width: 640px) { .inst-dpd__rejilla { grid-template-columns: 1fr; } }
+  .inst-dpd { padding-block: var(--sp); background: var(--color-azul); color: #fff; }
+  .inst-dpd__rejilla { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(32px, 5.5vw, 96px); align-items: center; }
+  .inst-dpd__txt .inst-h2 { color: #fff; text-wrap: balance; }
+  .inst-dpd__txt .inst-h2 span { opacity: 0.75; }
+  .inst-dpd__txt > p { margin-top: 20px; font-size: var(--t-lead); line-height: 1.5; color: rgb(255 255 255 / 0.9); max-width: 34em; }
+  .inst-dpd__txt .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: rgb(255 255 255 / 0.85); }
+  .inst-dpd__txt .inst-acciones a { color: #fff; font-weight: 600; }
+  .inst-dpd__precio { display: grid; gap: 20px; padding: clamp(26px, 2.8vw, 44px); background: #fff; color: var(--color-tinta); }
+  .inst-dpd__top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding-bottom: 18px; border-bottom: 1px solid rgb(55 113 203 / 0.45); }
+  .inst-dpd__top img { flex: none; width: clamp(80px, 7vw, 112px); height: auto; padding: 8px; background: var(--color-azul); box-sizing: content-box; }
+  .inst-dpd__desde, .inst-dpd__iva { font-size: 14px; color: var(--color-tinta-2); }
+  .inst-dpd__num { display: flex; align-items: baseline; gap: 6px; margin: 2px 0 6px; color: var(--color-azul); }
+  .inst-dpd__num b { font-size: clamp(44px, 4.4vw, 64px); font-weight: 400; line-height: 1; letter-spacing: -0.02em; }
+  .inst-dpd__num span { font-size: var(--t-lead); }
+  .inst-dpd__precio ul { display: grid; gap: 10px; }
+  .inst-dpd__precio li { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 10px; font-size: 15px; line-height: 1.45; color: var(--color-tinta-2); }
+  .inst-dpd__precio li svg { width: 18px; height: 18px; margin-top: 2px; fill: none; stroke: var(--color-azul); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .inst-dpd__mas { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 600; color: var(--color-azul); }
+  .inst-dpd__mas svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
+  .inst-dpd__mas:hover svg { translate: 4px 0; }
+  @media (max-width: 1023px) { .inst-dpd__rejilla { grid-template-columns: 1fr; } }
 
   /* TECNOLOGÍA */
   .inst-tec { padding-block: 0 var(--sp); }
