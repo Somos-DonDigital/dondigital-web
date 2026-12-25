@@ -157,7 +157,6 @@ const logos = [
         {dolores.map((x) => (
           <li>
             <div class="inst-sit__cab">
-              <span class="inst-sit__ico" aria-hidden="true"><svg viewBox="0 0 24 24" set:html={ICO[x.i]} /></span>
               <h3><span aria-hidden="true">/</span>{x.t}</h3>
             </div>
             <div class="inst-sit__txt">
@@ -703,7 +702,6 @@ const logos = [
   .inst-sit__ico { flex: none; display: grid; place-items: center; width: 44px; height: 44px; background: #1A73E8; transition: background 0.3s; }
   .inst-sit__ico svg { width: 22px; height: 22px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .inst-sit > li:hover .inst-sit__ico { background: var(--color-azul); }
-  .inst-sit__cab h3 { padding-top: 6px; }
   .inst-sit__res { display: flex; gap: 8px; margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--color-tinta); font-weight: 500; max-width: 40ch; }
   .inst-sit__res svg { flex: none; width: 16px; height: 16px; margin-top: 2px; fill: none; stroke: #1A73E8; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (max-width: 1023px) { .inst-sit__cab { grid-column: 1 / -1; } }
