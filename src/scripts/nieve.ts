@@ -6,6 +6,8 @@
  * las secciones que están en pantalla.
  */
 export function iniciarNieve(selector: string) {
+  // Modo «fija»: un único lienzo fijo a pantalla completa detrás del contenido (mucho más ligero que uno por sección)
+  if (selector === 'fija') return nieveFija();
   const hoy = new Date();
   const mes = hoy.getMonth();
   const enFechas = mes === 11 || (mes === 0 && hoy.getDate() <= 7);
@@ -71,6 +73,38 @@ export function iniciarNieve(selector: string) {
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
         ctx.fillStyle = `rgba(${c.color},${(p.a * k).toFixed(3)})`;
         ctx.fill();
+      }
+    }
+    requestAnimationFrame(pinta);
+  };
+  requestAnimationFrame(pinta);
+}
+
+function nieveFija() {
+  const hoy = new Date();
+  const mes = hoy.getMonth();
+  if (!(mes === 11 || (mes === 0 && hoy.getDate() <= 7)) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const cv = document.createElement('canvas');
+  cv.className = 'nieve-fija';
+  cv.setAttribute('aria-hidden', 'true');
+  document.body.prepend(cv);
+  const ctx = cv.getContext('2d')!;
+  const dpr = Math.min(devicePixelRatio || 1, 1.5);
+  let an = 0, al = 0;
+  type Copo = { x: number; y: number; r: number; v: number; d: number; a: number };
+  let copos: Copo[] = [];
+  const nuevo = (y?: number): Copo => ({ x: Math.random() * an, y: y ?? Math.random() * al, r: 0.6 + Math.random() * 1.1, v: 0.18 + Math.random() * 0.42, d: Math.random() * Math.PI * 2, a: 0.35 + Math.random() * 0.65 });
+  const medir = () => { an = innerWidth; al = innerHeight; cv.width = an * dpr; cv.height = al * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); copos = Array.from({ length: Math.round(Math.min(110, (an * al) / 12000)) }, () => nuevo()); };
+  medir();
+  addEventListener('resize', medir);
+  const pinta = () => {
+    if (!document.hidden) {
+      ctx.clearRect(0, 0, an, al);
+      for (const p of copos) {
+        p.y += p.v; p.d += 0.008; p.x += Math.sin(p.d) * 0.25;
+        if (p.y > al + 3) Object.assign(p, nuevo(-3));
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(55,113,203,${(p.a * 0.32).toFixed(3)})`; ctx.fill();
       }
     }
     requestAnimationFrame(pinta);

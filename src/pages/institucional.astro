@@ -391,88 +391,23 @@ const logos = [
   }
 
 
-  // Apertura del vídeo al hacer scroll: --p va de 0 (ancho de la página) a 1 (de borde a borde)
+  // Apertura del vídeo y pintado del titular, sincronizados con el desplazamiento suave (GSAP ScrollTrigger + Lenis,
+  // como en la web del puerto). Antes iban con un oyente de scroll propio que llegaba un fotograma tarde y hacía temblar el borde.
   const abre = document.querySelector<HTMLElement>('[data-abre]');
-  if (abre && !quieto) {
-    let pend = false;
-    const calc = () => {
-      pend = false;
-      // 0 arriba del todo; 1 cuando el vídeo llega casi al borde superior de la pantalla
-      const tope = abre.getBoundingClientRect().top + scrollY - innerHeight * 0.1;
-      const x = Math.min(1, Math.max(0, scrollY / Math.max(1, tope)));
-      const p = 1 - Math.pow(1 - x, 2);
-      abre.style.setProperty('--p', p.toFixed(4));
-    };
-    calc();
-    addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(calc); } }, { passive: true });
-    addEventListener('resize', calc);
-  }
-
-  const dialogo = document.querySelector<HTMLDialogElement>('[data-video-dialogo]');
-  const completo = dialogo?.querySelector('video');
-  document.querySelector('[data-abre-video]')?.addEventListener('click', () => { dialogo?.showModal(); video?.pause(); completo?.play().catch(() => {}); });
-  const cerrar = () => { completo?.pause(); dialogo?.close(); video?.play().catch(() => {}); };
-  document.querySelector('[data-cierra-video]')?.addEventListener('click', cerrar);
-  dialogo?.addEventListener('click', (ev) => { if (ev.target === dialogo) cerrar(); });
-  dialogo?.addEventListener('close', () => completo?.pause());
-
-  // Panel de IA: se abre con un recorte ligado al scroll (efecto «recorte» de la web del puerto)
-  const recorte = null as HTMLElement | null;
-  if (recorte && !quieto) {
-    Promise.all([import('gsap'), import('gsap/ScrollTrigger')]).then(([{ gsap }, { ScrollTrigger }]) => {
-      gsap.registerPlugin(ScrollTrigger);
-      gsap.fromTo(recorte, { clipPath: 'inset(7% 6% 7% 6%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none',
-        scrollTrigger: { trigger: recorte, start: 'top 95%', end: 'top 25%', scrub: 0.6 } });
-      const foto = recorte.querySelector('.inst-chat');
-      if (foto) gsap.fromTo(foto, { scale: 1.06 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: recorte, start: 'top 95%', end: 'top 25%', scrub: 0.6 } });
-    });
-  }
-
-  // Carruseles del móvil: un punto por tarjeta que lleva a ella; el activo sigue al scroll (guía «carousel» de Modern Web Guidance)
-  document.querySelectorAll<HTMLElement>('[data-carrusel]').forEach((pista) => {
-    const items = [...pista.children] as HTMLElement[];
-    const nav = document.createElement('nav');
-    nav.className = 'inst-puntos';
-    nav.setAttribute('aria-label', `Elegir tarjeta: ${pista.getAttribute('aria-label') || ''}`);
-    const botones = items.map((it, i) => {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.setAttribute('aria-label', `Ir a la tarjeta ${i + 1} de ${items.length}`);
-      b.addEventListener('click', () => { marcar(i); pista.scrollTo({ left: it.offsetLeft - pista.offsetLeft - parseFloat(getComputedStyle(pista).paddingLeft), behavior: quieto ? 'auto' : 'smooth' }); });
-      nav.append(b); return b;
-    });
-    pista.insertAdjacentElement('afterend', nav);
-    let actual = -1, pend = false;
-    const marcar = (i: number) => { if (i === actual) return; actual = i; botones.forEach((b, k) => b.setAttribute('aria-current', String(k === i))); };
-    const calc = () => { pend = false; const x = pista.scrollLeft; let mejor = 0, d = Infinity; items.forEach((it, i) => { const dd = Math.abs(it.offsetLeft - pista.offsetLeft - parseFloat(getComputedStyle(pista).paddingLeft) - x); if (dd < d) { d = dd; mejor = i; } }); marcar(mejor); };
-    pista.addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(calc); } }, { passive: true });
-    marcar(0);
-  });
-
-  // Asistente de ejemplo: los mensajes aparecen uno tras otro al llegar a la sección
-  const chat = document.querySelector('[data-chat]');
-  if (chat) new IntersectionObserver(([e], o) => { if (e.isIntersecting) { chat.classList.add('visto'); o.disconnect(); } }, { threshold: 0.4 }).observe(chat);
-
-  // Titular del hero: las palabras pasan de gris a negro según bajas (con «reducir movimiento», ya pintado)
   const pinta = document.querySelector<HTMLElement>('[data-pinta]');
-  if (pinta) {
-    const ws = [...pinta.querySelectorAll<HTMLElement>('.pw')];
-    if (quieto) pinta.classList.add('pintado');
-    else {
-      let pend = false, ultimo = -1;
-      const pintar = () => {
-        pend = false;
-        // Termina de pintarse antes de que la última línea se esconda bajo la cabecera; las primeras palabras salen ya pintadas
-        const fin = Math.max(140, pinta.getBoundingClientRect().bottom + scrollY - 140);
-        const t = Math.min(1, Math.max(0, scrollY / fin));
-        const n = Math.round(4 + t * (ws.length - 4));
-        if (n === ultimo) return; ultimo = n;
-        ws.forEach((w, k) => w.classList.toggle('on', k < n));
-      };
-      pintar();
-      addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(pintar); } }, { passive: true });
+  const ws = pinta ? [...pinta.querySelectorAll<HTMLElement>('.pw')] : [];
+  if (quieto) { pinta?.classList.add('pintado'); abre?.style.setProperty('--p', '1'); }
+  else Promise.all([import('gsap'), import('gsap/ScrollTrigger')]).then(([{ gsap }, { ScrollTrigger }]) => {
+    gsap.registerPlugin(ScrollTrigger);
+    if (abre) gsap.fromTo(abre, { '--p': 0 }, { '--p': 1, ease: 'power1.out',
+      scrollTrigger: { start: 0, end: () => abre.getBoundingClientRect().top + scrollY - innerHeight * 0.1, scrub: true, invalidateOnRefresh: true } });
+    if (pinta && ws.length) {
+      let ultimo = -1;
+      const pintar = (t: number) => { const n = Math.round(4 + t * (ws.length - 4)); if (n === ultimo) return; ultimo = n; ws.forEach((w, k) => w.classList.toggle('on', k < n)); };
+      pintar(0);
+      ScrollTrigger.create({ start: 0, end: () => Math.max(140, pinta.getBoundingClientRect().bottom + scrollY - 140), invalidateOnRefresh: true, onUpdate: (st) => pintar(st.progress) });
     }
-  }
+  });
 
   // Pestañas del hero: clic o flechas; el vídeo del puerto se pausa al cambiar
   const tabs = document.querySelector<HTMLElement>('[data-tabs]');
@@ -517,7 +452,7 @@ const logos = [
   geos.forEach((g) => ioGeo.observe(g));
 
   // Nieve de temporada en toda la página, detrás del contenido de cada sección y del pie
-  iniciarNieve('.inst > section, footer[data-pie]');
+  iniciarNieve('fija');
 
 </script>
 
@@ -530,15 +465,14 @@ const logos = [
   .inst-acciones a { font-weight: 600; }
 
   /* Toda la página sobre gris, como los documentos de DonDigital (mandato SEPA): sin alternar blanco y gris */
-  .inst { background: var(--color-gris); }
 
   /* HERO: frase grande arriba y el vídeo debajo, que se abre de borde a borde al hacer scroll.
      --p (0 → 1) lo pone el script; el recorte lateral empieza en el margen de la página (--lado). */
   .inst-hero { padding-top: clamp(128px, 11vw, 176px); }
   .inst-hero__frase { max-width: 38ch; font-size: clamp(2rem, 1.1rem + 3.2vw, 4.75rem); font-weight: 400; line-height: 1.08; letter-spacing: -0.035em; color: var(--color-tinta); text-wrap: pretty; }
   .inst-hero__frase b { font-weight: 600; }
-  .inst-hero__media { --p: 0; --q: calc(1 - var(--p)); position: relative; margin-top: clamp(36px, 3.6vw, 60px); height: clamp(460px, 88svh, 940px); overflow: hidden; background: #0b1c3a; clip-path: inset(0 calc(var(--q) * var(--lado)) 0 calc(var(--q) * var(--lado))); }
-  .inst-hero__media video, .inst-hero__panel > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; scale: calc(1.12 - 0.12 * var(--p)); }
+  .inst-hero__media { will-change: clip-path; --p: 0; --q: calc(1 - var(--p)); position: relative; margin-top: clamp(36px, 3.6vw, 60px); height: clamp(460px, 88svh, 940px); overflow: hidden; background: #0b1c3a; clip-path: inset(0 calc(var(--q) * var(--lado)) 0 calc(var(--q) * var(--lado))); }
+  .inst-hero__media video, .inst-hero__panel > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1.12 - 0.12 * var(--p))); will-change: transform; }
   .inst-hero__panel { position: absolute; inset: 0; }
   .inst-hero__panel[hidden] { display: none; }
   @media (prefers-reduced-motion: no-preference) { .inst-hero__panel:not([hidden]) { animation: inst-funde 0.6s ease both; } }
@@ -957,4 +891,8 @@ const logos = [
     .inst-faq__lista details::details-content { transition: block-size 0.3s ease-in-out, content-visibility 0.3s allow-discrete; }
   }
   @media (max-width: 1023px) { .inst-faq__rejilla { grid-template-columns: 1fr; } .inst-faq__cab { position: static; } }
+  /* Nieve fija: un solo lienzo detrás de toda la página; la página deja ver el fondo gris del body */
+  :global(body:has(.inst)) { background: var(--color-gris); }
+  .inst { background: transparent; position: relative; z-index: 1; }
+  :global(canvas.nieve-fija) { position: fixed; inset: 0; z-index: 0; width: 100vw; height: 100vh; pointer-events: none; }
 </style>
