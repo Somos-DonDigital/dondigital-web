@@ -529,8 +529,10 @@ const logos = [
     };
     envolver(pinta, false);
     const lineas: HTMLElement[][] = [];
-    let top: number | null = null;
-    palabras.forEach((w) => { if (top === null || Math.abs(w.offsetTop - top) > 4) { lineas.push([]); top = w.offsetTop; } lineas[lineas.length - 1].push(w); });
+    // Cambio de línea cuando el centro de la palabra baja más de media altura de letra respecto a la anterior
+    const umbral = parseFloat(getComputedStyle(pinta).fontSize) * 0.5;
+    let prev: number | null = null;
+    palabras.forEach((w) => { const r = w.getBoundingClientRect(); const c = (r.top + r.bottom) / 2; if (prev === null || c - prev > umbral) lineas.push([]); prev = c; lineas[lineas.length - 1].push(w); });
     pinta.innerHTML = '';
     lineas.forEach((ws, i) => {
       const ln = document.createElement('span'); ln.className = 'ln';
