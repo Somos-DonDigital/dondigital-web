@@ -39,6 +39,11 @@ const metodo = [
 /** Caso destacado: Puerto Deportivo de Benalmádena (fotos del reportaje de DonDigital en public/img/proyectos/puerto-benalmadena) */
 const puerto = (n: string) => `${B}img/proyectos/puerto-benalmadena/${n}`;
 const videoPuerto = `${B}video/puerto-benalmadena/`;
+/** Cinta de trabajos (fotos propias) */
+const galeria = [
+  ['greennap-packaging', 'Greennap', 'Packaging'], ['rentmacon', 'Rentmacon', 'Marca y rotulación'], ['antimalwares-web', 'Antimalwares', 'Web'],
+  ['dialectia-identidad', 'Dialectia', 'Identidad visual'], ['greennap-tienda', 'Greennap', 'Tienda online'], ['obimasa', 'Obimasa', 'Fotografía'], ['greennap-valla', 'Greennap', 'Publicidad exterior'],
+] as const;
 /** Fotos de trabajos alojadas en la propia web (1200 y 2400 px) */
 const trabajo = (n: string, w = 2400) => `${B}img/proyectos/trabajos/${n}-${w}.webp`;
 const trabajoSet = (n: string) => `${trabajo(n, 1200)} 1200w, ${trabajo(n, 2400)} 2400w`;
@@ -236,37 +241,46 @@ const logos = [
   {/* DPD: la sección que mejor convertía en la web anterior — texto a la izquierda y tarjeta de precio a la derecha.
       Siempre «desde 475 € al año»; nunca «precio cerrado». */}
   <section class="inst-dpd" id="dpo" aria-labelledby="t-dpd">
-    <div class="wrap"><div class="inst-dpd__rejilla" data-r>
+    <div class="wrap inst-dpd__rejilla" data-r>
       <div class="inst-dpd__txt">
-        <h2 id="t-dpd" class="inst-h2">Contrata tu DPO y cumple con la protección de datos. <span>Desde 475 € al año.</span></h2>
+        <h2 id="t-dpd" class="inst-h2">Contrata tu DPO y cumple con la protección de datos.</h2>
         <p>Si tratas datos de clientes, pacientes o alumnos, el RGPD te exige tenerlos protegidos y, en muchos sectores, nombrar un Delegado de Protección de Datos. Nos encargamos nosotros: un DPD certificado para tu empresa.</p>
-        <div class="inst-acciones">
-          <button class="btn btn--blanco" type="button" data-accion="presupuesto" data-servicio="Protección de datos (DPO)">Quiero contratar un DPO</button>
-          <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
-        </div>
-      </div>
-      <div class="inst-dpd__precio">
-        <div class="inst-dpd__top">
-          <div>
-            <span class="inst-dpd__desde">Desde</span>
-            <p class="inst-dpd__num"><b>475 €</b><span>/año</span></p>
-            <span class="inst-dpd__iva">Sin IVA: facturamos desde Ceuta.</span>
-          </div>
-          <img src={`${B}img/marca-esquema-aepd-dpd-azul.webp`} width="592" height="592" alt="Marca del Esquema de Certificación AEPD-DPD" loading="lazy" decoding="async" />
-        </div>
         <ul>
-          {['Nombramiento de un Delegado de Protección de Datos certificado (Esquema AEPD-DPD) ante la AEPD', 'Toda la documentación de protección de datos para tu negocio físico y tu web', 'Una formación al inicio para explicarte el servicio', 'Notas informativas cada dos meses', 'Marca del Esquema AEPD-DPD para tu negocio y tu web'].map((t) => (
+          {['Nombramiento de un DPD certificado (Esquema AEPD-DPD) ante la AEPD', 'Toda la documentación para tu negocio físico y tu web', 'Una formación al inicio para explicarte el servicio', 'Notas informativas cada dos meses', 'Marca del Esquema AEPD-DPD para tu negocio y tu web'].map((t) => (
             <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" /></svg><span>{t}</span></li>
           ))}
         </ul>
+        <div class="inst-acciones">
+          <button class="btn btn--azul" type="button" data-accion="presupuesto" data-servicio="Protección de datos (DPO)">Quiero contratar un DPO</button>
+          <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+        </div>
+      </div>
+      <div class="inst-dpd__sello">
+        <img src={`${B}img/marca-esquema-aepd-dpd-azul.webp`} width="592" height="592" alt="Marca del Esquema de Certificación AEPD-DPD" loading="lazy" decoding="async" />
+        <p class="inst-dpd__num"><span>Desde</span><b>475 €</b><span>al año, sin IVA</span></p>
         <a class="inst-dpd__mas" href={u('/delegado-proteccion-datos/')}>Ver el servicio completo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
       </div>
-    </div></div>
+    </div>
   </section>
 
 
   <section class="sec" id="opiniones" aria-label="Opiniones de clientes">
     <div class="wrap"><Opiniones /></div>
+  </section>
+
+  {/* TRABAJOS: cinta de imágenes reales de proyectos, a sangre (da vida sin cajas ni texto) */}
+  <section class="inst-galeria" aria-label="Trabajos de DonDigital">
+    <div class="inst-galeria__cinta">
+      <div class="inst-galeria__pista">
+        {[0, 1].map((k) => (
+          <ul aria-hidden={k ? 'true' : undefined}>
+            {galeria.map(([f, n, t]) => (
+              <li><figure><img src={trabajo(f, 1200)} alt={k ? '' : `${n}: ${t}`} loading="lazy" decoding="async" width="1200" height="800" /><figcaption><b>{n}</b> {t}</figcaption></figure></li>
+            ))}
+          </ul>
+        ))}
+      </div>
+    </div>
   </section>
 
   {/* IA: sin fotos de banco. Un asistente de ejemplo hecho en HTML (conversación real de cómo funcionaría) con la «/» del isotipo */}
@@ -509,7 +523,7 @@ const logos = [
 
 <style>
   /* margen hasta la columna de contenido: lo que separa el texto del borde de la pantalla */
-  .inst { --t-entr: clamp(1.25rem, 1.1rem + 0.6vw, 1.625rem); --t-lead: clamp(1.0625rem, 1.0246rem + 0.162vw, 1.1875rem); --t-h3: clamp(1.25rem, 1.18rem + 0.3vw, 1.5rem); --t-sm: 16px; --ancho-txt: 60ch; --sp: clamp(56px, 6vw, 112px); --sp-t: clamp(32px, 3vw, 52px); --lado: max(var(--margen), calc((100vw - var(--ancho)) / 2 + var(--margen))); }
+  .inst { --t-entr: clamp(1.25rem, 1.1rem + 0.6vw, 1.625rem); --t-lead: clamp(1.0625rem, 1.0246rem + 0.162vw, 1.1875rem); --t-h3: clamp(1.25rem, 1.18rem + 0.3vw, 1.5rem); --t-sm: 16px; --ancho-txt: 60ch; --sp: clamp(56px, 5.6vw, 96px); --sp-t: clamp(32px, 3vw, 52px); --lado: max(var(--margen), calc((100vw - var(--ancho)) / 2 + var(--margen))); }
 
   .inst-h2 { color: var(--color-azul); font-size: clamp(1.875rem, 1.4577rem + 1.78vw, 3.125rem); line-height: 1.06; font-weight: 500; letter-spacing: -0.03em; max-width: 24ch; }
   .inst-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; font-size: var(--t-sm); }
@@ -696,27 +710,37 @@ const logos = [
   .inst-dolor__cierre > p { font-size: var(--t-entr); line-height: 1.4; font-weight: 500; letter-spacing: -0.01em; }
   .inst-dolor__cierre .inst-acciones { color: var(--color-tinta-2); }
 
-  /* DPD */
-  .inst-dpd { padding-block: var(--sp); color: #fff; }
-  .inst-dpd__rejilla { padding: clamp(32px, 5vw, 96px); background: var(--color-azul); display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(32px, 5.5vw, 96px); align-items: center; }
-  .inst-dpd__txt .inst-h2 { color: #fff; text-wrap: balance; }
-  .inst-dpd__txt .inst-h2 span { opacity: 0.75; }
-  .inst-dpd__txt > p { margin-top: 20px; font-size: var(--t-lead); line-height: 1.5; color: rgb(255 255 255 / 0.9); max-width: 34em; }
-  .inst-dpd__txt .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: rgb(255 255 255 / 0.85); }
-  .inst-dpd__txt .inst-acciones a { color: #fff; font-weight: 600; }
-  .inst-dpd__precio { display: grid; gap: 20px; padding: clamp(26px, 2.8vw, 44px); background: #fff; color: var(--color-tinta); }
-  .inst-dpd__top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding-bottom: 18px; border-bottom: 1px solid rgb(55 113 203 / 0.45); }
-  .inst-dpd__top img { flex: none; width: clamp(110px, 9.4vw, 150px); height: auto; }
-  .inst-dpd__desde, .inst-dpd__iva { font-size: 14px; color: var(--color-tinta-2); }
-  .inst-dpd__num { display: flex; align-items: baseline; gap: 6px; margin: 2px 0 6px; color: var(--color-azul); }
-  .inst-dpd__num b { font-size: clamp(44px, 4.4vw, 64px); font-weight: 400; line-height: 1; letter-spacing: -0.02em; }
-  .inst-dpd__num span { font-size: var(--t-lead); }
-  .inst-dpd__precio ul { display: grid; gap: 10px; }
-  .inst-dpd__precio li { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 10px; font-size: 15px; line-height: 1.45; color: var(--color-tinta-2); }
-  .inst-dpd__precio li svg { width: 18px; height: 18px; margin-top: 2px; fill: none; stroke: var(--color-azul); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  /* DPD: banda blanca a sangre, sin recuadros; sello grande y precio en azul */
+  .inst-dpd { padding-block: var(--sp); background: #fff; }
+  .inst-dpd__rejilla { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: clamp(32px, 6vw, 120px); align-items: center; }
+  .inst-dpd__txt .inst-h2 { text-wrap: balance; }
+  .inst-dpd__txt > p { margin-top: 20px; max-width: 54ch; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); }
+  .inst-dpd__txt ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; margin-top: clamp(22px, 2.2vw, 32px); padding-top: clamp(18px, 1.8vw, 24px); border-top: 1px solid rgb(55 113 203 / 0.3); }
+  .inst-dpd__txt li { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 10px; font-size: 15px; line-height: 1.45; color: var(--color-tinta-2); }
+  .inst-dpd__txt li svg { width: 18px; height: 18px; margin-top: 2px; fill: none; stroke: var(--color-azul); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .inst-dpd__txt .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: var(--color-tinta-2); }
+  .inst-dpd__sello { display: grid; justify-items: center; text-align: center; gap: 14px; }
+  .inst-dpd__sello img { width: clamp(180px, 18vw, 280px); height: auto; }
+  .inst-dpd__num { display: grid; justify-items: center; color: var(--color-azul); }
+  .inst-dpd__num span { font-size: var(--t-sm); color: var(--color-tinta-2); }
+  .inst-dpd__num b { font-size: clamp(3rem, 2rem + 3vw, 4.75rem); font-weight: 400; line-height: 1; letter-spacing: -0.03em; white-space: nowrap; }
   .inst-dpd__mas { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 600; color: var(--color-azul); }
   .inst-dpd__mas svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
   .inst-dpd__mas:hover svg { translate: 4px 0; }
+  @media (max-width: 640px) { .inst-dpd__txt ul { grid-template-columns: 1fr; } }
+
+  /* TRABAJOS: cinta a sangre */
+  .inst-galeria { padding-block: var(--sp) 0; }
+  .inst-galeria__cinta { overflow: hidden; }
+  .inst-galeria__pista { display: flex; width: max-content; animation: inst-marq 70s linear infinite; }
+  .inst-galeria__cinta:hover .inst-galeria__pista { animation-play-state: paused; }
+  .inst-galeria ul { display: flex; flex-shrink: 0; gap: clamp(10px, 1vw, 16px); padding-right: clamp(10px, 1vw, 16px); }
+  .inst-galeria figure { position: relative; height: clamp(240px, 26vw, 420px); aspect-ratio: 4 / 3; overflow: hidden; background: #fff; }
+  .inst-galeria img { width: 100%; height: 100%; object-fit: cover; transition: scale 0.8s cubic-bezier(.2, .7, .2, 1); }
+  .inst-galeria figure:hover img { scale: 1.04; }
+  .inst-galeria figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 18px 14px; background: linear-gradient(to top, rgb(4 14 34 / 0.65), transparent); color: rgb(255 255 255 / 0.85); font-size: 14px; }
+  .inst-galeria figcaption b { color: #fff; font-weight: 600; margin-right: 4px; }
+  @media (prefers-reduced-motion: reduce) { .inst-galeria__pista { animation: none; } .inst-galeria__cinta { overflow-x: auto; } }
   @media (max-width: 1023px) { .inst-dpd__rejilla { grid-template-columns: 1fr; } }
 
   /* TECNOLOGÍA */
@@ -760,13 +784,7 @@ const logos = [
   @media (max-width: 1023px) { .inst-fin__caja { grid-template-columns: 1fr; } }
 
   /* DPD en móvil: menos relleno, precio en una línea y sello más pequeño */
-  .inst-dpd__num b { white-space: nowrap; }
   @media (max-width: 640px) {
-    .inst-dpd__rejilla { padding: 28px 20px; }
-    .inst-dpd__precio { padding: 22px 18px; gap: 16px; }
-    .inst-dpd__top img { width: 92px; }
-    .inst-dpd__num b { font-size: 46px; }
-    .inst-dpd__precio li { font-size: 15px; }
     .inst-acciones { align-items: stretch; }
     .inst-acciones .btn { width: 100%; justify-content: center; }
     .inst-acciones > span { width: 100%; text-align: center; }
