@@ -167,6 +167,21 @@ const logos = [
 
 
 
+  {/* DPD: banner azul con el servicio de Delegado de Protección de Datos */}
+  <section class="inst-dpd" aria-labelledby="t-dpd">
+    <div class="wrap inst-dpd__rejilla">
+      <img src={`${B}img/marca-esquema-aepd-dpd.webp`} width="296" height="296" alt="Marca del Esquema de Certificación de Delegados de Protección de Datos de la AEPD" loading="lazy" class="inst-dpd__sello" />
+      <div class="inst-dpd__txt">
+        <h2 id="t-dpd">Delegado de Protección de Datos, desde 475 € al año.</h2>
+        <p>Cumple el RGPD con un DPD certificado: nombramiento, documentación, formación para tu equipo y seguimiento cada dos meses.</p>
+      </div>
+      <div class="inst-acciones inst-dpd__cta">
+        <a class="btn btn--blanco" href={u('/delegado-proteccion-datos/')}>Ver el servicio</a>
+        <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+      </div>
+    </div>
+  </section>
+
   {/* PROYECTOS: el puerto como proyecto destacado y, debajo, más casos en dos columnas */}
   <section class="inst-casos" aria-labelledby="t-casos">
     <div class="wrap">
@@ -468,6 +483,17 @@ const logos = [
   .inst-dolor__cierre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; margin-top: var(--sp-t); padding-top: var(--sp-t); border-top: 1px solid var(--color-linea, #dcdfe5); }
   .inst-dolor__cierre > p { font-size: var(--t-entr); line-height: 1.4; font-weight: 500; letter-spacing: -0.01em; }
   .inst-dolor__cierre .inst-acciones { color: var(--color-tinta-2); }
+
+  /* DPD */
+  .inst-dpd { padding-block: clamp(40px, 4.4vw, 72px); background: var(--color-azul); color: #fff; }
+  .inst-dpd__rejilla { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(24px, 3vw, 56px); }
+  .inst-dpd__sello { width: clamp(88px, 8vw, 128px); height: auto; }
+  .inst-dpd__txt h2 { font-size: var(--t-entr); font-weight: 500; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+  .inst-dpd__txt p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: rgb(255 255 255 / 0.85); max-width: 62ch; }
+  .inst-dpd__cta { color: rgb(255 255 255 / 0.85); }
+  .inst-dpd__cta a:not(.btn) { color: #fff; }
+  @media (max-width: 1023px) { .inst-dpd__rejilla { grid-template-columns: auto minmax(0, 1fr); } .inst-dpd__cta { grid-column: 1 / -1; } }
+  @media (max-width: 640px) { .inst-dpd__rejilla { grid-template-columns: 1fr; } }
 
   /* TECNOLOGÍA */
   .inst-tec { padding-block: 0 var(--sp); }
