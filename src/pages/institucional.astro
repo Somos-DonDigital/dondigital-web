@@ -213,8 +213,9 @@ const logos = [
       {/* PROYECTOS: mosaico; el puerto ocupa la pieza grande con el vídeo en bucle, los otros dos a su lado */}
       <div class="inst-mosaico">
         <article class="inst-pieza inst-pieza--grande">
-          <video data-bucle muted loop playsinline preload="none" poster={`${videoPuerto}portada-1280.webp`} aria-hidden="true">
-            <source src={`${videoPuerto}bucle-720.mp4`} type="video/mp4" />
+          {/* Vídeo aéreo del puerto desde Cloudflare Stream (HLS), fijado a la máxima resolución (4K), como en la web del puerto.
+              Si el streaming no se puede reproducir, se usa el bucle local. */}
+          <video data-bucle data-hls="https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/132dab648b0fe372bd696074ab64b9ac/manifest/video.m3u8" data-local={`${videoPuerto}bucle-720.mp4`} muted loop playsinline preload="none" poster={`${videoPuerto}stream-poster.jpg`} aria-hidden="true">
           </video>
           <div class="inst-pieza__txt">
             <span>Web, fotografía y vídeo</span>
@@ -305,7 +306,32 @@ const logos = [
   const bucle = document.querySelector<HTMLVideoElement>('[data-bucle]');
   const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (bucle && !quieto && 'IntersectionObserver' in window) {
-    new IntersectionObserver(([e]) => { e.isIntersecting ? bucle.play().catch(() => {}) : bucle.pause(); }, { threshold: 0.25 }).observe(bucle);
+    const verEnPantalla = () => new IntersectionObserver(([e]) => { e.isIntersecting ? bucle.play().catch(() => {}) : bucle.pause(); }, { threshold: 0.25 }).observe(bucle);
+    const local = () => { if (!bucle.src) { bucle.src = bucle.dataset.local || ''; verEnPantalla(); } };
+    const hls = bucle.dataset.hls;
+    const ahorro = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+    if (hls && !ahorro) {
+      // Se carga cuando el mosaico se acerca a la pantalla, para no penalizar la carga inicial
+      new IntersectionObserver(([e], o) => {
+        if (!e.isIntersecting) return; o.disconnect();
+        import('hls.js').then(({ default: Hls }) => {
+          if (Hls.isSupported()) {
+            // Chrome / Firefox / Edge: siempre al nivel más alto (4K), sin adaptativo
+            const h = new Hls({ capLevelToPlayerSize: false, startFragPrefetch: true });
+            h.on(Hls.Events.MANIFEST_PARSED, (_ev, d) => {
+              let top = 0;
+              d.levels.forEach((l, i) => { if ((l.height || 0) >= (d.levels[top].height || 0)) top = i; });
+              h.autoLevelCapping = -1; h.currentLevel = top; verEnPantalla();
+            });
+            h.on(Hls.Events.ERROR, (_ev, d) => { if (d.fatal) { if (d.type === Hls.ErrorTypes.MEDIA_ERROR) h.recoverMediaError(); else { h.destroy(); local(); } } });
+            h.loadSource(hls); h.attachMedia(bucle);
+          } else if (bucle.canPlayType('application/vnd.apple.mpegurl')) {
+            // Safari / iOS: HLS nativo
+            bucle.src = hls; verEnPantalla();
+          } else local();
+        }).catch(local);
+      }, { rootMargin: '600px' }).observe(bucle);
+    } else local();
   }
   const dialogo = document.querySelector<HTMLDialogElement>('[data-video-dialogo]');
   const completo = dialogo?.querySelector('video');
