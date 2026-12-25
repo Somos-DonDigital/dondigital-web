@@ -76,7 +76,6 @@ const logos = [
   {/* HERO a pantalla completa: la bombilla con el isotipo, como en la home */}
   <section class="inst-hero">
     <div class="inst-hero__bombilla"><div class="inst-bulbo"><Foto src="bombilla" w={1215} h={1215} alt="Mano sosteniendo una bombilla con el isotipo de DonDigital" prioridad class="inst-hero__foto" />
-      <svg class="inst-orbita" viewBox="0 0 200 140" aria-hidden="true"><ellipse cx="100" cy="70" rx="98" ry="68" /></svg>
       <ul class="inst-fichas inst-hero__fichas">
         <li class="h1f" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /></svg>Soporte informático</li>
         <li class="h2f" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z" /><path d="m9 12 2 2 4-4" /></svg>Ciberseguridad</li>
@@ -412,9 +411,7 @@ const logos = [
   @media (prefers-reduced-motion: reduce) { .inst-bulbo::before { opacity: 1; } }
   @keyframes inst-enciende { 0% { opacity: 0; } 12% { opacity: 0.7; } 18% { opacity: 0.1; } 28% { opacity: 0.85; } 34% { opacity: 0.3; } 100% { opacity: 1; } }
   @keyframes inst-respira { from { opacity: 1; } to { opacity: 0.82; } }
-  /* Órbita: anillo discontinuo alrededor del cristal y fichas colocadas sobre él */
-  .inst-orbita { position: absolute; z-index: 1; left: calc(var(--cx) - var(--rx)); top: calc(var(--cy) - var(--ry)); width: calc(var(--rx) * 2); height: calc(var(--ry) * 2); overflow: visible; pointer-events: none; }
-  .inst-orbita ellipse { fill: none; stroke: #1A73E8; stroke-opacity: 0.35; stroke-width: 1; stroke-dasharray: 3 6; vector-effect: non-scaling-stroke; }
+  /* Fichas alrededor del cristal */
   .inst-hero__fichas { position: absolute; inset: 0; z-index: 2; }
   .inst-hero__fichas li { left: calc(var(--cx) + var(--rx) * var(--x)); top: calc(var(--cy) + var(--ry) * var(--y)); translate: -50% -50%; }
   .inst-hero__fichas .h1f { --x: -0.97; --y: -0.25; }
@@ -425,17 +422,14 @@ const logos = [
   .inst-hero__fichas .h3f { cursor: pointer; transition: box-shadow 0.25s; }
   .inst-hero__fichas .h3f:hover { box-shadow: 0 0 0 2px #1A73E8, 0 10px 30px -12px rgb(15 27 45 / 0.35); }
   @media (prefers-reduced-motion: no-preference) {
-    .inst-orbita ellipse { animation: inst-gira 30s linear infinite; }
-    .inst-hero__fichas li { animation: inst-aparece 0.7s cubic-bezier(.2, .7, .2, 1) both, inst-flota 6s 1.5s ease-in-out infinite alternate; }
+      .inst-hero__fichas li { animation: inst-aparece 0.7s cubic-bezier(.2, .7, .2, 1) both, inst-flota 6s 1.5s ease-in-out infinite alternate; }
     .inst-hero__fichas .h1f { animation-delay: 1.2s, 2s; } .inst-hero__fichas .h2f { animation-delay: 1.35s, 2.6s; }
     .inst-hero__fichas .h4f { animation-delay: 1.5s, 3.2s; } .inst-hero__fichas .h3f { animation-delay: 1.65s, 3.8s; }
   }
-  @keyframes inst-gira { to { stroke-dashoffset: -180; } }
   @keyframes inst-aparece { from { opacity: 0; scale: 0.9; } }
   @keyframes inst-flota { to { transform: translateY(-6px); } }
   @media (max-width: 1023px) {
-    .inst-orbita, .inst-hero__fichas { display: none; }
-    .inst-hero__bombilla { container-type: normal; }
+      .inst-hero__bombilla { container-type: normal; }
     .inst-bulbo { width: min(100%, 420px); margin-inline: auto; }
   }
   @media (max-width: 640px) { .inst-bulbo { width: min(100%, 300px); } }
