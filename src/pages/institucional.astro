@@ -509,7 +509,7 @@ const logos = [
   }
 
   /* Valoración sobre la marquesina */
-  .inst-acred__t { margin-bottom: clamp(16px, 1.6vw, 24px); text-align: center; font-size: var(--t-sm); color: var(--color-tinta-2); }
+  .inst-acred__t { margin-bottom: clamp(16px, 1.6vw, 24px); padding-inline: var(--margen); text-align: center; text-wrap: balance; font-size: var(--t-sm); color: var(--color-tinta-2); }
   .inst-acred__t b { font-weight: 600; color: var(--color-tinta); }
 
   /* IA: usos */
@@ -636,5 +636,12 @@ const logos = [
     .inst-acciones { align-items: stretch; }
     .inst-acciones .btn { width: 100%; justify-content: center; }
     .inst-acciones > span { width: 100%; text-align: center; }
+  }
+  @media (max-width: 640px) {
+    .inst-acred { padding-block: 40px 8px; }
+    .inst-acred__t { font-size: 14px; }
+    .inst-logos { gap: 40px; padding-right: 40px; }
+    .inst-logos img { height: calc(28px * var(--e)); }
+    .inst-dolor { padding-top: 48px; }
   }
 </style>
