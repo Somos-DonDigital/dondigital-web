@@ -121,19 +121,53 @@ const logos = [
       (el mismo efecto «recorte» de la web del Puerto de Benalmádena). */}
   <section class="inst-hero" aria-labelledby="t-hero">
     <div class="wrap">
-      <h1 id="t-hero" class="inst-hero__frase"><b>Informática, marketing digital e IA para empresas e instituciones.</b> Un solo equipo que hace que tu empresa funcione, se vea y venda, sin terceros.</h1>
+      <h1 id="t-hero" class="inst-hero__frase" data-pinta><b>Informática, marketing digital e IA para empresas e instituciones.</b> Un solo equipo que hace que tu empresa funcione, se vea y venda, sin terceros.</h1>
     </div>
+    {/* Pestañas de proyectos dentro de la imagen (como las de ElevenLabs): cada una enseña un trabajo */}
     <div class="inst-hero__media" data-abre>
-      <video data-hero-video data-hls="https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/132dab648b0fe372bd696074ab64b9ac/manifest/video.m3u8" data-local={`${videoPuerto}bucle-720.mp4`} muted loop playsinline preload="none" poster={`${videoPuerto}stream-poster.jpg`} aria-hidden="true"></video>
-      <div class="inst-hero__sobre">
-        <p class="inst-hero__proy">Proyecto reciente</p>
-        <p class="inst-hero__titulo">Puerto Deportivo de Benalmádena</p>
-        <p class="inst-hero__sub">Web en cuatro idiomas, fotografía y vídeo corporativo.</p>
-        <div class="inst-hero__botones">
-          <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
-          <button class="btn inst-hero__btn2" type="button" data-abre-video><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Ver el vídeo</button>
+      <div class="inst-hero__tabs" role="tablist" aria-label="Proyectos destacados" data-tabs>
+        <button type="button" role="tab" id="ht-puerto" aria-selected="true" tabindex="0">Puerto de Benalmádena</button>
+        <button type="button" role="tab" id="ht-greennap" aria-selected="false" tabindex="-1">Greennap</button>
+        <button type="button" role="tab" id="ht-rentmacon" aria-selected="false" tabindex="-1">Rentmacon</button>
+      </div>
+      <div class="inst-hero__panel" role="tabpanel" aria-labelledby="ht-puerto">
+        <video data-hero-video data-hls="https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/132dab648b0fe372bd696074ab64b9ac/manifest/video.m3u8" data-local={`${videoPuerto}bucle-720.mp4`} muted loop playsinline preload="none" poster={`${videoPuerto}stream-poster.jpg`} aria-hidden="true"></video>
+        <div class="inst-hero__sobre">
+          <p class="inst-hero__proy">Web, fotografía y vídeo</p>
+          <p class="inst-hero__titulo">Puerto Deportivo de Benalmádena</p>
+          <p class="inst-hero__sub">Web en cuatro idiomas, fotografía y vídeo corporativo.</p>
+          <div class="inst-hero__botones">
+            <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
+            <button class="btn inst-hero__btn2" type="button" data-abre-video><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Ver el vídeo</button>
+          </div>
+          <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
         </div>
-        <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
+      </div>
+      <div class="inst-hero__panel" role="tabpanel" aria-labelledby="ht-greennap" hidden>
+        <img src={trabajo('greennap-tienda')} srcset={trabajoSet('greennap-tienda')} sizes="100vw" alt="Tienda online de Greennap en un móvil" width="2400" height="1600" loading="lazy" decoding="async" />
+        <div class="inst-hero__sobre">
+          <p class="inst-hero__proy">Marca, packaging y tienda online</p>
+          <p class="inst-hero__titulo">Greennap CBD</p>
+          <p class="inst-hero__sub">Una marca de CBD que vende en toda España.</p>
+          <div class="inst-hero__botones">
+            <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
+            <a class="btn inst-hero__btn2" href={u('greennap-cbd/')}>Ver el proyecto</a>
+          </div>
+          <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
+        </div>
+      </div>
+      <div class="inst-hero__panel" role="tabpanel" aria-labelledby="ht-rentmacon" hidden>
+        <img src={trabajo('rentmacon')} srcset={trabajoSet('rentmacon')} sizes="100vw" alt="Maquinaria de Rentmacon con su rotulación" width="2400" height="1600" loading="lazy" decoding="async" />
+        <div class="inst-hero__sobre">
+          <p class="inst-hero__proy">Naming, identidad, web y catálogo</p>
+          <p class="inst-hero__titulo">Rentmacon</p>
+          <p class="inst-hero__sub">1.ª posición en Google para «alquiler de maquinaria Estepona».</p>
+          <div class="inst-hero__botones">
+            <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
+            <a class="btn inst-hero__btn2" href={u('rentmacon/')}>Ver el proyecto</a>
+          </div>
+          <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
+        </div>
       </div>
     </div>
     <dialog class="inst-video" data-video-dialogo aria-label="Vídeo corporativo del Puerto Deportivo de Benalmádena">
@@ -474,6 +508,63 @@ const logos = [
   const chat = document.querySelector('[data-chat]');
   if (chat) new IntersectionObserver(([e], o) => { if (e.isIntersecting) { chat.classList.add('visto'); o.disconnect(); } }, { threshold: 0.4 }).observe(chat);
 
+  // Titular del hero: cada línea sube desde su máscara al cargar, como en la web del puerto.
+  // Se parte en líneas visuales midiendo las palabras y, al terminar, se devuelve el HTML original (así se adapta al redimensionar)
+  const pinta = document.querySelector<HTMLElement>('[data-pinta]');
+  if (pinta && !quieto) {
+    const original = pinta.innerHTML;
+    const palabras: HTMLElement[] = [];
+    const envolver = (n: Node, negrita: boolean) => {
+      [...n.childNodes].forEach((c) => {
+        if (c.nodeType === 3) {
+          const frag = document.createDocumentFragment();
+          (c.textContent || '').split(/(\s+)/).forEach((t) => {
+            if (!t) return;
+            if (/^\s+$/.test(t)) { frag.append(' '); return; }
+            const w = document.createElement('span'); w.className = 'w'; if (negrita) w.dataset.b = '1'; w.textContent = t; frag.append(w); palabras.push(w);
+          });
+          c.replaceWith(frag);
+        } else if (c.nodeType === 1) envolver(c, negrita || (c as Element).tagName === 'B');
+      });
+    };
+    envolver(pinta, false);
+    const lineas: HTMLElement[][] = [];
+    let top = -1;
+    palabras.forEach((w) => { if (Math.abs(w.offsetTop - top) > 4) { lineas.push([]); top = w.offsetTop; } lineas[lineas.length - 1].push(w); });
+    pinta.innerHTML = '';
+    lineas.forEach((ws, i) => {
+      const ln = document.createElement('span'); ln.className = 'ln';
+      const sp = document.createElement('span'); sp.style.setProperty('--i', String(i));
+      ws.forEach((w, k) => {
+        const el = w.dataset.b ? Object.assign(document.createElement('b'), { textContent: w.textContent }) : document.createTextNode(w.textContent || '');
+        sp.append(el); if (k < ws.length - 1) sp.append(' ');
+      });
+      ln.append(sp); pinta.append(ln);
+    });
+    pinta.classList.add('partida');
+    setTimeout(() => { pinta.innerHTML = original; pinta.classList.remove('partida'); pinta.classList.add('hecha'); }, 1300 + lineas.length * 120 + 200);
+  }
+
+  // Pestañas del hero: clic o flechas; el vídeo del puerto se pausa al cambiar
+  const tabs = document.querySelector<HTMLElement>('[data-tabs]');
+  if (tabs) {
+    const bots = [...tabs.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+    const panels = bots.map((b) => document.querySelector<HTMLElement>(`[role="tabpanel"][aria-labelledby="${b.id}"]`)!);
+    const elegir = (k: number, foco = false) => {
+      bots.forEach((b, i) => { const si = i === k; b.setAttribute('aria-selected', String(si)); b.tabIndex = si ? 0 : -1; panels[i].hidden = !si; });
+      if (foco) bots[k].focus();
+      bots[k].scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      const v = panels[0].querySelector('video');
+      if (v) k === 0 ? v.play().catch(() => {}) : v.pause();
+    };
+    bots.forEach((b, i) => b.addEventListener('click', () => elegir(i)));
+    tabs.addEventListener('keydown', (e) => {
+      const k = bots.indexOf(document.activeElement as HTMLButtonElement); if (k < 0) return;
+      const n = e.key === 'ArrowRight' ? (k + 1) % bots.length : e.key === 'ArrowLeft' ? (k - 1 + bots.length) % bots.length : e.key === 'Home' ? 0 : e.key === 'End' ? bots.length - 1 : -1;
+      if (n >= 0) { e.preventDefault(); elegir(n, true); }
+    });
+  }
+
   // Proyectos: la imagen del trabajo sigue al cursor sobre la lista (solo con ratón)
   const lista = document.querySelector<HTMLElement>('[data-lista]');
   const vista = document.querySelector<HTMLElement>('[data-vista]');
@@ -531,8 +622,20 @@ const logos = [
   .inst-hero__frase { max-width: 29ch; font-size: clamp(2rem, 1.1rem + 3vw, 4.25rem); font-weight: 400; line-height: 1.08; letter-spacing: -0.035em; color: var(--color-tinta); text-wrap: pretty; }
   .inst-hero__frase b { font-weight: 600; }
   .inst-hero__media { --p: 0; --q: calc(1 - var(--p)); position: relative; margin-top: clamp(36px, 3.6vw, 60px); height: clamp(460px, 88svh, 940px); overflow: hidden; background: #0b1c3a; clip-path: inset(0 calc(var(--q) * var(--lado)) 0 calc(var(--q) * var(--lado))); }
-  .inst-hero__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; scale: calc(1.12 - 0.12 * var(--p)); }
-  .inst-hero__media::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 60% 55% at 50% 52%, rgb(4 14 34 / 0.5), rgb(4 14 34 / 0.15) 100%); }
+  .inst-hero__media video, .inst-hero__panel > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; scale: calc(1.12 - 0.12 * var(--p)); }
+  .inst-hero__panel { position: absolute; inset: 0; }
+  .inst-hero__panel[hidden] { display: none; }
+  @media (prefers-reduced-motion: no-preference) { .inst-hero__panel:not([hidden]) { animation: inst-funde 0.6s ease both; } }
+  @keyframes inst-funde { from { opacity: 0; } }
+  .inst-hero__panel::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 60% 55% at 50% 55%, rgb(4 14 34 / 0.5), rgb(4 14 34 / 0.15) 100%); }
+  /* Pestañas: cápsula translúcida arriba, centrada; la activa en blanco con una línea azul debajo (no solo color) */
+  .inst-hero__tabs { position: absolute; z-index: 3; top: clamp(16px, 2vw, 28px); left: 50%; translate: -50% 0; display: flex; gap: 4px; max-width: calc(100% - 2 * var(--lado) - 24px); padding: 4px; border-radius: 999px; background: rgb(255 255 255 / 0.18); backdrop-filter: blur(14px); overflow-x: auto; scrollbar-width: none; }
+  .inst-hero__tabs::-webkit-scrollbar { display: none; }
+  .inst-hero__tabs [role='tab'] { position: relative; flex: none; padding: 10px 20px; border: 0; border-radius: 999px; background: transparent; color: #fff; font: inherit; font-size: 15px; font-weight: 500; white-space: nowrap; cursor: pointer; transition: background 0.25s, color 0.25s; }
+  .inst-hero__tabs [role='tab']:hover { background: rgb(255 255 255 / 0.14); }
+  .inst-hero__tabs [role='tab'][aria-selected='true'] { background: #fff; color: var(--color-tinta); }
+  .inst-hero__tabs [role='tab'][aria-selected='true']::after { content: ''; position: absolute; left: 20px; right: 20px; bottom: 5px; border-bottom: 2px solid var(--color-azul); }
+  .inst-hero__tabs [role='tab']:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
   .inst-hero__sobre { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px calc(var(--lado) + 16px); text-align: center; color: #fff; }
   .inst-hero__proy { font-size: 14px; color: rgb(255 255 255 / 0.85); }
   .inst-hero__titulo { margin-top: 6px; font-size: clamp(1.625rem, 1.2rem + 1.4vw, 2.5rem); font-weight: 500; line-height: 1.1; letter-spacing: -0.025em; text-wrap: balance; }
@@ -887,4 +990,10 @@ const logos = [
     .inst-lista__mini[src$='.svg'] { object-fit: contain; padding: 12px; }
     .inst-lista__fila:hover { padding-left: 0; }
   }
+  /* Titular del hero: líneas que suben desde su máscara (como en la web del puerto) */
+  :global(html.anim) .inst-hero__frase:not(.partida):not(.hecha) { opacity: 0; }
+  .inst-hero__frase.partida, .inst-hero__frase.hecha { animation: none; }
+  .inst-hero__frase :global(.ln) { display: block; overflow: hidden; padding: 0.1em 0 0.14em; margin: -0.1em 0 -0.14em; }
+  .inst-hero__frase :global(.ln > span) { display: block; animation: inst-linea 1.3s cubic-bezier(.16, 1, .3, 1) both; animation-delay: calc(0.1s + var(--i) * 0.12s); }
+  @keyframes inst-linea { from { transform: translateY(110%); } }
 </style>
