@@ -1,0 +1,70 @@
+---
+/**
+ * Iconos geométricos de DonDigital (cuadro azul con figuras blancas), los de la web anterior,
+ * ahora animados con CSS. La animación arranca cuando el icono entra en pantalla (clase .visto,
+ * la pone el script de la página) y no se mueve con «reducir movimiento».
+ *   n: 'puntos' | 'integrado' | 'objetivos' | 'soporte' | 'sectores'
+ */
+interface Props { n: 'puntos' | 'integrado' | 'objetivos' | 'soporte' | 'sectores'; label: string }
+const { n, label } = Astro.props;
+const puntos = [[36.8,37.1],[91.4,37.1],[145.9,37.1],[145.9,91.7],[91.5,91.4],[37,91.6],[37.3,145.9],[91.8,146],[146.2,146.1]];
+const tris = [
+  ['M17.38 54.44H54.45V17.37Z',3],['M54.44 54.44H91.51V17.37Z',4],['M91.51 54.44H128.58V17.37Z',5],['M128.57 54.44H165.64V17.37Z',6],
+  ['M17.38 91.5H54.45V54.43Z',2],['M54.44 91.5H91.51V54.43Z',3],['M91.51 91.5H128.58V54.43Z',4],['M128.57 91.5H165.64V54.43Z',5],
+  ['M17.38 128.57H54.45V91.5Z',1],['M54.44 128.57H91.51V91.5Z',2],['M91.51 128.57H128.58V91.5Z',3],['M128.57 128.57H165.64V91.5Z',4],
+  ['M17.38 165.63H54.45V128.56Z',0],['M54.44 165.63H91.51V128.56Z',1],['M91.51 165.63H128.58V128.56Z',2],['M128.57 165.63H165.64V128.56Z',3],
+];
+---
+<svg class={`geo geo--${n}`} viewBox="0 0 183.13 183.13" role="img" aria-label={label}>
+  <rect width="183.13" height="183.13" fill="#3771CB" />
+  {n === 'puntos' && puntos.map(([x, y], i) => <circle class="g-punto" cx={x} cy={y} r="20" fill="#fff" style={`--i:${i}`} />)}
+  {n === 'integrado' && (
+    <>
+      <g class="g-gira"><g opacity=".4" fill="#fff">
+        <path d="M165.7 91.57 143.99 113.28V69.86Z" /><path d="M17.43 91.57 39.14 69.86V113.28Z" /><path d="M69.85 143.98H113.28L91.57 165.7Z" /><path d="M91.57 17.43 113.28 39.15H69.85Z" />
+        <path d="M39.14 113.28 69.85 143.98H39.15Z" /><path d="M39.14 39.15H69.85L39.14 69.86Z" /><path d="M113.28 143.98 143.99 113.28 143.98 143.98Z" /><path d="M143.99 39.15V69.86L113.28 39.15Z" />
+      </g></g>
+      <path class="g-late" d="M143.99 69.86V113.28L113.28 143.98H69.85L39.14 113.28V69.86L69.85 39.15H113.28Z" fill="#fff" />
+    </>
+  )}
+  {n === 'objetivos' && (
+    <>
+      <path class="g-late" d="M117.77 117.78C132.25 103.3 132.25 79.83 117.77 65.36C103.29 50.88 79.82 50.88 65.35 65.36C50.87 79.83 50.87 103.3 65.35 117.78C79.82 132.26 103.29 132.26 117.77 117.78Z" fill="#fff" />
+      <path class="g-sale g-sale--r" d="M128.63 54.5C149.1 54.5 165.7 71.1 165.7 91.57C165.7 112.04 149.1 128.64 128.63 128.64" fill="#fff" />
+      <path class="g-sale g-sale--d" d="M128.63 128.63C128.63 149.1 112.03 165.7 91.56 165.7C71.09 165.7 54.49 149.1 54.49 128.63" fill="#fff" />
+      <path class="g-sale g-sale--l" d="M54.49 128.63C34.02 128.63 17.42 112.03 17.42 91.56C17.42 71.09 34.02 54.49 54.49 54.49" fill="#fff" />
+      <path class="g-sale g-sale--u" d="M54.49 54.5C54.49 34.03 71.09 17.43 91.56 17.43C112.03 17.43 128.63 34.03 128.63 54.5" fill="#fff" />
+      <path d="M165.69 54.5H128.62V17.43C149.1 17.44 165.69 34.03 165.69 54.5Z" fill="#fff" /><path d="M165.69 128.63H128.62V165.7C149.1 165.7 165.69 149.1 165.69 128.63Z" fill="#fff" />
+      <path d="M17.43 54.5H54.5V17.43C34.02 17.44 17.43 34.03 17.43 54.5Z" fill="#fff" /><path d="M17.43 128.63H54.5V165.7C34.02 165.7 17.43 149.1 17.43 128.63Z" fill="#fff" />
+    </>
+  )}
+  {n === 'soporte' && [[91.5, 36], [135.9, 91.5], [47.1, 91.5], [91.5, 147]].map(([cx, cy], i) => (
+    <g>
+      <rect x={cx - 37.8} y={cy - 18.6} width="75.6" height="37.2" rx="18.6" fill="#fff" opacity=".3" />
+      <circle class="g-tecla" cx={cx + 18.9} cy={cy} r="18.6" fill="#fff" style={`--i:${i}`} />
+    </g>
+  ))}
+  {n === 'sectores' && tris.map(([d, i]) => <path class="g-tri" d={d as string} fill="#fff" style={`--i:${i}`} />)}
+</svg>
+
+<style>
+  .geo { display: block; width: 100%; height: auto; }
+  .geo :is(.g-punto, .g-late, .g-sale, .g-tecla, .g-tri, .g-gira) { transform-box: fill-box; transform-origin: center; }
+  .geo .g-gira { transform-box: view-box; transform-origin: 50% 50%; }
+  @media (prefers-reduced-motion: no-preference) {
+    .geo.visto .g-punto { animation: g-punto 3.6s calc(var(--i) * 0.4s) ease-in-out infinite; }
+    .geo.visto .g-gira { animation: g-gira 14s linear infinite; }
+    .geo.visto .g-late { animation: g-late 3s ease-in-out infinite; }
+    .geo.visto .g-sale { animation: g-sale 3s ease-in-out infinite; }
+    .geo.visto .g-tecla { animation: g-tecla 4s calc(var(--i) * 0.4s) cubic-bezier(.65, 0, .35, 1) infinite; }
+    .geo.visto .g-tri { animation: g-tri 3.2s calc(var(--i) * 0.12s) ease-in-out infinite; }
+  }
+  .geo .g-sale--r { --x: 6px; --y: 0; } .geo .g-sale--l { --x: -6px; --y: 0; }
+  .geo .g-sale--d { --x: 0; --y: 6px; } .geo .g-sale--u { --x: 0; --y: -6px; }
+  @keyframes g-punto { 0%, 60%, 100% { transform: scale(1); } 30% { transform: scale(0.55); } }
+  @keyframes g-gira { to { transform: rotate(360deg); } }
+  @keyframes g-late { 0%, 100% { transform: scale(1); } 50% { transform: scale(0.88); } }
+  @keyframes g-sale { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(var(--x), var(--y)); } }
+  @keyframes g-tecla { 0%, 15%, 100% { transform: translateX(0); } 35%, 65% { transform: translateX(-37.8px); } }
+  @keyframes g-tri { 0%, 40%, 100% { transform: scaleX(1); } 20% { transform: scaleX(-1); } }
+</style>

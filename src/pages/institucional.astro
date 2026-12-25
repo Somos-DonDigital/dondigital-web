@@ -14,6 +14,7 @@ import Base from '../layouts/Base.astro';
 import Opiniones from '../components/Opiniones.astro';
 import { EMPRESA } from '../data/empresa.js';
 import { TECNOLOGIA } from '../data/tecnologia.js';
+import IconoGeo from '../components/IconoGeo.astro';
 import { LD_EMPRESA, LD_WEB } from '../data/ld.js';
 import { img } from '../lib/contenido.js';
 import Foto from '../components/Foto.astro';
@@ -58,11 +59,12 @@ const dolores = [
 
 /** POR QUÉ DONDIGITAL */
 const razones = [
-  ['Todo con nosotros, sin terceros', 'Informática, seguridad, web, marketing e IA en un mismo sitio. Sin intermediarios ni pasarte la pelota entre proveedores.'],
-  ['Seguridad y ley incluidas', 'Delegado de Protección de Datos certificado, sistemas conforme al Esquema Nacional de Seguridad y partner oficial de ThreatDown.'],
-  ['Cerca, estés donde estés', 'Sede en Ceuta y clientes en toda España: soporte en remoto en el momento y visitas cuando hacen falta.'],
-  ['Resultados que se pueden medir', 'Posiciones en Google, contactos, incidencias resueltas. Te enseñamos los números, no solo el trabajo.'],
-];
+  ['integrado', 'Todo con nosotros, sin terceros', 'Informática, seguridad, web, marketing e IA en un mismo sitio. Sin intermediarios ni pasarte la pelota entre proveedores.'],
+  ['puntos', 'Seguridad y ley incluidas', 'Delegado de Protección de Datos certificado, sistemas conforme al Esquema Nacional de Seguridad y partner oficial de ThreatDown.'],
+  ['soporte', 'Cerca, estés donde estés', 'Sede en Ceuta y clientes en toda España: soporte en remoto en el momento y visitas cuando hacen falta.'],
+  ['objetivos', 'Resultados que se pueden medir', 'Posiciones en Google, contactos, incidencias resueltas. Te enseñamos los números, no solo el trabajo.'],
+  ['sectores', 'Experiencia en muchos sectores', 'Empresas, despachos, clínicas, comercios, federaciones e instituciones públicas.'],
+] as const;
 
 
 const logos = [
@@ -247,7 +249,7 @@ const logos = [
     <div class="wrap">
       <h2 id="t-porque" class="inst-h2 inst-porque__h2">Por qué confían en nosotros.</h2>
       <ul class="inst-porque__lista">
-        {razones.map(([t, d]) => <li><span class="inst-porque__barra" aria-hidden="true">/</span><h3>{t}</h3><p>{d}</p></li>)}
+        {razones.map(([g, t, d]) => <li><div class="inst-porque__geo"><IconoGeo n={g} label={t} /></div><h3>{t}</h3><p>{d}</p></li>)}
       </ul>
     </div>
   </section>
@@ -308,6 +310,11 @@ const logos = [
   document.querySelector('[data-cierra-video]')?.addEventListener('click', cerrar);
   dialogo?.addEventListener('click', (ev) => { if (ev.target === dialogo) cerrar(); });
   dialogo?.addEventListener('close', () => completo?.pause());
+
+  // Iconos geométricos: se animan al entrar en pantalla
+  const geos = document.querySelectorAll('.geo');
+  const ioGeo = new IntersectionObserver((es) => es.forEach((e) => { e.target.classList.toggle('visto', e.isIntersecting); }), { threshold: 0.3 });
+  geos.forEach((g) => ioGeo.observe(g));
 
   // Palabra que rota en el titular del hero (no rota con «reducir movimiento»)
   const rota = document.querySelector<HTMLElement>('[data-rota]');
@@ -425,9 +432,9 @@ const logos = [
   /* POR QUÉ: banda azul marino con cuatro razones */
   .inst-porque { padding-block: var(--sp); }
   .inst-porque__h2 { text-wrap: balance; }
-  .inst-porque__lista { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 56px); margin-top: var(--sp-t); }
+  .inst-porque__lista { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(24px, 3vw, 56px); margin-top: var(--sp-t); }
   .inst-porque__lista li { padding-top: 0; }
-  .inst-porque__barra { display: block; font-size: clamp(2.25rem, 1.8rem + 1.6vw, 3.5rem); font-weight: 500; line-height: 0.9; color: #1A73E8; }
+  .inst-porque__geo { width: clamp(96px, 9vw, 140px); }
   .inst-porque__lista h3 { margin-top: 18px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; }
   .inst-porque__lista p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
 
@@ -564,7 +571,8 @@ const logos = [
 
   @media (max-width: 1023px) {
     .inst-cab { grid-template-columns: 1fr; align-items: start; }
-    .inst-dolor__lista, .inst-porque__lista { grid-template-columns: 1fr 1fr; }
+    .inst-dolor__lista { grid-template-columns: 1fr 1fr; }
+    .inst-porque__lista { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .inst-ia__foto { aspect-ratio: 4 / 3; }
     .inst-ia__foto > img { object-position: 78% 30%; }
     .inst-ia__foto::after { display: none; }
@@ -573,7 +581,8 @@ const logos = [
     .inst-ia__txt { position: static; transform: none; max-width: none; padding: clamp(24px, 4vw, 48px); background: #fff; }
   }
   @media (max-width: 640px) {
-    .inst-dolor__lista, .inst-porque__lista { grid-template-columns: 1fr; }
+    .inst-dolor__lista { grid-template-columns: 1fr; }
+    .inst-porque__lista { grid-template-columns: 1fr 1fr; }
     .inst-ia__foto { aspect-ratio: 4 / 5; }
     .inst-ia__barra { left: 6%; top: 24%; height: 52%; }
     .inst-ia__fichas .f1, .inst-ia__fichas .f4 { display: none; }
