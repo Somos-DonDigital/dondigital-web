@@ -130,6 +130,8 @@ const logos = [
     <div class="inst-hero__media" data-abre>
       <div class="inst-hero__tabs" role="tablist" aria-label="Proyectos destacados" data-tabs>
         <button type="button" role="tab" id="ht-puerto" aria-selected="true" tabindex="0">Puerto de Benalmádena</button>
+        <button type="button" role="tab" id="ht-fpc" aria-selected="false" tabindex="-1">Federación de Pádel</button>
+        <button type="button" role="tab" id="ht-obimasa" aria-selected="false" tabindex="-1">Obimasa</button>
         <button type="button" role="tab" id="ht-greennap" aria-selected="false" tabindex="-1">Greennap</button>
         <button type="button" role="tab" id="ht-rentmacon" aria-selected="false" tabindex="-1">Rentmacon</button>
       </div>
@@ -142,6 +144,32 @@ const logos = [
           <div class="inst-hero__botones">
             <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
             <button class="btn inst-hero__btn2" type="button" data-abre-video><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Ver el vídeo</button>
+          </div>
+          <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
+        </div>
+      </div>
+      <div class="inst-hero__panel" role="tabpanel" aria-labelledby="ht-fpc" hidden>
+        <video data-video-tab data-hls="https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/4f9d7c972dc76d616f4b83e5af47e1bd/manifest/video.m3u8" muted loop playsinline preload="none" poster="https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/4f9d7c972dc76d616f4b83e5af47e1bd/thumbnails/thumbnail.jpg?time=15s&height=1080" aria-hidden="true"></video>
+        <div class="inst-hero__sobre">
+          <p class="inst-hero__proy">Identidad visual, web y vídeo</p>
+          <p class="inst-hero__titulo">Federación de Pádel de Ceuta</p>
+          <p class="inst-hero__sub">Imagen nueva, web con torneos e inscripciones y vídeo de cabecera.</p>
+          <div class="inst-hero__botones">
+            <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
+            <a class="btn inst-hero__btn2" href="https://fpadelceuta.com/" target="_blank" rel="noopener">Ver la web</a>
+          </div>
+          <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
+        </div>
+      </div>
+      <div class="inst-hero__panel" role="tabpanel" aria-labelledby="ht-obimasa" hidden>
+        <video data-video-tab data-hls="https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/d06a6f95070be5c65ff70e8cc29662d7/manifest/video.m3u8" muted loop playsinline preload="none" poster="https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/d06a6f95070be5c65ff70e8cc29662d7/thumbnails/thumbnail.jpg?time=3s&height=1080" aria-hidden="true"></video>
+        <div class="inst-hero__sobre">
+          <p class="inst-hero__proy">Web, fotografía y vídeo</p>
+          <p class="inst-hero__titulo">Obimasa</p>
+          <p class="inst-hero__sub">Obras, infraestructuras y medio ambiente en Ceuta.</p>
+          <div class="inst-hero__botones">
+            <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
+            <a class="btn inst-hero__btn2" href={u('obimasa/')}>Ver el proyecto</a>
           </div>
           <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
         </div>
@@ -400,9 +428,9 @@ const logos = [
 
   // Vídeo del puerto en el hero: streaming de Cloudflare al nivel más alto; si falla, el bucle local
   const video = document.querySelector<HTMLVideoElement>('[data-hero-video]');
-  if (video && !quieto) arrancaVideo(video);
+  if (video && !quieto) { video.dataset.listo = '1'; arrancaVideo(video); }
   function arrancaVideo(video: HTMLVideoElement) {
-    const local = () => { video.src = video.dataset.local || ''; video.play().catch(() => {}); };
+    const local = () => { if (!video.dataset.local) return; video.src = video.dataset.local; video.play().catch(() => {}); };
     if (ahorro) local();
     else import('hls.js').then(({ default: Hls }) => {
       if (Hls.isSupported()) {
@@ -513,8 +541,9 @@ const logos = [
       bots.forEach((b, i) => { const si = i === k; b.setAttribute('aria-selected', String(si)); b.tabIndex = si ? 0 : -1; panels[i].hidden = !si; });
       if (foco) bots[k].focus();
       bots[k].scrollIntoView({ block: 'nearest', inline: 'nearest' });
-      const v = panels[0].querySelector('video');
-      if (v) k === 0 ? v.play().catch(() => {}) : v.pause();
+      // Solo suena (en silencio) el vídeo de la pestaña activa; los demás se cargan la primera vez que se eligen
+      panels.forEach((p, i) => { const v = p.querySelector('video'); if (!v) return; if (i !== k) { v.pause(); return; }
+        if (!v.dataset.listo && !quieto) { v.dataset.listo = '1'; if (v.hasAttribute('data-video-tab')) arrancaVideo(v); else v.play().catch(() => {}); } else v.play().catch(() => {}); });
     };
     bots.forEach((b, i) => b.addEventListener('click', () => elegir(i)));
     tabs.addEventListener('keydown', (e) => {
