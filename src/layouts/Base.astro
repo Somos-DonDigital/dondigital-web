@@ -36,7 +36,12 @@ interface Props {
 }
 /** Imagen para compartir cuando la página no trae la suya (la de la home de WordPress) */
 const OG_POR_DEFECTO = 'https://dondigital.es/wp-content/uploads/2026/10/dondigital-agencia-marketing-digital-web-informatica.jpg';
-const { title, description, ogTitle = title, ogDescription = description, ogImage = OG_POR_DEFECTO, jsonLd = [], ldCrudo = [], canonico, articulo } = Astro.props;
+// Separador de marca en el título: «/», como la barra del isotipo (p. ej. «Diseño web / DonDigital»).
+// Las páginas siguen pasando «… | DonDigital»; aquí se cambia el separador final.
+const conBarra = (t: string) => t.replace(/\s*[|·\\]\s*DonDigital\s*$/, ' / DonDigital');
+const { title: tituloCrudo, description, ogTitle: ogTituloCrudo, ogDescription = description, ogImage = OG_POR_DEFECTO, jsonLd = [], ldCrudo = [], canonico, articulo } = Astro.props;
+const title = conBarra(tituloCrudo);
+const ogTitle = conBarra(ogTituloCrudo ?? tituloCrudo);
 const esPrevia = import.meta.env.ES_PAGES;
 const B = import.meta.env.BASE_URL;
 // El canonical apunta siempre a producción, también en las vistas previas
