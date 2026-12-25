@@ -791,14 +791,14 @@ const logos = [
   }
 
   /* Indicadores de los carruseles del móvil */
-  .inst-puntos { display: none; }
+  :global(.inst-puntos) { display: none; }
   @media (max-width: 767px) {
-    .inst-puntos { display: flex; justify-content: center; gap: 4px; margin-top: 14px; }
-    .inst-puntos button { width: 24px; height: 24px; padding: 8px; border: 0; background: none; cursor: pointer; touch-action: manipulation; }
-    .inst-puntos button::before { content: ''; display: block; width: 8px; height: 8px; border-radius: 50%; background: #b8bec8; transition: width 0.25s, background 0.25s; }
-    .inst-puntos button[aria-current='true']::before { width: 20px; border-radius: 4px; background: var(--color-azul); }
-    .inst-puntos button { width: auto; min-width: 24px; display: grid; place-items: center; }
-    .inst-puntos button:focus-visible { outline: 2px solid var(--color-azul); outline-offset: 2px; border-radius: 6px; }
+    :global(.inst-puntos) { display: flex; justify-content: center; gap: 4px; margin-top: 14px; }
+    :global(.inst-puntos button) { width: 24px; height: 24px; padding: 8px; border: 0; background: none; cursor: pointer; touch-action: manipulation; }
+    :global(.inst-puntos button::before) { content: ''; display: block; width: 8px; height: 8px; border-radius: 50%; background: #b8bec8; transition: width 0.25s, background 0.25s; }
+    :global(.inst-puntos button[aria-current='true']::before) { width: 20px; border-radius: 4px; background: var(--color-azul); }
+    :global(.inst-puntos button) { width: auto; min-width: 24px; display: grid; place-items: center; }
+    :global(.inst-puntos button:focus-visible) { outline: 2px solid var(--color-azul); outline-offset: 2px; border-radius: 6px; }
     .inst-desliza { display: none; }
   }
 </style>
