@@ -48,6 +48,16 @@ const casos = [
 
 
 
+/** Proyectos en lista (diseño de Belén): nombre, sector y qué hicimos; al pasar el ratón aparece la imagen */
+const proyectos = [
+  ['Greennap', 'Productos de CBD', 'Branding, packaging, diseño web y SEO', 'greennap-cbd/', 'greennap-tienda-1200'],
+  ['Rentmacon', 'Alquiler de maquinaria de construcción', 'Naming, identidad, web y catálogo', 'rentmacon/', 'rentmacon-1200'],
+  ['Federación de Pádel de Ceuta', 'Federación deportiva', 'Identidad visual, logotipo y web', '', 'fpc-web-600'],
+  ['Obimasa', 'Obras, infraestructuras y medio ambiente', 'Diseño web, sesión de fotos y producción audiovisual', 'obimasa/', 'obimasa-1200'],
+  ['Dialectia', 'Academia de inglés', 'Naming y branding', '', 'dialectia-identidad-1200'],
+  ['Óptica Andalus', 'Óptica', 'Identidad visual', '', ''],
+] as const;
+
 /** Identidades de marca (sin fotos del trabajo todavía): logo a color sobre blanco y lo que hicimos */
 const marcas = [
   ['fpc', 1472, 358, 'Federación de Pádel de Ceuta', 'Identidad visual, logotipo y web', 'Imagen nueva para la federación y una web con los torneos y las inscripciones.'],
@@ -264,33 +274,24 @@ const logos = [
         <h2 id="t-casos" class="inst-h2">Últimos proyectos.</h2>
         <p>Empresas e instituciones que ya confían en nosotros para su web, su marca, su imagen y su día a día digital.</p>
       </div>
-      {/* PROYECTOS: el puerto va en el hero; aquí el resto */}
-      <div class="inst-mosaico">
-        {casos.map(([c, d, f, h, tag]) => (
-          <a class="inst-pieza" href={u(h)} data-r>
-            <img src={trabajo(f)} srcset={trabajoSet(f)} sizes="(max-width: 640px) 100vw, 60vw" alt="" width="2400" height="1600" loading="lazy" decoding="async" />
-            <div class="inst-pieza__txt">
-              <span>{tag}</span>
-              <h3>{c}</h3>
-              <p>{d}</p>
-              <span class="inst-pieza__ver">Ver proyecto <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
-            </div>
-          </a>
-        ))}
-      </div>
-      {/* Marcas: tres anchos distintos para que no sea un trío de tarjetas iguales */}
-      <ul class="inst-marcas">
-        {marcas.map(([f, w, h, n, tag, d]) => (
-          <li data-r>
-            <article>
-              <div class="inst-marcas__logo"><img src={`${B}img/logos/${f}.svg`} width={w} height={h} alt={`Logotipo de ${n}`} loading="lazy" decoding="async" /></div>
-              <p class="inst-marcas__tag">{tag}</p>
-              <h3>{n}</h3>
-              <p>{d}</p>
-            </article>
-          </li>
-        ))}
+      {/* PROYECTOS: lista como en el diseño de Belén; al pasar el ratón, la imagen del trabajo sigue al cursor (en móvil va en la fila) */}
+      <ul class="inst-lista" data-lista>
+        {proyectos.map(([n, sector, hecho, h, f]) => {
+          const Tag = h ? 'a' : 'div';
+          return (
+            <li data-r>
+              <Tag class="inst-lista__fila" href={h ? u(h) : undefined} data-img={f ? `${B}img/proyectos/trabajos/${f}.webp` : `${B}img/logos/optica-andalus.svg`}>
+                <h3>{n}</h3>
+                <span class="inst-lista__sector">{sector}</span>
+                <span class="inst-lista__hecho">{hecho}</span>
+                <span class="inst-lista__ver" aria-hidden="true">{h && <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>}</span>
+                <img class="inst-lista__mini" src={f ? `${B}img/proyectos/trabajos/${f}.webp` : `${B}img/logos/optica-andalus.svg`} alt="" loading="lazy" decoding="async" width="600" height="450" />
+              </Tag>
+            </li>
+          );
+        })}
       </ul>
+      <figure class="inst-lista__vista" aria-hidden="true" data-vista><img alt="" /></figure>
     </div>
   </section>
 
@@ -471,6 +472,31 @@ const logos = [
   // Asistente de ejemplo: los mensajes aparecen uno tras otro al llegar a la sección
   const chat = document.querySelector('[data-chat]');
   if (chat) new IntersectionObserver(([e], o) => { if (e.isIntersecting) { chat.classList.add('visto'); o.disconnect(); } }, { threshold: 0.4 }).observe(chat);
+
+  // Proyectos: la imagen del trabajo sigue al cursor sobre la lista (solo con ratón)
+  const lista = document.querySelector<HTMLElement>('[data-lista]');
+  const vista = document.querySelector<HTMLElement>('[data-vista]');
+  if (lista && vista && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    const im = vista.querySelector('img')!;
+    let x = 0, y = 0, vx = 0, vy = 0, raf = 0;
+    const mover = () => { vx += (x - vx) * (quieto ? 1 : 0.18); vy += (y - vy) * (quieto ? 1 : 0.18); vista.style.transform = `translate(${vx}px, ${vy}px)`; raf = Math.abs(x - vx) + Math.abs(y - vy) > 0.5 ? requestAnimationFrame(mover) : 0; };
+    lista.addEventListener('pointermove', (e) => { x = e.clientX + 24; y = e.clientY - 120; if (!raf) raf = requestAnimationFrame(mover); });
+    lista.querySelectorAll<HTMLElement>('.inst-lista__fila').forEach((f) => {
+      f.addEventListener('pointerenter', () => { im.src = f.dataset.img || ''; vista.classList.toggle('logo', (f.dataset.img || '').endsWith('.svg')); vista.classList.add('ver'); });
+    });
+    lista.addEventListener('pointerleave', () => vista.classList.remove('ver'));
+  }
+
+  // Método: los cuatro pasos aparecen uno a uno según bajas (indicación del diseño de Belén)
+  const pasos = document.querySelectorAll<HTMLElement>('.inst-metodo ol > li');
+  if (pasos.length && !quieto && matchMedia('(min-width: 768px)').matches) {
+    Promise.all([import('gsap'), import('gsap/ScrollTrigger')]).then(([{ gsap }, { ScrollTrigger }]) => {
+      gsap.registerPlugin(ScrollTrigger);
+      pasos.forEach((li) => li.removeAttribute('data-r'));
+      gsap.fromTo(pasos, { opacity: 0, y: 40 }, { opacity: 1, y: 0, stagger: 0.5, ease: 'power2.out',
+        scrollTrigger: { trigger: pasos[0].parentElement, start: 'top 85%', end: 'bottom 55%', scrub: 0.6 } });
+    });
+  }
 
   // WhatsApp flotante: visible cuando el hero ya no se ve
   const wa = document.querySelector<HTMLElement>('[data-wa]');
@@ -836,4 +862,28 @@ const logos = [
   .inst-marcas article > p:last-child { margin-top: 8px; font-size: 15px; line-height: 1.55; color: var(--color-tinta-2); }
   @media (max-width: 1023px) { .inst-marcas { grid-template-columns: 1fr 1fr; } .inst-marcas > li:first-child { grid-column: 1 / -1; } }
   @media (max-width: 640px) { .inst-marcas { grid-template-columns: 1fr; } .inst-marcas > li:first-child { grid-column: auto; } }
+  /* PROYECTOS en lista: filas con línea azul, como en el diseño de Belén */
+  .inst-lista { margin-top: var(--sp-t); border-bottom: 1px solid rgb(55 113 203 / 0.35); }
+  .inst-lista__fila { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1.3fr) 32px; gap: 16px clamp(24px, 3vw, 56px); align-items: baseline; padding-block: clamp(20px, 2.2vw, 34px); border-top: 1px solid rgb(55 113 203 / 0.35); color: var(--color-tinta); transition: color 0.25s, padding 0.35s cubic-bezier(.2, .7, .2, 1); }
+  .inst-lista h3 { font-size: clamp(1.25rem, 1rem + 0.9vw, 1.875rem); font-weight: 500; letter-spacing: -0.025em; line-height: 1.15; }
+  .inst-lista__sector, .inst-lista__hecho { font-size: var(--t-sm); line-height: 1.5; color: var(--color-tinta-2); transition: color 0.25s; }
+  .inst-lista__ver svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; transition: translate 0.25s; }
+  .inst-lista__fila:hover { color: var(--color-azul); padding-left: 12px; }
+  .inst-lista__fila:hover .inst-lista__sector, .inst-lista__fila:hover .inst-lista__hecho { color: var(--color-azul); }
+  .inst-lista__fila:hover .inst-lista__ver svg { translate: 4px 0; }
+  .inst-lista__mini { display: none; }
+  .inst-lista__vista { position: fixed; left: 0; top: 0; z-index: 30; width: clamp(240px, 20vw, 340px); aspect-ratio: 4 / 5; overflow: hidden; background: #fff; pointer-events: none; opacity: 0; scale: 0.9; transition: opacity 0.3s, scale 0.35s cubic-bezier(.2, .7, .2, 1); box-shadow: 0 30px 60px -30px rgb(15 27 45 / 0.45); }
+  .inst-lista__vista.ver { opacity: 1; scale: 1; }
+  .inst-lista__vista img { width: 100%; height: 100%; object-fit: cover; }
+  .inst-lista__vista.logo img { object-fit: contain; padding: 18%; }
+  @media (max-width: 767px) {
+    .inst-lista__fila { grid-template-columns: minmax(0, 1fr) 96px; grid-template-areas: 'n img' 's img' 'h img'; gap: 4px 16px; align-items: start; }
+    .inst-lista h3 { grid-area: n; }
+    .inst-lista__sector { grid-area: s; }
+    .inst-lista__hecho { grid-area: h; font-size: 14px; }
+    .inst-lista__ver { display: none; }
+    .inst-lista__mini { grid-area: img; display: block; width: 96px; height: 96px; object-fit: cover; background: #fff; }
+    .inst-lista__mini[src$='.svg'] { object-fit: contain; padding: 12px; }
+    .inst-lista__fila:hover { padding-left: 0; }
+  }
 </style>
