@@ -37,19 +37,22 @@ const metodo = [
 /** Caso destacado: Puerto Deportivo de Benalmádena (fotos del reportaje de DonDigital en public/img/proyectos/puerto-benalmadena) */
 const puerto = (n: string) => `${B}img/proyectos/puerto-benalmadena/${n}`;
 const videoPuerto = `${B}video/puerto-benalmadena/`;
+/** Fotos de trabajos alojadas en la propia web (1200 y 2400 px) */
+const trabajo = (n: string, w = 2400) => `${B}img/proyectos/trabajos/${n}-${w}.webp`;
+const trabajoSet = (n: string) => `${trabajo(n, 1200)} 1200w, ${trabajo(n, 2400)} 2400w`;
 
 const casos = [
-  ['Rentmacon', 'Alquiler de maquinaria en Estepona. Nombre, identidad, web y catálogo.', '/wp-content/uploads/2026/06/img_4_Rentmacon_DonDigital-scaled.webp', 'rentmacon/', 'Marca y web', '1.ª posición en Google para «alquiler de maquinaria Estepona»'],
-  ['Greennap CBD', 'Marca, packaging, fotografía y tienda online para una marca de CBD que vende en toda España.', '/wp-content/uploads/2026/06/img_11_GreennapCBD_DonDigital-scaled.webp', 'greennap-cbd/', 'Marca y tienda online', ''],
+  ['Rentmacon', 'Alquiler de maquinaria en Estepona. Nombre, identidad, web y catálogo.', 'rentmacon', 'rentmacon/', 'Marca y web', '1.ª posición en Google para «alquiler de maquinaria Estepona»'],
+  ['Greennap CBD', 'Marca, packaging, fotografía y tienda online para una marca de CBD que vende en toda España.', 'greennap-tienda', 'greennap-cbd/', 'Marca y tienda online', ''],
 ];
 
 
 /** Pase del hero: trabajos reales de DonDigital (marca, web, publicidad e identidad), uno tras otro */
 const pase = [
-  ['/wp-content/uploads/2026/06/img_8_GreennapCBD_DonDigital-scaled.webp', 'Greennap CBD', 'Marca y packaging', 'greennap-cbd/'],
-  ['/wp-content/uploads/2026/06/img_8_Antimalwares_DonDigital-scaled.webp', 'Antimalwares', 'Web de ciberseguridad', ''],
-  ['/wp-content/uploads/2026/06/img_9_GreennapCBD_DonDigital-scaled.webp', 'Greennap CBD', 'Publicidad exterior', 'greennap-cbd/'],
-  ['/wp-content/uploads/2026/06/img_5_Dialectia_DonDigital-scaled.webp', 'Dialectia', 'Identidad visual', ''],
+  ['greennap-packaging', 'Greennap CBD', 'Marca y packaging', 'greennap-cbd/'],
+  ['antimalwares-web', 'Antimalwares', 'Web de ciberseguridad', ''],
+  ['greennap-valla', 'Greennap CBD', 'Publicidad exterior', 'greennap-cbd/'],
+  ['dialectia-identidad', 'Dialectia', 'Identidad visual', ''],
 ] as const;
 
 /** Identidades de marca (sin fotos del trabajo todavía): logo a color sobre blanco y lo que hicimos */
@@ -120,7 +123,7 @@ const logos = [
     <div class="inst-hero__media" data-abre data-pase>
       <div class="inst-hero__pase">
         {pase.map(([f, n, t], k) => (
-          <img src={img(f)} alt={`${n}: ${t.toLowerCase()}, trabajo de DonDigital`} width="2560" height="1707" loading={k ? 'lazy' : 'eager'} fetchpriority={k ? undefined : 'high'} decoding="async" class={k ? '' : 'activa'} data-n={n} data-t={t} />
+          <img src={trabajo(f)} srcset={trabajoSet(f)} sizes="100vw" alt={`${n}: ${t.toLowerCase()}, trabajo de DonDigital`} width="2400" height="1600" loading={k ? 'lazy' : 'eager'} fetchpriority={k ? undefined : 'high'} decoding="async" class={k ? '' : 'activa'} data-n={n} data-t={t} />
         ))}
       </div>
       <div class="inst-hero__sobre">
@@ -285,7 +288,7 @@ const logos = [
       <div class="inst-mosaico">
         {casos.map(([c, d, f, h, tag]) => (
           <a class="inst-pieza" href={u(h)} data-r>
-            <img src={img(f)} alt="" width="1600" height="1200" loading="lazy" decoding="async" />
+            <img src={trabajo(f)} srcset={trabajoSet(f)} sizes="(max-width: 640px) 100vw, 60vw" alt="" width="2400" height="1600" loading="lazy" decoding="async" />
             <div class="inst-pieza__txt">
               <span>{tag}</span>
               <h3>{c}</h3>
