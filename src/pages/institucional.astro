@@ -498,9 +498,9 @@ const logos = [
   .inst-dolor { padding-block: var(--sp); }
   /* Situaciones: filas sobre una hoja blanca (el recuadro del mandato), separadas por líneas azules finas */
   .inst-sit { margin-top: var(--sp-t); padding: clamp(8px, 1vw, 16px) clamp(20px, 3vw, 56px); background: #fff; }
-  .inst-sit > li { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1.05fr); gap: 12px clamp(24px, 3.4vw, 64px); align-items: baseline; padding-block: clamp(22px, 2.2vw, 34px); }
+  .inst-sit > li { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1.05fr); gap: 12px clamp(24px, 3.4vw, 64px); align-items: baseline; padding-block: clamp(18px, 1.7vw, 28px); }
   .inst-sit > li + li { border-top: 1px solid rgb(55 113 203 / 0.3); }
-  .inst-sit h3 { display: flex; gap: 12px; font-size: clamp(1.25rem, 1.05rem + 0.75vw, 1.875rem); font-weight: 500; line-height: 1.2; letter-spacing: -0.02em; }
+  .inst-sit h3 { display: flex; gap: 12px; font-size: clamp(1.25rem, 1.05rem + 0.6vw, 1.625rem); font-weight: 500; line-height: 1.2; letter-spacing: -0.02em; }
   .inst-sit h3 span { color: var(--color-azul); }
   .inst-sit > li > p { font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); max-width: 40ch; }
   .inst-sit__area { display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-sm); font-weight: 600; color: var(--color-azul); }
@@ -564,7 +564,7 @@ const logos = [
   .inst-ia__fichas .f2 { right: 6%; top: 12%; }
   .inst-ia__fichas .f3 { right: 4%; bottom: 22%; }
   .inst-ia__fichas .f4 { right: 36%; bottom: 14%; }
-  .inst-ia__txt { position: absolute; z-index: 3; left: clamp(24px, 4vw, 72px); top: 50%; transform: translateY(-50%); max-width: min(44%, 560px); }
+  .inst-ia__txt { position: absolute; z-index: 3; left: var(--lado); top: 50%; transform: translateY(-50%); max-width: min(44%, 560px); }
   .inst-ia__txt > p { margin-top: 18px; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); }
   .inst-ia__txt > p a { color: var(--color-tinta); text-decoration: underline; text-underline-offset: 3px; }
   .inst-ia__txt .inst-acciones { margin-top: clamp(22px, 2.2vw, 32px); color: var(--color-tinta-2); }
