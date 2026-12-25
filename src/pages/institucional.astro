@@ -26,7 +26,7 @@ const r = (n: string) => `${B}img/inst/${n}.webp`;
 const metodo = [
   ['Nos conocemos', 'Una videollamada de 15 minutos para entender tu empresa y lo que quieres conseguir.'],
   ['Te presentamos el plan', 'En directo, con prioridades, plazos y presupuesto cerrado.'],
-  ['Lo ponemos en marcha', 'Un solo equipo y un único interlocutor durante todo el proyecto.'],
+  ['Lo ponemos en marcha', 'Nuestro equipo se encarga de todo, sin terceros, de principio a fin.'],
   ['Seguimos a tu lado', 'Soporte, mantenimiento y revisiones periódicas.'],
 ];
 
@@ -58,7 +58,7 @@ const dolores = [
 
 /** POR QUÉ DONDIGITAL */
 const razones = [
-  ['Un solo interlocutor', 'Informática, seguridad, web y marketing con el mismo equipo. Sin pasarte la pelota entre proveedores.'],
+  ['Todo con nosotros, sin terceros', 'Informática, seguridad, web, marketing e IA en un mismo sitio. Sin intermediarios ni pasarte la pelota entre proveedores.'],
   ['Seguridad y ley incluidas', 'Delegado de Protección de Datos certificado, sistemas conforme al Esquema Nacional de Seguridad y partner oficial de ThreatDown.'],
   ['Cerca, estés donde estés', 'Sede en Ceuta y clientes en toda España: soporte en remoto en el momento y visitas cuando hacen falta.'],
   ['Resultados que se pueden medir', 'Posiciones en Google, contactos, incidencias resueltas. Te enseñamos los números, no solo el trabajo.'],
@@ -130,7 +130,7 @@ const logos = [
         ))}
       </ul>
       <div class="inst-dolor__cierre">
-        <p>Y todo con un solo equipo y un único interlocutor.</p>
+        <p>Y todo con nosotros, sin terceros.</p>
         <div class="inst-acciones">
           <button class="btn btn--azul" type="button" data-accion="reunion">Cuéntanos tu caso</button>
           <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
@@ -214,7 +214,7 @@ const logos = [
   {/* POR QUÉ DONDIGITAL: fondo gris con trama de puntos (el de la firma del mandato en Mados) y tarjetas blancas */}
   <section class="inst-porque" aria-labelledby="t-porque">
     <div class="wrap">
-      <h2 id="t-porque" class="inst-h2 inst-porque__h2">Por qué marcas y administraciones públicas confían en DonDigital.</h2>
+      <h2 id="t-porque" class="inst-h2 inst-porque__h2">Por qué confían en nosotros.</h2>
       <ul class="inst-porque__lista">
         {razones.map(([t, d]) => <li><span class="inst-porque__barra" aria-hidden="true">/</span><h3>{t}</h3><p>{d}</p></li>)}
       </ul>
@@ -227,7 +227,7 @@ const logos = [
       <h2 id="t-tec" class="inst-tec__t">Trabajamos con las herramientas líderes del sector.</h2>
       <ul class="inst-tec__lista">
         <li><img src={`${B}img/partners/threatdown.webp`} width="1085" height="136" alt="ThreatDown" loading="lazy" class="inst-tec__img" /></li>
-        {TECNOLOGIA.map((t) => <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d={t.p} /></svg><span>{t.n}</span></li>)}
+        {TECNOLOGIA.map((t) => <li><svg viewBox="0 0 24 24" aria-hidden="true" style={`fill:${t.c}`}><path d={t.p} /></svg><span>{t.n}</span></li>)}
       </ul>
     </div>
   </section>
@@ -386,13 +386,12 @@ const logos = [
   /* PARA QUIÉN: tres tarjetas encabezadas por la «/» del isotipo */
 
   /* POR QUÉ: banda azul marino con cuatro razones */
-  .inst-porque { padding-block: var(--sp); background-color: #fff; background-image: radial-gradient(rgb(0 0 0 / 0.09) 1px, transparent 1.2px); background-size: 12px 12px; }
-  .inst-porque__h2 { max-width: none; padding-bottom: clamp(20px, 2vw, 28px); border-bottom: 1px solid var(--color-azul); }
+  .inst-porque { padding-block: var(--sp); }
   .inst-porque__h2 { text-wrap: balance; }
   .inst-porque__lista { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 56px); margin-top: var(--sp-t); }
-  .inst-porque__lista li { padding-top: 20px; border-top: 1px solid rgb(55 113 203 / 0.45); }
-  .inst-porque__barra { display: none; }
-  .inst-porque__lista h3 { margin-top: 0; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; }
+  .inst-porque__lista li { padding-top: 0; }
+  .inst-porque__barra { display: block; font-size: clamp(2.25rem, 1.8rem + 1.6vw, 3.5rem); font-weight: 500; line-height: 0.9; color: #1A73E8; }
+  .inst-porque__lista h3 { margin-top: 18px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; }
   .inst-porque__lista p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
 
 
@@ -472,11 +471,11 @@ const logos = [
 
   /* TECNOLOGÍA */
   .inst-tec { padding-block: 0 var(--sp); }
-  .inst-tec__t { font-size: var(--t-sm); font-weight: 500; color: var(--color-tinta-2); text-align: center; }
-  .inst-tec__lista { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px clamp(24px, 3vw, 48px); margin-top: clamp(24px, 2.4vw, 40px); color: #6b7280; }
-  .inst-tec__lista li { display: flex; align-items: center; gap: 10px; font-size: clamp(1.25rem, 0.55rem + 1.25vw, 1.625rem); font-weight: 600; letter-spacing: -0.01em; }
-  .inst-tec__lista svg { width: 1.35em; height: 1.35em; fill: currentColor; }
-  .inst-tec__img { height: 0.9em; width: auto; filter: grayscale(1) contrast(0.8) brightness(1.15); opacity: 0.85; }
+  .inst-tec__t { font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; }
+  .inst-tec__lista { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: clamp(8px, 0.8vw, 12px); margin-top: clamp(20px, 2vw, 28px); }
+  .inst-tec__lista li { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; aspect-ratio: 4 / 3; padding: 16px; background: var(--color-gris); font-size: 14px; font-weight: 500; color: var(--color-tinta); text-align: center; }
+  .inst-tec__lista svg { width: clamp(28px, 2.6vw, 40px); height: auto; aspect-ratio: 1; }
+  .inst-tec__img { width: 82%; height: auto; }
 
   /* IA: panel con foto, «/» del isotipo y fichas */
   .inst-ia { padding-block: var(--sp); }
@@ -502,6 +501,7 @@ const logos = [
   @media (max-width: 1023px) {
     .inst-cab { grid-template-columns: 1fr; align-items: start; }
     .inst-dolor__lista, .inst-porque__lista { grid-template-columns: 1fr 1fr; }
+    .inst-tec__lista { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .inst-ia__foto { aspect-ratio: 4 / 3; }
     .inst-ia__foto > img { object-position: 78% 30%; }
     .inst-ia__foto::after { display: none; }
@@ -515,7 +515,7 @@ const logos = [
     .inst-ia__barra { left: 6%; top: 24%; height: 52%; }
     .inst-ia__fichas .f1, .inst-ia__fichas .f4 { display: none; }
     .inst-ia__fichas .f2 { right: auto; left: 5%; top: 6%; } .inst-ia__fichas .f3 { right: 5%; bottom: 6%; }
-    .inst-tec__lista { gap: 20px 28px; }
+    .inst-tec__lista { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .inst-hero .inst-acciones { align-items: stretch; }
     .inst-hero .inst-acciones .btn { width: 100%; justify-content: center; }
     .inst-hero__txt { padding-top: 104px; }
