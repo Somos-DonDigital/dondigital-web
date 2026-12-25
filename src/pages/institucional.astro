@@ -323,7 +323,7 @@ const logos = [
 
   /* SERVICIOS: foto a sangre + rejilla blanca montada encima */
   /* cabecera de sección: titular a la izquierda, entradilla a la derecha */
-  .inst-cab { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px clamp(40px, 6vw, 96px); align-items: end; }
+  .inst-cab { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px clamp(40px, 6vw, 96px); align-items: end; padding-bottom: clamp(20px, 2vw, 28px); border-bottom: 1px solid var(--color-azul); }
   .inst-cab > p { font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); max-width: var(--ancho-txt); }
   /* Opiniones con el mismo titular ligero que el resto de la página */
   .inst #opiniones :global(.h2) { color: var(--color-azul); font-size: clamp(1.875rem, 1.4577rem + 1.78vw, 3.125rem); line-height: 1.06; font-weight: 500; letter-spacing: -0.03em; }
@@ -346,7 +346,7 @@ const logos = [
   .inst-casos { padding-block: var(--sp); background: var(--color-gris); }
   /* PROYECTOS: mosaico, pieza grande a la izquierda y dos a la derecha */
   .inst-mosaico { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-rows: 1fr 1fr; gap: clamp(12px, 1.2vw, 20px); margin-top: var(--sp-t); height: clamp(560px, 52vw, 820px); }
-  .inst-pieza { position: relative; display: flex; align-items: flex-end; overflow: hidden; border-radius: 16px; background: #0b1c3a; color: #fff; isolation: isolate; }
+  .inst-pieza { position: relative; display: flex; align-items: flex-end; overflow: hidden; border-radius: 0; background: #0b1c3a; color: #fff; isolation: isolate; }
   .inst-pieza--grande { grid-row: 1 / 3; }
   .inst-pieza > img, .inst-pieza > video { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; transition: transform 0.9s cubic-bezier(.2, .7, .2, 1); }
   .inst-pieza::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgb(4 14 34 / 0.85), rgb(4 14 34 / 0.15) 60%, rgb(4 14 34 / 0)); }
@@ -386,9 +386,10 @@ const logos = [
 
   /* POR QUÉ: banda azul marino con cuatro razones */
   .inst-porque { padding-block: var(--sp); background-color: #fff; background-image: radial-gradient(rgb(0 0 0 / 0.09) 1px, transparent 1.2px); background-size: 12px 12px; }
-  .inst-porque__h2 { max-width: 22ch; }
+  .inst-porque__h2 { max-width: none; padding-bottom: clamp(20px, 2vw, 28px); border-bottom: 1px solid var(--color-azul); }
+  .inst-porque__h2 { text-wrap: balance; }
   .inst-porque__lista { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 56px); margin-top: var(--sp-t); }
-  .inst-porque__lista li { padding-top: 20px; border-top: 1px solid #cfd4da; }
+  .inst-porque__lista li { padding-top: 20px; border-top: 1px solid rgb(55 113 203 / 0.45); }
   .inst-porque__barra { display: none; }
   .inst-porque__lista h3 { margin-top: 0; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; }
   .inst-porque__lista p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
@@ -434,8 +435,8 @@ const logos = [
   @media (max-width: 1023px) { .inst-orbita, .inst-hero__fichas, .inst-hero__bombilla::before { display: none; } }
 
   /* Fichas de interfaz (hero e IA) */
-  .inst-fichas li { position: absolute; display: flex; align-items: center; gap: 10px; padding: 10px 16px 10px 12px; border: 1px solid rgb(255 255 255 / 0.8); border-radius: 8px; background: rgb(255 255 255 / 0.86); backdrop-filter: blur(10px); box-shadow: 0 10px 30px -12px rgb(15 27 45 / 0.35); font-size: 14px; font-weight: 500; color: var(--color-tinta); white-space: nowrap; }
-  .inst-fichas svg { width: 26px; height: 26px; padding: 5px; border-radius: 6px; background: #1A73E8; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .inst-fichas li { position: absolute; display: flex; align-items: center; gap: 10px; padding: 10px 16px 10px 12px; border: 0; border-radius: 0; background: #fff; backdrop-filter: blur(10px); box-shadow: 0 10px 30px -12px rgb(15 27 45 / 0.35); font-size: 14px; font-weight: 500; color: var(--color-tinta); white-space: nowrap; }
+  .inst-fichas svg { width: 26px; height: 26px; padding: 5px; border-radius: 0; background: #1A73E8; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   @media (prefers-reduced-motion: no-preference) {
     .inst-ia__fichas li { animation: inst-ficha 6s ease-in-out infinite alternate; }
     .inst-ia__fichas li:nth-child(2) { animation-delay: -1.5s; } .inst-ia__fichas li:nth-child(3) { animation-delay: -3s; } .inst-ia__fichas li:nth-child(4) { animation-delay: -4.5s; }
@@ -452,11 +453,11 @@ const logos = [
   /* PROBLEMA */
   .inst-dolor { padding-block: var(--sp); background: var(--color-gris); }
   .inst-dolor__lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 1.2vw, 20px); margin-top: var(--sp-t); }
-  .inst-dolor__lista > li { display: flex; flex-direction: column; padding: clamp(24px, 2.4vw, 40px); background: #fff; border: 1px solid #E3E6EA; border-radius: 8px; }
+  .inst-dolor__lista > li { display: flex; flex-direction: column; padding: clamp(24px, 2.4vw, 40px); background: #fff; }
   .inst-dolor__barra { font-size: clamp(2.25rem, 1.8rem + 1.6vw, 3.5rem); font-weight: 500; line-height: 0.9; color: #1A73E8; }
   .inst-dolor__lista h3 { margin-top: 18px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; line-height: 1.25; }
   .inst-dolor__lista p { margin-top: 10px; margin-bottom: 24px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
-  .inst-dolor__sol { margin-top: auto; padding-top: 18px; border-top: 1px solid #E3E6EA; }
+  .inst-dolor__sol { margin-top: auto; padding-top: 18px; border-top: 1px solid rgb(55 113 203 / 0.45); }
   .inst-dolor__area { display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-sm); font-weight: 600; color: #1A73E8; }
   .inst-dolor__area span { font-weight: 400; color: var(--color-tinta-2); }
   .inst-dolor__area svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
@@ -478,7 +479,7 @@ const logos = [
 
   /* IA: panel con foto, «/» del isotipo y fichas */
   .inst-ia { padding-block: var(--sp); }
-  .inst-ia__panel { position: relative; overflow: hidden; border-radius: 16px; background: #e9eaec; }
+  .inst-ia__panel { position: relative; overflow: hidden; border-radius: 0; background: #e9eaec; }
   .inst-ia__foto { position: relative; aspect-ratio: 16 / 8; }
   .inst-ia__foto > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
   .inst-ia__foto::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #eceef0 0%, rgb(236 238 240 / 0.92) 34%, rgb(236 238 240 / 0) 58%); }
