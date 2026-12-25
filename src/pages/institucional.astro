@@ -49,15 +49,19 @@ const dolores = [
   { a: 'Soporte informático', h: '/servicios-informaticos/', q: '¿Ordenadores que fallan y nadie responde?', d: 'Soporte remoto en el momento, mantenimiento preventivo y copias de seguridad.',
     s: [['Soporte remoto', '/servicios-informaticos/'], ['Mantenimiento preventivo', '/servicios-informaticos/'], ['Copias de seguridad', '/servicios-informaticos/'], ['Servidores, NAS y redes', '/servicios-informaticos/']] },
   { a: 'Ciberseguridad y protección de datos', h: '/ciberseguridad-para-empresas/', q: '¿Miedo a un ataque o a una sanción?', d: 'Protegemos equipos, correo y web, y cumples el RGPD con un DPD certificado.',
-    s: [['Antivirus ThreatDown', '/threatdown/'], ['Protección de equipos y correo', '/ciberseguridad-para-empresas/'], ['Seguridad web', '/ciberseguridad-para-empresas/'], ['Delegado de Protección de Datos', '/delegado-proteccion-datos/']] },
+    s: [['Antivirus ThreatDown', '/threatdown/'], ['Seguridad web', '/ciberseguridad-para-empresas/'], ['Delegado de Protección de Datos', '/delegado-proteccion-datos/']] },
   { a: 'Diseño web y tiendas online', h: '/servicios/diseno-web/', q: '¿Una web que no trae clientes?', d: 'Webs y tiendas online a medida, rápidas y pensadas para vender.',
     s: [['Páginas web', '/servicios/diseno-web/'], ['Tienda online', '/diseno-tienda-online/'], ['Web en WordPress', '/diseno-web-wordpress/'], ['Mantenimiento web', '/mantenimiento-web/']] },
-  { a: 'Marketing digital y SEO', h: '/marketing-digital/', q: '¿Nadie te encuentra en Google?', d: 'SEO, campañas en Google y Meta y redes sociales para que te encuentren y te elijan.', r: 'Rentmacon, 1.ª posición en Google para «alquiler de maquinaria Estepona».',
-    s: [['Posicionamiento SEO', '/posicionamiento-seo/'], ['Google Ads y Meta Ads', '/gestion-de-campana/'], ['Redes sociales', '/gestion-de-redes-sociales/']] },
+  { a: 'Posicionamiento SEO', h: '/posicionamiento-seo/', q: '¿Nadie te encuentra en Google?', d: 'SEO, SEO local en Google Maps y presencia en las respuestas de la IA.', r: 'Rentmacon, 1.ª posición en Google para «alquiler de maquinaria Estepona».',
+    s: [['SEO para empresas', '/posicionamiento-seo/'], ['SEO local y Google Maps', '/posicionamiento-seo/']] },
+  { a: 'Publicidad y redes sociales', h: '/marketing-digital/', q: '¿Inviertes en anuncios y no llegan clientes?', d: 'Campañas en Google Ads y Meta Ads y gestión de redes sociales con contenido que vende.',
+    s: [['Google Ads y Meta Ads', '/gestion-de-campana/'], ['Gestión de redes sociales', '/gestion-de-redes-sociales/'], ['Marketing digital', '/marketing-digital/']] },
   { a: 'Inteligencia artificial', h: '/inteligencia-artificial-para-empresas/', q: '¿La IA, sin saber por dónde empezar?', d: 'Asistentes, automatizaciones y formación a medida, con tus datos protegidos.',
     s: [['IA para empresas', '/inteligencia-artificial-para-empresas/'], ['Digitalización', '/digitalizacion-de-empresas/']] },
-  { a: 'Branding y vídeo', h: '/branding-e-identidad-de-marca/', q: '¿Una imagen que no está a tu altura?', d: 'Logotipo, identidad visual, vídeo corporativo y vídeos para redes sociales.',
-    s: [['Logotipo e identidad visual', '/branding-e-identidad-de-marca/'], ['Vídeo corporativo', '/produccion-audiovisual/'], ['Vídeos para redes sociales', '/produccion-audiovisual/']] },
+  { a: 'Branding e identidad', h: '/branding-e-identidad-de-marca/', q: '¿Una imagen que no está a tu altura?', d: 'Logotipo, identidad visual y todas las piezas para que tu marca se vea profesional.',
+    s: [['Logotipo', '/branding-e-identidad-de-marca/'], ['Identidad visual', '/branding-e-identidad-de-marca/']] },
+  { a: 'Vídeo y fotografía', h: '/produccion-audiovisual/', q: '¿Tus redes no enganchan?', d: 'Vídeo corporativo, vídeos para redes sociales y fotografía, grabados por nuestro equipo.',
+    s: [['Vídeo corporativo', '/produccion-audiovisual/'], ['Vídeos para redes sociales', '/produccion-audiovisual/']] },
 ];
 
 
@@ -140,20 +144,24 @@ const logos = [
     <div class="wrap">
       <div class="inst-cab" data-r>
         <h2 id="t-dolor" class="inst-h2">Lo que hacemos por tu empresa.</h2>
-        <p>Informática, seguridad, web, marketing, inteligencia artificial y marca. Todo con nosotros, sin terceros.</p>
+        <p>Informática, seguridad, web, SEO, publicidad, inteligencia artificial, marca y vídeo. Todo con nosotros, sin terceros.</p>
       </div>
       {/* Las seis situaciones, cada una en su recuadro blanco y separadas, como el recuadro blanco del mandato SEPA:
           problema a la izquierda, explicación en medio y la solución con sus servicios a la derecha. */}
       {/* Seis servicios en recuadros blancos separados: nombre con la «/», el problema que resuelve y sus servicios enlazados */}
-      <ul class="inst-sit">
-        {dolores.map((x) => (
+      <ul class="inst-sit" data-carrusel aria-label="Servicios">
+        {dolores.map((x, n) => (
           <li data-r>
-            <h3><a href={u(x.h)}><span aria-hidden="true">/</span>{x.a}</a></h3>
-            <p class="inst-sit__q">{x.q}</p>
-            <p class="inst-sit__d">{x.d}</p>
-            {x.r && <p class="inst-sit__res"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" /></svg>{x.r}</p>}
-            <ul class="inst-sit__links">{x.s.map(([t, h]) => <li><a href={u(h)}>{t}</a></li>)}</ul>
-            <a class="inst-sit__area" href={u(x.h)} aria-label={`Ver ${x.a}`}>Ver el servicio<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+            <article class="inst-sit__caja" aria-label={`${n + 1} de ${dolores.length}`}>
+              <h3><a class="card-link" href={u(x.h)}><span aria-hidden="true">/</span>{x.a}</a></h3>
+              <div>
+                <p class="inst-sit__q">{x.q}</p>
+                <p class="inst-sit__d">{x.d}</p>
+                {x.r && <p class="inst-sit__res"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" /></svg>{x.r}</p>}
+                <ul class="inst-sit__links">{x.s.map(([t, h]) => <li><a href={u(h)}>{t}</a></li>)}</ul>
+              </div>
+              <footer><span class="inst-sit__area" aria-hidden="true">Ver el servicio<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span></footer>
+            </article>
           </li>
         ))}
       </ul>
@@ -172,20 +180,10 @@ const logos = [
     <div class="wrap"><Opiniones /></div>
   </section>
 
-  {/* IA: foto de una profesional con la «/» del isotipo y fichas de interfaz propias encima (como la referencia, con nuestra identidad) */}
+  {/* IA: sin fotos de banco. Un asistente de ejemplo hecho en HTML (conversación real de cómo funcionaría) con la «/» del isotipo */}
   <section class="inst-ia" id="ia" aria-labelledby="t-ia">
-    <div>
-      <div class="inst-ia__panel" data-recorte>
-        <div class="inst-ia__foto">
-          <img src="https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=1800&q=80&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=900&q=80&auto=format&fit=crop 900w, https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=1800&q=80&auto=format&fit=crop 1800w, https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=2600&q=80&auto=format&fit=crop 2600w" sizes="(max-width: 767px) 100vw, 90vw" width="1800" height="1200" alt="Profesional con camisa blanca y gafas, de brazos cruzados" loading="lazy" decoding="async" />
-          <svg class="inst-ia__barra" viewBox="0 0 44 120" aria-hidden="true"><path d="M28 0h16L16 120H0z" /></svg>
-          <ul class="inst-fichas inst-ia__fichas" aria-hidden="true">
-            <li class="f1"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z" /></svg>Atención al cliente con IA</li>
-            <li class="f2"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6" /></svg>Automatización de tareas</li>
-            <li class="f3"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z" /><path d="m9 12 2 2 4-4" /></svg>Datos protegidos con RGPD</li>
-            <li class="f4"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10" /></svg>Integración con tu CRM</li>
-          </ul>
-        </div>
+    <div class="inst-ia__panel" data-recorte>
+      <div class="wrap inst-ia__rejilla">
         <div class="inst-ia__txt">
           <h2 id="t-ia" class="inst-h2">¿Listo para implementar la IA en tu empresa?</h2>
           <p>Te ayudamos a usar la <a href={u('/inteligencia-artificial-para-empresas/')}>inteligencia artificial</a> donde de verdad ahorra tiempo: atención al cliente, documentos, presupuestos y tareas repetitivas. Con tus datos protegidos.</p>
@@ -193,6 +191,23 @@ const logos = [
             <button class="btn btn--azul" type="button" data-accion="reunion">Hablemos de tu proyecto</button>
             <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
           </div>
+        </div>
+        <div class="inst-ia__demo">
+          <svg class="inst-ia__barra" viewBox="0 0 44 120" aria-hidden="true"><path d="M28 0h16L16 120H0z" /></svg>
+          <figure class="inst-chat" data-chat>
+            <div class="inst-chat__cab" aria-hidden="true"><span class="inst-chat__av">IA</span><span><b>Asistente de tu negocio</b><small>En línea</small></span></div>
+            <ol class="inst-chat__msgs">
+              <li class="yo">Hola, ¿tenéis cita el jueves por la tarde?</li>
+              <li class="ia">Sí, el jueves hay hueco a las 17:00 y a las 18:30. ¿Te reservo una?</li>
+              <li class="yo">A las 17:00, por favor.</li>
+              <li class="ia">Hecho. Te he enviado la confirmación por correo y te recordaré la cita el día antes.</li>
+            </ol>
+            <figcaption>Ejemplo de asistente con IA para atención al cliente</figcaption>
+          </figure>
+          <ul class="inst-fichas inst-ia__fichas" aria-hidden="true">
+            <li class="f2"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6" /></svg>Automatización de tareas</li>
+            <li class="f3"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z" /><path d="m9 12 2 2 4-4" /></svg>Datos protegidos con RGPD</li>
+          </ul>
         </div>
       </div>
     </div>
@@ -259,7 +274,7 @@ const logos = [
   <section class="inst-porque" aria-labelledby="t-porque">
     <div class="wrap">
       <h2 id="t-porque" class="inst-h2 inst-porque__h2" data-r>Por qué confían en nosotros.</h2>
-      <ul class="inst-porque__lista">
+      <ul class="inst-porque__lista" data-carrusel aria-label="Por qué confían en nosotros">
         {razones.map(([g, t, d]) => <li data-r><div class="inst-porque__geo"><IconoGeo n={g} label={t} /></div><h3>{t}</h3><p>{d}</p></li>)}
       </ul>
       <p class="inst-desliza" aria-hidden="true">Desliza para ver más<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></p>
@@ -291,7 +306,7 @@ const logos = [
         <h2 id="t-metodo" class="inst-h2">Así empezamos a trabajar juntos.</h2>
         <p>Sin letra pequeña: sabes en todo momento qué se hace, quién lo hace y cuándo.</p>
       </div>
-      <ol>{metodo.map(([t, d]) => <li data-r><h3>{t}</h3><p>{d}</p></li>)}</ol>
+      <ol data-carrusel aria-label="Pasos">{metodo.map(([t, d]) => <li data-r><h3>{t}</h3><p>{d}</p></li>)}</ol>
       <p class="inst-desliza" aria-hidden="true">Desliza para ver más<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></p>
       <div class="inst-acciones inst-metodo__cta">
         <button class="btn btn--azul" type="button" data-accion="reunion">Agendar la primera reunión</button>
@@ -401,10 +416,35 @@ const logos = [
       gsap.registerPlugin(ScrollTrigger);
       gsap.fromTo(recorte, { clipPath: 'inset(7% 6% 7% 6%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none',
         scrollTrigger: { trigger: recorte, start: 'top 95%', end: 'top 25%', scrub: 0.6 } });
-      const foto = recorte.querySelector('img');
-      if (foto) gsap.fromTo(foto, { scale: 1.15 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: recorte, start: 'top 95%', end: 'top 25%', scrub: 0.6 } });
+      const foto = recorte.querySelector('.inst-chat');
+      if (foto) gsap.fromTo(foto, { scale: 1.06 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: recorte, start: 'top 95%', end: 'top 25%', scrub: 0.6 } });
     });
   }
+
+  // Carruseles del móvil: un punto por tarjeta que lleva a ella; el activo sigue al scroll (guía «carousel» de Modern Web Guidance)
+  document.querySelectorAll<HTMLElement>('[data-carrusel]').forEach((pista) => {
+    const items = [...pista.children] as HTMLElement[];
+    const nav = document.createElement('nav');
+    nav.className = 'inst-puntos';
+    nav.setAttribute('aria-label', `Elegir tarjeta: ${pista.getAttribute('aria-label') || ''}`);
+    const botones = items.map((it, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', `Ir a la tarjeta ${i + 1} de ${items.length}`);
+      b.addEventListener('click', () => { marcar(i); pista.scrollTo({ left: it.offsetLeft - pista.offsetLeft - parseFloat(getComputedStyle(pista).paddingLeft), behavior: quieto ? 'auto' : 'smooth' }); });
+      nav.append(b); return b;
+    });
+    pista.insertAdjacentElement('afterend', nav);
+    let actual = -1, pend = false;
+    const marcar = (i: number) => { if (i === actual) return; actual = i; botones.forEach((b, k) => b.setAttribute('aria-current', String(k === i))); };
+    const calc = () => { pend = false; const x = pista.scrollLeft; let mejor = 0, d = Infinity; items.forEach((it, i) => { const dd = Math.abs(it.offsetLeft - pista.offsetLeft - parseFloat(getComputedStyle(pista).paddingLeft) - x); if (dd < d) { d = dd; mejor = i; } }); marcar(mejor); };
+    pista.addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(calc); } }, { passive: true });
+    marcar(0);
+  });
+
+  // Asistente de ejemplo: los mensajes aparecen uno tras otro al llegar a la sección
+  const chat = document.querySelector('[data-chat]');
+  if (chat) new IntersectionObserver(([e], o) => { if (e.isIntersecting) { chat.classList.add('visto'); o.disconnect(); } }, { threshold: 0.4 }).observe(chat);
 
   // WhatsApp flotante: visible cuando el hero ya no se ve
   const wa = document.querySelector<HTMLElement>('[data-wa]');
@@ -572,21 +612,29 @@ const logos = [
   /* PROBLEMA */
   .inst-dolor { padding-block: var(--sp); }
   /* Situaciones: filas sobre una hoja blanca (el recuadro del mandato), separadas por líneas azules finas */
-  .inst-sit { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1vw, 16px); margin-top: var(--sp-t); }
-  .inst-sit > li { display: flex; flex-direction: column; padding: clamp(24px, 2.4vw, 40px); background: #fff; }
-  .inst-sit h3 { font-size: clamp(1.375rem, 1.15rem + 0.7vw, 1.875rem); font-weight: 500; line-height: 1.15; letter-spacing: -0.025em; }
-  .inst-sit h3 a { display: flex; gap: 12px; color: var(--color-tinta); transition: color 0.2s; }
-  .inst-sit h3 a:hover { color: var(--color-azul); }
+  /* Servicios: ocho tarjetas, 4 × 2 en escritorio. Toda la tarjeta lleva al servicio (enlace del título estirado); los enlaces internos quedan por encima */
+  .inst-sit { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(10px, 1vw, 16px); margin-top: var(--sp-t); }
+  .inst-sit > li { display: flex; }
+  .inst-sit__caja { position: relative; display: flex; flex-direction: column; width: 100%; padding: clamp(22px, 2vw, 34px); background: #fff; transition: translate 0.35s cubic-bezier(.2, .7, .2, 1), box-shadow 0.35s; }
+  .inst-sit__caja:has(a.card-link:hover) { translate: 0 -3px; box-shadow: 0 22px 44px -28px rgb(15 27 45 / 0.28); }
+  .inst-sit__caja:has(a.card-link:focus-visible) { outline: 2px solid var(--color-azul); outline-offset: 3px; }
+  .inst-sit__caja a.card-link:focus-visible { outline: none; }
+  .inst-sit__caja a.card-link::after { content: ''; position: absolute; inset: 0; }
+  .inst-sit__caja .inst-sit__links a { position: relative; z-index: 1; }
+  .inst-sit h3 { font-size: clamp(1.25rem, 1.08rem + 0.5vw, 1.625rem); font-weight: 500; line-height: 1.15; letter-spacing: -0.025em; text-wrap: balance; }
+  .inst-sit h3 a { display: flex; gap: 10px; color: var(--color-tinta); transition: color 0.2s; }
+  .inst-sit__caja:has(a.card-link:hover) h3 a { color: var(--color-azul); }
   .inst-sit h3 span { color: var(--color-azul); }
-  .inst-sit__q { margin-top: clamp(16px, 1.6vw, 24px); font-size: var(--t-lead); line-height: 1.4; font-weight: 500; color: var(--color-tinta); }
-  .inst-sit__d { margin-top: 8px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); max-width: 40ch; }
-  .inst-sit__links { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 18px; padding-top: 16px; border-top: 1px solid rgb(55 113 203 / 0.25); }
+  .inst-sit__q { margin-top: clamp(14px, 1.4vw, 20px); font-size: var(--t-sm); line-height: 1.45; font-weight: 600; color: var(--color-tinta); }
+  .inst-sit__d { margin-top: 6px; font-size: 15px; line-height: 1.6; color: var(--color-tinta-2); }
+  .inst-sit__links { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 16px; padding-top: 14px; border-top: 1px solid rgb(55 113 203 / 0.25); }
   .inst-sit__links a { font-size: 14px; color: var(--color-tinta-2); text-decoration: underline; text-decoration-color: rgb(55 113 203 / 0.35); text-underline-offset: 3px; transition: color 0.2s, text-decoration-color 0.2s; }
   .inst-sit__links a:hover { color: var(--color-tinta); text-decoration-color: currentColor; }
-  .inst-sit__area { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; padding-top: 20px; font-size: var(--t-sm); font-weight: 600; color: var(--color-azul); }
+  .inst-sit__caja > footer { margin-top: auto; padding-top: 18px; }
+  .inst-sit__area { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 600; color: var(--color-azul); }
   .inst-sit__area svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
-  .inst-sit__area:hover svg { translate: 4px 0; }
-  @media (max-width: 1023px) { .inst-sit { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .inst-sit__caja:has(a.card-link:hover) .inst-sit__area svg { translate: 4px 0; }
+  @media (max-width: 1279px) { .inst-sit { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   .inst-dolor__cierre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; margin-top: var(--sp-t); }
   .inst-dolor__cierre > p { font-size: var(--t-entr); line-height: 1.4; font-weight: 500; letter-spacing: -0.01em; }
   .inst-dolor__cierre .inst-acciones { color: var(--color-tinta-2); }
@@ -628,22 +676,6 @@ const logos = [
 
   /* IA: panel con foto, «/» del isotipo y fichas */
   .inst-ia { padding-block: var(--sp); }
-  .inst-ia__foto { max-height: 86svh; }
-  .inst-ia__panel { position: relative; overflow: hidden; border-radius: 0; background: #e9eaec; }
-  .inst-ia__foto { position: relative; aspect-ratio: 16 / 8; }
-  .inst-ia__foto > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
-  .inst-ia__foto::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #eceef0 0%, rgb(236 238 240 / 0.92) 34%, rgb(236 238 240 / 0) 58%); }
-  .inst-ia__barra { position: absolute; z-index: 1; left: 50%; top: 12%; height: 76%; width: auto; fill: #1A73E8; }
-  .inst-ia__barra path { vector-effect: non-scaling-stroke; }
-  .inst-ia__fichas { position: absolute; inset: 0; z-index: 2; }
-  .inst-ia__fichas .f1 { right: 34%; top: 18%; }
-  .inst-ia__fichas .f2 { right: 6%; top: 12%; }
-  .inst-ia__fichas .f3 { right: 4%; bottom: 22%; }
-  .inst-ia__fichas .f4 { right: 36%; bottom: 14%; }
-  .inst-ia__txt { position: absolute; z-index: 3; left: var(--lado); top: 50%; transform: translateY(-50%); max-width: min(44%, 560px); }
-  .inst-ia__txt > p { margin-top: 18px; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); }
-  .inst-ia__txt > p a { color: var(--color-tinta); text-decoration: underline; text-underline-offset: 3px; }
-  .inst-ia__txt .inst-acciones { margin-top: clamp(22px, 2.2vw, 32px); color: var(--color-tinta-2); }
   @keyframes inst-ficha { to { translate: 0 -8px; } }
 
   /* CIERRE: texto a la izquierda y formulario a la derecha, sobre gris */
@@ -651,19 +683,9 @@ const logos = [
   @media (max-width: 1023px) {
     .inst-cab { grid-template-columns: 1fr; align-items: start; }
       .inst-porque__lista { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .inst-ia__foto { aspect-ratio: 4 / 3; }
-    .inst-ia__foto > img { object-position: 78% 30%; }
-    .inst-ia__foto::after { display: none; }
-    .inst-ia__barra { left: 14%; top: 14%; height: 72%; }
-    .inst-ia__fichas .f1 { right: auto; left: 5%; top: 10%; } .inst-ia__fichas .f4 { right: auto; left: 5%; bottom: 10%; }
-    .inst-ia__txt { position: static; transform: none; max-width: none; padding: clamp(24px, 4vw, 48px); background: #fff; }
   }
   @media (max-width: 640px) {
       .inst-porque__lista { grid-template-columns: 1fr 1fr; }
-    .inst-ia__foto { aspect-ratio: 4 / 5; }
-    .inst-ia__barra { left: 6%; top: 24%; height: 52%; }
-    .inst-ia__fichas .f1, .inst-ia__fichas .f4 { display: none; }
-    .inst-ia__fichas .f2 { right: auto; left: 5%; top: 6%; } .inst-ia__fichas .f3 { right: 5%; bottom: 6%; }
   }
 
   /* Opiniones: cada una en su recuadro blanco sobre el gris */
@@ -700,8 +722,6 @@ const logos = [
     .inst-dolor { padding-top: 48px; }
   }
   /* Situaciones: icono, resultado real y respuesta al pasar el ratón */
-  .inst-sit > li { transition: translate 0.35s cubic-bezier(.2, .7, .2, 1), box-shadow 0.35s; }
-  .inst-sit > li:hover { translate: 0 -3px; box-shadow: 0 22px 44px -28px rgb(15 27 45 / 0.28); }
   .inst-sit__res { display: flex; gap: 8px; margin-top: 14px; font-size: 14px; line-height: 1.5; color: var(--color-tinta); font-weight: 500; max-width: 40ch; }
   .inst-sit__res svg { flex: none; width: 16px; height: 16px; margin-top: 2px; fill: none; stroke: #1A73E8; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
@@ -724,7 +744,7 @@ const logos = [
     .inst-sit, .inst-porque__lista, .inst-metodo ol { display: flex; gap: 12px; margin-inline: calc(-1 * var(--margen)); padding-inline: var(--margen); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--margen); scrollbar-width: none; overscroll-behavior-x: contain; }
     .inst-sit::-webkit-scrollbar, .inst-porque__lista::-webkit-scrollbar, .inst-metodo ol::-webkit-scrollbar { display: none; }
     .inst-sit > li, .inst-porque__lista > li, .inst-metodo ol > li { flex: 0 0 84%; scroll-snap-align: start; }
-    .inst-sit > li:hover { translate: none; box-shadow: none; }
+    .inst-sit__caja:has(a.card-link:hover) { translate: none; box-shadow: none; }
     .inst-porque__lista > li { padding: 24px; background: #fff; }
     .inst-metodo ol > li { padding: 24px; padding-top: 112px; background: #fff; }
     .inst-metodo li::before { top: 24px; left: 24px; }
@@ -734,4 +754,51 @@ const logos = [
     .inst-desliza svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; }
   }
   @media (min-width: 768px) { .inst-desliza { display: none; } }
+  /* IA: texto a la izquierda y asistente de ejemplo a la derecha, sobre panel gris a sangre */
+  .inst-ia__panel { position: relative; overflow: hidden; background: #e9ebee; padding-block: clamp(56px, 6vw, 112px); }
+  .inst-ia__rejilla { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 120px); align-items: center; }
+  .inst-ia__txt > p { margin-top: 18px; max-width: 46ch; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); }
+  .inst-ia__txt > p a { color: var(--color-tinta); text-decoration: underline; text-underline-offset: 3px; }
+  .inst-ia__txt .inst-acciones { margin-top: clamp(22px, 2.2vw, 32px); color: var(--color-tinta-2); }
+  .inst-ia__demo { position: relative; padding: clamp(24px, 3vw, 56px) clamp(8px, 2vw, 40px); }
+  .inst-ia__barra { position: absolute; left: 4%; top: 0; height: 100%; width: auto; fill: #1A73E8; }
+  .inst-chat { position: relative; z-index: 1; max-width: 440px; margin-left: auto; background: #fff; box-shadow: 0 30px 60px -30px rgb(15 27 45 / 0.35); }
+  .inst-chat__cab { display: flex; align-items: center; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--color-linea-suave); }
+  .inst-chat__av { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--color-azul); color: #fff; font-size: 13px; font-weight: 600; }
+  .inst-chat__cab b { display: block; font-size: 15px; font-weight: 600; }
+  .inst-chat__cab small { font-size: 13px; color: #1e8e3e; }
+  .inst-chat__msgs { display: grid; gap: 10px; padding: 20px; }
+  .inst-chat__msgs li { max-width: 82%; padding: 10px 14px; font-size: 15px; line-height: 1.45; border-radius: 16px; }
+  .inst-chat__msgs .yo { justify-self: end; background: var(--color-azul); color: #fff; border-bottom-right-radius: 4px; }
+  .inst-chat__msgs .ia { justify-self: start; background: var(--color-gris); color: var(--color-tinta); border-bottom-left-radius: 4px; }
+  .inst-chat figcaption { padding: 0 20px 16px; font-size: 13px; color: var(--color-tinta-2); }
+  @media (prefers-reduced-motion: no-preference) {
+    .inst-chat[data-chat] .inst-chat__msgs li { opacity: 0; translate: 0 10px; transition: opacity 0.5s, translate 0.5s cubic-bezier(.2, .7, .2, 1); }
+    .inst-chat.visto .inst-chat__msgs li { opacity: 1; translate: 0 0; }
+    .inst-chat.visto .inst-chat__msgs li:nth-child(2) { transition-delay: 0.9s; }
+    .inst-chat.visto .inst-chat__msgs li:nth-child(3) { transition-delay: 1.9s; }
+    .inst-chat.visto .inst-chat__msgs li:nth-child(4) { transition-delay: 2.8s; }
+  }
+  .inst-ia__fichas .f2 { position: absolute; z-index: 2; left: 0; top: 14%; }
+  .inst-ia__fichas .f3 { position: absolute; z-index: 2; right: 0; bottom: 6%; }
+  @media (max-width: 1023px) {
+    .inst-ia__rejilla { grid-template-columns: 1fr; }
+    .inst-chat { margin-inline: auto; }
+  }
+  @media (max-width: 640px) {
+    .inst-ia__fichas { display: none; }
+    .inst-ia__barra { left: -4%; }
+  }
+
+  /* Indicadores de los carruseles del móvil */
+  .inst-puntos { display: none; }
+  @media (max-width: 767px) {
+    .inst-puntos { display: flex; justify-content: center; gap: 4px; margin-top: 14px; }
+    .inst-puntos button { width: 24px; height: 24px; padding: 8px; border: 0; background: none; cursor: pointer; touch-action: manipulation; }
+    .inst-puntos button::before { content: ''; display: block; width: 8px; height: 8px; border-radius: 50%; background: #b8bec8; transition: width 0.25s, background 0.25s; }
+    .inst-puntos button[aria-current='true']::before { width: 20px; border-radius: 4px; background: var(--color-azul); }
+    .inst-puntos button { width: auto; min-width: 24px; display: grid; place-items: center; }
+    .inst-puntos button:focus-visible { outline: 2px solid var(--color-azul); outline-offset: 2px; border-radius: 6px; }
+    .inst-desliza { display: none; }
+  }
 </style>
