@@ -402,7 +402,7 @@ const logos = [
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
   /* Bombilla que se enciende: halo de luz suave que parpadea al cargar y se queda encendido */
   /* Centro del cristal de la bombilla, medido sobre la foto (que siempre ocupa el ancho del contenedor en escritorio) */
-  .inst-hero__bombilla { container-type: inline-size; --cx: 50.5cqw; --cy: 73cqw; --rx: 38cqw; --ry: 27cqw; }
+  .inst-hero__bombilla { container-type: inline-size; --cx: 50.5cqw; --cy: 73cqw; --rx: 33cqw; --ry: 23cqw; }
   .inst-hero__bombilla::before { content: ''; position: absolute; z-index: 1; left: var(--cx); bottom: var(--cy); width: 58cqw; aspect-ratio: 1; translate: -50% 50%; border-radius: 50%; background: radial-gradient(circle, rgb(255 255 255 / 0.95) 0%, rgb(214 230 255 / 0.7) 22%, rgb(26 115 232 / 0.18) 48%, transparent 70%); mix-blend-mode: screen; pointer-events: none; opacity: 0; }
   @media (prefers-reduced-motion: no-preference) {
     .inst-hero__bombilla::before { animation: inst-enciende 2.6s 0.9s ease-out forwards, inst-respira 5s 3.5s ease-in-out infinite alternate; }
@@ -416,10 +416,9 @@ const logos = [
   .inst-hero__fichas { position: absolute; inset: 0; z-index: 2; }
   .inst-hero__fichas li { left: calc(var(--cx) + var(--rx) * var(--x)); bottom: calc(var(--cy) - var(--ry) * var(--y)); translate: -50% 50%; }
   .inst-hero__fichas .h1f { --x: -0.94; --y: -0.34; }
-  .inst-hero__fichas .h2f { --x: 0.5; --y: -0.87; }
+  .inst-hero__fichas .h2f { --x: 0.62; --y: -0.78; }
   .inst-hero__fichas .h4f { --x: 0.94; --y: 0.34; }
   .inst-hero__fichas .h3f { --x: -0.5; --y: 0.87; }
-  .inst-hero__fichas li::before { content: ''; position: absolute; left: 50%; top: 50%; z-index: -1; width: 9px; height: 9px; border-radius: 50%; background: #1A73E8; box-shadow: 0 0 0 4px rgb(26 115 232 / 0.18); translate: -50% -50%; }
   .inst-hero__fichas a { display: contents; color: inherit; }
   .inst-hero__fichas .h3f { cursor: pointer; transition: box-shadow 0.25s; }
   .inst-hero__fichas .h3f:hover { box-shadow: 0 0 0 2px #1A73E8, 0 10px 30px -12px rgb(15 27 45 / 0.35); }
