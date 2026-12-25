@@ -256,10 +256,16 @@ const logos = [
   <section class="inst-tec" aria-labelledby="t-tec">
     <div class="wrap">
       <h2 id="t-tec" class="inst-tec__t">Trabajamos con las herramientas líderes del sector.</h2>
-      <ul class="inst-tec__lista">
-        <li><img src={`${B}img/partners/threatdown.webp`} width="1085" height="136" alt="ThreatDown" loading="lazy" class="inst-tec__img" /></li>
-        {TECNOLOGIA.map((t) => <li><svg viewBox="0 0 24 24" aria-hidden="true" style={`fill:${t.c}`}><path d={t.p} /></svg><span>{t.n}</span></li>)}
-      </ul>
+    </div>
+    <div class="inst-marq inst-marq--inversa">
+      <div class="inst-marq__pista">
+        {[0, 1].map((k) => (
+          <ul class="inst-logos inst-tec__lista" aria-hidden={k ? 'true' : undefined}>
+            <li><img src={`${B}img/partners/threatdown.webp`} width="1085" height="136" alt={k ? '' : 'ThreatDown'} loading="lazy" class="inst-tec__img" /></li>
+            {TECNOLOGIA.map((t) => <li style={`--c:${t.c}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={t.p} /></svg><span>{t.n}</span></li>)}
+          </ul>
+        ))}
+      </div>
     </div>
   </section>
 
@@ -510,7 +516,7 @@ const logos = [
   .inst-dpd__txt .inst-acciones a { color: #fff; font-weight: 600; }
   .inst-dpd__precio { display: grid; gap: 20px; padding: clamp(26px, 2.8vw, 44px); background: #fff; color: var(--color-tinta); }
   .inst-dpd__top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding-bottom: 18px; border-bottom: 1px solid rgb(55 113 203 / 0.45); }
-  .inst-dpd__top img { flex: none; width: clamp(80px, 7vw, 112px); height: auto; padding: 8px; background: var(--color-azul); box-sizing: content-box; }
+  .inst-dpd__top img { flex: none; width: clamp(104px, 9vw, 140px); height: auto; padding: 8px; background: var(--color-azul); box-sizing: content-box; }
   .inst-dpd__desde, .inst-dpd__iva { font-size: 14px; color: var(--color-tinta-2); }
   .inst-dpd__num { display: flex; align-items: baseline; gap: 6px; margin: 2px 0 6px; color: var(--color-azul); }
   .inst-dpd__num b { font-size: clamp(44px, 4.4vw, 64px); font-weight: 400; line-height: 1; letter-spacing: -0.02em; }
@@ -525,11 +531,15 @@ const logos = [
 
   /* TECNOLOGÍA */
   .inst-tec { padding-block: 0 var(--sp); }
-  .inst-tec__t { font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; }
-  .inst-tec__lista { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: clamp(8px, 0.8vw, 12px); margin-top: clamp(20px, 2vw, 28px); }
-  .inst-tec__lista li { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; aspect-ratio: 4 / 3; padding: 16px; background: var(--color-gris); font-size: 14px; font-weight: 500; color: var(--color-tinta); text-align: center; }
-  .inst-tec__lista svg { width: clamp(28px, 2.6vw, 40px); height: auto; aspect-ratio: 1; }
-  .inst-tec__img { width: 82%; height: auto; }
+  .inst-tec__t { font-size: var(--t-sm); font-weight: 500; color: var(--color-tinta-2); text-align: center; }
+  .inst-marq--inversa { margin-top: clamp(20px, 2vw, 32px); }
+  .inst-marq--inversa .inst-marq__pista { animation-direction: reverse; animation-duration: 50s; }
+  .inst-tec__lista li { display: flex; align-items: center; gap: 10px; font-size: clamp(1.25rem, 0.8rem + 1vw, 1.75rem); font-weight: 600; letter-spacing: -0.01em; white-space: nowrap; color: #9aa0a6; transition: color 0.3s; }
+  .inst-tec__lista svg { width: 1.35em; height: 1.35em; fill: currentColor; transition: fill 0.3s; }
+  .inst-tec__lista li:hover { color: var(--color-tinta); }
+  .inst-tec__lista li:hover svg { fill: var(--c); }
+  .inst-tec__img { height: 0.95em; width: auto; opacity: 0.6; filter: grayscale(1); transition: filter 0.3s, opacity 0.3s; }
+  .inst-tec__lista li:hover .inst-tec__img { opacity: 1; filter: none; }
 
   /* IA: panel con foto, «/» del isotipo y fichas */
   .inst-ia { padding-block: var(--sp); }
@@ -555,7 +565,6 @@ const logos = [
   @media (max-width: 1023px) {
     .inst-cab { grid-template-columns: 1fr; align-items: start; }
     .inst-dolor__lista, .inst-porque__lista { grid-template-columns: 1fr 1fr; }
-    .inst-tec__lista { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .inst-ia__foto { aspect-ratio: 4 / 3; }
     .inst-ia__foto > img { object-position: 78% 30%; }
     .inst-ia__foto::after { display: none; }
@@ -569,7 +578,6 @@ const logos = [
     .inst-ia__barra { left: 6%; top: 24%; height: 52%; }
     .inst-ia__fichas .f1, .inst-ia__fichas .f4 { display: none; }
     .inst-ia__fichas .f2 { right: auto; left: 5%; top: 6%; } .inst-ia__fichas .f3 { right: 5%; bottom: 6%; }
-    .inst-tec__lista { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .inst-hero .inst-acciones { align-items: stretch; }
     .inst-hero .inst-acciones .btn { width: 100%; justify-content: center; }
     .inst-hero__txt { padding-top: 104px; }
