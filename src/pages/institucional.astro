@@ -125,7 +125,7 @@ const logos = [
         <h2 id="t-dolor" class="inst-h2">¿Te suena alguna de estas situaciones?</h2>
         <p>Es lo que más nos cuentan las empresas y las instituciones en la primera reunión.</p>
       </div>
-      {/* Las seis situaciones en filas sobre una hoja blanca, como el recuadro blanco del mandato SEPA:
+      {/* Las seis situaciones, cada una en su recuadro blanco y separadas, como el recuadro blanco del mandato SEPA:
           problema a la izquierda, explicación en medio y la solución con sus servicios a la derecha. */}
       <ul class="inst-sit">
         {dolores.map((x) => (
@@ -497,9 +497,8 @@ const logos = [
   /* PROBLEMA */
   .inst-dolor { padding-block: var(--sp); }
   /* Situaciones: filas sobre una hoja blanca (el recuadro del mandato), separadas por líneas azules finas */
-  .inst-sit { margin-top: var(--sp-t); padding: clamp(8px, 1vw, 16px) clamp(20px, 3vw, 56px); background: #fff; }
-  .inst-sit > li { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1.05fr); gap: 12px clamp(24px, 3.4vw, 64px); align-items: baseline; padding-block: clamp(18px, 1.7vw, 28px); }
-  .inst-sit > li + li { border-top: 1px solid rgb(55 113 203 / 0.3); }
+  .inst-sit { display: grid; gap: clamp(10px, 1vw, 16px); margin-top: var(--sp-t); }
+  .inst-sit > li { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1.05fr); gap: 12px clamp(24px, 3.4vw, 64px); align-items: baseline; padding: clamp(20px, 2vw, 32px) clamp(20px, 3vw, 48px); background: #fff; }
   .inst-sit h3 { display: flex; gap: 12px; font-size: clamp(1.25rem, 1.05rem + 0.6vw, 1.625rem); font-weight: 500; line-height: 1.2; letter-spacing: -0.02em; }
   .inst-sit h3 span { color: var(--color-azul); }
   .inst-sit > li > p { font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); max-width: 40ch; }
