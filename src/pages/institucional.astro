@@ -44,6 +44,13 @@ const casos = [
 ];
 
 
+/** Identidades de marca (sin fotos del trabajo todavía): logo a color sobre blanco y lo que hicimos */
+const marcas = [
+  ['fpc', 1472, 358, 'Federación de Pádel de Ceuta', 'Identidad visual, logotipo y web', 'Imagen nueva para la federación y una web con los torneos y las inscripciones.'],
+  ['optica-andalus', 4893, 1488, 'Óptica Andalus', 'Identidad visual', 'Una marca a la altura de una óptica de confianza en Barbate.'],
+  ['ameller', 1632, 350, 'Ameller', 'Nombre, marca, web y redes', 'Desde cero: el nombre, la marca, la página y las redes sociales.'],
+] as const;
+
 /** PROBLEMA: situaciones que nos cuentan los clientes */
 const dolores = [
   { a: 'Soporte informático', h: '/servicios-informaticos/', q: '¿Ordenadores que fallan y nadie responde?', d: 'Soporte remoto en el momento, mantenimiento preventivo y copias de seguridad.',
@@ -267,6 +274,19 @@ const logos = [
           </a>
         ))}
       </div>
+      {/* Marcas: tres anchos distintos para que no sea un trío de tarjetas iguales */}
+      <ul class="inst-marcas">
+        {marcas.map(([f, w, h, n, tag, d]) => (
+          <li data-r>
+            <article>
+              <div class="inst-marcas__logo"><img src={`${B}img/logos/${f}.svg`} width={w} height={h} alt={`Logotipo de ${n}`} loading="lazy" decoding="async" /></div>
+              <p class="inst-marcas__tag">{tag}</p>
+              <h3>{n}</h3>
+              <p>{d}</p>
+            </article>
+          </li>
+        ))}
+      </ul>
     </div>
   </section>
 
@@ -801,4 +821,14 @@ const logos = [
     :global(.inst-puntos button:focus-visible) { outline: 2px solid var(--color-azul); outline-offset: 2px; border-radius: 6px; }
     .inst-desliza { display: none; }
   }
+  /* Marcas: logo a color sobre blanco, anchos 5 · 4 · 3 */
+  .inst-marcas { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 3fr); gap: clamp(12px, 1.2vw, 20px); margin-top: clamp(12px, 1.2vw, 20px); }
+  .inst-marcas article { display: flex; flex-direction: column; height: 100%; padding: clamp(22px, 2.2vw, 36px); background: #fff; }
+  .inst-marcas__logo { display: grid; place-items: center; min-height: clamp(150px, 13vw, 220px); margin-bottom: clamp(18px, 1.8vw, 28px); border-bottom: 1px solid var(--color-linea-suave); }
+  .inst-marcas__logo img { width: auto; max-width: 78%; max-height: clamp(56px, 5.2vw, 88px); height: auto; }
+  .inst-marcas__tag { font-size: 14px; color: var(--color-tinta-2); }
+  .inst-marcas h3 { margin-top: 4px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; line-height: 1.2; }
+  .inst-marcas article > p:last-child { margin-top: 8px; font-size: 15px; line-height: 1.55; color: var(--color-tinta-2); }
+  @media (max-width: 1023px) { .inst-marcas { grid-template-columns: 1fr 1fr; } .inst-marcas > li:first-child { grid-column: 1 / -1; } }
+  @media (max-width: 640px) { .inst-marcas { grid-template-columns: 1fr; } .inst-marcas > li:first-child { grid-column: auto; } }
 </style>
