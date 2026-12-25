@@ -42,10 +42,18 @@ const casos = [
 
 /** PROBLEMA: situaciones que nos cuentan los clientes */
 const dolores = [
-  ['Ordenadores que fallan y nadie responde', 'Equipos lentos, correos que no llegan, copias que nadie revisa.', 'Soporte informático', '/servicios-informaticos/'],
-  ['Una web que no trae clientes', 'Está bien, pero no aparece en Google y apenas genera contactos.', 'Diseño web y SEO', '/servicios/diseno-web/'],
-  ['Miedo a un ataque o a una sanción', 'Antivirus, copias y protección de datos sin saber si de verdad estás cubierto.', 'Ciberseguridad y RGPD', '/ciberseguridad-para-empresas/'],
-  ['La IA, sin saber por dónde empezar', 'Todo el mundo habla de ella, pero no sabes qué te sirve ni cómo usarla con seguridad.', 'Inteligencia artificial', '/inteligencia-artificial-para-empresas/'],
+  { t: 'Ordenadores que fallan y nadie responde', d: 'Equipos lentos, correos que no llegan y copias que nadie revisa.', a: 'Soporte IT', h: '/servicios-informaticos/',
+    s: [['Soporte remoto', '/servicios-informaticos/'], ['Mantenimiento preventivo', '/servicios-informaticos/'], ['Copias de seguridad', '/servicios-informaticos/'], ['Servidores, NAS y redes', '/servicios-informaticos/']] },
+  { t: 'Miedo a un ataque o a una sanción', d: 'Antivirus, correo y protección de datos sin saber si de verdad estás cubierto.', a: 'Ciberseguridad y RGPD', h: '/ciberseguridad-para-empresas/',
+    s: [['Antivirus ThreatDown', '/threatdown/'], ['Protección de equipos y correo', '/ciberseguridad-para-empresas/'], ['Seguridad web', '/ciberseguridad-para-empresas/'], ['Delegado de Protección de Datos', '/delegado-proteccion-datos/']] },
+  { t: 'Una web que no trae clientes', d: 'Se ve bien, pero no genera contactos ni ventas.', a: 'Diseño web', h: '/servicios/diseno-web/',
+    s: [['Páginas web', '/servicios/diseno-web/'], ['Tienda online', '/diseno-tienda-online/'], ['Web en WordPress', '/diseno-web-wordpress/'], ['Mantenimiento web', '/mantenimiento-web/']] },
+  { t: 'Nadie te encuentra en Google', d: 'Tu competencia aparece antes y se lleva los clientes que te buscan.', a: 'Marketing digital', h: '/marketing-digital/',
+    s: [['Posicionamiento SEO', '/posicionamiento-seo/'], ['Google Ads y Meta Ads', '/gestion-de-campana/'], ['Redes sociales', '/gestion-de-redes-sociales/']] },
+  { t: 'La IA, sin saber por dónde empezar', d: 'Todo el mundo habla de ella, pero no sabes qué te sirve ni cómo usarla con seguridad.', a: 'IA y digitalización', h: '/inteligencia-artificial-para-empresas/',
+    s: [['Inteligencia artificial', '/inteligencia-artificial-para-empresas/'], ['Digitalización y CRM', '/digitalizacion-de-empresas/']] },
+  { t: 'Una imagen que no está a tu altura', d: 'Logotipo anticuado, fotos de móvil y redes sin un estilo propio.', a: 'Marca y vídeo', h: '/branding-e-identidad-de-marca/',
+    s: [['Logotipo e identidad visual', '/branding-e-identidad-de-marca/'], ['Vídeo corporativo', '/produccion-audiovisual/'], ['Reels y TikTok', '/produccion-audiovisual/'], ['Eventos y fotografía', '/produccion-audiovisual/']] },
 ];
 
 /** POR QUÉ DONDIGITAL */
@@ -109,7 +117,17 @@ const logos = [
         <p>Es lo que más nos cuentan las empresas y las instituciones en la primera reunión.</p>
       </div>
       <ul class="inst-dolor__lista">
-        {dolores.map(([t, d, sol, h]) => <li><h3>{t}</h3><p>{d}</p><a href={u(h)}><span>La solución:</span> {sol}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></li>)}
+        {dolores.map((x) => (
+          <li>
+            <span class="inst-dolor__barra" aria-hidden="true">/</span>
+            <h3>{x.t}</h3>
+            <p>{x.d}</p>
+            <div class="inst-dolor__sol">
+              <a class="inst-dolor__area" href={u(x.h)}><span>La solución:</span> {x.a}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+              <ul>{x.s.map(([t, h]) => <li><a href={u(h)}>{t}</a></li>)}</ul>
+            </div>
+          </li>
+        ))}
       </ul>
       <div class="inst-dolor__cierre">
         <p>Y todo con un solo equipo y un único interlocutor.</p>
@@ -381,6 +399,14 @@ const logos = [
   .inst-rota > span { display: inline-block; transition: opacity 0.35s, translate 0.35s; }
   .inst-rota.fuera > span { opacity: 0; translate: 0 0.25em; }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  /* Bombilla que se enciende: halo de luz suave que parpadea al cargar y se queda encendido */
+  .inst-hero__bombilla::before { content: ''; position: absolute; z-index: 1; left: var(--luz-x, 54%); top: var(--luz-y, 20%); width: clamp(260px, 30vw, 520px); aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: radial-gradient(circle, rgb(255 255 255 / 0.95) 0%, rgb(214 230 255 / 0.7) 22%, rgb(26 115 232 / 0.18) 48%, transparent 70%); mix-blend-mode: screen; pointer-events: none; opacity: 0; }
+  @media (prefers-reduced-motion: no-preference) {
+    .inst-hero__bombilla::before { animation: inst-enciende 2.6s 0.9s ease-out forwards, inst-respira 5s 3.5s ease-in-out infinite alternate; }
+  }
+  @media (prefers-reduced-motion: reduce) { .inst-hero__bombilla::before { opacity: 1; } }
+  @keyframes inst-enciende { 0% { opacity: 0; } 12% { opacity: 0.7; } 18% { opacity: 0.1; } 28% { opacity: 0.85; } 34% { opacity: 0.3; } 100% { opacity: 1; } }
+  @keyframes inst-respira { from { opacity: 1; } to { opacity: 0.82; } }
   .inst-hero__fichas { position: absolute; inset: 0; z-index: 2; }
   .inst-hero__fichas a { display: contents; color: inherit; }
   @media (max-width: 1279px) { .inst-hero__fichas .h1f { left: 22%; top: 12%; } }
@@ -407,16 +433,19 @@ const logos = [
 
   /* PROBLEMA */
   .inst-dolor { padding-block: var(--sp); background: var(--color-gris); }
-  .inst-dolor__lista { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 56px); margin-top: var(--sp-t); }
-  .inst-dolor__lista li { padding-top: 20px; border-top: 2px solid #1A73E8; }
-  .inst-dolor__lista h3 { font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; line-height: 1.25; }
-  .inst-dolor__lista p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
-  .inst-dolor__lista li { display: flex; flex-direction: column; }
-  .inst-dolor__lista p { margin-bottom: 20px; }
-  .inst-dolor__lista a { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; font-size: var(--t-sm); font-weight: 500; color: #1A73E8; }
-  .inst-dolor__lista a span { color: var(--color-tinta-2); font-weight: 400; }
-  .inst-dolor__lista a svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
-  .inst-dolor__lista a:hover svg { translate: 4px 0; }
+  .inst-dolor__lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 1.2vw, 20px); margin-top: var(--sp-t); }
+  .inst-dolor__lista > li { display: flex; flex-direction: column; padding: clamp(24px, 2.4vw, 40px); background: #fff; border: 1px solid #E3E6EA; border-radius: 8px; }
+  .inst-dolor__barra { font-size: clamp(2.25rem, 1.8rem + 1.6vw, 3.5rem); font-weight: 500; line-height: 0.9; color: #1A73E8; }
+  .inst-dolor__lista h3 { margin-top: 18px; font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; line-height: 1.25; }
+  .inst-dolor__lista p { margin-top: 10px; margin-bottom: 24px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); }
+  .inst-dolor__sol { margin-top: auto; padding-top: 18px; border-top: 1px solid #E3E6EA; }
+  .inst-dolor__area { display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-sm); font-weight: 600; color: #1A73E8; }
+  .inst-dolor__area span { font-weight: 400; color: var(--color-tinta-2); }
+  .inst-dolor__area svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
+  .inst-dolor__area:hover svg { translate: 4px 0; }
+  .inst-dolor__sol ul { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 12px; }
+  .inst-dolor__sol ul a { font-size: 14px; color: var(--color-tinta-2); text-decoration: underline; text-decoration-color: #cfd4da; text-underline-offset: 3px; transition: color 0.2s, text-decoration-color 0.2s; }
+  .inst-dolor__sol ul a:hover { color: var(--color-tinta); text-decoration-color: currentColor; }
   .inst-dolor__cierre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; margin-top: var(--sp-t); padding-top: var(--sp-t); border-top: 1px solid var(--color-linea, #dcdfe5); }
   .inst-dolor__cierre > p { font-size: var(--t-entr); line-height: 1.4; font-weight: 500; letter-spacing: -0.01em; }
   .inst-dolor__cierre .inst-acciones { color: var(--color-tinta-2); }
