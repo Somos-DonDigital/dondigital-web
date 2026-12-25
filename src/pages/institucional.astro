@@ -147,7 +147,7 @@ const logos = [
   {/* PROBLEMA: lo que le pasa al cliente antes de llamarnos (guía hacia la solución) */}
   <section class="inst-dolor" aria-labelledby="t-dolor">
     <div class="wrap">
-      <div class="inst-cab">
+      <div class="inst-cab" data-r>
         <h2 id="t-dolor" class="inst-h2">¿Te suena alguna de estas situaciones?</h2>
         <p>Es lo que más nos cuentan las empresas y las instituciones en la primera reunión.</p>
       </div>
@@ -155,7 +155,7 @@ const logos = [
           problema a la izquierda, explicación en medio y la solución con sus servicios a la derecha. */}
       <ul class="inst-sit">
         {dolores.map((x) => (
-          <li>
+          <li data-r>
             <div class="inst-sit__cab">
               <h3><span aria-hidden="true">/</span>{x.t}</h3>
             </div>
@@ -170,7 +170,8 @@ const logos = [
           </li>
         ))}
       </ul>
-      <div class="inst-dolor__cierre">
+      <p class="inst-desliza" aria-hidden="true">Desliza para ver más<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></p>
+      <div class="inst-dolor__cierre" data-r>
         <p>Y todo con nosotros, sin terceros.</p>
         <div class="inst-acciones">
           <button class="btn btn--azul" type="button" data-accion="reunion">Cuéntanos tu caso</button>
@@ -187,7 +188,7 @@ const logos = [
   {/* IA: foto de una profesional con la «/» del isotipo y fichas de interfaz propias encima (como la referencia, con nuestra identidad) */}
   <section class="inst-ia" id="ia" aria-labelledby="t-ia">
     <div>
-      <div class="inst-ia__panel">
+      <div class="inst-ia__panel" data-recorte>
         <div class="inst-ia__foto">
           <img src="https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=1800&q=80&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=900&q=80&auto=format&fit=crop 900w, https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=1800&q=80&auto=format&fit=crop 1800w, https://images.unsplash.com/photo-1758600587674-1bd7a66bfb24?w=2600&q=80&auto=format&fit=crop 2600w" sizes="(max-width: 767px) 100vw, 90vw" width="1800" height="1200" alt="Profesional con camisa blanca y gafas, de brazos cruzados" loading="lazy" decoding="async" />
           <svg class="inst-ia__barra" viewBox="0 0 44 120" aria-hidden="true"><path d="M28 0h16L16 120H0z" /></svg>
@@ -215,7 +216,7 @@ const logos = [
   {/* DPD: la sección que mejor convertía en la web anterior — texto a la izquierda y tarjeta de precio a la derecha.
       Siempre «desde 475 € al año»; nunca «precio cerrado». */}
   <section class="inst-dpd" id="dpo" aria-labelledby="t-dpd">
-    <div class="wrap"><div class="inst-dpd__rejilla">
+    <div class="wrap"><div class="inst-dpd__rejilla" data-r>
       <div class="inst-dpd__txt">
         <h2 id="t-dpd" class="inst-h2">Contrata tu DPO y cumple con la protección de datos. <span>Desde 475 € al año.</span></h2>
         <p>Si tratas datos de clientes, pacientes o alumnos, el RGPD te exige tenerlos protegidos y, en muchos sectores, nombrar un Delegado de Protección de Datos. Nos encargamos nosotros: un DPD certificado para tu empresa.</p>
@@ -246,14 +247,14 @@ const logos = [
   {/* PROYECTOS */}
   <section class="inst-casos" id="proyectos" aria-labelledby="t-casos">
     <div class="wrap">
-      <div class="inst-cab">
+      <div class="inst-cab" data-r>
         <h2 id="t-casos" class="inst-h2">Últimos proyectos.</h2>
         <p>Empresas e instituciones que ya confían en nosotros para su web, su marca, su imagen y su día a día digital.</p>
       </div>
       {/* PROYECTOS: el puerto ya va en el hero; aquí el resto, en dos piezas de distinto ancho */}
       <div class="inst-mosaico">
         {casos.map(([c, d, f, h, tag]) => (
-          <a class="inst-pieza" href={u(h)}>
+          <a class="inst-pieza" href={u(h)} data-r>
             <img src={img(f)} alt="" width="1600" height="1200" loading="lazy" decoding="async" />
             <div class="inst-pieza__txt">
               <span>{tag}</span>
@@ -270,10 +271,11 @@ const logos = [
   {/* POR QUÉ DONDIGITAL: fondo gris con trama de puntos (el de la firma del mandato en Mados) y tarjetas blancas */}
   <section class="inst-porque" aria-labelledby="t-porque">
     <div class="wrap">
-      <h2 id="t-porque" class="inst-h2 inst-porque__h2">Por qué confían en nosotros.</h2>
+      <h2 id="t-porque" class="inst-h2 inst-porque__h2" data-r>Por qué confían en nosotros.</h2>
       <ul class="inst-porque__lista">
-        {razones.map(([g, t, d]) => <li><div class="inst-porque__geo"><IconoGeo n={g} label={t} /></div><h3>{t}</h3><p>{d}</p></li>)}
+        {razones.map(([g, t, d]) => <li data-r><div class="inst-porque__geo"><IconoGeo n={g} label={t} /></div><h3>{t}</h3><p>{d}</p></li>)}
       </ul>
+      <p class="inst-desliza" aria-hidden="true">Desliza para ver más<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></p>
     </div>
   </section>
 
@@ -298,11 +300,12 @@ const logos = [
   {/* MÉTODO: secuencia real, sobre gris a todo lo ancho */}
   <section class="inst-metodo" aria-labelledby="t-metodo">
     <div class="wrap">
-      <div class="inst-cab">
+      <div class="inst-cab" data-r>
         <h2 id="t-metodo" class="inst-h2">Así empezamos a trabajar juntos.</h2>
         <p>Sin letra pequeña: sabes en todo momento qué se hace, quién lo hace y cuándo.</p>
       </div>
-      <ol>{metodo.map(([t, d]) => <li><h3>{t}</h3><p>{d}</p></li>)}</ol>
+      <ol>{metodo.map(([t, d]) => <li data-r><h3>{t}</h3><p>{d}</p></li>)}</ol>
+      <p class="inst-desliza" aria-hidden="true">Desliza para ver más<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></p>
       <div class="inst-acciones inst-metodo__cta">
         <button class="btn btn--azul" type="button" data-accion="reunion">Agendar la primera reunión</button>
         <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
@@ -314,18 +317,18 @@ const logos = [
   {/* PREGUNTAS FRECUENTES */}
   <section class="inst-faq" aria-labelledby="t-faq">
     <div class="wrap">
-      <div class="inst-cab">
+      <div class="inst-cab" data-r>
         <h2 id="t-faq" class="inst-h2">Preguntas frecuentes.</h2>
         <p>Lo que más nos preguntan antes de empezar a trabajar juntos.</p>
       </div>
-      <div class="inst-faq__hoja"><Faq items={faqs} /></div>
+      <div class="inst-faq__hoja" data-r><Faq items={faqs} /></div>
     </div>
   </section>
 
   {/* CIERRE: invitación cercana a hablar, con lo que da confianza al lado */}
   <section class="inst-fin" aria-labelledby="t-fin">
     <div class="wrap">
-      <div class="inst-fin__caja">
+      <div class="inst-fin__caja" data-r>
         <div>
           <h2 id="t-fin" class="inst-h2">Hablemos de tu empresa.</h2>
           <p>Cuéntanos qué necesitas en una videollamada de 15 minutos. Te decimos con claridad cómo podemos ayudarte y qué pasos daríamos.</p>
@@ -403,6 +406,18 @@ const logos = [
   document.querySelector('[data-cierra-video]')?.addEventListener('click', cerrar);
   dialogo?.addEventListener('click', (ev) => { if (ev.target === dialogo) cerrar(); });
   dialogo?.addEventListener('close', () => completo?.pause());
+
+  // Panel de IA: se abre con un recorte ligado al scroll (efecto «recorte» de la web del puerto)
+  const recorte = document.querySelector<HTMLElement>('[data-recorte]');
+  if (recorte && !quieto) {
+    Promise.all([import('gsap'), import('gsap/ScrollTrigger')]).then(([{ gsap }, { ScrollTrigger }]) => {
+      gsap.registerPlugin(ScrollTrigger);
+      gsap.fromTo(recorte, { clipPath: 'inset(7% 6% 7% 6%)' }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none',
+        scrollTrigger: { trigger: recorte, start: 'top 95%', end: 'top 25%', scrub: 0.6 } });
+      const foto = recorte.querySelector('img');
+      if (foto) gsap.fromTo(foto, { scale: 1.15 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: recorte, start: 'top 95%', end: 'top 25%', scrub: 0.6 } });
+    });
+  }
 
   // WhatsApp flotante: visible cuando el hero ya no se ve
   const wa = document.querySelector<HTMLElement>('[data-wa]');
@@ -720,4 +735,21 @@ const logos = [
   .inst-wa.visible { opacity: 1; translate: 0 0; pointer-events: auto; }
   .inst-wa svg { width: 28px; height: 28px; fill: #fff; }
   .inst-wa:hover { scale: 1.06; }
+  /* MÓVIL: situaciones, «por qué» y método en carrusel que se desliza con el dedo (asoma la siguiente) */
+  @media (max-width: 767px) {
+    .inst-sit, .inst-porque__lista, .inst-metodo ol { display: flex; gap: 12px; margin-inline: calc(-1 * var(--margen)); padding-inline: var(--margen); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--margen); scrollbar-width: none; overscroll-behavior-x: contain; }
+    .inst-sit::-webkit-scrollbar, .inst-porque__lista::-webkit-scrollbar, .inst-metodo ol::-webkit-scrollbar { display: none; }
+    .inst-sit > li, .inst-porque__lista > li, .inst-metodo ol > li { flex: 0 0 84%; scroll-snap-align: start; }
+    .inst-sit > li { display: flex; flex-direction: column; gap: 14px; }
+    .inst-sit > li:hover { translate: none; box-shadow: none; }
+    .inst-sit__sol { margin-top: auto; }
+    .inst-porque__lista > li { padding: 24px; background: #fff; }
+    .inst-metodo ol > li { padding: 24px; padding-top: 112px; background: #fff; }
+    .inst-metodo li::before { top: 24px; left: 24px; }
+    .inst-metodo li::after { top: 92px; left: 24px; right: 24px; }
+    .inst-metodo ol { row-gap: 0; }
+    .inst-desliza { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-size: 14px; color: var(--color-tinta-2); }
+    .inst-desliza svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; }
+  }
+  @media (min-width: 768px) { .inst-desliza { display: none; } }
 </style>
