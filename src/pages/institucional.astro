@@ -186,7 +186,7 @@ const logos = [
             <p class="inst-dpd__num"><b>475 €</b><span>/año</span></p>
             <span class="inst-dpd__iva">Sin IVA: facturamos desde Ceuta.</span>
           </div>
-          <img src={`${B}img/marca-esquema-aepd-dpd-blanca.webp`} width="592" height="592" alt="Marca del Esquema de Certificación AEPD-DPD" loading="lazy" decoding="async" />
+          <img src={`${B}img/marca-esquema-aepd-dpd-azul.webp`} width="592" height="592" alt="Marca del Esquema de Certificación AEPD-DPD" loading="lazy" decoding="async" />
         </div>
         <ul>
           {['Nombramiento de un Delegado de Protección de Datos certificado (Esquema AEPD-DPD) ante la AEPD', 'Toda la documentación de protección de datos para tu negocio físico y tu web', 'Una formación al inicio para explicarte el servicio', 'Notas informativas cada dos meses', 'Marca del Esquema AEPD-DPD para tu negocio y tu web'].map((t) => (
@@ -516,7 +516,7 @@ const logos = [
   .inst-dpd__txt .inst-acciones a { color: #fff; font-weight: 600; }
   .inst-dpd__precio { display: grid; gap: 20px; padding: clamp(26px, 2.8vw, 44px); background: #fff; color: var(--color-tinta); }
   .inst-dpd__top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding-bottom: 18px; border-bottom: 1px solid rgb(55 113 203 / 0.45); }
-  .inst-dpd__top img { flex: none; width: clamp(104px, 9vw, 140px); height: auto; padding: 8px; background: var(--color-azul); box-sizing: content-box; }
+  .inst-dpd__top img { flex: none; width: clamp(110px, 9.4vw, 150px); height: auto; }
   .inst-dpd__desde, .inst-dpd__iva { font-size: 14px; color: var(--color-tinta-2); }
   .inst-dpd__num { display: flex; align-items: baseline; gap: 6px; margin: 2px 0 6px; color: var(--color-azul); }
   .inst-dpd__num b { font-size: clamp(44px, 4.4vw, 64px); font-weight: 400; line-height: 1; letter-spacing: -0.02em; }
@@ -538,8 +538,8 @@ const logos = [
   .inst-tec__lista svg { width: 1.35em; height: 1.35em; fill: currentColor; transition: fill 0.3s; }
   .inst-tec__lista li:hover { color: var(--color-tinta); }
   .inst-tec__lista li:hover svg { fill: var(--c); }
-  .inst-tec__img { height: 0.95em; width: auto; opacity: 0.6; filter: grayscale(1); transition: filter 0.3s, opacity 0.3s; }
-  .inst-tec__lista li:hover .inst-tec__img { opacity: 1; filter: none; }
+  .inst-tec__lista .inst-tec__img { height: 0.95em; width: auto; opacity: 0.6; filter: grayscale(1); transition: filter 0.3s, opacity 0.3s; }
+  .inst-tec__lista li:hover .inst-tec__img, .inst-tec__lista li:hover img.inst-tec__img { opacity: 1; filter: none; }
 
   /* IA: panel con foto, «/» del isotipo y fichas */
   .inst-ia { padding-block: var(--sp); }
