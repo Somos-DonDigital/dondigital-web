@@ -26,7 +26,7 @@ export const LD_EMPRESA = {
     addressCountry: 'ES',
   },
   areaServed: { '@type': 'Country', name: 'España' },
-  knowsAbout: ['Soporte IT', 'Mantenimiento informático', 'Ciberseguridad', 'Esquema Nacional de Seguridad', 'Protección de datos', 'Delegado de Protección de Datos', 'Diseño web', 'Tiendas online', 'Posicionamiento SEO', 'Google Ads', 'Meta Ads', 'Gestión de redes sociales', 'Branding', 'Producción audiovisual', 'Inteligencia artificial', 'Kit Digital'],
+  knowsAbout: ['Soporte IT', 'Mantenimiento informático', 'Ciberseguridad', 'Esquema Nacional de Seguridad', 'Protección de datos', 'Delegado de Protección de Datos', 'Diseño web', 'Tiendas online', 'Posicionamiento SEO', 'Google Ads', 'Meta Ads', 'Gestión de redes sociales', 'Branding', 'Producción audiovisual', 'Inteligencia artificial', 'Automatización de procesos', 'Digitalización de empresas', 'Programación a medida', 'Kit Digital'],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'Servicios de DonDigital',
@@ -34,6 +34,7 @@ export const LD_EMPRESA = {
       'Soporte IT y mantenimiento informático', 'Ciberseguridad para empresas', 'Delegado de Protección de Datos (DPD/DPO)',
       'Diseño de páginas web y tiendas online', 'Posicionamiento SEO', 'Campañas en Google Ads y Meta Ads',
       'Gestión de redes sociales', 'Branding e identidad de marca', 'Producción audiovisual',
+      'Inteligencia artificial para empresas', 'Digitalización de empresas',
     ].map((name) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name } })),
   },
   openingHoursSpecification: EMPRESA.horario.map((h) => ({

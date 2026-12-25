@@ -18,8 +18,11 @@ import IconoGeo from '../components/IconoGeo.astro';
 import { LD_EMPRESA, LD_WEB } from '../data/ld.js';
 import { img } from '../lib/contenido.js';
 import Foto from '../components/Foto.astro';
+import Faq from '../components/Faq.astro';
 
 const B = import.meta.env.BASE_URL;
+/** Icono de WhatsApp (simple-icons) */
+const WA = 'M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z';
 const u = (r: string) => `${B}${r.replace(/^\//, '')}`;
 const r = (n: string) => `${B}img/inst/${n}.webp`;
 
@@ -43,25 +46,48 @@ const casos = [
 
 /** PROBLEMA: situaciones que nos cuentan los clientes */
 const dolores = [
-  { t: 'Ordenadores que fallan y nadie responde', d: 'Equipos lentos, correos que no llegan y copias que nadie revisa.', a: 'Soporte IT', h: '/servicios-informaticos/',
+  { t: 'Ordenadores que fallan y nadie responde', d: 'Equipos lentos, correos que no llegan y copias que nadie revisa.', i: 'mon', a: 'Soporte IT', h: '/servicios-informaticos/',
     s: [['Soporte remoto', '/servicios-informaticos/'], ['Mantenimiento preventivo', '/servicios-informaticos/'], ['Copias de seguridad', '/servicios-informaticos/'], ['Servidores, NAS y redes', '/servicios-informaticos/']] },
-  { t: 'Miedo a un ataque o a una sanción', d: 'Antivirus, correo y protección de datos sin saber si de verdad estás cubierto.', a: 'Ciberseguridad y RGPD', h: '/ciberseguridad-para-empresas/',
+  { t: 'Miedo a un ataque o a una sanción', d: 'Antivirus, correo y protección de datos sin saber si de verdad estás cubierto.', i: 'esc', a: 'Ciberseguridad y RGPD', h: '/ciberseguridad-para-empresas/',
     s: [['Antivirus ThreatDown', '/threatdown/'], ['Protección de equipos y correo', '/ciberseguridad-para-empresas/'], ['Seguridad web', '/ciberseguridad-para-empresas/'], ['Delegado de Protección de Datos', '/delegado-proteccion-datos/']] },
-  { t: 'Una web que no trae clientes', d: 'Se ve bien, pero no genera contactos ni ventas.', a: 'Diseño web', h: '/servicios/diseno-web/',
+  { t: 'Una web que no trae clientes', d: 'Se ve bien, pero no genera contactos ni ventas.', i: 'web', a: 'Diseño web', h: '/servicios/diseno-web/',
     s: [['Páginas web', '/servicios/diseno-web/'], ['Tienda online', '/diseno-tienda-online/'], ['Web en WordPress', '/diseno-web-wordpress/'], ['Mantenimiento web', '/mantenimiento-web/']] },
-  { t: 'Nadie te encuentra en Google', d: 'Tu competencia aparece antes y se lleva los clientes que te buscan.', a: 'Marketing digital', h: '/marketing-digital/',
+  { t: 'Nadie te encuentra en Google', d: 'Tu competencia aparece antes y se lleva los clientes que te buscan.', i: 'seo', a: 'Marketing digital', h: '/marketing-digital/', r: 'Rentmacon, 1.ª posición en Google para «alquiler de maquinaria Estepona».',
     s: [['Posicionamiento SEO', '/posicionamiento-seo/'], ['Google Ads y Meta Ads', '/gestion-de-campana/'], ['Redes sociales', '/gestion-de-redes-sociales/']] },
-  { t: 'La IA, sin saber por dónde empezar', d: 'Todo el mundo habla de ella, pero no sabes qué te sirve ni cómo usarla con seguridad.', a: 'IA y digitalización', h: '/inteligencia-artificial-para-empresas/',
+  { t: 'La IA, sin saber por dónde empezar', d: 'Todo el mundo habla de ella, pero no sabes qué te sirve ni cómo usarla con seguridad.', i: 'ia', a: 'IA y digitalización', h: '/inteligencia-artificial-para-empresas/',
     s: [['Inteligencia artificial', '/inteligencia-artificial-para-empresas/'], ['Digitalización y CRM', '/digitalizacion-de-empresas/']] },
-  { t: 'Una imagen que no está a tu altura', d: 'Logotipo anticuado, fotos de móvil y redes sin un estilo propio.', a: 'Marca y vídeo', h: '/branding-e-identidad-de-marca/',
+  { t: 'Una imagen que no está a tu altura', d: 'Logotipo anticuado, fotos de móvil y redes sin un estilo propio.', i: 'vid', a: 'Marca y vídeo', h: '/branding-e-identidad-de-marca/',
     s: [['Logotipo e identidad visual', '/branding-e-identidad-de-marca/'], ['Vídeo corporativo', '/produccion-audiovisual/'], ['Reels y TikTok', '/produccion-audiovisual/'], ['Eventos y fotografía', '/produccion-audiovisual/']] },
 ];
+
+/** Iconos de las situaciones (trazos sobre cuadrado azul, como las fichas de interfaz) */
+const ICO: Record<string, string> = {
+  mon: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
+  esc: '<path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
+  web: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/>',
+  seo: '<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>',
+  ia: '<path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/>',
+  vid: '<rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3z"/>',
+};
+
+/** PREGUNTAS FRECUENTES (también van como FAQPage en los datos estructurados) */
+const faqs = [
+  { q: '¿Trabajáis con empresas de fuera de Ceuta?', a: ['Sí. Somos una empresa 100 % digital, con clientes en Ceuta, Cádiz, Málaga, Sevilla y el resto de España. Trabajamos por videollamada, teléfono, WhatsApp y nuestro centro de soporte, y cuando un trabajo lo exige nos desplazamos.'] },
+  { q: '¿Cómo es la primera reunión?', a: ['Una videollamada de 15 minutos para conocer tu empresa y lo que necesitas. Después preparamos el plan y te lo presentamos en directo, con prioridades, plazos y presupuesto.'] },
+  { q: '¿Qué servicios ofrecéis?', a: [`<a href="${u('/servicios-informaticos/')}">Soporte informático</a>, <a href="${u('/ciberseguridad-para-empresas/')}">ciberseguridad</a>, <a href="${u('/delegado-proteccion-datos/')}">Delegado de Protección de Datos</a>, <a href="${u('/servicios/diseno-web/')}">diseño web</a> y <a href="${u('/diseno-tienda-online/')}">tiendas online</a>, <a href="${u('/posicionamiento-seo/')}">posicionamiento SEO</a>, <a href="${u('/gestion-de-campana/')}">campañas en Google y Meta</a>, <a href="${u('/gestion-de-redes-sociales/')}">redes sociales</a>, <a href="${u('/branding-e-identidad-de-marca/')}">branding</a>, <a href="${u('/produccion-audiovisual/')}">producción audiovisual</a> e <a href="${u('/inteligencia-artificial-para-empresas/')}">inteligencia artificial</a>. Todo con nosotros, sin terceros.`] },
+  { q: '¿Cómo funciona el soporte informático en remoto?', a: ['Nos conectamos a tus equipos en el momento, sin esperar a que vaya nadie. Nos avisas por teléfono o abres un ticket en nuestro centro de soporte, y cada mes hacemos un mantenimiento preventivo para adelantarnos a los problemas.'] },
+  { q: '¿Podéis ser el Delegado de Protección de Datos de mi empresa?', a: [`Sí. Contamos con un DPD certificado por el Esquema AEPD-DPD: nos encargamos del nombramiento ante la AEPD y de toda la documentación, desde 475 € al año. <a href="${u('/delegado-proteccion-datos/')}">Ver el servicio</a>.`] },
+  { q: '¿Cómo nos ayudáis a empezar con la inteligencia artificial?', a: ['Vemos qué tareas os quitan más tiempo y montamos asistentes, automatizaciones o formación a medida, con vuestros datos protegidos según el RGPD.'] },
+  { q: '¿Hacéis webs y tiendas online a medida?', a: [`Sí. Diseñamos webs a medida en WordPress y Astro, tiendas online y nos encargamos de su <a href="${u('/mantenimiento-web/')}">mantenimiento</a> para que siempre estén al día y seguras.`] },
+];
+const quitaHtml = (t: string) => t.replace(/<[^>]+>/g, '');
+const LD_FAQ = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: quitaHtml(f.a.join(' ')) } })) };
 
 /** POR QUÉ DONDIGITAL */
 const razones = [
   ['integrado', 'Todo con nosotros, sin terceros', 'Informática, seguridad, web, marketing e IA en un mismo sitio. Sin intermediarios ni pasarte la pelota entre proveedores.'],
   ['puntos', 'Seguridad y ley incluidas', 'Delegado de Protección de Datos certificado, sistemas conforme al Esquema Nacional de Seguridad y partner oficial de ThreatDown.'],
-  ['soporte', 'Cerca, estés donde estés', 'Sede en Ceuta y clientes en toda España: soporte en remoto en el momento y visitas cuando hacen falta.'],
+  ['soporte', 'Cerca, estés donde estés', 'Empresa 100 % digital: videollamada, teléfono, WhatsApp y centro de soporte. Clientes en Ceuta, Cádiz, Málaga, Sevilla y toda España.'],
   ['objetivos', 'Resultados que se pueden medir', 'Posiciones en Google, contactos, incidencias resueltas. Te enseñamos los números, no solo el trabajo.'],
   ['sectores', 'Experiencia en muchos sectores', 'Empresas, despachos, clínicas, comercios, federaciones e instituciones públicas.'],
 ] as const;
@@ -72,7 +98,7 @@ const logos = [
   ['fpc', 1472, 358, 'Federación de Pádel de Ceuta', 0.95], ['rentmacon', 670, 68, 'Rentmacon', 0.5], ['greennap', 1004, 616, 'Greennap', 1.55], ['dialectia', 340, 92, 'Dialectia', 0.95],
 ] as const;
 ---
-<Base title="Agencia de marketing digital, informática y ciberseguridad | DonDigital" description="Soporte IT, ciberseguridad, Delegado de Protección de Datos, diseño web, SEO y marketing digital para empresas e instituciones. Un solo equipo." jsonLd={[LD_EMPRESA, LD_WEB]}>
+<Base title="Agencia de marketing digital, informática y ciberseguridad | DonDigital" description="Soporte IT, ciberseguridad, Delegado de Protección de Datos, diseño web, SEO y marketing digital para empresas e instituciones. Un solo equipo." jsonLd={[LD_EMPRESA, LD_WEB, LD_FAQ]}>
 <div class="inst">
 
   {/* HERO: frase grande y, debajo, el vídeo del puerto. Al hacer scroll el vídeo se abre de borde a borde
@@ -130,8 +156,14 @@ const logos = [
       <ul class="inst-sit">
         {dolores.map((x) => (
           <li>
-            <h3><span aria-hidden="true">/</span>{x.t}</h3>
-            <p>{x.d}</p>
+            <div class="inst-sit__cab">
+              <span class="inst-sit__ico" aria-hidden="true"><svg viewBox="0 0 24 24" set:html={ICO[x.i]} /></span>
+              <h3><span aria-hidden="true">/</span>{x.t}</h3>
+            </div>
+            <div class="inst-sit__txt">
+              <p>{x.d}</p>
+              {x.r && <p class="inst-sit__res"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" /></svg>{x.r}</p>}
+            </div>
             <div class="inst-sit__sol">
               <a class="inst-sit__area" href={u(x.h)}>{x.a}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
               <ul>{x.s.map(([t, h]) => <li><a href={u(h)}>{t}</a></li>)}</ul>
@@ -280,6 +312,17 @@ const logos = [
   </section>
 
 
+  {/* PREGUNTAS FRECUENTES */}
+  <section class="inst-faq" aria-labelledby="t-faq">
+    <div class="wrap">
+      <div class="inst-cab">
+        <h2 id="t-faq" class="inst-h2">Preguntas frecuentes.</h2>
+        <p>Lo que más nos preguntan antes de empezar a trabajar juntos.</p>
+      </div>
+      <div class="inst-faq__hoja"><Faq items={faqs} /></div>
+    </div>
+  </section>
+
   {/* CIERRE: invitación cercana a hablar, con lo que da confianza al lado */}
   <section class="inst-fin" aria-labelledby="t-fin">
     <div class="wrap">
@@ -291,15 +334,19 @@ const logos = [
             <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
             <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
           </div>
+          <a class="inst-fin__wa" href={EMPRESA.whatsapp} target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d={WA} /></svg>¿Prefieres escribirnos? Háblanos por WhatsApp</a>
         </div>
         <ul class="inst-fin__lista">
           <li><b><span class="estrellas" aria-hidden="true">★★★★★</span> {EMPRESA.resenas.mediaVisible} en Google</b><span>Lo que opinan nuestros clientes.</span></li>
           <li><b>Todo con nosotros, sin terceros</b><span>Informática, seguridad, web, marketing e IA.</span></li>
-          <li><b>Cerca, estés donde estés</b><span>Sede en Ceuta y clientes en toda España.</span></li>
+          <li><b>100 % digital, siempre cerca</b><span>Videollamada, teléfono, WhatsApp y centro de soporte.</span></li>
         </ul>
       </div>
     </div>
   </section>
+
+  {/* WhatsApp flotante: aparece al pasar el hero */}
+  <a class="inst-wa" href={EMPRESA.whatsapp} target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" data-wa><svg viewBox="0 0 24 24" aria-hidden="true"><path d={WA} /></svg></a>
 
 </div>
 </Base>
@@ -357,6 +404,11 @@ const logos = [
   document.querySelector('[data-cierra-video]')?.addEventListener('click', cerrar);
   dialogo?.addEventListener('click', (ev) => { if (ev.target === dialogo) cerrar(); });
   dialogo?.addEventListener('close', () => completo?.pause());
+
+  // WhatsApp flotante: visible cuando el hero ya no se ve
+  const wa = document.querySelector<HTMLElement>('[data-wa]');
+  const heroSec = document.querySelector('.inst-hero');
+  if (wa && heroSec) new IntersectionObserver(([e]) => wa.classList.toggle('visible', !e.isIntersecting)).observe(heroSec);
 
   // Iconos geométricos: se animan al entrar en pantalla
   const geos = document.querySelectorAll('.geo');
@@ -644,4 +696,30 @@ const logos = [
     .inst-logos img { height: calc(28px * var(--e)); }
     .inst-dolor { padding-top: 48px; }
   }
+  /* Situaciones: icono, resultado real y respuesta al pasar el ratón */
+  .inst-sit > li { transition: translate 0.35s cubic-bezier(.2, .7, .2, 1), box-shadow 0.35s; }
+  .inst-sit > li:hover { translate: 0 -3px; box-shadow: 0 22px 44px -28px rgb(15 27 45 / 0.28); }
+  .inst-sit__cab { display: flex; align-items: flex-start; gap: 16px; }
+  .inst-sit__ico { flex: none; display: grid; place-items: center; width: 44px; height: 44px; background: #1A73E8; transition: background 0.3s; }
+  .inst-sit__ico svg { width: 22px; height: 22px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .inst-sit > li:hover .inst-sit__ico { background: var(--color-azul); }
+  .inst-sit__cab h3 { padding-top: 6px; }
+  .inst-sit__res { display: flex; gap: 8px; margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--color-tinta); font-weight: 500; max-width: 40ch; }
+  .inst-sit__res svg { flex: none; width: 16px; height: 16px; margin-top: 2px; fill: none; stroke: #1A73E8; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  @media (max-width: 1023px) { .inst-sit__cab { grid-column: 1 / -1; } }
+
+  /* Preguntas frecuentes sobre hoja blanca */
+  .inst-faq { padding-block: 0 var(--sp); }
+  .inst-faq__hoja { margin-top: var(--sp-t); padding: clamp(8px, 1.2vw, 20px) clamp(20px, 3vw, 56px); background: #fff; }
+  .inst-faq__hoja :global(.faq) { max-width: none; border-top: 0; }
+  .inst-faq__hoja :global(.faq__i:last-child) { border-bottom: 0; }
+
+  /* WhatsApp */
+  .inst-fin__wa { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-size: var(--t-sm); font-weight: 500; color: var(--color-tinta); }
+  .inst-fin__wa svg { width: 20px; height: 20px; fill: #25D366; }
+  .inst-fin__wa:hover { color: var(--color-azul); }
+  .inst-wa { position: fixed; right: max(16px, calc(var(--margen) - 8px)); bottom: 20px; z-index: 40; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: #25D366; box-shadow: 0 12px 30px -10px rgb(15 27 45 / 0.45); opacity: 0; translate: 0 16px; pointer-events: none; transition: opacity 0.35s, translate 0.35s; }
+  .inst-wa.visible { opacity: 1; translate: 0 0; pointer-events: auto; }
+  .inst-wa svg { width: 28px; height: 28px; fill: #fff; }
+  .inst-wa:hover { scale: 1.06; }
 </style>

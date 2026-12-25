@@ -9,6 +9,8 @@ import { EMPRESA } from '../data/empresa.js';
 import { OPINIONES } from '../data/opiniones.js';
 interface Props { h2?: string }
 const { h2 = 'Lo que dicen <em>nuestros clientes.</em>' } = Astro.props;
+/** Iniciales para el avatar: dos primeras palabras con mayúscula (sin «de», «la»…) */
+const iniciales = (n: string) => n.split(/\s+/).filter((w) => /^[A-ZÁÉÍÓÚÑ]/.test(w)).slice(0, 2).map((w) => w[0]).join('');
 ---
 <div class="cabeza" data-r>
   <div class="cabeza__titulo"><h2 class="h2" set:html={h2} /></div>
@@ -29,7 +31,10 @@ const { h2 = 'Lo que dicen <em>nuestros clientes.</em>' } = Astro.props;
     <figure class="caja flex flex-col gap-[18px]" data-r>
       <span class="estrellas" aria-hidden="true">★★★★★</span>
       <blockquote class="text-[clamp(1.125rem,1.0933rem_+_0.135vw,1.3125rem)] leading-[1.5] tracking-[-0.01em]">«{o.t}»</blockquote>
-      <figcaption class="mt-auto pt-2 text-[15px]"><b>{o.a}</b><span class="block text-[14px] text-tinta-2">{o.s}</span></figcaption>
+      <figcaption class="mt-auto flex items-center gap-3 pt-2 text-[15px]">
+        <span class="grid size-11 flex-none place-items-center rounded-full bg-azul text-[15px] font-semibold text-white" aria-hidden="true">{iniciales(o.a)}</span>
+        <span><b>{o.a}</b><span class="block text-[14px] text-tinta-2">{o.s}</span></span>
+      </figcaption>
     </figure>
   ))}
 </div>
