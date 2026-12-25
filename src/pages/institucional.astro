@@ -149,6 +149,10 @@ const logos = [
     </div>
   </section>
 
+  <section class="sec" id="opiniones" aria-label="Opiniones de clientes">
+    <div class="wrap"><Opiniones /></div>
+  </section>
+
   {/* IA: foto de una profesional con la «/» del isotipo y fichas de interfaz propias encima (como la referencia, con nuestra identidad) */}
   <section class="inst-ia" id="ia" aria-labelledby="t-ia">
     <div>
@@ -275,8 +279,26 @@ const logos = [
     </div>
   </section>
 
-  <section class="sec" id="opiniones" aria-label="Opiniones de clientes">
-    <div class="wrap"><Opiniones /></div>
+
+  {/* CIERRE: invitación cercana a hablar, con lo que da confianza al lado */}
+  <section class="inst-fin" aria-labelledby="t-fin">
+    <div class="wrap">
+      <div class="inst-fin__caja">
+        <div>
+          <h2 id="t-fin" class="inst-h2">Hablemos de tu empresa.</h2>
+          <p>Cuéntanos qué necesitas en una videollamada de 15 minutos. Te decimos con claridad cómo podemos ayudarte y qué pasos daríamos.</p>
+          <div class="inst-acciones">
+            <button class="btn btn--azul" type="button" data-accion="reunion">Agendar una reunión</button>
+            <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+          </div>
+        </div>
+        <ul class="inst-fin__lista">
+          <li><b><span class="estrellas" aria-hidden="true">★★★★★</span> {EMPRESA.resenas.mediaVisible} en Google</b><span>Lo que opinan nuestros clientes.</span></li>
+          <li><b>Todo con nosotros, sin terceros</b><span>Informática, seguridad, web, marketing e IA.</span></li>
+          <li><b>Cerca, estés donde estés</b><span>Sede en Ceuta y clientes en toda España.</span></li>
+        </ul>
+      </div>
+    </div>
   </section>
 
 </div>
@@ -589,4 +611,30 @@ const logos = [
     .inst-ia__fichas .f2 { right: auto; left: 5%; top: 6%; } .inst-ia__fichas .f3 { right: 5%; bottom: 6%; }
   }
 
+  /* Opiniones: cada una en su recuadro blanco sobre el gris */
+  .inst #opiniones :global(.caja) { background: #fff; border: 0; border-radius: 0; }
+
+  /* CIERRE */
+  .inst-fin { padding-block: 0 var(--sp); }
+  .inst-fin__caja { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: clamp(32px, 5vw, 96px); align-items: center; padding: clamp(28px, 5vw, 88px); background: #fff; }
+  .inst-fin__caja p { margin-top: 18px; max-width: 46ch; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); }
+  .inst-fin__caja .inst-acciones { margin-top: clamp(22px, 2.2vw, 32px); color: var(--color-tinta-2); }
+  .inst-fin__lista { display: grid; }
+  .inst-fin__lista li { display: grid; gap: 4px; padding-block: 18px; border-top: 1px solid rgb(55 113 203 / 0.3); }
+  .inst-fin__lista b { font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.015em; }
+  .inst-fin__lista span:not(.estrellas) { font-size: var(--t-sm); color: var(--color-tinta-2); }
+  @media (max-width: 1023px) { .inst-fin__caja { grid-template-columns: 1fr; } }
+
+  /* DPD en móvil: menos relleno, precio en una línea y sello más pequeño */
+  .inst-dpd__num b { white-space: nowrap; }
+  @media (max-width: 640px) {
+    .inst-dpd__rejilla { padding: 28px 20px; }
+    .inst-dpd__precio { padding: 22px 18px; gap: 16px; }
+    .inst-dpd__top img { width: 92px; }
+    .inst-dpd__num b { font-size: 46px; }
+    .inst-dpd__precio li { font-size: 15px; }
+    .inst-acciones { align-items: stretch; }
+    .inst-acciones .btn { width: 100%; justify-content: center; }
+    .inst-acciones > span { width: 100%; text-align: center; }
+  }
 </style>
