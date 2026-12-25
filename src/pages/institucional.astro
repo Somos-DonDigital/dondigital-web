@@ -143,7 +143,7 @@ const logos = [
           <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
         </div>
       </div>
-      <div class="inst-hero__panel" role="tabpanel" aria-labelledby="ht-greennap" hidden>
+      <div class="inst-hero__panel inst-hero__panel--foto" role="tabpanel" aria-labelledby="ht-greennap" hidden>
         <img src={trabajo('greennap-tienda')} srcset={trabajoSet('greennap-tienda')} sizes="100vw" alt="Tienda online de Greennap en un móvil" width="2400" height="1600" loading="lazy" decoding="async" />
         <div class="inst-hero__sobre">
           <p class="inst-hero__proy">Marca, packaging y tienda online</p>
@@ -156,7 +156,7 @@ const logos = [
           <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
         </div>
       </div>
-      <div class="inst-hero__panel" role="tabpanel" aria-labelledby="ht-rentmacon" hidden>
+      <div class="inst-hero__panel inst-hero__panel--foto" role="tabpanel" aria-labelledby="ht-rentmacon" hidden>
         <img src={trabajo('rentmacon')} srcset={trabajoSet('rentmacon')} sizes="100vw" alt="Maquinaria de Rentmacon con su rotulación" width="2400" height="1600" loading="lazy" decoding="async" />
         <div class="inst-hero__sobre">
           <p class="inst-hero__proy">Naming, identidad, web y catálogo</p>
@@ -998,4 +998,7 @@ const logos = [
   .inst-hero__frase :global(.ln) { display: block; overflow: hidden; padding: 0.1em 0 0.14em; margin: -0.1em 0 -0.14em; }
   .inst-hero__frase :global(.ln > span) { display: block; animation: inst-linea 1.3s cubic-bezier(.16, 1, .3, 1) both; animation-delay: calc(0.1s + var(--i) * 0.12s); }
   @keyframes inst-linea { from { transform: translateY(110%); } }
+  /* Pestañas con foto: el texto abajo, para no tapar el trabajo */
+  .inst-hero__panel--foto::after { background: linear-gradient(to top, rgb(4 14 34 / 0.8), rgb(4 14 34 / 0.2) 45%, rgb(4 14 34 / 0) 65%); }
+  .inst-hero__panel--foto .inst-hero__sobre { justify-content: flex-end; padding-bottom: clamp(32px, 4vw, 64px); }
 </style>
