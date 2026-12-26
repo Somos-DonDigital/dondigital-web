@@ -240,6 +240,46 @@ const logos = [
 
   {/* DPD: la sección que mejor convertía en la web anterior — texto a la izquierda y tarjeta de precio a la derecha.
       Siempre «desde 475 € al año»; nunca «precio cerrado». */}
+  {/* SOPORTE IT: también somos informática. Panel de ejemplo hecho en HTML (sin fotos de banco): evaluación de la empresa y un ticket del centro de soporte */}
+  <section class="inst-it" id="soporte-it" aria-labelledby="t-it">
+    <div class="wrap inst-it__rejilla" data-r>
+      <div class="inst-it__panel" role="img" aria-label="Ejemplo de evaluación IT de una empresa: equipos, copias de seguridad, antivirus, red y correo, con un ticket de soporte resuelto">
+        <div class="inst-it__eval">
+          <div class="inst-it__cab"><img src={`${B}img/logo-azul.svg`} alt="" width="120" height="24" /><span>Ejemplo</span></div>
+          <p class="inst-it__tit">/Evaluación IT de tu empresa</p>
+          <ul>
+            <li><i class="ok"></i><span>Equipos</span><b>12 revisados</b></li>
+            <li><i class="av"></i><span>Actualizaciones</span><b>2 equipos pendientes</b></li>
+            <li><i class="ok"></i><span>Copias de seguridad</span><b>Diarias y verificadas</b></li>
+            <li><i class="ok"></i><span>Antivirus ThreatDown</span><b>Activo en 12 de 12</b></li>
+            <li><i class="av"></i><span>Red y wifi</span><b>Cambiar router</b></li>
+            <li><i class="ok"></i><span>Correo</span><b>Protegido</b></li>
+          </ul>
+          <div class="inst-it__barra"><span>Estado general</span><em><s style="width:82%"></s></em><b>82 %</b></div>
+        </div>
+        <div class="inst-it__ticket">
+          <span class="inst-it__num">Ticket #1042</span>
+          <b>La impresora de recepción no imprime</b>
+          <span class="inst-it__estado"><i></i>Resuelto en remoto</span>
+        </div>
+      </div>
+      <div class="inst-it__txt">
+        <h2 id="t-it" class="inst-h2">También somos tu departamento de informática.</h2>
+        <p>Revisamos tus equipos, tu red y tus copias, te decimos qué hay que mejorar y lo mantenemos al día. Soporte remoto en el momento o presencial, y un centro de soporte propio donde cada incidencia queda registrada.</p>
+        <ul>
+          {['Evaluación IT de equipos, red y copias', 'Soporte remoto con tickets', 'Mantenimiento preventivo y actualizaciones', 'Antivirus ThreatDown y copias de seguridad', 'Servidores, NAS y redes', 'Correo y equipos protegidos'].map((t) => (
+            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" /></svg><span>{t}</span></li>
+          ))}
+        </ul>
+        <div class="inst-acciones">
+          <button class="btn btn--azul" type="button" data-accion="presupuesto" data-servicio="Soporte informático">Pedir una evaluación IT</button>
+          <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+        </div>
+        <a class="inst-dpd__mas" href={u('/servicios-informaticos/')}>Ver el soporte informático <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+      </div>
+    </div>
+  </section>
+
   <section class="inst-dpd" id="dpo" aria-labelledby="t-dpd">
     <div class="wrap inst-dpd__rejilla" data-r>
       <div class="inst-dpd__txt">
@@ -926,4 +966,34 @@ const logos = [
   :global(body:has(.inst)) { background: var(--color-gris); }
   .inst { background: transparent; position: relative; z-index: 1; }
   :global(canvas.nieve-fija) { position: fixed; inset: 0; z-index: 0; width: 100vw; height: 100vh; pointer-events: none; }
+  /* SOPORTE IT */
+  .inst-it { padding-block: var(--sp); }
+  .inst-it__rejilla { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 120px); align-items: center; }
+  .inst-it__txt > p { margin-top: 20px; max-width: 54ch; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); }
+  .inst-it__txt ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; margin-top: clamp(22px, 2.2vw, 32px); padding-top: clamp(18px, 1.8vw, 24px); border-top: 1px solid rgb(55 113 203 / 0.3); }
+  .inst-it__txt li { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 10px; font-size: 15px; line-height: 1.45; color: var(--color-tinta-2); }
+  .inst-it__txt li svg { width: 18px; height: 18px; margin-top: 2px; fill: none; stroke: var(--color-azul); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .inst-it__txt .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: var(--color-tinta-2); }
+  .inst-it__txt .inst-dpd__mas { margin-top: 18px; }
+  .inst-it__panel { position: relative; padding-bottom: 56px; }
+  .inst-it__eval { background: #fff; padding: clamp(22px, 2.6vw, 36px); box-shadow: 0 30px 60px -30px rgb(10 30 70 / 0.3); }
+  .inst-it__cab { display: flex; justify-content: space-between; align-items: center; }
+  .inst-it__cab img { width: 108px; height: auto; }
+  .inst-it__cab span { font-size: 12px; color: var(--color-tinta-2); border: 1px solid var(--color-linea-suave); padding: 3px 10px; border-radius: 99px; }
+  .inst-it__tit { margin-top: clamp(20px, 2vw, 28px); padding-bottom: 12px; border-bottom: 1px solid rgb(55 113 203 / 0.45); font-size: clamp(16px, 1.25vw, 19px); font-weight: 600; color: var(--color-tinta); }
+  .inst-it__eval ul { display: grid; }
+  .inst-it__eval li { display: grid; grid-template-columns: 10px 1fr auto; gap: 12px; align-items: center; padding: 11px 0; border-bottom: 1px solid #edf0f4; font-size: 14px; color: var(--color-tinta-2); }
+  .inst-it__eval li b { font-weight: 600; color: var(--color-tinta); }
+  .inst-it__eval i, .inst-it__estado i { width: 8px; height: 8px; border-radius: 50%; background: #1e8e3e; }
+  .inst-it__eval i.av { background: #e8a317; }
+  .inst-it__barra { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; margin-top: 18px; font-size: 13px; color: var(--color-tinta-2); }
+  .inst-it__barra em { height: 6px; background: #e6eaf0; }
+  .inst-it__barra s { display: block; height: 100%; background: var(--color-azul); }
+  .inst-it__barra b { color: var(--color-azul); font-size: 15px; }
+  .inst-it__ticket { position: absolute; right: clamp(-12px, -1vw, 0px); bottom: 0; display: grid; gap: 4px; width: min(300px, 80%); padding: 16px 18px; background: #fff; border-left: 3px solid var(--color-azul); box-shadow: 0 24px 48px -20px rgb(10 30 70 / 0.35); font-size: 14px; }
+  .inst-it__num { font-size: 12px; color: var(--color-tinta-2); }
+  .inst-it__ticket b { font-weight: 600; color: var(--color-tinta); }
+  .inst-it__estado { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: #1e8e3e; }
+  @media (max-width: 1023px) { .inst-it__rejilla { grid-template-columns: 1fr; } .inst-it__txt { order: -1; } }
+  @media (max-width: 640px) { .inst-it__txt ul { grid-template-columns: 1fr; } .inst-it__ticket { right: 0; } }
 </style>
