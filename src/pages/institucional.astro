@@ -41,8 +41,8 @@ const puerto = (n: string) => `${B}img/proyectos/puerto-benalmadena/${n}`;
 const videoPuerto = `${B}video/puerto-benalmadena/`;
 /** Cinta de trabajos (fotos propias) */
 const galeria = [
-  ['greennap-packaging', 'Greennap', 'Packaging'], ['rentmacon', 'Rentmacon', 'Marca y rotulación'], ['antimalwares-web', 'Antimalwares', 'Web'],
-  ['dialectia-mano', 'Dialectia', 'Identidad visual'], ['greennap-tienda', 'Greennap', 'Tienda online'], ['obimasa', 'Obimasa', 'Fotografía'], ['greennap-valla', 'Greennap', 'Publicidad exterior'],
+  ['greennap-logo', 'Greennap', 'Branding'], ['rentmacon', 'Rentmacon', 'Marca y rotulación'], ['greennap-packaging', 'Greennap', 'Packaging'], ['fpc-logo', 'Federación de Pádel de Ceuta', 'Identidad visual'],
+  ['greennap-tienda', 'Greennap', 'Tienda online'], ['dialectia-mano', 'Dialectia', 'Identidad visual'], ['greennap-valla', 'Greennap', 'Publicidad exterior'], ['obimasa', 'Obimasa', 'Fotografía'],
 ] as const;
 /** Fotos de trabajos alojadas en la propia web (1200 y 2400 px) */
 const trabajo = (n: string, w = 2400) => `${B}img/proyectos/trabajos/${n}-${w}.webp`;
@@ -257,17 +257,17 @@ const logos = [
       </div>
       <div class="inst-dpd__sello">
         {/* Lo que se entrega: la documentación de protección de datos, en el estilo de los documentos de DonDigital */}
-        <div class="inst-doc" role="img" aria-label="Ejemplo de registro de actividades de tratamiento con la marca del Esquema de Certificación AEPD-DPD">
+        <div class="inst-doc" role="img" aria-label="Documento de Delegado de Protección de Datos certificado con la marca del Esquema de Certificación AEPD-DPD">
           <div class="inst-doc__hoja inst-doc__hoja--atras"></div>
           <div class="inst-doc__hoja">
             <img class="inst-doc__logo" src={`${B}img/logo-azul.svg`} alt="" width="120" height="24" />
-            <p class="inst-doc__tit">/Registro de actividades de tratamiento</p>
+            <p class="inst-doc__tit">/Delegado de Protección de Datos certificado</p>
             <dl class="inst-doc__tabla">
-              <div><dt>Responsable</dt><dd>Tu empresa</dd></div>
+              <div><dt>Cliente</dt><dd>Tu empresa</dd></div>
               <div><dt>Delegado de Protección de Datos</dt><dd>DonDigital</dd></div>
-              <div><dt>Finalidad</dt><dd><i></i></dd></div>
-              <div><dt>Base jurídica</dt><dd><i></i></dd></div>
-              <div><dt>Plazo de conservación</dt><dd><i></i></dd></div>
+              <div><dt>Certificación</dt><dd>Esquema AEPD-DPD</dd></div>
+              <div><dt>Comunicación a la AEPD</dt><dd><i></i></dd></div>
+              <div><dt>Documentación</dt><dd><i></i></dd></div>
             </dl>
             <span class="inst-doc__lineas"><i></i><i></i><i></i></span>
             <img class="inst-doc__sello" src={`${B}img/marca-esquema-aepd-dpd-azul.webp`} alt="" width="592" height="592" loading="lazy" decoding="async" />
