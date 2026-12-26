@@ -50,10 +50,10 @@ const STREAM = 'https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/';
 
 /** Trabajos destacados de la home: maqueta, nombre, etiquetas y su página */
 const TRABAJOS = [
-  { f: 'greennap-tienda', t: 'Greennap: tienda online de CBD', tags: ['Tienda online', 'SEO', 'Marca'], u: '/greennap-cbd/', alt: 'Tienda online de Greennap en un móvil' },
-  { f: 'antimalwares-web', t: 'Antimalwares: web corporativa', tags: ['Diseño web', 'WordPress'], u: '/antimalwares/', alt: 'Web de Antimalwares en un portátil' },
+  { f: 'optica-andalus', t: 'Óptica Andalus: identidad visual', tags: ['Logotipo', 'Rotulación', 'Papelería'], u: '/branding-e-identidad-de-marca/', alt: 'Rótulo de Óptica Andalus con su nueva identidad' },
+  { f: 'ameller', t: 'Ameller: marca y packaging', tags: ['Logotipo', 'Packaging'], u: '/branding-e-identidad-de-marca/', alt: 'Bolsa de papel con el logotipo de Ameller' },
+  { f: 'dialectia-tarjeta', t: 'Dialectia: identidad visual', tags: ['Logotipo', 'Identidad visual'], u: '/dialectia/', alt: 'Tarjetas con la identidad visual de Dialectia' },
   { f: 'rentmacon', t: 'Rentmacon: marca y rotulación', tags: ['Branding', 'Rotulación', 'SEO'], u: '/rentmacon/', alt: 'Maquinaria rotulada de Rentmacon' },
-  { f: 'dialectia-mano', t: 'Dialectia: identidad visual', tags: ['Logotipo', 'Identidad visual'], u: '/dialectia/', alt: 'Identidad visual de Dialectia' },
   { f: 'greennap-packaging', t: 'Greennap: packaging', tags: ['Packaging', 'Diseño gráfico'], u: '/greennap-cbd/', alt: 'Packaging de Greennap' },
   { f: 'obimasa', t: 'Obimasa: fotografía y vídeo', tags: ['Fotografía', 'Vídeo'], u: '/obimasa/', alt: 'Vídeo de Obimasa', video: 'd06a6f95070be5c65ff70e8cc29662d7' },
 ];
@@ -297,17 +297,32 @@ const logos = [
         </div>
         <div class="inst-ia__demo">
           <svg class="inst-ia__barra" viewBox="0 0 44 120" aria-hidden="true"><path d="M28 0h16L16 120H0z" /></svg>
-          <figure class="inst-chat" data-chat>
-            <div class="inst-chat__cab" aria-hidden="true"><span class="inst-chat__av">IA</span><span><b>Asistente de tu negocio</b><small>En línea</small></span></div>
-            <ol class="inst-chat__msgs">
-              <li class="yo">Hola, ¿tenéis cita el jueves por la tarde?</li>
-              <li class="ia">Sí, el jueves hay hueco a las 17:00 y a las 18:30. ¿Te reservo una?</li>
-              <li class="yo">A las 17:00, por favor.</li>
-              <li class="ia">Hecho. Te he enviado la confirmación por correo y te recordaré la cita el día antes.</li>
-              <li class="ia inst-chat__escribe" aria-hidden="true"><i></i><i></i><i></i></li>
-            </ol>
-            <figcaption>Ejemplo de asistente con IA para atención al cliente</figcaption>
+          <figure class="inst-app" data-chat>
+            <div class="inst-app__barra" aria-hidden="true"><i></i><i></i><i></i><span>Asistente IA · Bandeja de entrada</span></div>
+            <div class="inst-app__cuerpo">
+              <div class="inst-app__lado" aria-hidden="true">
+                <p class="inst-app__tit">Conversaciones</p>
+                <ul>
+                  <li class="on"><span class="inst-app__av">LM</span><span><b>Laura M.</b><small>Cita el jueves</small></span><em>Ahora</em></li>
+                  <li><span class="inst-app__av">JR</span><span><b>Javier R.</b><small>¿Hacéis envíos?</small></span><em>10:42</em></li>
+                  <li><span class="inst-app__av">CF</span><span><b>Carmen F.</b><small>Presupuesto enviado</small></span><em>9:15</em></li>
+                  <li><span class="inst-app__av">AP</span><span><b>Antonio P.</b><small>Factura de noviembre</small></span><em>Ayer</em></li>
+                </ul>
+              </div>
+              <div class="inst-app__chat">
+                <div class="inst-chat__cab" aria-hidden="true"><span class="inst-app__av">LM</span><span><b>Laura M.</b><small>Atendida por el asistente</small></span><span class="inst-app__canal">Web</span></div>
+                <ol class="inst-chat__msgs">
+                  <li class="yo">Hola, ¿tenéis cita el jueves por la tarde?</li>
+                  <li class="ia">Sí, el jueves hay hueco a las 17:00 y a las 18:30. ¿Te reservo una?</li>
+                  <li class="yo">A las 17:00, por favor.</li>
+                  <li class="ia">Hecho. Te he enviado la confirmación por correo y te recordaré la cita el día antes.</li>
+                  <li class="ia inst-chat__escribe" aria-hidden="true"><i></i><i></i><i></i></li>
+                </ol>
+                <div class="inst-app__caja" aria-hidden="true"><span data-caja>Escribe un mensaje…</span><b><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" /></svg></b></div>
+              </div>
+            </div>
           </figure>
+          <p class="inst-app__nota">Ejemplo de asistente con IA para atención al cliente</p>
           <ul class="inst-fichas inst-ia__fichas" aria-hidden="true">
             <li class="f2"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6" /></svg>Automatización de tareas</li>
             <li class="f3"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z" /><path d="m9 12 2 2 4-4" /></svg>Datos protegidos con RGPD</li>
@@ -513,6 +528,8 @@ const logos = [
     const msgs = [...chat.querySelectorAll<HTMLElement>('.inst-chat__msgs li')];
     const escribe = chat.querySelector<HTMLElement>('.inst-chat__escribe');
     const reales = msgs.filter((m) => m !== escribe);
+    const caja = chat.querySelector<HTMLElement>('[data-caja]');
+    const vacio = caja?.textContent || '';
     let t: number[] = [], activo = false;
     const parar = () => { t.forEach(clearTimeout); t = []; };
     const ciclo = () => {
@@ -520,6 +537,13 @@ const logos = [
       let ms = 300;
       reales.forEach((m) => {
         if (m.classList.contains('ia') && escribe) { t.push(window.setTimeout(() => escribe.classList.add('sale'), ms)); ms += 1100; t.push(window.setTimeout(() => escribe.classList.remove('sale'), ms)); }
+        if (m.classList.contains('yo') && caja) {
+          const txt = m.textContent || '';
+          t.push(window.setTimeout(() => caja.classList.add('lleno'), ms));
+          for (let i = 1; i <= txt.length; i++) t.push(window.setTimeout(() => { caja.textContent = txt.slice(0, i); }, ms + i * 38));
+          ms += txt.length * 38 + 350;
+          t.push(window.setTimeout(() => { caja.textContent = vacio; caja.classList.remove('lleno'); }, ms));
+        }
         t.push(window.setTimeout(() => m.classList.add('sale'), ms)); ms += 900;
       });
       t.push(window.setTimeout(() => activo && ciclo(), ms + 4000));
@@ -933,30 +957,54 @@ const logos = [
   .inst-ia__txt .inst-acciones { margin-top: clamp(22px, 2.2vw, 32px); color: var(--color-tinta-2); }
   .inst-ia__demo { position: relative; padding: 64px clamp(8px, 2vw, 40px); }
   .inst-ia__barra { position: absolute; left: 4%; top: 0; height: 100%; width: auto; fill: #1A73E8; }
-  .inst-chat { position: relative; z-index: 1; max-width: 440px; margin-left: auto; background: #fff; color: var(--color-tinta); box-shadow: 0 30px 60px -30px rgb(15 27 45 / 0.35); }
-  .inst-chat__cab { display: flex; align-items: center; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--color-linea-suave); }
+  .inst-app { position: relative; z-index: 1; width: min(100%, 640px); margin-left: auto; overflow: hidden; border-radius: 12px; background: #fff; color: var(--color-tinta); box-shadow: 0 0 0 1px rgb(255 255 255 / 0.08), 0 40px 80px -30px rgb(0 0 0 / 0.6); }
+  .inst-app__barra { position: relative; display: flex; align-items: center; gap: 7px; height: 38px; padding-inline: 14px; background: #f1f3f6; border-bottom: 1px solid var(--color-linea-suave); }
+  .inst-app__barra i { width: 11px; height: 11px; border-radius: 50%; background: #d6dae1; }
+  .inst-app__barra span { position: absolute; inset-inline: 0; text-align: center; font-size: 12.5px; font-weight: 500; color: #6b7280; pointer-events: none; }
+  .inst-app__cuerpo { display: grid; grid-template-columns: 190px minmax(0, 1fr); }
+  .inst-app__lado { padding: 16px 10px; background: #f7f8fa; border-right: 1px solid var(--color-linea-suave); }
+  .inst-app__tit { padding: 0 8px 10px; font-size: 12.5px; font-weight: 600; color: #6b7280; }
+  .inst-app__lado li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 9px; padding: 9px 8px; border-radius: 8px; }
+  .inst-app__lado li.on { background: #fff; box-shadow: 0 1px 3px rgb(15 27 45 / 0.08); }
+  .inst-app__lado b { display: block; font-size: 13px; font-weight: 600; }
+  .inst-app__lado small { display: block; overflow: hidden; font-size: 12px; color: #6b7280; white-space: nowrap; text-overflow: ellipsis; }
+  .inst-app__lado em { align-self: start; font-size: 11px; font-style: normal; color: #9aa3b2; }
+  .inst-app__av { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #e6edf9; color: var(--color-azul); font-size: 11.5px; font-weight: 600; }
+  .inst-app__lado li.on .inst-app__av, .inst-chat__cab .inst-app__av { background: var(--color-azul); color: #fff; }
+  .inst-app__chat { display: flex; flex-direction: column; min-width: 0; }
+  .inst-app__canal { margin-left: auto; padding: 3px 10px; border-radius: 99px; background: var(--color-gris); font-size: 12px; color: var(--color-tinta-2); }
+  .inst-app__caja { display: flex; align-items: center; gap: 10px; margin: 0 16px 16px; padding: 8px 8px 8px 14px; border: 1px solid var(--color-linea); border-radius: 10px; font-size: 14px; color: #9aa3b2; }
+  .inst-app__caja span { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; }
+  .inst-app__caja span.lleno { color: var(--color-tinta); }
+  .inst-app__caja span.lleno::after { content: ''; display: inline-block; width: 1px; height: 1em; margin-left: 1px; vertical-align: -2px; background: var(--color-tinta); animation: inst-cursor 0.8s steps(1) infinite; }
+  .inst-app__caja b { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; background: var(--color-azul); }
+  .inst-app__caja svg { width: 16px; height: 16px; fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  @keyframes inst-cursor { 50% { opacity: 0; } }
+  .inst-app__nota { position: relative; z-index: 1; width: min(100%, 640px); margin: 14px 0 0 auto; font-size: 13px; color: rgb(255 255 255 / 0.55); }
+  .inst-chat__cab { display: flex; align-items: center; gap: 12px; padding: 12px 18px; border-bottom: 1px solid var(--color-linea-suave); }
   .inst-chat__av { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--color-azul); color: #fff; font-size: 13px; font-weight: 600; }
-  .inst-chat__cab b { display: block; font-size: 15px; font-weight: 600; }
+  .inst-chat__cab b { display: block; font-size: 14px; font-weight: 600; }
   .inst-chat__cab small { font-size: 13px; color: #1e8e3e; }
-  .inst-chat__msgs { display: grid; gap: 10px; padding: 20px; }
-  .inst-chat__msgs li { max-width: 82%; padding: 10px 14px; font-size: 15px; line-height: 1.45; border-radius: 16px; }
+  .inst-chat__msgs { display: grid; gap: 10px; padding: 18px; }
+  .inst-chat__msgs li { max-width: 84%; padding: 9px 13px; font-size: 14px; line-height: 1.45; border-radius: 16px; }
   .inst-chat__msgs .yo { justify-self: end; background: var(--color-azul); color: #fff; border-bottom-right-radius: 4px; }
   .inst-chat__msgs .ia { justify-self: start; background: var(--color-gris); color: var(--color-tinta); border-bottom-left-radius: 4px; }
-  .inst-chat figcaption { padding: 0 20px 16px; font-size: 13px; color: var(--color-tinta-2); }
-  .inst-chat[data-chat] .inst-chat__msgs li { display: none; }
-  .inst-chat[data-chat] .inst-chat__msgs li.sale { display: block; animation: inst-msg 0.45s cubic-bezier(.2, .7, .2, 1); }
-  .inst-chat[data-chat] .inst-chat__escribe.sale { display: flex; }
+  .inst-app[data-chat] .inst-chat__msgs li { display: none; }
+  .inst-app[data-chat] .inst-chat__msgs li.sale { display: block; animation: inst-msg 0.45s cubic-bezier(.2, .7, .2, 1); }
+  .inst-app[data-chat] .inst-chat__escribe.sale { display: flex; }
   @keyframes inst-msg { from { opacity: 0; transform: translateY(8px); } }
-  .inst-chat__msgs { min-height: 290px; align-content: start; }
+  .inst-chat__msgs { flex: 1; min-height: 300px; align-content: start; }
   .inst-ia__fichas .f2 { position: absolute; z-index: 2; left: 10%; top: -6px; }
   .inst-ia__fichas .f3 { position: absolute; z-index: 2; right: -12px; bottom: -6px; }
   @media (max-width: 1023px) {
     .inst-ia__rejilla { grid-template-columns: 1fr; }
-    .inst-chat { margin-inline: auto; }
+    .inst-app, .inst-app__nota { margin-inline: auto; }
     .inst-ia__fichas .f3 { right: 0; }
   }
   @media (max-width: 640px) {
     .inst-ia__fichas { display: none; }
+    .inst-app__cuerpo { grid-template-columns: 1fr; }
+    .inst-app__lado { display: none; }
     .inst-ia__barra { left: -4%; }
   }
 
