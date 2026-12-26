@@ -65,7 +65,7 @@ AREAS = [
     },
     "grupos": [
       {"g": "Mantenimiento y soporte", "s": [
-        {"u": "/servicios-informaticos/", "n": "Mantenimiento informático", "d": "Equipos, redes y usuarios al día", "existe": True},
+        {"u": "/servicios-informaticos/", "n": "Mantenimiento informático", "d": "Equipos, redes y usuarios al día", "existe": True, "lead": "Ordenadores, servidores, redes y copias cuidados cada mes, con soporte por teléfono y ticket."},
         {"u": "/servicios-it/soporte-tecnico-informatico/", "n": "Soporte técnico", "d": "Remoto en el momento o presencial",
          "t": "Soporte técnico informático para empresas | DonDigital",
          "md": "Soporte técnico informático para empresas: asistencia remota en el momento, visitas presenciales y centro de soporte con tickets.",
