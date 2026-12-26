@@ -141,8 +141,14 @@ const logos = [
       </h1>
       <svg class="inst-hero__aros" viewBox="0 0 160 64" aria-hidden="true"><circle cx="58" cy="32" r="30" /><circle cx="82" cy="32" r="30" /><path d="M0 32h160" /></svg>
       <a class="inst-hero__google" href="#opiniones"><span class="inst-hero__nota">5,0</span><span><span class="inst-hero__estrellas" aria-hidden="true">★★★★★</span><small>Opiniones en Google</small></span></a>
-      <p class="inst-hero__texto">Tu socio digital, no otro proveedor más. Informática, ciberseguridad, web, marketing y protección de datos: todo con nosotros, sin terceros.</p>
-      <svg class="inst-hero__flecha" viewBox="0 0 90 90" aria-hidden="true"><path d="M12 8c30 6 52 22 58 58" /><path d="M54 58l16 10 8-18" /></svg>
+      <div class="inst-hero__fila">
+        <p class="inst-hero__texto"><b>Tu socio digital, no otro proveedor más.</b> Informática, ciberseguridad, web, marketing y protección de datos: todo con nosotros, sin terceros.</p>
+        <div class="inst-acciones inst-hero__cta">
+          <button class="btn btn--azul" type="button" data-accion="reunion">Cuéntanos tu proyecto</button>
+          <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+        </div>
+        <svg class="inst-hero__flecha" viewBox="0 0 90 90" aria-hidden="true"><path d="M12 8c30 6 52 22 58 58" /><path d="M54 58l16 10 8-18" /></svg>
+      </div>
     </div>
     {/* Pestañas de proyectos dentro de la imagen (como las de ElevenLabs): cada una enseña un trabajo */}
     <div class="inst-hero__media" data-abre>
@@ -158,7 +164,7 @@ const logos = [
           <p class="inst-hero__titulo">Puerto Deportivo de Benalmádena</p>
           <p class="inst-hero__sub">Web en cuatro idiomas, fotografía y vídeo corporativo.</p>
           <div class="inst-hero__botones">
-            <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
+            <a class="btn btn--blanco" href={u('puerto-deportivo-benalmadena/')}>Ver el proyecto</a>
             <button class="btn inst-hero__btn2" type="button" data-abre-video><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Ver el vídeo</button>
           </div>
           <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
@@ -171,8 +177,8 @@ const logos = [
           <p class="inst-hero__titulo">Federación de Pádel de Ceuta</p>
           <p class="inst-hero__sub">Imagen nueva, web con torneos e inscripciones y vídeo de cabecera.</p>
           <div class="inst-hero__botones">
-            <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
-            <a class="btn inst-hero__btn2" href="https://fpadelceuta.com/" target="_blank" rel="noopener">Ver la web</a>
+            <a class="btn btn--blanco" href="https://fpadelceuta.com/" target="_blank" rel="noopener">Ver la web</a>
+            <button class="btn inst-hero__btn2" type="button" data-accion="reunion">Contactar</button>
           </div>
           <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
         </div>
@@ -184,8 +190,8 @@ const logos = [
           <p class="inst-hero__titulo">Obimasa</p>
           <p class="inst-hero__sub">Obras, infraestructuras y medio ambiente en Ceuta.</p>
           <div class="inst-hero__botones">
-            <button class="btn btn--blanco" type="button" data-accion="reunion">Agendar una reunión</button>
-            <a class="btn inst-hero__btn2" href={u('obimasa/')}>Ver el proyecto</a>
+            <a class="btn btn--blanco" href={u('obimasa/')}>Ver el proyecto</a>
+            <button class="btn inst-hero__btn2" type="button" data-accion="reunion">Contactar</button>
           </div>
           <p class="inst-hero__tel">o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></p>
         </div>
@@ -546,7 +552,7 @@ const logos = [
      --p (0 → 1) lo pone el script; el recorte lateral empieza en el margen de la página (--lado). */
   .inst-hero { padding-top: clamp(128px, 11vw, 176px); }
   .inst-hero { background: #fff; }
-  .inst-hero__lumio { position: relative; display: grid; justify-items: center; padding-bottom: clamp(40px, 4vw, 64px); }
+  .inst-hero__lumio { position: relative; display: grid; justify-items: center; padding-bottom: clamp(48px, 5vw, 80px); }
   .inst-hero__frase { display: grid; justify-items: center; width: 100%; font-size: clamp(2.5rem, 0.9rem + 5.6vw, 7rem); font-weight: 700; line-height: 1.02; letter-spacing: -0.045em; color: var(--color-tinta); text-align: center; }
   .inst-hero__l { display: block; }
   .inst-hero__l2 { width: 100%; margin-block: clamp(6px, 0.6vw, 10px); padding: clamp(8px, 1vw, 18px) clamp(12px, 2vw, 32px); background: var(--color-gris); border-radius: 10px; }
@@ -555,13 +561,17 @@ const logos = [
   .inst-hero__nota { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--color-azul); color: #fff; font-size: 17px; font-weight: 700; letter-spacing: -0.02em; }
   .inst-hero__estrellas { display: block; color: #f5b301; font-size: 15px; letter-spacing: 2px; }
   .inst-hero__google small { font-size: 13px; color: var(--color-tinta-2); }
-  .inst-hero__texto { position: absolute; left: clamp(0px, 1.2vw, 24px); bottom: clamp(48px, 4.6vw, 76px); max-width: 30ch; font-size: 15px; line-height: 1.55; color: var(--color-tinta-2); text-align: left; }
-  .inst-hero__flecha { position: absolute; right: clamp(0px, 16vw, 280px); bottom: clamp(24px, 2.4vw, 44px); width: clamp(64px, 6.5vw, 96px); fill: none; stroke: var(--color-azul); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 200; stroke-dashoffset: 200; animation: inst-traza 1.4s 0.6s cubic-bezier(.6, 0, .2, 1) forwards; }
+  .inst-hero__fila { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 24px 40px; width: 100%; margin-top: clamp(28px, 3vw, 48px); }
+  .inst-hero__texto { max-width: 36ch; font-size: 16px; line-height: 1.55; color: var(--color-tinta-2); text-align: left; }
+  .inst-hero__texto b { color: var(--color-tinta); font-weight: 600; }
+  .inst-hero__cta { justify-content: center; color: var(--color-tinta-2); }
+  .inst-hero__flecha { justify-self: end; width: clamp(64px, 6vw, 92px); margin-right: clamp(0px, 4vw, 80px); fill: none; stroke: var(--color-azul); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 200; stroke-dashoffset: 200; animation: inst-traza 1.4s 0.6s cubic-bezier(.6, 0, .2, 1) forwards; }
   @keyframes inst-traza { to { stroke-dashoffset: 0; } }
   @media (max-width: 1100px) {
     .inst-hero__aros, .inst-hero__flecha { display: none; }
     .inst-hero__google { position: static; order: -1; margin-bottom: 20px; }
-    .inst-hero__texto { position: static; margin-top: 22px; text-align: center; max-width: 52ch; }
+    .inst-hero__fila { grid-template-columns: 1fr; justify-items: center; }
+    .inst-hero__texto { text-align: center; max-width: 52ch; }
   }
   @media (prefers-reduced-motion: reduce) { .inst-hero__flecha { animation: none; stroke-dashoffset: 0; } }
   .inst-hero__media { will-change: clip-path; --p: 0; --q: calc(1 - var(--p)); position: relative; margin-top: clamp(36px, 3.6vw, 60px); height: clamp(460px, 88svh, 940px); overflow: hidden; background: #0b1c3a; clip-path: inset(0 calc(var(--q) * var(--lado)) 0 calc(var(--q) * var(--lado))); }

@@ -5,6 +5,7 @@
  *
  * Cabecera con ficha (servicios del proyecto en píldoras) y el relato en bloques:
  *   { h } subtítulo · { p } párrafo · { img, alt } imagen · { b, h } botón a la web del cliente
+ *   { video: id de Cloudflare Stream, titulo } vídeo a todo el ancho
  *   { galeria: [urls] } fotos del proyecto a todo el ancho (la primera grande, el resto de dos en dos)
  * Datos en src/data/paginas/<slug>.json (tipo "caso").
  */
@@ -16,6 +17,9 @@ const { p } = Astro.props;
 const nombre = p.h1.replace(/<[^>]+>/g, '');
 /** Columna de lectura para el texto; las galerías usan todo el ancho */
 const col = 'mx-auto w-full max-w-[860px]';
+/** Imágenes propias (/img/…) con la base de la web; las de la web anterior, como siempre */
+const ruta = (u: string) => (u.startsWith('/img/') ? import.meta.env.BASE_URL + u.slice(1) : img(u));
+const STREAM = 'https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/';
 ---
 <section class="phero">
   <div class="wrap">
@@ -39,7 +43,7 @@ const col = 'mx-auto w-full max-w-[860px]';
             const svg = u.endsWith('.svg');
             return (
               <figure class:list={['overflow-hidden rounded-l bg-gris', ancha ? 'col-span-full' : 'aspect-[4/3]', svg && 'grid place-items-center p-[6%]']} data-a="foto">
-                <img class:list={['w-full', svg ? 'max-h-[440px] object-contain' : ancha ? 'h-auto max-h-[680px] object-cover' : 'size-full object-cover']} src={img(u)} alt={`${nombre}: proyecto de DonDigital`} loading="lazy" decoding="async" />
+                <img class:list={['w-full', svg ? 'max-h-[440px] object-contain' : ancha ? 'h-auto max-h-[680px] object-cover' : 'size-full object-cover']} src={ruta(u)} alt={`${nombre}: proyecto de DonDigital`} loading="lazy" decoding="async" />
               </figure>
             );
           })}
@@ -48,7 +52,8 @@ const col = 'mx-auto w-full max-w-[860px]';
       : b.b ? <p class={col}><a class="btn btn--linea" href={b.h} target="_blank" rel="noopener">{b.b} <Icono n="diagonal" t={16} /></a></p>
       : b.h ? <h2 class={`h2 mt-8 text-[clamp(1.625rem,1.4366rem_+_0.804vw,2.5rem)] ${col}`} data-r>{b.h}</h2>
       : b.p ? <p class={`text-[18px] leading-[1.7] text-prosa ${col}`} data-r set:html={b.p} />
-      : b.img ? <figure class={`my-4 overflow-hidden rounded-l ${col}`} data-a="foto"><img src={img(b.img)} alt={b.alt} loading="lazy" /></figure>
+      : b.img ? <figure class={`my-4 overflow-hidden rounded-l ${col}`} data-a="foto"><img src={ruta(b.img)} alt={b.alt} loading="lazy" /></figure>
+      : b.video ? <figure class="my-[clamp(16px,2vw,32px)] aspect-video overflow-hidden rounded-l bg-tinta"><iframe class="size-full" src={`${STREAM}${b.video}/iframe?poster=${encodeURIComponent(`${STREAM}${b.video}/thumbnails/thumbnail.jpg?time=8s&height=1080`)}`} title={b.titulo || `Vídeo de ${nombre}`} loading="lazy" allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></figure>
       : null)}
 
     <div class={`cta-fin ${col}`} data-r>

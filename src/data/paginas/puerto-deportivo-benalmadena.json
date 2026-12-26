@@ -1,0 +1,61 @@
+{
+ "u": "/puerto-deportivo-benalmadena/",
+ "tipo": "caso",
+ "seo": {
+  "t": "Puerto Deportivo de Benalmádena: web, fotografía y vídeo | DonDigital",
+  "d": "Web en cuatro idiomas, reportaje fotográfico y vídeo corporativo para el Puerto Deportivo de Benalmádena. Mira el proyecto de DonDigital.",
+  "ogt": "Puerto Deportivo de Benalmádena: web, fotografía y vídeo | DonDigital",
+  "ogd": "Web en cuatro idiomas, reportaje fotográfico y vídeo corporativo para el Puerto Deportivo de Benalmádena.",
+  "og": "",
+  "ld": []
+ },
+ "h1": "Puerto Deportivo de Benalmádena",
+ "ficha": [
+  "Diseño web en cuatro idiomas",
+  "Fotografía",
+  "Vídeo corporativo",
+  "2026"
+ ],
+ "cuerpo": [
+  {
+   "p": "El Puerto Deportivo de Benalmádena necesitaba una web a la altura de uno de los puertos más conocidos de la Costa del Sol: clara para quien busca amarre, servicios o información, y atractiva para quien llega desde cualquier país."
+  },
+  {
+   "video": "132dab648b0fe372bd696074ab64b9ac",
+   "titulo": "Vídeo corporativo del Puerto Deportivo de Benalmádena"
+  },
+  {
+   "h": "01. Diseño y desarrollo web"
+  },
+  {
+   "p": "Diseñamos y desarrollamos una web en cuatro idiomas, pensada para que cada visitante encuentre lo que busca en pocos pasos y funcione igual de bien en el móvil que en el ordenador."
+  },
+  {
+   "galeria": [
+    "/img/proyectos/puerto-benalmadena/web-escritorio-2400.webp",
+    "/img/proyectos/puerto-benalmadena/web-movil-780.webp",
+    "/img/proyectos/puerto-benalmadena/sede-1200.webp"
+   ]
+  },
+  {
+   "h": "02. Fotografía"
+  },
+  {
+   "p": "Hicimos un reportaje fotográfico del puerto para contar con imágenes propias: amarres, pantalanes, pasarelas y la sede."
+  },
+  {
+   "galeria": [
+    "/img/proyectos/puerto-benalmadena/amarres-2400.webp",
+    "/img/proyectos/puerto-benalmadena/muelle-1200.webp",
+    "/img/proyectos/puerto-benalmadena/pantalan-1200.webp",
+    "/img/proyectos/puerto-benalmadena/pasarela-2400.webp"
+   ]
+  },
+  {
+   "h": "03. Vídeo corporativo"
+  },
+  {
+   "p": "Grabamos y editamos el vídeo corporativo del puerto, con tomas aéreas y de detalle."
+  }
+ ]
+}

@@ -33,6 +33,7 @@ export const DESPLEGABLES = [
   {
     t: 'Proyectos', cols: 2,
     items: [
+      { n: 'Puerto de Benalmádena', d: 'Web en cuatro idiomas, foto y vídeo', u: '/puerto-deportivo-benalmadena/' },
       { n: 'Luciano Buscemi', d: 'Caso de éxito: web, SEO y blog', u: '/luciano-buscemi/' },
       { n: 'Greennap CBD', d: 'Branding, packaging y tienda online', u: '/greennap-cbd/' },
       { n: 'Joyería Natalia', d: 'Tienda online y SEO', u: '/joyeria-natalia/' },
