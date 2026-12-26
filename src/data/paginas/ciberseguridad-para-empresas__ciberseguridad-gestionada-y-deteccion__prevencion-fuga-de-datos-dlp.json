@@ -24,9 +24,17 @@
     "h": "#incluye"
    }
   ],
-  "img": "",
-  "alt": "",
-  "chips": []
+  "img": "/img/servicios/007-proteccion-datos-diseno-1600.webp",
+  "alt": "Técnicos de DonDigital configurando la protección de datos",
+  "chips": [
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "en Google",
+    "pos": "top:6%;right:4%"
+   }
+  ]
  },
  "secciones": [
   {

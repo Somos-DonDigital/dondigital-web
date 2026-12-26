@@ -98,7 +98,9 @@ p.secciones.forEach((s: any, i: number) => fondos.push(i > 0 && s.fondo && s.fon
             : b.tipo === 'kd2' ? <Kit items={b.items} />
             : b.tipo === 'faq' ? <Faq items={b.items} />
             : b.tipo === 'rel' ? <Relacionados items={b.items} titulo={b.items.some((r: any) => r.t === 'Toda España') ? 'En otras ciudades' : undefined} />
-            : b.tipo === 'imagen' ? <img class="mx-auto mt-10 h-auto w-full max-w-[860px]" src={img(b.src)} alt={b.alt} loading="lazy" />
+            : b.tipo === 'imagen' ? (b.src.startsWith('/img/servicios/')
+              ? <img class="mt-12 aspect-[16/7] h-auto w-full rounded-xl object-cover max-lg:aspect-[4/3]" src={import.meta.env.BASE_URL + b.src.slice(1)} srcset={`${import.meta.env.BASE_URL}${b.src.slice(1).replace('-1600', '-800')} 800w, ${import.meta.env.BASE_URL}${b.src.slice(1)} 1600w`} sizes="(min-width: 1440px) 1360px, 100vw" alt={b.alt} loading="lazy" />
+              : <img class="mx-auto mt-10 h-auto w-full max-w-[860px]" src={img(b.src)} alt={b.alt} loading="lazy" />)
             : b.tipo === 'nota' ? <div class:list={['nota mt-8 max-w-[90ch] text-[14px] leading-[1.6]', azul ? 'text-white/75' : 'text-tinta-2']} set:html={b.html} />
             : null)}
 

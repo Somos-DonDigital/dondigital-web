@@ -24,9 +24,17 @@
     "h": "#incluye"
    }
   ],
-  "img": "",
-  "alt": "",
-  "chips": []
+  "img": "/img/servicios/037-despliegue-preparacion-equipos-1600.webp",
+  "alt": "Técnico de DonDigital preparando equipos para nuevas incorporaciones",
+  "chips": [
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "en Google",
+    "pos": "top:6%;right:4%"
+   }
+  ]
  },
  "secciones": [
   {

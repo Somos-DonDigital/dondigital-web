@@ -24,9 +24,17 @@
     "h": "#incluye"
    }
   ],
-  "img": "",
-  "alt": "",
-  "chips": []
+  "img": "/img/servicios/024-soporte-revision-informacion-portatil-1600.webp",
+  "alt": "Técnico de DonDigital ayudando a un usuario frente al portátil",
+  "chips": [
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "en Google",
+    "pos": "top:6%;right:4%"
+   }
+  ]
  },
  "secciones": [
   {

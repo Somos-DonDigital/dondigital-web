@@ -24,9 +24,17 @@
     "h": "#incluye"
    }
   ],
-  "img": "",
-  "alt": "",
-  "chips": []
+  "img": "/img/servicios/010-backup-continuidad-incidentes-1600.webp",
+  "alt": "Técnico de DonDigital restaurando sistemas desde una copia",
+  "chips": [
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "en Google",
+    "pos": "top:6%;right:4%"
+   }
+  ]
  },
  "secciones": [
   {

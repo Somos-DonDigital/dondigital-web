@@ -24,9 +24,17 @@
     "h": "#incluye"
    }
   ],
-  "img": "",
-  "alt": "",
-  "chips": []
+  "img": "/img/servicios/034-despliegue-mantenimiento-infraestructura-1600.webp",
+  "alt": "Técnicos de DonDigital desplegando equipos en una oficina",
+  "chips": [
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "en Google",
+    "pos": "top:6%;right:4%"
+   }
+  ]
  },
  "secciones": [
   {
@@ -98,6 +106,11 @@
        "d": "Pasar a un servidor nuevo o a la nube."
       }
      ]
+    },
+    {
+     "tipo": "imagen",
+     "src": "/img/servicios/038-despliegue-instalacion-rack-1600.webp",
+     "alt": "Técnicos de DonDigital instalando un switch en un rack"
     }
    ],
    "cta": "Te llamamos"

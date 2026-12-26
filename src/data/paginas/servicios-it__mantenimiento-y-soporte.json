@@ -24,9 +24,17 @@
     "h": "#servicios"
    }
   ],
-  "img": "",
-  "alt": "",
-  "chips": []
+  "img": "/img/servicios/001-mantenimiento-soporte-informatico-1600.webp",
+  "alt": "Técnico de DonDigital conectando cableado en un rack de servidores",
+  "chips": [
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "en Google",
+    "pos": "top:6%;right:4%"
+   }
+  ]
  },
  "secciones": [
   {

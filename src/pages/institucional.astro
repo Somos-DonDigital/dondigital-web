@@ -45,6 +45,17 @@ const galeria = [
   ['greennap-tienda', 'Greennap', 'Tienda online'], ['dialectia-mano', 'Dialectia', 'Identidad visual'], ['greennap-valla', 'Greennap', 'Publicidad exterior'], ['obimasa', 'Obimasa', 'Fotografía'],
 ] as const;
 /** Fotos de trabajos alojadas en la propia web (1200 y 2400 px) */
+/** «Empieza por el problema»: tarjetas con foto (lote de imágenes de DonDigital) que llevan a cada área IT */
+const PROBLEMAS = [
+  { t: 'Reducir incidencias y paradas', d: 'Prevenimos fallos repetidos y cortes que frenan el trabajo diario.', s: ['Mantenimiento preventivo', 'Monitorización', 'Soporte técnico'], ir: 'Reducir incidencias', u: '/servicios-it/mantenimiento-y-soporte/', img: '005-soporte-informatico-empresas', alt: 'Técnica de DonDigital revisando un rack de servidores' },
+  { t: 'Soporte para usuarios', d: 'Atención rápida para puestos, correo, accesos y dudas del equipo.', s: ['Service Desk', 'CAU', 'Soporte remoto'], ir: 'Organizar el soporte', u: '/servicios-it/atencion-al-usuario/', img: '009-operacion-diaria-soporte-it', alt: 'Técnica de DonDigital atendiendo a un usuario con auriculares' },
+  { t: 'Mejorar la ciberseguridad', d: 'Más detección, respuesta y control ante amenazas e incidentes.', s: ['Detección y respuesta', 'Respuesta a incidentes', 'ThreatDown'], ir: 'Revisar la seguridad', u: '/ciberseguridad-para-empresas/', img: '004-ciberseguridad-gestionada', alt: 'Técnicos de DonDigital vigilando la seguridad en pantallas' },
+  { t: 'Modernizar servidores o cloud', d: 'Ordenamos servidores, virtualización, Microsoft 365 y nube.', s: ['Cloud', 'Virtualización', 'Microsoft 365'], ir: 'Modernizar', u: '/infraestructura-it/servidores-y-cloud/', img: '008-despliegue-cloud-sistemas', alt: 'Técnicos de DonDigital preparando una migración a la nube' },
+  { t: 'Proteger copias y continuidad', d: 'Copias, recuperación y continuidad ante fallos o ataques.', s: ['Backup empresarial', 'Recuperación', 'Continuidad'], ir: 'Proteger la continuidad', u: '/backup-y-continuidad/', img: '010-backup-continuidad-incidentes', alt: 'Técnico de DonDigital restaurando sistemas desde una copia' },
+  { t: 'Externalizar o ampliar IT', d: 'Capacidad técnica cuando tu equipo interno necesita refuerzo.', s: ['Outsourcing IT', 'Servicios gestionados', 'Técnicos in house'], ir: 'Ampliar el equipo IT', u: '/servicios-it/outsourcing-it/', img: '003-servicios-it-empresa', alt: 'Técnico de DonDigital conectando un ordenador en una oficina' },
+  { t: 'Renovar equipos o redes', d: 'Planificamos equipos, redes y puestos sin compras improvisadas.', s: ['Hardware', 'Redes', 'Renting'], ir: 'Renovar equipos', u: '/infraestructura-it/hardware-y-puesto-de-trabajo/', img: '013-renovacion-renting-tecnologico', alt: 'Técnicos de DonDigital preparando portátiles nuevos' },
+  { t: 'No sé qué necesito', d: 'Clasificamos el problema y te decimos por dónde empezar.', s: ['Evaluación IT', 'Revisión del entorno', 'Propuesta'], ir: 'Pedir orientación', u: '/contacto/', img: '006-evaluacion-diagnostico-it', alt: 'Técnica de DonDigital explicando una evaluación a un cliente' },
+];
 const trabajo = (n: string, w = 2400) => `${B}img/proyectos/trabajos/${n}-${w}.webp`;
 const trabajoSet = (n: string) => `${trabajo(n, 1200)} 1200w, ${trabajo(n, 2400)} 2400w`;
 
@@ -240,42 +251,29 @@ const logos = [
 
   {/* DPD: la sección que mejor convertía en la web anterior — texto a la izquierda y tarjeta de precio a la derecha.
       Siempre «desde 475 € al año»; nunca «precio cerrado». */}
-  {/* SOPORTE IT: también somos informática. Panel de ejemplo hecho en HTML (sin fotos de banco): evaluación de la empresa y un ticket del centro de soporte */}
+  {/* SOPORTE IT (como la portada de microsyscom.com): «Empieza por el problema» con tarjetas con foto que llevan a cada área */}
   <section class="inst-it" id="soporte-it" aria-labelledby="t-it">
-    <div class="wrap inst-it__rejilla" data-r>
-      <div class="inst-it__panel" role="img" aria-label="Ejemplo de evaluación IT de una empresa: equipos, copias de seguridad, antivirus, red y correo, con un ticket de soporte resuelto">
-        <div class="inst-it__eval">
-          <div class="inst-it__cab"><img src={`${B}img/logo-azul.svg`} alt="" width="120" height="24" /><span>Ejemplo</span></div>
-          <p class="inst-it__tit">/Evaluación IT de tu empresa</p>
-          <ul>
-            <li><i class="ok"></i><span>Equipos</span><b>12 revisados</b></li>
-            <li><i class="av"></i><span>Actualizaciones</span><b>2 equipos pendientes</b></li>
-            <li><i class="ok"></i><span>Copias de seguridad</span><b>Diarias y verificadas</b></li>
-            <li><i class="ok"></i><span>Antivirus ThreatDown</span><b>Activo en 12 de 12</b></li>
-            <li><i class="av"></i><span>Red y wifi</span><b>Cambiar router</b></li>
-            <li><i class="ok"></i><span>Correo</span><b>Protegido</b></li>
-          </ul>
-          <div class="inst-it__barra"><span>Estado general</span><em><s style="width:82%"></s></em><b>82 %</b></div>
-        </div>
-        <div class="inst-it__ticket">
-          <span class="inst-it__num">Ticket #1042</span>
-          <b>La impresora de recepción no imprime</b>
-          <span class="inst-it__estado"><i></i>Resuelto en remoto</span>
-        </div>
-      </div>
-      <div class="inst-it__txt">
+    <div class="wrap">
+      <div class="inst-cab" data-r>
         <h2 id="t-it" class="inst-h2">También somos tu departamento de informática.</h2>
-        <p>Revisamos tus equipos, tu red y tus copias, te decimos qué hay que mejorar y lo mantenemos al día. Soporte remoto en el momento o presencial, y un centro de soporte propio donde cada incidencia queda registrada.</p>
-        <ul>
-          {['Evaluación IT de equipos, red y copias', 'Soporte remoto con tickets', 'Mantenimiento preventivo y actualizaciones', 'Antivirus ThreatDown y copias de seguridad', 'Servidores, NAS y redes', 'Correo y equipos protegidos'].map((t) => (
-            <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" /></svg><span>{t}</span></li>
-          ))}
-        </ul>
-        <div class="inst-acciones">
-          <button class="btn btn--azul" type="button" data-accion="presupuesto" data-servicio="Soporte informático">Pedir una evaluación IT</button>
-          <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
-        </div>
-        <a class="inst-dpd__mas" href={u('/servicios-informaticos/')}>Ver el soporte informático <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+        <p>Una empresa no contrata tecnología por tenerla: la contrata para no pararse, proteger sus datos, atender a su equipo y controlar costes. Empieza por el problema que quieres resolver.</p>
+      </div>
+      <ul class="inst-prob">
+        {PROBLEMAS.map((x) => (
+          <li class="inst-prob__caja" data-r>
+            <img src={`${B}img/servicios/${x.img}-800.webp`} width="800" height="450" alt={x.alt} loading="lazy" decoding="async" />
+            <div class="inst-prob__txt">
+              <h3><a class="card-link" href={u(x.u)}>{x.t}</a></h3>
+              <p>{x.d}</p>
+              <ul>{x.s.map((c) => <li>{c}</li>)}</ul>
+              <span class="inst-prob__ir">{x.ir} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+            </div>
+          </li>
+        ))}
+      </ul>
+      <div class="inst-acciones inst-it__cta" data-r>
+        <button class="btn btn--azul" type="button" data-accion="presupuesto" data-servicio="Informática y ciberseguridad">Solicitar evaluación IT</button>
+        <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
       </div>
     </div>
   </section>
@@ -966,35 +964,23 @@ const logos = [
   :global(body:has(.inst)) { background: var(--color-gris); }
   .inst { background: transparent; position: relative; z-index: 1; }
   :global(canvas.nieve-fija) { position: fixed; inset: 0; z-index: 0; width: 100vw; height: 100vh; pointer-events: none; }
-  /* SOPORTE IT */
+  /* SOPORTE IT: «Empieza por el problema» */
   .inst-it { padding-block: var(--sp); }
-  .inst-it__rejilla { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 120px); align-items: center; }
-  .inst-it__txt > p { margin-top: 20px; max-width: 54ch; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); }
-  .inst-it__txt ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; margin-top: clamp(22px, 2.2vw, 32px); padding-top: clamp(18px, 1.8vw, 24px); border-top: 1px solid rgb(55 113 203 / 0.3); }
-  .inst-it__txt li { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 10px; font-size: 15px; line-height: 1.45; color: var(--color-tinta-2); }
-  .inst-it__txt li svg { width: 18px; height: 18px; margin-top: 2px; fill: none; stroke: var(--color-azul); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-  .inst-it__txt .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: var(--color-tinta-2); }
-  .inst-it__txt .inst-dpd__mas { margin-top: 18px; }
-  .inst-it__panel { position: relative; padding-bottom: 64px; }
-  .inst-it__eval { margin-right: clamp(0px, 3vw, 48px); }
-  .inst-it__eval { background: #fff; padding: clamp(22px, 2.6vw, 36px); box-shadow: 0 30px 60px -30px rgb(10 30 70 / 0.3); }
-  .inst-it__cab { display: flex; justify-content: space-between; align-items: center; }
-  .inst-it__cab img { width: 108px; height: auto; }
-  .inst-it__cab span { font-size: 12px; color: var(--color-tinta-2); border: 1px solid var(--color-linea-suave); padding: 3px 10px; border-radius: 99px; }
-  .inst-it__tit { margin-top: clamp(20px, 2vw, 28px); padding-bottom: 12px; border-bottom: 1px solid rgb(55 113 203 / 0.45); font-size: clamp(16px, 1.25vw, 19px); font-weight: 600; color: var(--color-tinta); }
-  .inst-it__eval ul { display: grid; }
-  .inst-it__eval li { display: grid; grid-template-columns: 10px 1fr auto; gap: 12px; align-items: center; padding: 11px 0; border-bottom: 1px solid #edf0f4; font-size: 14px; color: var(--color-tinta-2); }
-  .inst-it__eval li b { font-weight: 600; color: var(--color-tinta); }
-  .inst-it__eval i, .inst-it__estado i { width: 8px; height: 8px; border-radius: 50%; background: #1e8e3e; }
-  .inst-it__eval i.av { background: #e8a317; }
-  .inst-it__barra { padding-bottom: 28px; display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; margin-top: 18px; font-size: 13px; color: var(--color-tinta-2); }
-  .inst-it__barra em { height: 6px; background: #e6eaf0; }
-  .inst-it__barra s { display: block; height: 100%; background: var(--color-azul); }
-  .inst-it__barra b { color: var(--color-azul); font-size: 15px; }
-  .inst-it__ticket { position: absolute; right: 0; bottom: 0; display: grid; gap: 4px; width: min(300px, 80%); padding: 16px 18px; background: #fff; border-left: 3px solid var(--color-azul); box-shadow: 0 24px 48px -20px rgb(10 30 70 / 0.35); font-size: 14px; }
-  .inst-it__num { font-size: 12px; color: var(--color-tinta-2); }
-  .inst-it__ticket b { font-weight: 600; color: var(--color-tinta); }
-  .inst-it__estado { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: #1e8e3e; }
-  @media (max-width: 1023px) { .inst-it__rejilla { grid-template-columns: 1fr; } .inst-it__txt { order: -1; } }
-  @media (max-width: 640px) { .inst-it__txt ul { grid-template-columns: 1fr; } .inst-it__ticket { right: 0; } }
+  .inst-prob { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: var(--sp-t); }
+  .inst-prob__caja { position: relative; display: flex; flex-direction: column; background: #fff; overflow: hidden; }
+  .inst-prob__caja img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: scale 0.8s cubic-bezier(.2,.7,.2,1); }
+  .inst-prob__caja:hover img { scale: 1.04; }
+  .inst-prob__txt { display: flex; flex: 1; flex-direction: column; gap: 10px; padding: clamp(18px, 1.6vw, 24px); }
+  .inst-prob__txt h3 { font-size: var(--t-h3); line-height: 1.2; font-weight: 600; letter-spacing: -0.015em; color: var(--color-tinta); }
+  .inst-prob__txt h3 a::after { content: ''; position: absolute; inset: 0; }
+  .inst-prob__txt > p { font-size: 15px; line-height: 1.5; color: var(--color-tinta-2); }
+  .inst-prob__txt ul { display: flex; flex-wrap: wrap; gap: 6px; }
+  .inst-prob__txt li { padding: 4px 10px; border-radius: 99px; background: var(--color-gris); font-size: 13px; color: var(--color-tinta-2); }
+  .inst-prob__ir { margin-top: auto; padding-top: 8px; display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 600; color: var(--color-azul); }
+  .inst-prob__ir svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
+  .inst-prob__caja:hover .inst-prob__ir svg { translate: 4px 0; }
+  .inst-prob__caja:focus-within { outline: 2px solid var(--color-azul); outline-offset: 2px; }
+  .inst-it__cta { margin-top: var(--sp-t); color: var(--color-tinta-2); }
+  @media (max-width: 1279px) { .inst-prob { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) { .inst-prob { grid-template-columns: 1fr; } }
 </style>

@@ -1,4 +1,5 @@
 # bak | /backup-y-continuidad/ | Backup y continuidad
+IMG 011-infraestructura-backup | Técnicos de DonDigital revisando un servidor de copias de seguridad
 TA Backup y continuidad de negocio para empresas | DonDigital
 MA Backup y continuidad para empresas: copias en la nube e inmutables, BaaS, recuperación ante desastres, DRaaS, plan de continuidad y recuperación de datos.
 HA Backup y continuidad, <em>para volver a trabajar rápido.</em>
@@ -87,6 +88,7 @@ F ¿Quién hace la restauración? :: Nosotros.
 F ¿Hay permanencia? :: Se concreta en la propuesta.
 
 < /backup-y-continuidad/recuperacion-ante-desastres/ /backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres/
+IMG 010-backup-continuidad-incidentes | Técnico de DonDigital restaurando sistemas desde una copia
 @ /backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres-como-servicio-draas/ | DRaaS | Recuperación ante desastres como servicio
 T Recuperación ante desastres como servicio (DRaaS) | DonDigital
 M DRaaS: tus servidores replicados en la nube y listos para arrancar si la oficina queda inutilizada, con una cuota mensual.

@@ -24,9 +24,17 @@
     "h": "#servicios"
    }
   ],
-  "img": "",
-  "alt": "",
-  "chips": []
+  "img": "/img/servicios/012-tecnologia-empresas-espana-1600.webp",
+  "alt": "Técnico de DonDigital mostrando una propuesta en una tableta a un cliente",
+  "chips": [
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "en Google",
+    "pos": "top:6%;right:4%"
+   }
+  ]
  },
  "secciones": [
   {

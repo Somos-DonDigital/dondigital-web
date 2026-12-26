@@ -61,7 +61,7 @@ def leer_catalogo():
     for nombre in sorted(os.listdir(os.path.join(RAIZ, 'scripts', 'catalogo'))):
         if nombre.startswith('_') or not nombre.endswith('.txt'):
             continue
-        area = None; grupo = None; serv = None
+        area = None; grupo = None; serv = None; actual = None
         for linea in open(os.path.join(RAIZ, 'scripts', 'catalogo', nombre)).read().split('\n'):
             l = linea.rstrip()
             if not l or l.startswith('//'):
@@ -69,27 +69,30 @@ def leer_catalogo():
             k, _, v = l.partition(' ')
             if k == '#':
                 id_, u, n = [x.strip() for x in v.split('|')]
-                area = {"id": id_, "u": u, "area": n, "grupos": [], "hub": {}}; areas.append(area)
+                area = {"id": id_, "u": u, "area": n, "grupos": [], "hub": {}, "imgs": []}; areas.append(area); actual = area
             elif k in ('TA', 'MA', 'HA', 'LA'):
                 area["hub"][{"TA": "t", "MA": "md", "HA": "h1", "LA": "lead"}[k]] = v
             elif k == 'EXISTE':
                 area["existe"] = True
             elif k == '##':
                 partes = [x.strip() for x in v.split('|')]
-                grupo = {"u": partes[0], "g": partes[1], "lead": partes[2], "h1": partes[3] if len(partes) > 3 else None, "s": []}; area["grupos"].append(grupo)
+                grupo = {"u": partes[0], "g": partes[1], "lead": partes[2], "h1": partes[3] if len(partes) > 3 else None, "s": [], "imgs": []}; area["grupos"].append(grupo); actual = grupo
             elif k == '=':
                 u, n, d = [x.strip() for x in v.split('|')]
-                grupo["s"].append({"u": u, "n": n, "d": d, "existe": True})
+                grupo["s"].append({"u": u, "n": n, "d": d, "existe": True}); actual = None
             elif k == '<':
                 partes = [x.strip() for x in v.split('|')]
                 viejo, nuevo = partes[0].split()
-                sv = dict(base[viejo]); sv["u"] = nuevo
+                sv = dict(base[viejo]); sv["u"] = nuevo; sv["imgs"] = []; actual = sv
                 if len(partes) > 2:
                     sv["n"], sv["d"] = partes[1], partes[2]
                 grupo["s"].append(sv)
             elif k == '@':
                 u, n, d = [x.strip() for x in v.split('|')]
-                serv = {"u": u, "n": n, "d": d, "inc": [], "para": [], "faq": []}; grupo["s"].append(serv)
+                serv = {"u": u, "n": n, "d": d, "inc": [], "para": [], "faq": [], "imgs": []}; grupo["s"].append(serv); actual = serv
+            elif k == 'IMG':
+                f, alt = [x.strip() for x in v.split('|')]
+                actual["imgs"].append({"src": f"/img/servicios/{f}-1600.webp", "alt": alt})
             elif k in ('T', 'M', 'H', 'L'):
                 serv[{"T": "t", "M": "md", "H": "h1", "L": "lead"}[k]] = v
             elif k in ('I', 'P', 'F'):
@@ -157,18 +160,26 @@ def ld(u, nombre, desc, faq):
 def sin_html(t):
     return re.sub(r'<[^>]+>', '', t)
 
+def hero_img(o):
+    """Foto de la cabecera: la primera IMG del servicio, grupo o área; con sus burbujas de siempre"""
+    i = (o.get("imgs") or [None])[0]
+    if not i:
+        return {"img": "", "alt": "", "chips": []}
+    return {"img": i["src"], "alt": i["alt"], "chips": [
+        {"tipo": "nota", "quien": "", "b": "5,0", "texto": "en Google", "pos": "top:6%;right:4%"}]}
+
 def pagina_servicio(s, area, hermanos):
     rel = [{"t": h["n"], "h": h["u"]} for h in hermanos if h["u"] != s["u"]][:8]
     rel.insert(0, {"t": area["area"], "h": area["u"]})
     return {
         "u": s["u"], "tipo": "servicio",
         "seo": {"t": s["t"], "d": s["md"], "ogt": s["t"], "ogd": s["md"], "og": "", "ld": ld(s["u"], s["n"], s["md"], s["faq"])},
-        "hero": {"h1": s["h1"], "lead": s["lead"], "botones": [{"t": "Te llamamos", "h": "#te-llamamos"}, {"t": "Qué incluye", "h": "#incluye"}], "img": "", "alt": "", "chips": []},
+        "hero": {"h1": s["h1"], "lead": s["lead"], "botones": [{"t": "Te llamamos", "h": "#te-llamamos"}, {"t": "Qué incluye", "h": "#incluye"}], **hero_img(s)},
         "secciones": [
             {"fondo": "gris", "h2": "Qué incluye <em>el servicio.</em>", "intro": [],
              "bloques": [{"tipo": "checks", "items": [{"t": t, "d": d, "ia": False} for t, d in s["inc"]]}], "cta": "Pedir presupuesto", "id": "incluye"},
             {"fondo": "", "h2": "Para quién <em>es este servicio.</em>", "intro": [],
-             "bloques": [{"tipo": "tipos", "items": [{"t": t, "d": d} for t, d in s["para"]]}], "cta": "Te llamamos"},
+             "bloques": [{"tipo": "tipos", "items": [{"t": t, "d": d} for t, d in s["para"]]}] + [{"tipo": "imagen", "src": i["src"], "alt": i["alt"]} for i in s.get("imgs", [])[1:2]], "cta": "Te llamamos"},
             {"fondo": "azul", "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>", "intro": [],
              "bloques": [{"tipo": "pasos", "items": PASOS.get(area["id"], PASOS["it"])}, {"tipo": "nota", "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."}], "cta": "Empezar ahora"},
             {"fondo": "", "h2": "Por qué <em>DonDigital.</em>", "intro": [],
@@ -195,7 +206,7 @@ def pagina_area(area):
     return {
         "u": area["u"], "tipo": "servicio",
         "seo": {"t": h["t"], "d": h["md"], "ogt": h["t"], "ogd": h["md"], "og": "", "ld": ld(area["u"], area["area"], h["md"], None)},
-        "hero": {"h1": h["h1"], "lead": h["lead"], "botones": [{"t": "Te llamamos", "h": "#te-llamamos"}, {"t": "Ver servicios", "h": "#servicios"}], "img": "", "alt": "", "chips": []},
+        "hero": {"h1": h["h1"], "lead": h["lead"], "botones": [{"t": "Te llamamos", "h": "#te-llamamos"}, {"t": "Ver servicios", "h": "#servicios"}], **hero_img(area)},
         "secciones": secs,
         "contacto": {"h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>", "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."},
     }
@@ -206,7 +217,7 @@ def pagina_grupo(g, area):
     return {
         "u": g["u"], "tipo": "servicio",
         "seo": {"t": titulo, "d": g["lead"], "ogt": titulo, "ogd": g["lead"], "og": "", "ld": ld(g["u"], g["g"], g["lead"], None)},
-        "hero": {"h1": h1, "lead": g["lead"], "botones": [{"t": "Te llamamos", "h": "#te-llamamos"}, {"t": "Ver servicios", "h": "#servicios"}], "img": "", "alt": "", "chips": []},
+        "hero": {"h1": h1, "lead": g["lead"], "botones": [{"t": "Te llamamos", "h": "#te-llamamos"}, {"t": "Ver servicios", "h": "#servicios"}], **hero_img(g)},
         "secciones": [
             {"fondo": "gris", "h2": "Nuestros servicios de <em>" + g["g"][0].lower() + g["g"][1:] + ".</em>", "intro": [],
              "bloques": [{"tipo": "servicios", "items": [{"t": s["n"], "d": s.get("lead") or s["d"], "href": s["u"]} for s in g["s"]]}], "cta": "Te llamamos", "id": "servicios"},

@@ -24,9 +24,17 @@
     "h": "#servicios"
    }
   ],
-  "img": "",
-  "alt": "",
-  "chips": []
+  "img": "/img/servicios/023-seguridad-red-evaluacion-planificacion-1600.webp",
+  "alt": "Técnica de DonDigital explicando el diseño de una red",
+  "chips": [
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "en Google",
+    "pos": "top:6%;right:4%"
+   }
+  ]
  },
  "secciones": [
   {

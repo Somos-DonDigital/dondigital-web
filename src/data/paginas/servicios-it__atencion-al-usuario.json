@@ -24,9 +24,17 @@
     "h": "#servicios"
    }
   ],
-  "img": "",
-  "alt": "",
-  "chips": []
+  "img": "/img/servicios/002-diagnostico-problemas-it-1600.webp",
+  "alt": "Técnicos de DonDigital diagnosticando un problema informático",
+  "chips": [
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "en Google",
+    "pos": "top:6%;right:4%"
+   }
+  ]
  },
  "secciones": [
   {

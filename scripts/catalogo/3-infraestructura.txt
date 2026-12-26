@@ -1,11 +1,14 @@
 # inf | /infraestructura-it/ | Infraestructura IT
+IMG 016-infraestructura-it-redes | Técnica de DonDigital ordenando el cableado de un rack de red
 TA Infraestructura IT para empresas: servidores, redes y equipos | DonDigital
 MA Infraestructura IT para empresas: servidores y cloud, hardware y puesto de trabajo, infraestructura de red y Microsoft 365.
 HA Infraestructura IT, <em>preparada para crecer.</em>
 LA Servidores, nube, equipos, redes y Microsoft 365 pensados para cómo trabaja tu empresa, instalados y mantenidos por nosotros.
 
 ## /infraestructura-it/servidores-y-cloud/ | Servidores y cloud | Servidores físicos, virtuales y en la nube dimensionados para tu empresa, con migración y mantenimiento.
+IMG 022-mantenimiento-revision-equipo-red | Técnicos de DonDigital revisando un equipo en la sala de servidores
 @ /infraestructura-it/servidores-y-cloud/data-center/ | Data Center | Tus sistemas en un centro de datos
+IMG 032-soporte-trabajo-rack-servidores | Técnica de DonDigital trabajando en un rack de servidores
 T Data Center: alojamiento en centro de datos | DonDigital
 M Servicios de data center para empresas: servidores y sistemas alojados en centros de datos con energía, refrigeración y conexión redundantes.
 H Data Center, <em>tus sistemas en un sitio seguro.</em>
@@ -47,6 +50,7 @@ F ¿Quién lo gestiona? :: Nosotros.
 
 < /infraestructura-it/servidores-para-empresas/ /infraestructura-it/servidores-y-cloud/servidores-para-empresas/
 @ /infraestructura-it/servidores-y-cloud/servidores/ | Servidores | Físicos, con garantía y bien montados
+IMG 031-soporte-reparacion-hardware-servidor | Técnico de DonDigital montando un servidor
 T Servidores físicos: suministro e instalación | DonDigital
 M Servidores físicos para empresas: Dell, HP, Lenovo y Supermicro, configurados con RAID, SAI y copias, instalados y mantenidos por DonDigital.
 H Servidores físicos, <em>bien elegidos y bien montados.</em>
@@ -167,6 +171,7 @@ F ¿Dónde se ejecuta? :: En tus servidores o en la nube.
 F ¿Lo mantenéis? :: Sí, en modalidad gestionada.
 
 < /infraestructura-it/cloud-y-migracion/ /infraestructura-it/servidores-y-cloud/migracion-cloud/ | Migración cloud | Llevar tu empresa a la nube
+IMG 008-despliegue-cloud-sistemas | Técnicos de DonDigital preparando una migración a la nube
 @ /infraestructura-it/servidores-y-cloud/colocation-o-housing/ | Colocation o housing | Tu servidor en un centro de datos
 T Colocation o housing de servidores | DonDigital
 M Colocation o housing: aloja tus propios servidores en un centro de datos con energía, refrigeración, conexión y seguridad profesionales.
@@ -228,6 +233,7 @@ F ¿Necesita licencias? :: El software es libre; la suscripción de soporte es o
 F ¿Lo mantenéis? :: Sí.
 
 ## /infraestructura-it/hardware-y-puesto-de-trabajo/ | Hardware y puesto de trabajo | Equipos, periféricos y software para cada puesto, con altas, bajas y renovaciones bien organizadas.
+IMG 021-mantenimiento-reparacion-ordenador-sobremesa | Técnico de DonDigital reparando un ordenador de sobremesa
 < /infraestructura-it/hardware-para-empresas/ /infraestructura-it/hardware-y-puesto-de-trabajo/suministro-y-gestion-integral-de-hardware/ | Suministro y gestión de hardware | Compra, configuración y control del parque
 @ /infraestructura-it/hardware-y-puesto-de-trabajo/portatiles-y-accesorios/ | Portátiles y accesorios | Para trabajar en cualquier sitio
 T Portátiles y accesorios para empresas | DonDigital
@@ -353,6 +359,7 @@ F ¿Se puede personalizar? :: Sí, con el material que elijáis.
 F ¿Qué pasa cuando se va el empleado? :: Recogemos el equipo con el servicio de offboarding.
 
 < /infraestructura-it/onboarding-y-offboarding-it/ /infraestructura-it/hardware-y-puesto-de-trabajo/onboarding-it-para-empleados/ | Onboarding IT para empleados | Altas sin olvidos
+IMG 037-despliegue-preparacion-equipos | Técnico de DonDigital preparando equipos para nuevas incorporaciones
 @ /infraestructura-it/hardware-y-puesto-de-trabajo/offboarding-it-de-empleados/ | Offboarding IT de empleados | Bajas ordenadas y seguras
 T Offboarding IT: bajas de empleados seguras | DonDigital
 M Offboarding IT: retirada de accesos, conservación de correo y datos, recogida y borrado del equipo cuando un empleado deja la empresa.
@@ -374,9 +381,12 @@ F ¿Recogéis el portátil? :: Sí, o lo recibimos y lo preparamos para otra per
 F ¿Borráis los datos del equipo? :: Sí, de forma segura.
 
 < /infraestructura-it/renting-tecnologico/ /infraestructura-it/hardware-y-puesto-de-trabajo/renting-tecnologico/
+IMG 013-renovacion-renting-tecnologico | Técnicos de DonDigital preparando portátiles nuevos
 
 ## /infraestructura-it/infraestructura-de-red/ | Infraestructura de red | Cableado, switches, wifi y seguridad de red diseñados e instalados para que todo funcione.
+IMG 023-seguridad-red-evaluacion-planificacion | Técnica de DonDigital explicando el diseño de una red
 @ /infraestructura-it/infraestructura-de-red/equipamiento-de-red/ | Equipamiento de red | Routers, cortafuegos y puntos de acceso
+IMG 035-despliegue-entorno-tecnico-red | Técnica de DonDigital configurando equipos de red
 T Equipamiento de red para empresas | DonDigital
 M Equipamiento de red para empresas: routers, cortafuegos, switches y puntos de acceso profesionales elegidos e instalados por DonDigital.
 H Equipamiento de red, <em>profesional y bien elegido.</em>
@@ -397,6 +407,7 @@ F ¿Lo instaláis? :: Sí, y lo dejamos documentado.
 F ¿Lo podéis gestionar después? :: Sí, en remoto.
 
 @ /infraestructura-it/infraestructura-de-red/cableado-estructurado/ | Cableado estructurado | Puntos de red ordenados
+IMG 041-seguridad-red-revision-rack | Técnica de DonDigital certificando el cableado de red
 T Cableado estructurado para oficinas y naves | DonDigital
 M Cableado estructurado: tendido, rosetas, armario y certificación de puntos de red en oficinas, locales y naves.
 H Cableado estructurado, <em>la base de una buena red.</em>
@@ -417,6 +428,7 @@ F ¿Ordenáis armarios existentes? :: Sí.
 F ¿Se puede hacer fuera de horario? :: Sí.
 
 @ /infraestructura-it/infraestructura-de-red/switches-de-red/ | Switches de red | El corazón de tu red
+IMG 020-mantenimiento-cableado-rack | Técnico de DonDigital comprobando un switch de red
 T Switches de red para empresas | DonDigital
 M Switches de red para empresas: gestionables, con PoE y VLAN, instalados y configurados para separar y proteger el tráfico.
 H Switches de red, <em>el corazón de tu red.</em>
@@ -438,6 +450,8 @@ F ¿Los gestionáis en remoto? :: Sí.
 
 < /infraestructura-it/redes-y-wifi/ /infraestructura-it/infraestructura-de-red/redes-inalambricas-y-wifi/ | Redes inalámbricas y wifi | Wifi profesional sin cortes
 @ /infraestructura-it/infraestructura-de-red/seguridad-en-red/ | Seguridad en red | Que nadie entre donde no debe
+IMG 019-seguridad-red-entorno-tecnico | Técnica de DonDigital revisando la seguridad de la red
+IMG 040-seguridad-red-revision-centro-datos | Técnicos de DonDigital revisando la red en el centro de datos
 T Seguridad en red para empresas | DonDigital
 M Seguridad en red: cortafuegos, segmentación, VPN, wifi seguro y vigilancia para que nadie acceda donde no debe.
 H Seguridad en red, <em>que nadie entre donde no debe.</em>

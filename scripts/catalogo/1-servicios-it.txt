@@ -1,16 +1,25 @@
 # it | /servicios-it/ | Servicios IT
+IMG 014-servicios-it-mantenimiento | Técnico de DonDigital reparando un ordenador de sobremesa
 TA Servicios IT para empresas: soporte y mantenimiento | DonDigital
 MA Servicios IT para empresas: mantenimiento informático, soporte técnico, atención al usuario, servicios gestionados y outsourcing IT. Remoto y presencial.
 HA Servicios IT para empresas, <em>tu departamento de informática.</em>
 LA Mantenimiento, soporte a usuarios, servicios gestionados y outsourcing IT para empresas que dependen de sus equipos y no quieren un departamento propio.
 
 ## /servicios-it/mantenimiento-y-soporte/ | Mantenimiento y soporte | Revisión de equipos, soporte técnico y atención a incidencias para empresas que dependen de sus ordenadores, sistemas y redes.
+IMG 001-mantenimiento-soporte-informatico | Técnico de DonDigital conectando cableado en un rack de servidores
 = /servicios-informaticos/ | Mantenimiento informático | Equipos, redes y usuarios al día
 = /servicios-informaticos/ceuta/ | Soporte informático en Ceuta | Técnicos en Ceuta y soporte remoto
 < /servicios-it/soporte-tecnico-informatico/ /servicios-it/mantenimiento-y-soporte/soporte-tecnico-informatico/
+IMG 029-soporte-tecnico-diagnostico-resolucion | Técnico de DonDigital diagnosticando una incidencia en un portátil
+IMG 031-soporte-reparacion-hardware-servidor | Técnico de DonDigital reparando el hardware de un servidor
 < /servicios-it/despliegues-y-puesta-en-marcha/ /servicios-it/mantenimiento-y-soporte/despliegues-y-mantenimiento/ | Despliegues y mantenimiento | Equipos y sistemas nuevos sin parar
+IMG 034-despliegue-mantenimiento-infraestructura | Técnicos de DonDigital desplegando equipos en una oficina
+IMG 038-despliegue-instalacion-rack | Técnicos de DonDigital instalando un switch en un rack
 < /servicios-it/mantenimiento-preventivo/ /servicios-it/mantenimiento-y-soporte/mantenimiento-preventivo/
+IMG 039-mantenimiento-preventivo-informatico | Técnica de DonDigital haciendo mantenimiento preventivo a un equipo
+IMG 020-mantenimiento-cableado-rack | Técnico de DonDigital comprobando el cableado de un rack
 @ /servicios-it/mantenimiento-y-soporte/planes-de-mantenimiento/ | Planes de mantenimiento | Cuota mensual según tus equipos
+IMG 028-diagnostico-priorizacion-mantenimiento | Técnicos de DonDigital planificando el mantenimiento informático
 T Planes de mantenimiento informático para empresas | DonDigital
 M Planes de mantenimiento informático por cuota mensual: soporte, mantenimiento preventivo, copias y protección según el número de equipos.
 H Planes de mantenimiento informático, <em>una cuota y sin sorpresas.</em>
@@ -31,8 +40,12 @@ F ¿Qué no incluye? :: Las piezas, las licencias y los proyectos nuevos se pres
 F ¿Puedo cambiar de plan? :: Sí, el plan se ajusta cuando crece o baja el número de equipos.
 
 ## /servicios-it/atencion-al-usuario/ | Atención al usuario | Un punto único para que tu equipo pida ayuda: Service Desk, CAU, técnicos en tu oficina y soporte en cada sede.
+IMG 002-diagnostico-problemas-it | Técnicos de DonDigital diagnosticando un problema informático
 < /servicios-it/service-desk/ /servicios-it/atencion-al-usuario/service-desk/ | Service Desk | Un punto único para las incidencias
+IMG 009-operacion-diaria-soporte-it | Técnica de DonDigital atendiendo a un usuario con auriculares
+IMG 027-soporte-remoto-intervencion | Técnico de DonDigital resolviendo una incidencia en remoto
 @ /servicios-it/atencion-al-usuario/centro-de-soporte-tic/ | Centro de Soporte TIC | Soporte técnico organizado por niveles
+IMG 033-soporte-colaboracion-portatil | Técnicos de DonDigital revisando incidencias en un portátil
 T Centro de Soporte TIC (CSTIC) para empresas | DonDigital
 M Centro de Soporte TIC para empresas: soporte técnico por niveles, tickets, prioridades e informes para usuarios, equipos y sistemas.
 H Centro de Soporte TIC, <em>soporte por niveles.</em>
@@ -53,6 +66,7 @@ F ¿Podemos ver el estado de cada ticket? :: Sí, en soporte.dondigital.es.
 F ¿Se adapta a nuestro horario? :: La cobertura se pacta en la propuesta.
 
 @ /servicios-it/atencion-al-usuario/centro-de-atencion-al-usuario-cau/ | Centro de Atención al Usuario | El CAU de tu empresa, externo
+IMG 024-soporte-revision-informacion-portatil | Técnico de DonDigital ayudando a un usuario frente al portátil
 T Centro de Atención al Usuario (CAU) externo | DonDigital
 M CAU externo para empresas: atención a usuarios por teléfono, correo y tickets para incidencias, peticiones y dudas informáticas.
 H Centro de Atención al Usuario, <em>tu CAU externo.</em>
@@ -73,6 +87,7 @@ F ¿Se registran todas las llamadas? :: Sí, cada caso queda como ticket.
 F ¿Se puede contratar por horas? :: Sí, con bonos o con plan mensual.
 
 @ /servicios-it/atencion-al-usuario/servicios-tecnicos-in-house/ | Técnicos in house | Un técnico en tus oficinas
+IMG 025-soporte-entorno-tecnico-empresarial | Técnica de DonDigital trabajando en la oficina de un cliente
 T Servicios técnicos in house: técnico en tu empresa | DonDigital
 M Técnicos informáticos in house: un técnico de DonDigital en tus oficinas los días que lo necesites, con el respaldo de todo el equipo.
 H Técnicos in house, <em>un informático en tu oficina.</em>
@@ -93,6 +108,8 @@ F ¿Trabajáis fuera de Ceuta? :: Lo valoramos según la ubicación de la empres
 F ¿El técnico es empleado vuestro? :: Sí, es personal de DonDigital.
 
 @ /servicios-it/atencion-al-usuario/soporte-in-situ/ | Soporte in situ | Técnicos donde estén tus equipos
+IMG 005-soporte-informatico-empresas | Técnica de DonDigital revisando un rack en las instalaciones del cliente
+IMG 026-soporte-presencial-portatil-cliente | Técnica de DonDigital dando soporte presencial a un cliente
 T Soporte informático in situ para empresas | DonDigital
 M Soporte informático in situ: técnicos desplazados a tu oficina, tienda o nave para instalaciones, averías y proyectos.
 H Soporte in situ, <em>vamos donde estén tus equipos.</em>
@@ -115,7 +132,9 @@ F ¿Recibo un parte de la visita? :: Sí, con lo que se ha hecho.
 < /servicios-it/soporte-informatico-para-franquicias/ /servicios-it/atencion-al-usuario/soporte-informatico-para-franquicias/
 
 ## /servicios-it/servicios-gestionados/ | Servicios gestionados y operaciones | Sistemas, red e infraestructura administrados y vigilados por nosotros, para que funcionen siempre.
+IMG 018-servicios-gestionados-operaciones | Técnico de DonDigital vigilando sistemas en varias pantallas
 < /servicios-it/gestion-de-sistemas/ /servicios-it/servicios-gestionados/gestion-de-sistemas/
+IMG 030-soporte-tecnico-entorno-servidores-red | Técnica de DonDigital administrando un servidor
 < /servicios-it/monitorizacion-y-alertas/ /servicios-it/servicios-gestionados/monitorizacion-y-alertas-it/ | Monitorización y alertas IT | Avisos antes de que algo falle
 @ /servicios-it/servicios-gestionados/servicios-gestionados-de-infraestructura-it/ | Servicios gestionados de infraestructura | Tu infraestructura en nuestras manos
 T Servicios gestionados de infraestructura IT | DonDigital
@@ -138,6 +157,7 @@ F ¿Cómo se calcula la cuota? :: Según servidores, equipos, sedes y nivel de s
 F ¿Hay informes? :: Sí, periódicos y comprensibles.
 
 @ /servicios-it/servicios-gestionados/centro-de-operaciones-de-red-noc/ | Centro de Operaciones de Red (NOC) | Tu red vigilada y operada
+IMG 017-respuesta-incidentes-ciberseguridad | Técnicos de DonDigital vigilando la red en pantallas
 T Centro de Operaciones de Red (NOC) para empresas | DonDigital
 M NOC para empresas: vigilancia y operación de la red, conexiones, cortafuegos y servidores, con alertas y actuación ante incidencias.
 H Centro de Operaciones de Red, <em>tu red vigilada.</em>
@@ -158,8 +178,10 @@ F ¿Qué equipos vigiláis? :: Routers, cortafuegos, switches, puntos wifi y ser
 F ¿Qué cobertura horaria tiene? :: Se define en la propuesta según vuestras necesidades.
 
 ## /servicios-it/outsourcing-it/ | Outsourcing IT | Un departamento de informática externo, completo y a tu medida.
+IMG 036-despliegue-plan-documentacion | Técnicos de DonDigital revisando la documentación de un proyecto
 < /servicios-it/outsourcing-it/ /servicios-it/outsourcing-it/outsourcing/
 @ /servicios-it/outsourcing-it/servicios-it-para-empresas/ | Servicios IT para empresas | Todo lo que tu empresa necesita en IT
+IMG 003-servicios-it-empresa | Técnico de DonDigital conectando un ordenador en una oficina
 T Servicios IT para empresas: todo en un mismo proveedor | DonDigital
 M Servicios IT para empresas: soporte, sistemas, ciberseguridad, cloud, copias y equipos todo con nosotros, sin terceros.
 H Servicios IT para empresas, <em>todo con nosotros.</em>

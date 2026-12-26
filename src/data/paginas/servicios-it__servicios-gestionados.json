@@ -24,9 +24,17 @@
     "h": "#servicios"
    }
   ],
-  "img": "",
-  "alt": "",
-  "chips": []
+  "img": "/img/servicios/018-servicios-gestionados-operaciones-1600.webp",
+  "alt": "Técnico de DonDigital vigilando sistemas en varias pantallas",
+  "chips": [
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "en Google",
+    "pos": "top:6%;right:4%"
+   }
+  ]
  },
  "secciones": [
   {

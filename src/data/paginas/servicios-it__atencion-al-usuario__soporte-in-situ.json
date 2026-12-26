@@ -24,9 +24,17 @@
     "h": "#incluye"
    }
   ],
-  "img": "",
-  "alt": "",
-  "chips": []
+  "img": "/img/servicios/005-soporte-informatico-empresas-1600.webp",
+  "alt": "Técnica de DonDigital revisando un rack en las instalaciones del cliente",
+  "chips": [
+   {
+    "tipo": "nota",
+    "quien": "",
+    "b": "5,0",
+    "texto": "en Google",
+    "pos": "top:6%;right:4%"
+   }
+  ]
  },
  "secciones": [
   {
@@ -98,6 +106,11 @@
        "d": "Despliegues y mudanzas."
       }
      ]
+    },
+    {
+     "tipo": "imagen",
+     "src": "/img/servicios/026-soporte-presencial-portatil-cliente-1600.webp",
+     "alt": "Técnica de DonDigital dando soporte presencial a un cliente"
     }
    ],
    "cta": "Te llamamos"

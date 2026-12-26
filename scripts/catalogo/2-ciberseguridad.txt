@@ -3,6 +3,7 @@ EXISTE
 
 ## /ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ | Consultoría, gobierno y concienciación | Saber dónde estás, decidir con criterio y formar a tu equipo para que la seguridad no dependa de la suerte.
 < /ciberseguridad-para-empresas/auditoria-de-seguridad-informatica/ /ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/auditoria-de-seguridad-informatica/
+IMG 006-evaluacion-diagnostico-it | Técnica de DonDigital explicando una evaluación de seguridad a un cliente
 @ /ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciso-como-servicio/ | CISO como servicio | Un responsable de seguridad externo
 T CISO como servicio (vCISO) para empresas | DonDigital
 M CISO como servicio: un responsable de seguridad externo que define la estrategia, prioriza riesgos y coordina las medidas de ciberseguridad.
@@ -107,6 +108,7 @@ F ¿Qué hacéis con lo que encontráis? :: Te lo entregamos en un informe con m
 F ¿Incluye la dark web? :: Sí, en lo relativo a credenciales filtradas.
 
 ## /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ | Ciberseguridad gestionada y detección | Vigilancia continua, detección y respuesta para que un ataque no se convierta en un desastre.
+IMG 004-ciberseguridad-gestionada | Técnicos de DonDigital vigilando la seguridad en pantallas
 @ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-24x7-mssp/ | Ciberseguridad gestionada 24x7 (MSSP) | Tu seguridad gestionada día y noche
 T Ciberseguridad gestionada 24x7: proveedor MSSP | DonDigital
 M Ciberseguridad gestionada 24x7 como MSSP: protección, vigilancia y respuesta continuas para equipos, correo, red y servidores de tu empresa.
@@ -248,6 +250,7 @@ F ¿Lo necesita una pyme? :: Depende de sus sistemas y obligaciones; lo valoramo
 F ¿Cuánto tiempo se guardan los registros? :: Según la normativa y lo que pactemos.
 
 @ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/respuesta-a-incidentes/ | Respuesta a incidentes | Ayuda inmediata ante un ataque
+IMG 017-respuesta-incidentes-ciberseguridad | Técnicos de DonDigital respondiendo a un incidente de seguridad
 T Respuesta a incidentes de ciberseguridad (DFIR) | DonDigital
 M Respuesta a incidentes de ciberseguridad: contención, análisis forense, recuperación e informe ante ataques, ransomware o accesos indebidos.
 H Respuesta a incidentes, <em>cuando ya ha pasado.</em>
@@ -309,6 +312,7 @@ F ¿Qué pasa si hay un siniestro? :: Actuamos en la contención y documentamos 
 
 < /ciberseguridad-para-empresas/proteccion-ransomware/ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proteccion-y-resolucion-de-ransomware/ | Protección y resolución de ransomware | Prevenir, detectar y recuperar
 @ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/prevencion-fuga-de-datos-dlp/ | Prevención de fuga de datos (DLP) | Que la información no salga
+IMG 007-proteccion-datos-diseno | Técnicos de DonDigital configurando la protección de datos
 T Prevención y mitigación de fuga de datos (DLP) | DonDigital
 M Prevención de fuga de datos (DLP): control de la información sensible en correo, USB, nube y equipos para evitar que salga de la empresa.
 H Prevención de fuga de datos, <em>que la información no salga.</em>
@@ -472,6 +476,7 @@ F ¿Si roban un portátil cifrado hay que avisar a la AEPD? :: Si los datos esta
 F ¿Funciona en Mac? :: Sí, con FileVault.
 
 < /ciberseguridad-para-empresas/borrado-seguro-de-datos/ /ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/borrado-seguro-de-datos/
+IMG 015-borrado-seguro-datos | Técnica de DonDigital retirando un disco para su borrado seguro
 
 ## /ciberseguridad-para-empresas/ciberseguridad-industrial/ | Ciberseguridad industrial | Protección de redes de planta, máquinas y dispositivos conectados sin parar la producción.
 @ /ciberseguridad-para-empresas/ciberseguridad-industrial/seguridad-iot-y-ot/ | Seguridad IoT y OT | Dispositivos y máquinas conectados
