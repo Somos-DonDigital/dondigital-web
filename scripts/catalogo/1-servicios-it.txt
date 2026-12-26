@@ -8,7 +8,6 @@ LA Mantenimiento, soporte a usuarios, servicios gestionados y outsourcing IT par
 ## /servicios-it/mantenimiento-y-soporte/ | Mantenimiento y soporte | Revisión de equipos, soporte técnico y atención a incidencias para empresas que dependen de sus ordenadores, sistemas y redes.
 IMG 001-mantenimiento-soporte-informatico | Técnico de DonDigital conectando cableado en un rack de servidores
 = /servicios-informaticos/ | Mantenimiento informático | Equipos, redes y usuarios al día
-= /servicios-informaticos/ceuta/ | Soporte informático en Ceuta | Técnicos en Ceuta y soporte remoto
 < /servicios-it/soporte-tecnico-informatico/ /servicios-it/mantenimiento-y-soporte/soporte-tecnico-informatico/
 IMG 029-soporte-tecnico-diagnostico-resolucion | Técnico de DonDigital diagnosticando una incidencia en un portátil
 IMG 031-soporte-reparacion-hardware-servidor | Técnico de DonDigital reparando el hardware de un servidor

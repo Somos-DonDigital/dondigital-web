@@ -43,6 +43,11 @@ const videoPuerto = `${B}video/puerto-benalmadena/`;
 /** Fotos de trabajos alojadas en la propia web (1200 y 2400 px) */
 const trabajo = (n: string, w = 2400) => `${B}img/proyectos/trabajos/${n}-${w}.webp`;
 
+/** Fotos de trabajos que también tienen versión de 2400 px */
+const HD = new Set(['antimalwares-web', 'dialectia-identidad', 'dialectia-mano', 'greennap-packaging', 'greennap-tienda', 'greennap-valla', 'rentmacon', 'greennap-logo']);
+/** Cloudflare Stream de DonDigital */
+const STREAM = 'https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/';
+
 /** Trabajos destacados de la home: maqueta, nombre, etiquetas y su página */
 const TRABAJOS = [
   { f: 'greennap-tienda', t: 'Greennap: tienda online de CBD', tags: ['Tienda online', 'SEO', 'Marca'], u: '/greennap-cbd/', alt: 'Tienda online de Greennap en un móvil' },
@@ -50,7 +55,7 @@ const TRABAJOS = [
   { f: 'rentmacon', t: 'Rentmacon: marca y rotulación', tags: ['Branding', 'Rotulación', 'SEO'], u: '/rentmacon/', alt: 'Maquinaria rotulada de Rentmacon' },
   { f: 'dialectia-mano', t: 'Dialectia: identidad visual', tags: ['Logotipo', 'Identidad visual'], u: '/dialectia/', alt: 'Identidad visual de Dialectia' },
   { f: 'greennap-packaging', t: 'Greennap: packaging', tags: ['Packaging', 'Diseño gráfico'], u: '/greennap-cbd/', alt: 'Packaging de Greennap' },
-  { f: 'obimasa', t: 'Obimasa: fotografía y vídeo', tags: ['Fotografía', 'Vídeo'], u: '/obimasa/', alt: 'Fotografía para Obimasa' },
+  { f: 'obimasa', t: 'Obimasa: fotografía y vídeo', tags: ['Fotografía', 'Vídeo'], u: '/obimasa/', alt: 'Vídeo de Obimasa', video: 'd06a6f95070be5c65ff70e8cc29662d7' },
 ];
 
 
@@ -247,6 +252,30 @@ const logos = [
     </div>
   </section>
 
+  {/* TRABAJOS (referencia: tema Veltro): maquetas grandes en dos columnas desfasadas; cada foto llega algo girada y se endereza al bajar */}
+  <section class="inst-trab" aria-labelledby="t-trab">
+    <div class="wrap">
+      <div class="inst-trab__cab" data-r>
+        <h2 id="t-trab" class="inst-h2">Trabajos que hablan por nosotros.</h2>
+      </div>
+      <ul class="inst-trab__lista">
+        {TRABAJOS.map((x, k) => (
+          <li class:list={['inst-trab__item', k % 2 ? 'der' : 'izq']}>
+            <a href={u(x.u)} class="inst-trab__enlace">
+              <figure class="inst-trab__foto" data-gira={k % 2 ? '3' : '-3'}>
+                {x.video
+                  ? <video data-trab-video data-hls={`${STREAM}${x.video}/manifest/video.m3u8`} poster={`${STREAM}${x.video}/thumbnails/thumbnail.jpg?time=3s&height=1080`} muted loop playsinline preload="none" aria-label={x.alt}></video>
+                  : <img src={trabajo(x.f, 1200)} srcset={HD.has(x.f) ? `${trabajo(x.f, 1200)} 1200w, ${trabajo(x.f, 2400)} 2400w` : undefined} sizes="(min-width: 1024px) 50vw, 100vw" alt={x.alt} loading="lazy" decoding="async" width="1200" height="900" />}
+              </figure>
+              <h3>{x.t}</h3>
+              <ul class="inst-trab__tags">{x.tags.map((g) => <li>{g}</li>)}</ul>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
   {/* IA: sin fotos de banco. Un asistente de ejemplo hecho en HTML (conversación real de cómo funcionaría) con la «/» del isotipo */}
   <section class="inst-ia" id="ia" aria-labelledby="t-ia">
     <div class="inst-ia__fondo" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -281,6 +310,7 @@ const logos = [
       </div>
     </div>
   </section>
+
 
   <section class="sec" id="opiniones" aria-label="Opiniones de clientes">
     <div class="wrap"><Opiniones /></div>
@@ -330,25 +360,6 @@ const logos = [
 
 
 
-  {/* TRABAJOS (referencia: tema Veltro): maquetas grandes en dos columnas desfasadas; cada foto llega algo girada y se endereza al bajar */}
-  <section class="inst-trab" aria-labelledby="t-trab">
-    <div class="wrap">
-      <div class="inst-trab__cab" data-r>
-        <h2 id="t-trab" class="inst-h2">Trabajos que hablan por nosotros.</h2>
-      </div>
-      <ul class="inst-trab__lista">
-        {TRABAJOS.map((x, k) => (
-          <li class:list={['inst-trab__item', k % 2 ? 'der' : 'izq']}>
-            <a href={u(x.u)} class="inst-trab__enlace">
-              <figure class="inst-trab__foto" data-gira={k % 2 ? '3' : '-3'}><img src={trabajo(x.f, 1200)} srcset={`${trabajo(x.f, 1200)} 1200w, ${trabajo(x.f, 2400)} 2400w`} sizes="(min-width: 1024px) 50vw, 100vw" alt={x.alt} loading="lazy" decoding="async" width="1200" height="900" /></figure>
-              <h3>{x.t}</h3>
-              <ul class="inst-trab__tags">{x.tags.map((g) => <li>{g}</li>)}</ul>
-            </a>
-          </li>
-        ))}
-      </ul>
-    </div>
-  </section>
 
 
 
@@ -473,6 +484,12 @@ const logos = [
         scrollTrigger: { trigger: pasos[0].parentElement, start: 'top 85%', end: 'bottom 55%', scrub: 0.6 } });
     });
   }
+
+  // Trabajos: el vídeo de Obimasa (Cloudflare Stream) arranca la primera vez que se ve
+  document.querySelectorAll<HTMLVideoElement>('[data-trab-video]').forEach((v) => {
+    if (quieto) return;
+    new IntersectionObserver(([e], o) => { if (e.isIntersecting) { arrancaVideo(v); o.disconnect(); } }, { rootMargin: '200px' }).observe(v);
+  });
 
   // Trabajos: cada maqueta llega girada y se endereza según se acerca al centro de la pantalla
   const giros = document.querySelectorAll<HTMLElement>('[data-gira]');
@@ -693,7 +710,11 @@ const logos = [
 
   /* PROBLEMA */
   /* Servicios: banda azul oscuro a todo el ancho con trama de puntos y tarjetas blancas con esquina en diagonal (referencia: tema Veltro) */
-  .inst-dolor { position: relative; padding-block: var(--sp); background: var(--color-azul); color: #fff; isolation: isolate; overflow: hidden; }
+  .inst-dolor { position: relative; padding-block: var(--sp); background:
+      radial-gradient(ellipse 60% 55% at 12% 0%, rgb(255 255 255 / 0.16), transparent 70%),
+      radial-gradient(ellipse 55% 60% at 100% 100%, rgb(14 42 96 / 0.45), transparent 70%),
+      linear-gradient(165deg, #4580d8 0%, var(--color-azul) 42%, #2b5cab 100%);
+    color: #fff; isolation: isolate; overflow: hidden; }
   .inst-dolor::before, .inst-dolor::after { content: ''; position: absolute; z-index: -1; width: min(520px, 45vw); aspect-ratio: 1; background-image: radial-gradient(rgb(255 255 255 / 0.3) 1.2px, transparent 1.3px); background-size: 14px 14px; pointer-events: none; }
   .inst-dolor::before { top: 0; right: 0; -webkit-mask-image: radial-gradient(circle at 100% 0, #000 0, transparent 70%); mask-image: radial-gradient(circle at 100% 0, #000 0, transparent 70%); }
   .inst-dolor::after { bottom: 0; left: 0; -webkit-mask-image: radial-gradient(circle at 0 100%, #000 0, transparent 70%); mask-image: radial-gradient(circle at 0 100%, #000 0, transparent 70%); }
@@ -796,6 +817,7 @@ const logos = [
   .inst-trab__item:nth-child(4n + 4) { grid-column: 7 / span 6; margin-top: clamp(80px, 10vw, 180px); }
   .inst-trab__enlace { display: block; color: var(--color-tinta); }
   .inst-trab__foto { overflow: hidden; border-radius: 10px; background: var(--color-gris); will-change: transform; }
+  .inst-trab__foto video { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
   .inst-trab__foto img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: scale 0.9s cubic-bezier(.2, .7, .2, 1); }
   .inst-trab__item.der .inst-trab__foto img, .inst-trab__item:nth-child(4n + 3) .inst-trab__foto img { aspect-ratio: 4 / 5; }
   .inst-trab__enlace:hover img { scale: 1.04; }
