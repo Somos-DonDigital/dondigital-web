@@ -94,13 +94,10 @@
   :focus-visible { outline: 3px solid var(--color-azul); outline-offset: 3px; border-radius: 4px; }
 
   /* Lenis (desplazamiento suave) */
-  html.lenis, html.lenis body { height: auto; }
-  .lenis.lenis-smooth { scroll-behavior: auto !important; }
-  .lenis.lenis-stopped { overflow: clip; }
 
   /* Estado inicial de las animaciones, para que no parpadeen. public/js/anim.js pone
      .anim en <html> antes de pintar; sin JS o con movimiento reducido no se aplica. */
-  html.anim [data-r] { opacity: 0; transform: translateY(48px); }
+  html.anim [data-r] { opacity: 0; transform: translateY(20px); }
   html.anim [data-a='aparece'] { opacity: 0; transform: translateY(24px); }
   html.anim [data-a='linea'] { transform: translateY(110%); }
   html.anim [data-a='foto'] { clip-path: inset(100% 0% 0% 0% round var(--radius-xl)); }

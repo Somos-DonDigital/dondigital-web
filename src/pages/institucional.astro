@@ -45,19 +45,6 @@ const galeria = [
   ['greennap-tienda', 'Greennap', 'Tienda online'], ['dialectia-mano', 'Dialectia', 'Identidad visual'], ['greennap-valla', 'Greennap', 'Publicidad exterior'], ['obimasa', 'Obimasa', 'Fotografía'],
 ] as const;
 /** Fotos de trabajos alojadas en la propia web (1200 y 2400 px) */
-/** «Empieza por el problema»: tarjetas con foto (lote de imágenes de DonDigital) que llevan a cada área IT */
-const PROBLEMAS = [
-  { t: 'Reducir incidencias y paradas', d: 'Prevenimos fallos repetidos y cortes que frenan el trabajo diario.', s: ['Mantenimiento preventivo', 'Monitorización', 'Soporte técnico'], ir: 'Reducir incidencias', u: '/servicios-it/mantenimiento-y-soporte/', img: '005-soporte-informatico-empresas', alt: 'Técnica de DonDigital revisando un rack de servidores' },
-  { t: 'Soporte para usuarios', d: 'Atención rápida para puestos, correo, accesos y dudas del equipo.', s: ['Service Desk', 'CAU', 'Soporte remoto'], ir: 'Organizar el soporte', u: '/servicios-it/atencion-al-usuario/', img: '009-operacion-diaria-soporte-it', alt: 'Técnica de DonDigital atendiendo a un usuario con auriculares' },
-  { t: 'Mejorar la ciberseguridad', d: 'Más detección, respuesta y control ante amenazas e incidentes.', s: ['Detección y respuesta', 'Respuesta a incidentes', 'ThreatDown'], ir: 'Revisar la seguridad', u: '/ciberseguridad-para-empresas/', img: '004-ciberseguridad-gestionada', alt: 'Técnicos de DonDigital vigilando la seguridad en pantallas' },
-  { t: 'Modernizar servidores o cloud', d: 'Ordenamos servidores, virtualización, Microsoft 365 y nube.', s: ['Cloud', 'Virtualización', 'Microsoft 365'], ir: 'Modernizar', u: '/infraestructura-it/servidores-y-cloud/', img: '008-despliegue-cloud-sistemas', alt: 'Técnicos de DonDigital preparando una migración a la nube' },
-  { t: 'Proteger copias y continuidad', d: 'Copias, recuperación y continuidad ante fallos o ataques.', s: ['Backup empresarial', 'Recuperación', 'Continuidad'], ir: 'Proteger la continuidad', u: '/backup-y-continuidad/', img: '010-backup-continuidad-incidentes', alt: 'Técnico de DonDigital restaurando sistemas desde una copia' },
-  { t: 'Externalizar o ampliar IT', d: 'Capacidad técnica cuando tu equipo interno necesita refuerzo.', s: ['Outsourcing IT', 'Servicios gestionados', 'Técnicos in house'], ir: 'Ampliar el equipo IT', u: '/servicios-it/outsourcing-it/', img: '003-servicios-it-empresa', alt: 'Técnico de DonDigital conectando un ordenador en una oficina' },
-  { t: 'Renovar equipos o redes', d: 'Planificamos equipos, redes y puestos sin compras improvisadas.', s: ['Hardware', 'Redes', 'Renting'], ir: 'Renovar equipos', u: '/infraestructura-it/hardware-y-puesto-de-trabajo/', img: '013-renovacion-renting-tecnologico', alt: 'Técnicos de DonDigital preparando portátiles nuevos' },
-  { t: 'No sé qué necesito', d: 'Clasificamos el problema y te decimos por dónde empezar.', s: ['Evaluación IT', 'Revisión del entorno', 'Propuesta'], ir: 'Pedir orientación', u: '/contacto/', img: '006-evaluacion-diagnostico-it', alt: 'Técnica de DonDigital explicando una evaluación a un cliente' },
-];
-/** Foto de cada caja de servicio: «svc:» del lote de fotos de DonDigital, «trab:» de los trabajos */
-const fotoCaja = (f: string) => (f.startsWith('svc:') ? `${B}img/servicios/${f.slice(4)}-800.webp` : `${B}img/proyectos/trabajos/${f.slice(5)}-1200.webp`);
 const trabajo = (n: string, w = 2400) => `${B}img/proyectos/trabajos/${n}-${w}.webp`;
 const trabajoSet = (n: string) => `${trabajo(n, 1200)} 1200w, ${trabajo(n, 2400)} 2400w`;
 
@@ -228,7 +215,6 @@ const logos = [
         {dolores.map((x, n) => (
           <li data-r>
             <article class="inst-sit__caja" aria-label={`${n + 1} de ${dolores.length}`}>
-              {x.img && <img class="inst-sit__foto" src={fotoCaja(x.img)} width="800" height="500" alt={x.alt} loading="lazy" decoding="async" />}
               <h3><a class="card-link" href={u(x.h)}><span aria-hidden="true">/</span>{x.a}</a></h3>
               <div>
                 <p class="inst-sit__q">{x.q}</p>
@@ -252,38 +238,45 @@ const logos = [
     </div>
   </section>
 
-  {/* DPD: la sección que mejor convertía en la web anterior — texto a la izquierda y tarjeta de precio a la derecha.
-      Siempre «desde 475 € al año»; nunca «precio cerrado». */}
-  {/* SOPORTE IT (como la portada de microsyscom.com): «Empieza por el problema» con tarjetas con foto que llevan a cada área */}
-  <section class="inst-it" id="soporte-it" aria-labelledby="t-it">
-    <div class="wrap inst-it__rejilla">
-      <div class="inst-it__txt" data-r>
-        <h2 id="t-it" class="inst-h2">Empieza por el problema que quieres resolver.</h2>
-        <p>Una empresa no contrata tecnología por tenerla: la contrata para no pararse, proteger sus datos, atender a su equipo y controlar costes.</p>
-        <div class="inst-acciones">
-          <button class="btn btn--azul" type="button" data-accion="presupuesto" data-servicio="Informática y ciberseguridad">Solicitar evaluación IT</button>
-          <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+  {/* IA: sin fotos de banco. Un asistente de ejemplo hecho en HTML (conversación real de cómo funcionaría) con la «/» del isotipo */}
+  <section class="inst-ia" id="ia" aria-labelledby="t-ia">
+    <div class="inst-ia__panel">
+      <div class="wrap inst-ia__rejilla">
+        <div class="inst-ia__txt">
+          <h2 id="t-ia" class="inst-h2">¿Listo para implementar la IA en tu empresa?</h2>
+          <p>Te ayudamos a usar la <a href={u('/inteligencia-artificial-para-empresas/')}>inteligencia artificial</a> donde de verdad ahorra tiempo: atención al cliente, documentos, presupuestos y tareas repetitivas. Con tus datos protegidos.</p>
+          <div class="inst-acciones">
+            <button class="btn btn--azul" type="button" data-accion="reunion">Hablemos de tu proyecto</button>
+            <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+          </div>
         </div>
-        <div class="inst-it__flechas">
-          <button type="button" data-prob="-1" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" /></svg></button>
-          <button type="button" data-prob="1" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
+        <div class="inst-ia__demo">
+          <svg class="inst-ia__barra" viewBox="0 0 44 120" aria-hidden="true"><path d="M28 0h16L16 120H0z" /></svg>
+          <figure class="inst-chat" data-chat>
+            <div class="inst-chat__cab" aria-hidden="true"><span class="inst-chat__av">IA</span><span><b>Asistente de tu negocio</b><small>En línea</small></span></div>
+            <ol class="inst-chat__msgs">
+              <li class="yo">Hola, ¿tenéis cita el jueves por la tarde?</li>
+              <li class="ia">Sí, el jueves hay hueco a las 17:00 y a las 18:30. ¿Te reservo una?</li>
+              <li class="yo">A las 17:00, por favor.</li>
+              <li class="ia">Hecho. Te he enviado la confirmación por correo y te recordaré la cita el día antes.</li>
+            </ol>
+            <figcaption>Ejemplo de asistente con IA para atención al cliente</figcaption>
+          </figure>
+          <ul class="inst-fichas inst-ia__fichas" aria-hidden="true">
+            <li class="f2"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6" /></svg>Automatización de tareas</li>
+            <li class="f3"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z" /><path d="m9 12 2 2 4-4" /></svg>Datos protegidos con RGPD</li>
+          </ul>
         </div>
       </div>
-      <ul class="inst-prob" data-prob-pista aria-label="Problemas que resolvemos">
-        {PROBLEMAS.map((x) => (
-          <li class="inst-prob__caja">
-            <img src={`${B}img/servicios/${x.img}-800.webp`} width="800" height="450" alt={x.alt} loading="lazy" decoding="async" />
-            <div class="inst-prob__txt">
-              <h3><a class="card-link" href={u(x.u)}>{x.t}</a></h3>
-              <p>{x.d}</p>
-              <ul>{x.s.map((c) => <li>{c}</li>)}</ul>
-              <span class="inst-prob__ir">{x.ir} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
-            </div>
-          </li>
-        ))}
-      </ul>
     </div>
   </section>
+
+  <section class="sec" id="opiniones" aria-label="Opiniones de clientes">
+    <div class="wrap"><Opiniones /></div>
+  </section>
+
+  {/* DPD: la sección que mejor convertía en la web anterior — texto a la izquierda y tarjeta de precio a la derecha.
+      Siempre «desde 475 € al año»; nunca «precio cerrado». */}
 
   <section class="inst-dpd" id="dpo" aria-labelledby="t-dpd">
     <div class="wrap inst-dpd__rejilla" data-r>
@@ -325,9 +318,6 @@ const logos = [
   </section>
 
 
-  <section class="sec" id="opiniones" aria-label="Opiniones de clientes">
-    <div class="wrap"><Opiniones /></div>
-  </section>
 
   {/* TRABAJOS: cinta de imágenes reales de proyectos, a sangre (da vida sin cajas ni texto) */}
   <section class="inst-galeria" aria-label="Trabajos de DonDigital">
@@ -344,38 +334,6 @@ const logos = [
     </div>
   </section>
 
-  {/* IA: sin fotos de banco. Un asistente de ejemplo hecho en HTML (conversación real de cómo funcionaría) con la «/» del isotipo */}
-  <section class="inst-ia" id="ia" aria-labelledby="t-ia">
-    <div class="inst-ia__panel">
-      <div class="wrap inst-ia__rejilla">
-        <div class="inst-ia__txt">
-          <h2 id="t-ia" class="inst-h2">¿Listo para implementar la IA en tu empresa?</h2>
-          <p>Te ayudamos a usar la <a href={u('/inteligencia-artificial-para-empresas/')}>inteligencia artificial</a> donde de verdad ahorra tiempo: atención al cliente, documentos, presupuestos y tareas repetitivas. Con tus datos protegidos.</p>
-          <div class="inst-acciones">
-            <button class="btn btn--azul" type="button" data-accion="reunion">Hablemos de tu proyecto</button>
-            <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
-          </div>
-        </div>
-        <div class="inst-ia__demo">
-          <svg class="inst-ia__barra" viewBox="0 0 44 120" aria-hidden="true"><path d="M28 0h16L16 120H0z" /></svg>
-          <figure class="inst-chat" data-chat>
-            <div class="inst-chat__cab" aria-hidden="true"><span class="inst-chat__av">IA</span><span><b>Asistente de tu negocio</b><small>En línea</small></span></div>
-            <ol class="inst-chat__msgs">
-              <li class="yo">Hola, ¿tenéis cita el jueves por la tarde?</li>
-              <li class="ia">Sí, el jueves hay hueco a las 17:00 y a las 18:30. ¿Te reservo una?</li>
-              <li class="yo">A las 17:00, por favor.</li>
-              <li class="ia">Hecho. Te he enviado la confirmación por correo y te recordaré la cita el día antes.</li>
-            </ol>
-            <figcaption>Ejemplo de asistente con IA para atención al cliente</figcaption>
-          </figure>
-          <ul class="inst-fichas inst-ia__fichas" aria-hidden="true">
-            <li class="f2"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6" /></svg>Automatización de tareas</li>
-            <li class="f3"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z" /><path d="m9 12 2 2 4-4" /></svg>Datos protegidos con RGPD</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
 
 
 
@@ -415,7 +373,6 @@ const logos = [
     </div>
   </section>
 
-  {/* WhatsApp flotante: aparece al pasar el hero */}
 
 </div>
 </Base>
@@ -500,13 +457,6 @@ const logos = [
         scrollTrigger: { trigger: pasos[0].parentElement, start: 'top 85%', end: 'bottom 55%', scrub: 0.6 } });
     });
   }
-
-  // «Empieza por el problema»: flechas que mueven el carrusel una tarjeta
-  const pista = document.querySelector<HTMLElement>('[data-prob-pista]');
-  document.querySelectorAll<HTMLButtonElement>('[data-prob]').forEach((b) => b.addEventListener('click', () => {
-    const c = pista?.querySelector('li'); if (!pista || !c) return;
-    pista.scrollBy({ left: Number(b.dataset.prob) * (c.getBoundingClientRect().width + 16), behavior: quieto ? 'auto' : 'smooth' });
-  }));
 
   // Chat de ejemplo de la IA: los mensajes aparecen uno a uno la primera vez que se ve
   const chat = document.querySelector('[data-chat]');
@@ -687,7 +637,6 @@ const logos = [
   /* Servicios: ocho tarjetas, 4 × 2 en escritorio. Toda la tarjeta lleva al servicio (enlace del título estirado); los enlaces internos quedan por encima */
   .inst-sit { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(10px, 1vw, 16px); margin-top: var(--sp-t); }
   .inst-sit > li { display: flex; }
-  .inst-sit__foto { width: calc(100% + 2 * var(--pad-caja, clamp(20px, 1.8vw, 28px))); max-width: none; aspect-ratio: 16 / 10; object-fit: cover; margin: calc(-1 * var(--pad-caja, clamp(20px, 1.8vw, 28px))) calc(-1 * var(--pad-caja, clamp(20px, 1.8vw, 28px))) 18px; }
   .inst-sit__caja { --pad-caja: clamp(22px, 2vw, 34px); position: relative; display: flex; flex-direction: column; width: 100%; padding: var(--pad-caja); overflow: hidden; background: #fff; transition: translate 0.35s cubic-bezier(.2, .7, .2, 1), box-shadow 0.35s; }
   .inst-sit__caja:has(a.card-link:hover) { translate: 0 -3px; box-shadow: 0 22px 44px -28px rgb(15 27 45 / 0.28); }
   .inst-sit__caja:has(a.card-link:focus-visible) { outline: 2px solid var(--color-azul); outline-offset: 3px; }
@@ -973,33 +922,4 @@ const logos = [
   :global(body:has(.inst)) { background: var(--color-gris); }
   .inst { background: transparent; position: relative; z-index: 1; }
   :global(canvas.nieve-fija) { position: fixed; inset: 0; z-index: 0; width: 100vw; height: 100vh; pointer-events: none; }
-  /* SOPORTE IT: «Empieza por el problema» — texto a la izquierda y tarjetas con foto en carrusel a la derecha */
-  .inst-it { padding-block: var(--sp); overflow: hidden; }
-  .inst-it__rejilla { display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr); gap: clamp(32px, 5vw, 96px); align-items: center; }
-  .inst-it__txt > p { margin-top: 20px; max-width: 44ch; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); }
-  .inst-it__txt .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: var(--color-tinta-2); }
-  .inst-it__flechas { display: flex; gap: 10px; margin-top: clamp(24px, 2.4vw, 40px); }
-  .inst-it__flechas button { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgb(55 113 203 / 0.4); background: #fff; color: var(--color-azul); cursor: pointer; transition: background-color 0.2s, color 0.2s; }
-  .inst-it__flechas button:hover { background: var(--color-azul); color: #fff; }
-  .inst-it__flechas svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; }
-  .inst-prob { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; margin-right: calc(-1 * var(--lado)); padding-right: var(--lado); }
-  .inst-prob::-webkit-scrollbar { display: none; }
-  .inst-prob__caja { position: relative; flex: 0 0 clamp(260px, 26vw, 380px); display: flex; flex-direction: column; background: #fff; overflow: hidden; scroll-snap-align: start; }
-  .inst-prob__caja img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: scale 0.8s cubic-bezier(.2,.7,.2,1); }
-  .inst-prob__caja:hover img { scale: 1.04; }
-  .inst-prob__txt { display: flex; flex: 1; flex-direction: column; gap: 10px; padding: clamp(18px, 1.6vw, 24px); }
-  .inst-prob__txt h3 { font-size: var(--t-h3); line-height: 1.2; font-weight: 600; letter-spacing: -0.015em; color: var(--color-tinta); }
-  .inst-prob__txt h3 a::after { content: ''; position: absolute; inset: 0; }
-  .inst-prob__txt > p { font-size: 15px; line-height: 1.5; color: var(--color-tinta-2); }
-  .inst-prob__txt ul { display: flex; flex-wrap: wrap; gap: 6px; }
-  .inst-prob__txt li { padding: 4px 10px; border-radius: 99px; background: var(--color-gris); font-size: 13px; color: var(--color-tinta-2); }
-  .inst-prob__ir { margin-top: auto; padding-top: 8px; display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 600; color: var(--color-azul); }
-  .inst-prob__ir svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
-  .inst-prob__caja:hover .inst-prob__ir svg { translate: 4px 0; }
-  .inst-prob__caja:focus-within { outline: 2px solid var(--color-azul); outline-offset: -2px; }
-  @media (max-width: 1023px) {
-    .inst-it__rejilla { grid-template-columns: 1fr; }
-    .inst-prob { margin-inline: calc(-1 * var(--margen)); padding-inline: var(--margen); scroll-padding-inline: var(--margen); }
-    .inst-prob__caja { flex-basis: min(84%, 380px); }
-  }
 </style>

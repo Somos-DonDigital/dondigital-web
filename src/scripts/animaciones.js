@@ -1,5 +1,5 @@
 /**
- * Animaciones con GSAP + ScrollTrigger y desplazamiento suave con Lenis
+ * Animaciones con GSAP + ScrollTrigger (desplazamiento nativo)
  * (mismo sistema que la web del Puerto de Benalmádena).
  *
  * Se declaran en el HTML con atributos:
@@ -16,7 +16,6 @@
  */
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import Lenis from 'lenis';
 
 /** Curvas: salida rápida y suave, y entrada-salida para las cortinas */
 const SALIDA = 'expo.out';
@@ -34,18 +33,10 @@ export function iniciarAnimaciones() {
   gsap.defaults({ ease: SALIDA });
   const $ = (s, raiz = document) => [...raiz.querySelectorAll(s)];
 
-  /* --- Desplazamiento suave ------------------------------------------------ */
-  // Los modales y el menú tienen su propio scroll, que Lenis no debe tocar
-  const lenis = new Lenis({ lerp: 0.085, smoothWheel: true, anchors: false, allowNestedScroll: true,
-    prevent: (n) => !!n.closest?.('.swal2-container, [data-lenis-prevent], .menu') });
-  lenis.on('scroll', ScrollTrigger.update);
-  gsap.ticker.add((t) => lenis.raf(t * 1000));
-  gsap.ticker.lagSmoothing(0);
+  /* --- Desplazamiento: el nativo del navegador (sin Lenis, que daba tirones) ---- */
+  const irA = (destino) => scrollTo({ top: destino.getBoundingClientRect().top + scrollY + desfase(), behavior: 'smooth' });
 
-  const irA = (destino) =>
-    lenis.scrollTo(destino, { offset: desfase(), duration: 1.4, easing: (x) => 1 - Math.pow(1 - x, 4) });
-
-  // Anclas de la misma página: desplazamiento suave con el hueco de la cabecera
+  // Anclas de la misma página: con el hueco de la cabecera fija
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a[href*="#"]');
     if (!a || e.defaultPrevented || a.target === '_blank') return;
@@ -58,18 +49,13 @@ export function iniciarAnimaciones() {
     irA(destino);
   });
 
-  // Con el menú abierto (overflow hidden) o un modal visible, se detiene el desplazamiento
-  const revisar = () => (html.style.overflow === 'hidden' || document.body.classList.contains('swal2-shown') ? lenis.stop() : lenis.start());
-  new MutationObserver(revisar).observe(html, { attributes: true, attributeFilter: ['style'] });
-  new MutationObserver(revisar).observe(document.body, { attributes: true, attributeFilter: ['class'] });
-
   /* --- Al cargar ------------------------------------------------------------ */
   gsap.to($('[data-a="linea"]'), { y: 0, duration: 1.3, stagger: 0.12, delay: 0.1 });
   gsap.to($('[data-a="aparece"]'), { y: 0, opacity: 1, duration: 1.2, stagger: 0.09, delay: 0.45 });
 
   /* --- Al entrar en pantalla, por lotes --------------------------------------- */
   ScrollTrigger.batch('[data-r]', { start: 'top 92%', once: true,
-    onEnter: (lote) => gsap.to(lote, { y: 0, opacity: 1, duration: 1.1, stagger: 0.08, overwrite: true }) });
+    onEnter: (lote) => gsap.to(lote, { y: 0, opacity: 1, duration: 0.8, stagger: 0.06, overwrite: true }) });
 
   /* --- Fotos con cortina ------------------------------------------------------ */
   $('[data-a="foto"]').forEach((el) => {
@@ -86,15 +72,10 @@ export function iniciarAnimaciones() {
     ScrollTrigger.create({ trigger: el, start: 'top bottom', end: 'bottom top', onToggle: (s) => (s.isActive ? tw.play() : tw.pause()) });
   });
 
-  /* --- Pie por debajo del contenido: sube más despacio que la página ------------- */
-  const pie = document.querySelector('[data-pie]');
-  if (pie) gsap.fromTo(pie, { yPercent: -22 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: pie, start: 'top bottom', end: 'bottom bottom', scrub: true, invalidateOnRefresh: true } });
-
   /* --- Medidas al día cuando cargan imágenes y fuentes ---------------------------- */
   let p = 0;
   const recalcular = () => { cancelAnimationFrame(p); p = requestAnimationFrame(() => ScrollTrigger.refresh()); };
   addEventListener('load', recalcular, { once: true });
   document.fonts?.ready.then(recalcular);
   $('img[loading="lazy"]').forEach((img) => { if (!img.complete) img.addEventListener('load', recalcular, { once: true }); });
-  new ResizeObserver(recalcular).observe(document.body);
 }
