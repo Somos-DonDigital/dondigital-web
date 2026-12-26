@@ -66,7 +66,7 @@ const item = 'group block rounded-[14px] px-3 py-2.5 transition-colors hover:bg-
                         ? <a class="mb-2 ml-3 inline-block border-b border-current pb-0.5 text-[13px] font-semibold text-tinta-2 transition-colors hover:text-azul" href={url(g.u)}>{g.g}</a>
                         : <p class="mb-2 ml-3 inline-block border-b border-current pb-0.5 text-[13px] font-semibold text-tinta-2">{g.g}</p>}
                       <ul>{g.s.map((x) => (
-                        g.s.length > 6
+                        a.grupos.some((x) => x.s.length > 6)
                           ? <li><a class="block rounded-[10px] px-3 py-1.5 text-[14px] font-medium transition-colors hover:bg-gris hover:text-azul" href={url(x.u)}>{x.n}</a></li>
                           : <li><a class={item} href={url(x.u)}><span class="block text-[15px] font-semibold group-hover:text-azul">{x.n}</span><span class="block text-[13px] leading-[1.35] text-tinta-2">{x.d}</span></a></li>
                       ))}</ul>
