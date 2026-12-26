@@ -41,7 +41,7 @@ const conArea = (a: any) => { const s = a.grupos.flatMap((g: any) => g.s); retur
 const ext = (u: string) => (u.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {});
 
 /** Botón de la barra de escritorio que abre un desplegable */
-const boton = 'inline-flex cursor-pointer items-center gap-1 whitespace-nowrap bg-transparent py-2 text-[15px] font-semibold text-current transition-opacity hover:opacity-62 aria-expanded:opacity-100';
+const boton = 'inline-flex cursor-pointer items-center gap-1 whitespace-nowrap bg-transparent py-2 text-[14px] min-[1440px]:text-[15px] font-semibold text-current transition-opacity hover:opacity-62 aria-expanded:opacity-100';
 /** Enlace con nombre y descripción dentro de los desplegables */
 const item = 'group block rounded-[14px] px-3 py-2.5 transition-colors hover:bg-gris';
 ---
@@ -50,7 +50,7 @@ const item = 'group block rounded-[14px] px-3 py-2.5 transition-colors hover:bg-
     <Logo />
 
     {/* Navegación de escritorio: desde 1180 px */}
-    <nav class="flex items-center gap-[clamp(14px,1.5vw,28px)] max-3xl:hidden" aria-label="Principal">
+    <nav class="flex items-center gap-3.5 max-3xl:hidden min-[1440px]:gap-[clamp(18px,1.5vw,28px)]" aria-label="Principal">
 
       {/* Áreas de servicio (como microsyscom.com): cada una abre un megamenú a todo el ancho con sus grupos */}
       {MENU_AREAS.filter((a) => a.area !== 'Soluciones').map((a, k) => (
@@ -141,7 +141,7 @@ const item = 'group block rounded-[14px] px-3 py-2.5 transition-colors hover:bg-
         </div>
       ))}
 
-      <a class="ul text-[15px] font-semibold" href={url('/blog/')}>Blog</a>
+      <a class="ul text-[14px] font-semibold whitespace-nowrap min-[1440px]:text-[15px]" href={url('/blog/')}>Blog</a>
     </nav>
 
     <div class="flex items-center gap-2.5">
