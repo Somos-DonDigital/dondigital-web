@@ -44,16 +44,16 @@ const videoPuerto = `${B}video/puerto-benalmadena/`;
 const trabajo = (n: string, w = 2400) => `${B}img/proyectos/trabajos/${n}-${w}.webp`;
 
 /** Fotos de trabajos que también tienen versión de 2400 px */
-const HD = new Set(['antimalwares-web', 'dialectia-identidad', 'dialectia-mano', 'greennap-packaging', 'greennap-tienda', 'greennap-valla', 'rentmacon', 'greennap-logo']);
+const HD = new Set(['antimalwares-web', 'dialectia-identidad', 'dialectia-pintura', 'greennap-packaging', 'greennap-tienda', 'greennap-valla', 'rentmacon', 'greennap-logo']);
 /** Cloudflare Stream de DonDigital */
 const STREAM = 'https://customer-iwcqzcjajc9h6jae.cloudflarestream.com/';
 
 /** Trabajos destacados de la home: maqueta, nombre, etiquetas y su página */
 const TRABAJOS = [
-  { f: 'optica-andalus', t: 'Óptica Andalus: identidad visual', tags: ['Logotipo', 'Identidad visual', 'Papelería'], u: '/branding-e-identidad-de-marca/', alt: 'Papelería con la nueva identidad de Óptica Andalus' },
-  { f: 'dialectia-mano', t: 'Dialectia: identidad visual', tags: ['Logotipo', 'Identidad visual'], u: '/dialectia/', alt: 'Mano de niño con pintura azul, imagen de la marca Dialectia' },
+  { f: 'andalus-papeleria', t: 'Óptica Andalus: identidad visual', tags: ['Logotipo', 'Identidad visual', 'Papelería'], u: '/branding-e-identidad-de-marca/', alt: 'Papelería con la nueva identidad de Óptica Andalus' },
+  { f: 'dialectia-pintura', t: 'Dialectia: identidad visual', tags: ['Logotipo', 'Identidad visual'], u: '/dialectia/', alt: 'Mano de niño con pintura azul, imagen de la marca Dialectia' },
   { f: 'rentmacon', t: 'Rentmacon: marca y rotulación', tags: ['Branding', 'Rotulación', 'SEO'], u: '/rentmacon/', alt: 'Maquinaria rotulada de Rentmacon' },
-  { f: 'ameller', t: 'Ameller: identidad visual', tags: ['Logotipo', 'Papelería'], u: '/branding-e-identidad-de-marca/', alt: 'Papelería con el logotipo de Ameller' },
+  { f: 'ameller-papeleria', t: 'Ameller: identidad visual', tags: ['Logotipo', 'Papelería'], u: '/branding-e-identidad-de-marca/', alt: 'Papelería con el logotipo de Ameller' },
   { f: 'greennap-packaging', t: 'Greennap: packaging', tags: ['Packaging', 'Diseño gráfico'], u: '/greennap-cbd/', alt: 'Packaging de Greennap' },
   { f: 'obimasa', t: 'Obimasa: fotografía y vídeo', tags: ['Fotografía', 'Vídeo'], u: '/obimasa/', alt: 'Vídeo de Obimasa', video: 'd06a6f95070be5c65ff70e8cc29662d7' },
 ];
