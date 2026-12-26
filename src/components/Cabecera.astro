@@ -27,6 +27,8 @@ const B = import.meta.env.BASE_URL;
 const url = (u: string) => (u.startsWith('http') ? u : B + u.replace(/^\//, ''));
 /** Atributos de los enlaces que salen de la web */
 /** Servicios de un área con la página del área delante si no está ya en la lista (p. ej. Marketing digital) */
+/** Nombre corto en la barra (el megamenú y el móvil usan el completo) */
+const CORTO: Record<string, string> = { 'Infraestructura IT': 'Infraestructura', 'Backup y continuidad': 'Backup' };
 /** Tarjeta azul de cada megamenú: titular y frase */
 const INTRO: Record<string, [string, string]> = {
   'Servicios IT': ['Tu departamento de informática.', 'Mantenimiento, soporte a usuarios, sistemas y outsourcing IT.'],
@@ -39,7 +41,7 @@ const conArea = (a: any) => { const s = a.grupos.flatMap((g: any) => g.s); retur
 const ext = (u: string) => (u.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {});
 
 /** Botón de la barra de escritorio que abre un desplegable */
-const boton = 'inline-flex cursor-pointer items-center gap-1 bg-transparent py-2 text-[15px] font-semibold text-current transition-opacity hover:opacity-62 aria-expanded:opacity-100';
+const boton = 'inline-flex cursor-pointer items-center gap-1 whitespace-nowrap bg-transparent py-2 text-[15px] font-semibold text-current transition-opacity hover:opacity-62 aria-expanded:opacity-100';
 /** Enlace con nombre y descripción dentro de los desplegables */
 const item = 'group block rounded-[14px] px-3 py-2.5 transition-colors hover:bg-gris';
 ---
@@ -48,12 +50,12 @@ const item = 'group block rounded-[14px] px-3 py-2.5 transition-colors hover:bg-
     <Logo />
 
     {/* Navegación de escritorio: desde 1180 px */}
-    <nav class="flex items-center gap-[clamp(18px,2vw,34px)] max-3xl:hidden" aria-label="Principal">
+    <nav class="flex items-center gap-[clamp(14px,1.5vw,28px)] max-3xl:hidden" aria-label="Principal">
 
       {/* Áreas de servicio (como microsyscom.com): cada una abre un megamenú a todo el ancho con sus grupos */}
       {MENU_AREAS.map((a, k) => (
         <div data-dd>
-          <button class={boton} type="button" aria-expanded="false" aria-controls={`dd-area-${k}`}>{a.area} <Icono n="abajo" t={16} grosor={2} class="transition-transform duration-300 in-aria-expanded:rotate-180" /></button>
+          <button class={boton} type="button" aria-expanded="false" aria-controls={`dd-area-${k}`}>{CORTO[a.area] ?? a.area} <Icono n="abajo" t={16} grosor={2} class="transition-transform duration-300 in-aria-expanded:rotate-180" /></button>
           <div id={`dd-area-${k}`} class="dd dd--mega" hidden>
             <div class="wrap">
               <div class="grid grid-cols-[minmax(0,3fr)_minmax(260px,1fr)] gap-[clamp(24px,3vw,56px)] py-8">
