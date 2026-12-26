@@ -386,7 +386,7 @@ const logos = [
         <h2 id="t-metodo" class="inst-h2">Así empezamos a trabajar juntos.</h2>
         <p>Sin letra pequeña: sabes en todo momento qué se hace, quién lo hace y cuándo.</p>
       </div>
-      <ol data-carrusel aria-label="Pasos">{metodo.map(([t, d, f, alt]) => <li data-r><img class="inst-metodo__foto" src={`${B}img/servicios/${f}-800.webp`} width="800" height="450" alt={alt} loading="lazy" decoding="async" /><h3>{t}</h3><p>{d}</p></li>)}</ol>
+      <ol data-carrusel aria-label="Pasos">{metodo.map(([t, d]) => <li data-r><h3>{t}</h3><p>{d}</p></li>)}</ol>
       <p class="inst-desliza" aria-hidden="true">Desliza para ver más<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></p>
       <div class="inst-acciones inst-metodo__cta">
         <button class="btn btn--azul" type="button" data-accion="reunion">Agendar la primera reunión</button>
@@ -416,7 +416,6 @@ const logos = [
   </section>
 
   {/* WhatsApp flotante: aparece al pasar el hero */}
-  <a class="inst-wa" href={EMPRESA.whatsapp} target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" data-wa><svg viewBox="0 0 24 24" aria-hidden="true"><path d={WA} /></svg></a>
 
 </div>
 </Base>
@@ -509,10 +508,9 @@ const logos = [
     pista.scrollBy({ left: Number(b.dataset.prob) * (c.getBoundingClientRect().width + 16), behavior: quieto ? 'auto' : 'smooth' });
   }));
 
-  // WhatsApp flotante: visible cuando el hero ya no se ve
-  const wa = document.querySelector<HTMLElement>('[data-wa]');
-  const heroSec = document.querySelector('.inst-hero');
-  if (wa && heroSec) new IntersectionObserver(([e]) => wa.classList.toggle('visible', !e.isIntersecting)).observe(heroSec);
+  // Chat de ejemplo de la IA: los mensajes aparecen uno a uno la primera vez que se ve
+  const chat = document.querySelector('[data-chat]');
+  if (chat) new IntersectionObserver(([e], o) => { if (e.isIntersecting) { chat.classList.add('visto'); o.disconnect(); } }, { threshold: 0.2 }).observe(chat);
 
   // Iconos geométricos: se animan al entrar en pantalla
   const geos = document.querySelectorAll('.geo');
@@ -612,10 +610,8 @@ const logos = [
   .inst-metodo { padding-block: var(--sp); }
   .inst-metodo ol { counter-reset: paso; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 48px); margin-top: var(--sp-t); }
   .inst-metodo li { counter-increment: paso; position: relative; display: flex; flex-direction: column; }
-  .inst-metodo__foto { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 20px; }
   .inst-metodo li::before { content: counter(paso, decimal-leading-zero) '.'; order: 1; padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px solid rgb(55 113 203 / 0.5); font-size: clamp(2rem, 1.7rem + 1.2vw, 3rem); line-height: 1; font-weight: 700; color: var(--color-azul); letter-spacing: -0.04em; }
   .inst-metodo li > h3, .inst-metodo li > p { order: 2; }
-  .inst-metodo__foto { order: 0; }
   .inst-metodo h3 { font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.01em; }
   .inst-metodo li p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); max-width: 34ch; }
   .inst-metodo__cta { margin-top: var(--sp-t); }
@@ -826,10 +822,6 @@ const logos = [
   .inst-fin__wa { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-size: var(--t-sm); font-weight: 500; color: var(--color-tinta); }
   .inst-fin__wa svg { width: 20px; height: 20px; fill: #25D366; }
   .inst-fin__wa:hover { color: var(--color-azul); }
-  .inst-wa { position: fixed; right: max(16px, calc(var(--margen) - 8px)); bottom: 20px; z-index: 40; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: #25D366; box-shadow: 0 12px 30px -10px rgb(15 27 45 / 0.45); opacity: 0; translate: 0 16px; pointer-events: none; transition: opacity 0.35s, translate 0.35s; }
-  .inst-wa.visible { opacity: 1; translate: 0 0; pointer-events: auto; }
-  .inst-wa svg { width: 28px; height: 28px; fill: #fff; }
-  .inst-wa:hover { scale: 1.06; }
   /* MÓVIL: situaciones, «por qué» y método en carrusel que se desliza con el dedo (asoma la siguiente) */
   @media (max-width: 767px) {
     .inst-sit, .inst-porque__lista, .inst-metodo ol { display: flex; gap: 12px; margin-inline: calc(-1 * var(--margen)); padding-inline: var(--margen); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--margen); scrollbar-width: none; overscroll-behavior-x: contain; }
@@ -837,8 +829,8 @@ const logos = [
     .inst-sit > li, .inst-porque__lista > li, .inst-metodo ol > li { flex: 0 0 84%; scroll-snap-align: start; }
     .inst-sit__caja:has(a.card-link:hover) { translate: none; box-shadow: none; }
     .inst-porque__lista > li { padding: 24px; background: #fff; }
-    .inst-metodo ol > li { padding: 0 0 24px; background: #fff; }
-    .inst-metodo ol > li > :not(img) { margin-inline: 20px; }
+    .inst-metodo ol > li { background: #fff; }
+    .inst-metodo ol > li { padding: 24px; }
     .inst-metodo ol { row-gap: 0; }
     .inst-desliza { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-size: 14px; color: var(--color-tinta-2); }
     .inst-desliza svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; }
@@ -874,6 +866,7 @@ const logos = [
   @media (max-width: 1023px) {
     .inst-ia__rejilla { grid-template-columns: 1fr; }
     .inst-chat { margin-inline: auto; }
+    .inst-ia__fichas .f3 { right: 0; }
   }
   @media (max-width: 640px) {
     .inst-ia__fichas { display: none; }
