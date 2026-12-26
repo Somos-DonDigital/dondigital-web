@@ -1,0 +1,245 @@
+{
+ "u": "/infraestructura-it/servidores-para-empresas/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Servidores para empresas: instalación y mantenimiento | DonDigital",
+  "d": "Servidores para empresas: estudio, suministro, instalación, virtualización y mantenimiento de servidores físicos y virtuales.",
+  "ogt": "Servidores para empresas: instalación y mantenimiento | DonDigital",
+  "ogd": "Servidores para empresas: estudio, suministro, instalación, virtualización y mantenimiento de servidores físicos y virtuales.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-para-empresas/#service\", \"name\": \"Servidores para empresas\", \"serviceType\": \"Servidores para empresas\", \"url\": \"https://dondigital.es/infraestructura-it/servidores-para-empresas/\", \"description\": \"Servidores para empresas: estudio, suministro, instalación, virtualización y mantenimiento de servidores físicos y virtuales.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-para-empresas/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Servidor propio o nube?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende de los programas, la conexión y el presupuesto. Lo vemos juntos en el estudio.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué es virtualizar?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Tener varios servidores independientes dentro de una misma máquina.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuánto dura un servidor?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Con mantenimiento, entre cinco y siete años de forma habitual.\"}}, {\"@type\": \"Question\", \"name\": \"¿Os encargáis de la garantía?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, gestionamos las incidencias con el fabricante.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Servidores para empresas, <em>a la medida de tu trabajo.</em>",
+  "lead": "Te ayudamos a elegir, instalar y mantener el servidor que necesitas: en la oficina, virtualizado o en la nube.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Estudio de necesidades",
+       "d": "Usuarios, programas y datos para dimensionar bien.",
+       "ia": false
+      },
+      {
+       "t": "Suministro",
+       "d": "Dell, HP, Lenovo y otras marcas, con garantía.",
+       "ia": false
+      },
+      {
+       "t": "Virtualización",
+       "d": "Varios servidores en una sola máquina con Proxmox o Hyper-V.",
+       "ia": false
+      },
+      {
+       "t": "Instalación y migración",
+       "d": "Del servidor viejo al nuevo sin perder datos.",
+       "ia": false
+      },
+      {
+       "t": "Copias y SAI",
+       "d": "Protección ante fallos y cortes de luz.",
+       "ia": false
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Actualizaciones, vigilancia y soporte.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Programas de gestión",
+       "d": "ERP y contabilidad en red."
+      },
+      {
+       "t": "Archivos compartidos",
+       "d": "Carpetas comunes con permisos."
+      },
+      {
+       "t": "Despachos",
+       "d": "Expedientes centralizados."
+      },
+      {
+       "t": "Industria",
+       "d": "Sistemas de planta."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre servidores para empresas.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Servidor propio o nube?",
+       "a": [
+        "Depende de los programas, la conexión y el presupuesto. Lo vemos juntos en el estudio."
+       ]
+      },
+      {
+       "q": "¿Qué es virtualizar?",
+       "a": [
+        "Tener varios servidores independientes dentro de una misma máquina."
+       ]
+      },
+      {
+       "q": "¿Cuánto dura un servidor?",
+       "a": [
+        "Con mantenimiento, entre cinco y siete años de forma habitual."
+       ]
+      },
+      {
+       "q": "¿Os encargáis de la garantía?",
+       "a": [
+        "Sí, gestionamos las incidencias con el fabricante."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Cloud y migración a la nube",
+       "h": "/infraestructura-it/cloud-y-migracion/"
+      },
+      {
+       "t": "NAS y almacenamiento",
+       "h": "/infraestructura-it/nas-y-almacenamiento/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

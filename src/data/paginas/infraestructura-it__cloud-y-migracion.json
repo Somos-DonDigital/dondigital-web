@@ -1,0 +1,245 @@
+{
+ "u": "/infraestructura-it/cloud-y-migracion/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Cloud y migración a la nube para empresas | DonDigital",
+  "d": "Migración a la nube para empresas: archivos, correo, programas y servidores en cloud, con seguridad y sin parar el trabajo.",
+  "ogt": "Cloud y migración a la nube para empresas | DonDigital",
+  "ogd": "Migración a la nube para empresas: archivos, correo, programas y servidores en cloud, con seguridad y sin parar el trabajo.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/cloud-y-migracion/#service\", \"name\": \"Cloud y migración a la nube\", \"serviceType\": \"Cloud y migración a la nube\", \"url\": \"https://dondigital.es/infraestructura-it/cloud-y-migracion/\", \"description\": \"Migración a la nube para empresas: archivos, correo, programas y servidores en cloud, con seguridad y sin parar el trabajo.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/cloud-y-migracion/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Es seguro tener los datos en la nube?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, si se configura bien: accesos, doble factor y copias propias.\"}}, {\"@type\": \"Question\", \"name\": \"¿Se pierde algo al migrar?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Hacemos copia antes y comprobamos que todo está al terminar.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuánto tarda?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende del volumen. Planificamos para que el trabajo no se pare.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué nube usáis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Microsoft 365, Google Workspace o servidores virtuales, según el caso.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Cloud para empresas, <em>migración sin sustos.</em>",
+  "lead": "Llevamos tus archivos, correo y servidores a la nube con orden: plan, pruebas y migración sin parar el trabajo.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Estudio previo",
+       "d": "Qué conviene subir a la nube y qué no.",
+       "ia": false
+      },
+      {
+       "t": "Archivos en la nube",
+       "d": "OneDrive, SharePoint o Google Drive organizados.",
+       "ia": false
+      },
+      {
+       "t": "Correo",
+       "d": "Migración de buzones sin perder mensajes.",
+       "ia": false
+      },
+      {
+       "t": "Servidores en la nube",
+       "d": "Servidores virtuales para programas y webs.",
+       "ia": false
+      },
+      {
+       "t": "Seguridad",
+       "d": "Accesos, doble factor y copias de la nube.",
+       "ia": false
+      },
+      {
+       "t": "Formación",
+       "d": "Que el equipo sepa trabajar de la nueva forma.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Teletrabajo",
+       "d": "Acceso desde casa y en movilidad."
+      },
+      {
+       "t": "Varias sedes",
+       "d": "Todos con los mismos archivos."
+      },
+      {
+       "t": "Servidor antiguo",
+       "d": "Una alternativa a renovarlo."
+      },
+      {
+       "t": "Empresas que crecen",
+       "d": "Pagar por lo que se usa."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre cloud y migración a la nube.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Es seguro tener los datos en la nube?",
+       "a": [
+        "Sí, si se configura bien: accesos, doble factor y copias propias."
+       ]
+      },
+      {
+       "q": "¿Se pierde algo al migrar?",
+       "a": [
+        "Hacemos copia antes y comprobamos que todo está al terminar."
+       ]
+      },
+      {
+       "q": "¿Cuánto tarda?",
+       "a": [
+        "Depende del volumen. Planificamos para que el trabajo no se pare."
+       ]
+      },
+      {
+       "q": "¿Qué nube usáis?",
+       "a": [
+        "Microsoft 365, Google Workspace o servidores virtuales, según el caso."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Servidores para empresas",
+       "h": "/infraestructura-it/servidores-para-empresas/"
+      },
+      {
+       "t": "NAS y almacenamiento",
+       "h": "/infraestructura-it/nas-y-almacenamiento/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "u": "/infraestructura-it/nas-y-almacenamiento/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "NAS y almacenamiento de datos para empresas | DonDigital",
+  "d": "NAS y almacenamiento para empresas: instalación de Synology o QNAP, carpetas compartidas, permisos, copias y acceso remoto.",
+  "ogt": "NAS y almacenamiento de datos para empresas | DonDigital",
+  "ogd": "NAS y almacenamiento para empresas: instalación de Synology o QNAP, carpetas compartidas, permisos, copias y acceso remoto.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/nas-y-almacenamiento/#service\", \"name\": \"NAS y almacenamiento\", \"serviceType\": \"NAS y almacenamiento\", \"url\": \"https://dondigital.es/infraestructura-it/nas-y-almacenamiento/\", \"description\": \"NAS y almacenamiento para empresas: instalación de Synology o QNAP, carpetas compartidas, permisos, copias y acceso remoto.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/nas-y-almacenamiento/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Un NAS es una copia de seguridad?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No por sí solo. Hay que copiar también el NAS a otro sitio.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué capacidad necesito?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Calculamos lo que tenéis hoy y el crecimiento previsto.\"}}, {\"@type\": \"Question\", \"name\": \"¿Puedo acceder desde casa?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, de forma segura.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué pasa si se rompe un disco?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Se cambia y el NAS reconstruye los datos sin perderlos.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "NAS y almacenamiento, <em>tus datos en su sitio.</em>",
+  "lead": "Instalamos y configuramos un NAS para centralizar los archivos de la empresa, con permisos, copias y acceso seguro desde fuera.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Elección del equipo",
+       "d": "Synology o QNAP, con los discos adecuados.",
+       "ia": false
+      },
+      {
+       "t": "Carpetas y permisos",
+       "d": "Cada departamento ve lo suyo.",
+       "ia": false
+      },
+      {
+       "t": "Discos en espejo",
+       "d": "Si falla un disco, no se pierden datos.",
+       "ia": false
+      },
+      {
+       "t": "Copias fuera de la oficina",
+       "d": "Del NAS a la nube o a otro equipo.",
+       "ia": false
+      },
+      {
+       "t": "Acceso remoto seguro",
+       "d": "Archivos desde fuera sin abrir la puerta a ataques.",
+       "ia": false
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Actualizaciones y vigilancia de los discos.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Oficinas pequeñas",
+       "d": "Alternativa sencilla a un servidor."
+      },
+      {
+       "t": "Fotografía y diseño",
+       "d": "Archivos grandes y muchos."
+      },
+      {
+       "t": "Asociaciones",
+       "d": "Documentos compartidos."
+      },
+      {
+       "t": "Copias de seguridad",
+       "d": "Destino de las copias de los equipos."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre nAS y almacenamiento.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Un NAS es una copia de seguridad?",
+       "a": [
+        "No por sí solo. Hay que copiar también el NAS a otro sitio."
+       ]
+      },
+      {
+       "q": "¿Qué capacidad necesito?",
+       "a": [
+        "Calculamos lo que tenéis hoy y el crecimiento previsto."
+       ]
+      },
+      {
+       "q": "¿Puedo acceder desde casa?",
+       "a": [
+        "Sí, de forma segura."
+       ]
+      },
+      {
+       "q": "¿Qué pasa si se rompe un disco?",
+       "a": [
+        "Se cambia y el NAS reconstruye los datos sin perderlos."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Servidores para empresas",
+       "h": "/infraestructura-it/servidores-para-empresas/"
+      },
+      {
+       "t": "Cloud y migración a la nube",
+       "h": "/infraestructura-it/cloud-y-migracion/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

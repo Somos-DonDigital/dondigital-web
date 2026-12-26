@@ -1,0 +1,212 @@
+{
+ "u": "/servicios-it/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Servicios IT para empresas: soporte y mantenimiento | DonDigital",
+  "d": "Servicios IT para empresas: mantenimiento informático, soporte técnico, atención al usuario, gestión de sistemas y outsourcing IT. Remoto y presencial.",
+  "ogt": "Servicios IT para empresas: soporte y mantenimiento | DonDigital",
+  "ogd": "Servicios IT para empresas: mantenimiento informático, soporte técnico, atención al usuario, gestión de sistemas y outsourcing IT. Remoto y presencial.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/#service\", \"name\": \"Servicios IT\", \"serviceType\": \"Servicios IT\", \"url\": \"https://dondigital.es/servicios-it/\", \"description\": \"Servicios IT para empresas: mantenimiento informático, soporte técnico, atención al usuario, gestión de sistemas y outsourcing IT. Remoto y presencial.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Servicios IT para empresas, <em>tu departamento de informática.</em>",
+  "lead": "Mantenimiento, soporte a usuarios, gestión de sistemas y outsourcing IT para empresas que dependen de sus equipos y no quieren un departamento propio.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#servicios"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Mantenimiento y soporte.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Mantenimiento informático",
+       "d": "Equipos, redes y usuarios al día",
+       "href": "/servicios-informaticos/"
+      },
+      {
+       "t": "Soporte técnico",
+       "d": "Cuando un equipo, el correo o la impresora fallan, nos conectamos en remoto y lo resolvemos. Si hace falta, vamos a tu empresa.",
+       "href": "/servicios-it/soporte-tecnico-informatico/"
+      },
+      {
+       "t": "Mantenimiento preventivo",
+       "d": "Revisamos tus equipos cada mes: actualizaciones, discos, copias y protección. Así los problemas se arreglan antes de parar el trabajo.",
+       "href": "/servicios-it/mantenimiento-preventivo/"
+      },
+      {
+       "t": "Despliegues y puesta en marcha",
+       "d": "Equipos nuevos, cambio de servidor, mudanza de oficina o una sede más. Lo planificamos y lo instalamos en el orden y el horario que menos os afecte.",
+       "href": "/servicios-it/despliegues-y-puesta-en-marcha/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "",
+   "h2": "Atención al usuario.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Service Desk y CAU",
+       "d": "Tu equipo abre la incidencia por teléfono, correo o en nuestro centro de soporte. Nosotros la clasificamos, la resolvemos y os informamos.",
+       "href": "/servicios-it/service-desk/"
+      },
+      {
+       "t": "Soporte para franquicias",
+       "d": "TPV, red, impresoras y equipos de todos los locales con el mismo procedimiento, el mismo contacto y un inventario común.",
+       "href": "/servicios-it/soporte-informatico-para-franquicias/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Servicios gestionados.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Gestión de sistemas",
+       "d": "Nos encargamos de tus servidores, usuarios, permisos y servicios: que estén actualizados, protegidos y funcionando.",
+       "href": "/servicios-it/gestion-de-sistemas/"
+      },
+      {
+       "t": "Monitorización y alertas",
+       "d": "Vigilamos el estado de servidores, equipos, copias y conexión. Cuando algo empieza a ir mal, nos llega el aviso y actuamos.",
+       "href": "/servicios-it/monitorizacion-y-alertas/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Outsourcing IT.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Outsourcing IT",
+       "d": "Todo lo que haría un departamento de informática, sin tener que contratarlo: soporte, sistemas, seguridad, compras y proyectos.",
+       "href": "/servicios-it/outsourcing-it/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

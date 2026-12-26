@@ -1,0 +1,217 @@
+{
+ "u": "/infraestructura-it/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Infraestructura IT para empresas: servidores, redes y equipos | DonDigital",
+  "d": "Infraestructura IT para empresas: servidores y cloud, hardware y puesto de trabajo, redes y wifi, videovigilancia y Microsoft 365.",
+  "ogt": "Infraestructura IT para empresas: servidores, redes y equipos | DonDigital",
+  "ogd": "Infraestructura IT para empresas: servidores y cloud, hardware y puesto de trabajo, redes y wifi, videovigilancia y Microsoft 365.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/#service\", \"name\": \"Infraestructura IT\", \"serviceType\": \"Infraestructura IT\", \"url\": \"https://dondigital.es/infraestructura-it/\", \"description\": \"Infraestructura IT para empresas: servidores y cloud, hardware y puesto de trabajo, redes y wifi, videovigilancia y Microsoft 365.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Infraestructura IT, <em>preparada para crecer.</em>",
+  "lead": "Servidores, nube, equipos, redes y Microsoft 365 pensados para cómo trabaja tu empresa, instalados y mantenidos por nosotros.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#servicios"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Servidores y cloud.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Servidores para empresas",
+       "d": "Te ayudamos a elegir, instalar y mantener el servidor que necesitas: en la oficina, virtualizado o en la nube.",
+       "href": "/infraestructura-it/servidores-para-empresas/"
+      },
+      {
+       "t": "Cloud y migración a la nube",
+       "d": "Llevamos tus archivos, correo y servidores a la nube con orden: plan, pruebas y migración sin parar el trabajo.",
+       "href": "/infraestructura-it/cloud-y-migracion/"
+      },
+      {
+       "t": "NAS y almacenamiento",
+       "d": "Instalamos y configuramos un NAS para centralizar los archivos de la empresa, con permisos, copias y acceso seguro desde fuera.",
+       "href": "/infraestructura-it/nas-y-almacenamiento/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "",
+   "h2": "Hardware y puesto de trabajo.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Hardware para empresas",
+       "d": "Te asesoramos y suministramos ordenadores, portátiles, monitores, SAI y periféricos, y te los entregamos configurados.",
+       "href": "/infraestructura-it/hardware-para-empresas/"
+      },
+      {
+       "t": "Renting tecnológico",
+       "d": "Ordenadores, portátiles y servidores por una cuota mensual. Al terminar el contrato, renuevas los equipos.",
+       "href": "/infraestructura-it/renting-tecnologico/"
+      },
+      {
+       "t": "Onboarding y offboarding IT",
+       "d": "Cuando alguien entra, su equipo y sus cuentas están listos el primer día. Cuando se va, retiramos accesos y recuperamos el equipo y los datos.",
+       "href": "/infraestructura-it/onboarding-y-offboarding-it/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Redes y seguridad física.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Redes y wifi",
+       "d": "Diseñamos e instalamos la red de tu oficina: cableado, switches, router y wifi profesional, con redes separadas para invitados.",
+       "href": "/infraestructura-it/redes-y-wifi/"
+      },
+      {
+       "t": "Videovigilancia",
+       "d": "Instalamos cámaras IP y grabador para tu negocio, con acceso desde el móvil y los carteles y avisos que exige la protección de datos.",
+       "href": "/infraestructura-it/videovigilancia/"
+      },
+      {
+       "t": "Videoconferencia",
+       "d": "Equipamos salas de reuniones con cámara, micrófonos y pantalla para que las videollamadas empiecen a la primera.",
+       "href": "/infraestructura-it/videoconferencia/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Microsoft 365.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Microsoft 365 para empresas",
+       "d": "Licencias, migración, seguridad y administración de Microsoft 365: correo, Teams, OneDrive y SharePoint funcionando y protegidos.",
+       "href": "/infraestructura-it/microsoft-365-para-empresas/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "u": "/servicios-it/outsourcing-it/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Outsourcing IT: departamento informático externo | DonDigital",
+  "d": "Outsourcing IT para empresas: soporte, sistemas, seguridad y proyectos con un departamento informático externo a tu medida.",
+  "ogt": "Outsourcing IT: departamento informático externo | DonDigital",
+  "ogd": "Outsourcing IT para empresas: soporte, sistemas, seguridad y proyectos con un departamento informático externo a tu medida.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/outsourcing-it/#service\", \"name\": \"Outsourcing IT\", \"serviceType\": \"Outsourcing IT\", \"url\": \"https://dondigital.es/servicios-it/outsourcing-it/\", \"description\": \"Outsourcing IT para empresas: soporte, sistemas, seguridad y proyectos con un departamento informático externo a tu medida.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/servicios-it/outsourcing-it/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Es más caro que tener un informático?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Normalmente no: pagas por un equipo completo con distintos perfiles sin los costes de una contratación.\"}}, {\"@type\": \"Question\", \"name\": \"¿Podéis trabajar con nuestro informático?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, como apoyo en lo que necesite.\"}}, {\"@type\": \"Question\", \"name\": \"¿Venís a la empresa?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Cuando hace falta. El resto se resuelve en remoto.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué permanencia tiene?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Lo concretamos en la propuesta, según el alcance.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Outsourcing IT, <em>un departamento informático externo.</em>",
+  "lead": "Todo lo que haría un departamento de informática, sin tener que contratarlo: soporte, sistemas, seguridad, compras y proyectos.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Soporte a usuarios",
+       "d": "Incidencias y peticiones del día a día.",
+       "ia": false
+      },
+      {
+       "t": "Sistemas y servidores",
+       "d": "Administración y mantenimiento.",
+       "ia": false
+      },
+      {
+       "t": "Ciberseguridad",
+       "d": "Protección de equipos, correo y copias.",
+       "ia": false
+      },
+      {
+       "t": "Compras y renovaciones",
+       "d": "Qué comprar, cuándo y a qué precio.",
+       "ia": false
+      },
+      {
+       "t": "Proyectos",
+       "d": "Migraciones, nuevas sedes, cambios de programa.",
+       "ia": false
+      },
+      {
+       "t": "Asesoría a dirección",
+       "d": "Un interlocutor técnico para decidir con criterio.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas de 5 a 100 puestos",
+       "d": "Demasiado grandes para improvisar, pequeñas para un departamento propio."
+      },
+      {
+       "t": "Empresas con un informático",
+       "d": "Reforzamos a vuestro técnico cuando no llega."
+      },
+      {
+       "t": "Empresas en crecimiento",
+       "d": "Escala sin contratar de golpe."
+      },
+      {
+       "t": "Dirección",
+       "d": "Que la informática deje de ser un problema."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre outsourcing IT.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Es más caro que tener un informático?",
+       "a": [
+        "Normalmente no: pagas por un equipo completo con distintos perfiles sin los costes de una contratación."
+       ]
+      },
+      {
+       "q": "¿Podéis trabajar con nuestro informático?",
+       "a": [
+        "Sí, como apoyo en lo que necesite."
+       ]
+      },
+      {
+       "q": "¿Venís a la empresa?",
+       "a": [
+        "Cuando hace falta. El resto se resuelve en remoto."
+       ]
+      },
+      {
+       "q": "¿Qué permanencia tiene?",
+       "a": [
+        "Lo concretamos en la propuesta, según el alcance."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Mantenimiento informático",
+       "h": "/servicios-informaticos/"
+      },
+      {
+       "t": "Soporte técnico",
+       "h": "/servicios-it/soporte-tecnico-informatico/"
+      },
+      {
+       "t": "Mantenimiento preventivo",
+       "h": "/servicios-it/mantenimiento-preventivo/"
+      },
+      {
+       "t": "Despliegues y puesta en marcha",
+       "h": "/servicios-it/despliegues-y-puesta-en-marcha/"
+      },
+      {
+       "t": "Service Desk y CAU",
+       "h": "/servicios-it/service-desk/"
+      },
+      {
+       "t": "Soporte para franquicias",
+       "h": "/servicios-it/soporte-informatico-para-franquicias/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

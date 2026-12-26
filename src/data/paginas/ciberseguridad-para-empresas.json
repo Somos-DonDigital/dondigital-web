@@ -106,6 +106,70 @@
   },
   {
    "fondo": "",
+   "h2": "Todos nuestros servicios <em>de ciberseguridad.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Auditoría de seguridad",
+       "d": "Dónde estás expuesto y qué mejorar",
+       "href": "/ciberseguridad-para-empresas/auditoria-de-seguridad-informatica/"
+      },
+      {
+       "t": "Gestión de vulnerabilidades",
+       "d": "Fallos detectados y corregidos",
+       "href": "/ciberseguridad-para-empresas/gestion-de-vulnerabilidades/"
+      },
+      {
+       "t": "Formación y concienciación",
+       "d": "Tu equipo, la primera defensa",
+       "href": "/ciberseguridad-para-empresas/formacion-y-concienciacion/"
+      },
+      {
+       "t": "Antivirus ThreatDown",
+       "d": "Protección de equipos, partner oficial",
+       "href": "/threatdown/"
+      },
+      {
+       "t": "Seguridad del correo",
+       "d": "Phishing y suplantaciones fuera",
+       "href": "/ciberseguridad-para-empresas/seguridad-del-correo/"
+      },
+      {
+       "t": "Protección frente al ransomware",
+       "d": "Prevenir, detectar y recuperar",
+       "href": "/ciberseguridad-para-empresas/proteccion-ransomware/"
+      },
+      {
+       "t": "Borrado seguro de datos",
+       "d": "Equipos retirados sin riesgo",
+       "href": "/ciberseguridad-para-empresas/borrado-seguro-de-datos/"
+      },
+      {
+       "t": "Delegado de Protección de Datos",
+       "d": "DPD certificado, desde 475 € al año",
+       "href": "/delegado-proteccion-datos/"
+      },
+      {
+       "t": "Consultoría RGPD",
+       "d": "Documentación y medidas al día",
+       "href": "/ciberseguridad-para-empresas/consultoria-rgpd/"
+      },
+      {
+       "t": "Esquema Nacional de Seguridad",
+       "d": "Adecuación al ENS",
+       "href": "/ciberseguridad-para-empresas/esquema-nacional-de-seguridad/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "",
    "h2": "Seguridad para cada <em>parte de tu empresa.</em>",
    "intro": [
     "Empezamos por lo que más riesgo tiene en tu caso."

@@ -3,39 +3,16 @@
  * WordPress) y área. Es la lista única que usan el menú y el pie.
  * Si se añade un servicio, se añade aquí y aparece en los dos sitios.
  */
-export const AREAS = [
-  {
-    area: 'Diseño y web', u: '/servicios/diseno-web/',
-    servicios: [
-      { n: 'Diseño web', d: 'Webs a medida que traen clientes', u: '/servicios/diseno-web/' },
-      { n: 'Diseño web WordPress', d: 'Fáciles de gestionar por tu equipo', u: '/diseno-web-wordpress/' },
-      { n: 'Tiendas online', d: 'Listas para vender desde el primer día', u: '/diseno-tienda-online/' },
-      { n: 'Ecommerce a medida', d: 'Para catálogos y procesos complejos', u: '/diseno-ecommerce/' },
-      { n: 'Mantenimiento web', d: 'Actualizaciones, copias y seguridad', u: '/mantenimiento-web/' },
-      { n: 'Mantenimiento WordPress', d: 'Plugins, rendimiento y soporte', u: '/mantenimiento-wordpress/' },
-      { n: 'Branding y logotipo', d: 'Una identidad de marca coherente', u: '/branding-e-identidad-de-marca/' },
-    ],
-  },
-  {
-    area: 'Marketing digital', u: '/marketing-digital/',
-    servicios: [
-      { n: 'Posicionamiento SEO', d: 'Aparece en Google donde te buscan', u: '/posicionamiento-seo/' },
-      { n: 'Redes sociales', d: 'Grabamos, editamos y publicamos', u: '/gestion-de-redes-sociales/' },
-      { n: 'Google Ads y Meta Ads', d: 'Campañas medidas por resultados', u: '/gestion-de-campana/' },
-      { n: 'Vídeos para redes', d: 'Reels y vídeo corto para tu marca', u: '/produccion-audiovisual/' },
-    ],
-  },
-  {
-    area: 'Informática y empresa', u: '/servicios-informaticos/',
-    servicios: [
-      { n: 'Mantenimiento informático', d: 'Soporte para equipos, redes y usuarios', u: '/servicios-informaticos/' },
-      { n: 'Ciberseguridad', d: 'Protección de equipos, datos y copias', u: '/ciberseguridad-para-empresas/' },
-      { n: 'Inteligencia artificial', d: 'Automatiza tareas con IA', u: '/inteligencia-artificial-para-empresas/' },
-      { n: 'Digitalización de empresas', d: 'Procesos, CRM y automatización', u: '/digitalizacion-de-empresas/' },
-      { n: 'Delegado de Protección de Datos', d: 'DPO certificado y cumplimiento del RGPD', u: '/delegado-proteccion-datos/' },
-    ],
-  },
-];
+import MENU from './menu-servicios.json';
+
+/**
+ * Áreas del menú (tipo Microsyscom): cada área con sus grupos y servicios.
+ * Se generan con scripts/catalogo-it.py (src/data/menu-servicios.json).
+ */
+export const MENU_AREAS = MENU;
+
+/** Formato plano por área (n, d, u) para quien lo necesite */
+export const AREAS = MENU.map((a) => ({ area: a.area, u: a.u, servicios: a.grupos.flatMap((g) => g.s) }));
 
 /** Todos los servicios en una lista */
 export const SERVICIOS = AREAS.flatMap((a) => a.servicios);

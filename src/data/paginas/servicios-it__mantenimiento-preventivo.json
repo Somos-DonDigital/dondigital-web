@@ -1,0 +1,249 @@
+{
+ "u": "/servicios-it/mantenimiento-preventivo/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Mantenimiento informático preventivo para empresas | DonDigital",
+  "d": "Mantenimiento preventivo de ordenadores, servidores y redes: actualizaciones, revisión de copias, antivirus y estado del hardware cada mes.",
+  "ogt": "Mantenimiento informático preventivo para empresas | DonDigital",
+  "ogd": "Mantenimiento preventivo de ordenadores, servidores y redes: actualizaciones, revisión de copias, antivirus y estado del hardware cada mes.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/mantenimiento-preventivo/#service\", \"name\": \"Mantenimiento preventivo\", \"serviceType\": \"Mantenimiento preventivo\", \"url\": \"https://dondigital.es/servicios-it/mantenimiento-preventivo/\", \"description\": \"Mantenimiento preventivo de ordenadores, servidores y redes: actualizaciones, revisión de copias, antivirus y estado del hardware cada mes.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/servicios-it/mantenimiento-preventivo/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Cada cuánto hacéis la revisión?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Una vez al mes como norma, y antes si la monitorización detecta algo.\"}}, {\"@type\": \"Question\", \"name\": \"¿Se para el trabajo mientras revisáis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. La mayoría de tareas se hacen en remoto y fuera de horas punta.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué pasa si encontráis un problema?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Si está incluido en el plan, lo corregimos. Si hay que cambiar una pieza, te lo proponemos antes.\"}}, {\"@type\": \"Question\", \"name\": \"¿Sirve para equipos antiguos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, y te diremos cuáles compensa renovar y cuáles aguantan.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Mantenimiento preventivo, <em>para que no haya averías.</em>",
+  "lead": "Revisamos tus equipos cada mes: actualizaciones, discos, copias y protección. Así los problemas se arreglan antes de parar el trabajo.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Actualizaciones",
+       "d": "Sistema operativo y programas al día, en horarios que no molestan.",
+       "ia": false
+      },
+      {
+       "t": "Estado del hardware",
+       "d": "Discos, memoria y temperaturas antes de que avisen con una avería.",
+       "ia": false
+      },
+      {
+       "t": "Copias de seguridad",
+       "d": "Comprobamos que terminan bien y que se pueden recuperar.",
+       "ia": false
+      },
+      {
+       "t": "Antivirus",
+       "d": "Protección activa en todos los equipos y amenazas revisadas.",
+       "ia": false
+      },
+      {
+       "t": "Limpieza y rendimiento",
+       "d": "Arranque, espacio en disco y programas que sobran.",
+       "ia": false
+      },
+      {
+       "t": "Informe mensual",
+       "d": "Qué se ha revisado, qué se ha corregido y qué conviene renovar.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas sin informático",
+       "d": "Alguien que vigile los equipos por vosotros."
+      },
+      {
+       "t": "Despachos y asesorías",
+       "d": "Datos de clientes que no se pueden perder."
+      },
+      {
+       "t": "Clínicas",
+       "d": "Equipos de recepción y consulta siempre listos."
+      },
+      {
+       "t": "Asociaciones",
+       "d": "Ordenadores compartidos y un NAS común."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre mantenimiento preventivo.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cada cuánto hacéis la revisión?",
+       "a": [
+        "Una vez al mes como norma, y antes si la monitorización detecta algo."
+       ]
+      },
+      {
+       "q": "¿Se para el trabajo mientras revisáis?",
+       "a": [
+        "No. La mayoría de tareas se hacen en remoto y fuera de horas punta."
+       ]
+      },
+      {
+       "q": "¿Qué pasa si encontráis un problema?",
+       "a": [
+        "Si está incluido en el plan, lo corregimos. Si hay que cambiar una pieza, te lo proponemos antes."
+       ]
+      },
+      {
+       "q": "¿Sirve para equipos antiguos?",
+       "a": [
+        "Sí, y te diremos cuáles compensa renovar y cuáles aguantan."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Mantenimiento informático",
+       "h": "/servicios-informaticos/"
+      },
+      {
+       "t": "Soporte técnico",
+       "h": "/servicios-it/soporte-tecnico-informatico/"
+      },
+      {
+       "t": "Despliegues y puesta en marcha",
+       "h": "/servicios-it/despliegues-y-puesta-en-marcha/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

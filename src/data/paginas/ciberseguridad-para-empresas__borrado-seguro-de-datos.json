@@ -1,0 +1,249 @@
+{
+ "u": "/ciberseguridad-para-empresas/borrado-seguro-de-datos/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Borrado seguro de datos y discos | DonDigital",
+  "d": "Borrado seguro de discos y equipos antes de reciclarlos, venderlos o reutilizarlos, con informe de lo borrado.",
+  "ogt": "Borrado seguro de datos y discos | DonDigital",
+  "ogd": "Borrado seguro de discos y equipos antes de reciclarlos, venderlos o reutilizarlos, con informe de lo borrado.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/borrado-seguro-de-datos/#service\", \"name\": \"Borrado seguro de datos\", \"serviceType\": \"Borrado seguro de datos\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/borrado-seguro-de-datos/\", \"description\": \"Borrado seguro de discos y equipos antes de reciclarlos, venderlos o reutilizarlos, con informe de lo borrado.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/borrado-seguro-de-datos/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Formatear no es suficiente?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. Un formateo normal deja los datos recuperables con programas sencillos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Puedo seguir usando el disco?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, salvo que se pida la destrucción física.\"}}, {\"@type\": \"Question\", \"name\": \"¿Me dais un justificante?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, un informe con los equipos y discos borrados.\"}}, {\"@type\": \"Question\", \"name\": \"¿Sirve para el RGPD?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, ayuda a demostrar que los datos se eliminaron correctamente.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Borrado seguro de datos, <em>antes de que el equipo salga.</em>",
+  "lead": "Antes de reciclar, vender o reutilizar un ordenador, borramos sus datos de forma que no se puedan recuperar y te entregamos el informe.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Discos y SSD",
+       "d": "Borrado con métodos que impiden la recuperación.",
+       "ia": false
+      },
+      {
+       "t": "Ordenadores y portátiles",
+       "d": "Antes de reciclarlos o donarlos.",
+       "ia": false
+      },
+      {
+       "t": "Servidores y NAS",
+       "d": "Retirada de equipos con datos de toda la empresa.",
+       "ia": false
+      },
+      {
+       "t": "Móviles y tabletas",
+       "d": "Restablecimiento seguro y cuentas desvinculadas.",
+       "ia": false
+      },
+      {
+       "t": "Informe de borrado",
+       "d": "Qué equipo, qué disco y cuándo se borró.",
+       "ia": false
+      },
+      {
+       "t": "Reciclaje",
+       "d": "Os ayudamos a gestionar la retirada del equipo.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Renovación de equipos",
+       "d": "Lo viejo sale limpio."
+      },
+      {
+       "t": "Bajas de empleados",
+       "d": "Portátiles que pasan a otra persona."
+      },
+      {
+       "t": "Despachos y clínicas",
+       "d": "Datos especialmente protegidos."
+      },
+      {
+       "t": "Cierre o mudanza",
+       "d": "Equipos que no se van a usar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre borrado seguro de datos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Formatear no es suficiente?",
+       "a": [
+        "No. Un formateo normal deja los datos recuperables con programas sencillos."
+       ]
+      },
+      {
+       "q": "¿Puedo seguir usando el disco?",
+       "a": [
+        "Sí, salvo que se pida la destrucción física."
+       ]
+      },
+      {
+       "q": "¿Me dais un justificante?",
+       "a": [
+        "Sí, un informe con los equipos y discos borrados."
+       ]
+      },
+      {
+       "q": "¿Sirve para el RGPD?",
+       "a": [
+        "Sí, ayuda a demostrar que los datos se eliminaron correctamente."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Antivirus ThreatDown",
+       "h": "/threatdown/"
+      },
+      {
+       "t": "Seguridad del correo",
+       "h": "/ciberseguridad-para-empresas/seguridad-del-correo/"
+      },
+      {
+       "t": "Protección frente al ransomware",
+       "h": "/ciberseguridad-para-empresas/proteccion-ransomware/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

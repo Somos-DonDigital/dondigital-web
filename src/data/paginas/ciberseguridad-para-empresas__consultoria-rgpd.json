@@ -1,0 +1,245 @@
+{
+ "u": "/ciberseguridad-para-empresas/consultoria-rgpd/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Consultoría RGPD y protección de datos | DonDigital",
+  "d": "Consultoría RGPD para empresas: registro de actividades, contratos, textos legales de la web, cookies y medidas de seguridad.",
+  "ogt": "Consultoría RGPD y protección de datos | DonDigital",
+  "ogd": "Consultoría RGPD para empresas: registro de actividades, contratos, textos legales de la web, cookies y medidas de seguridad.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-rgpd/#service\", \"name\": \"Consultoría RGPD\", \"serviceType\": \"Consultoría RGPD\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-rgpd/\", \"description\": \"Consultoría RGPD para empresas: registro de actividades, contratos, textos legales de la web, cookies y medidas de seguridad.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-rgpd/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Necesito un Delegado de Protección de Datos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende de la actividad. Si lo necesitas, tenemos el servicio de DPD certificado.\"}}, {\"@type\": \"Question\", \"name\": \"¿Incluye la web?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí: textos legales y banner de cookies.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cada cuánto hay que revisarlo?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Cuando cambie la actividad y, como mínimo, una vez al año.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hacéis también la parte técnica?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, y ahí está la diferencia: aplicamos las medidas, no solo las escribimos.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Consultoría RGPD, <em>cumplir sin complicarte.</em>",
+  "lead": "Preparamos la documentación de protección de datos de tu empresa y de tu web, y las medidas técnicas para cumplirla de verdad.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Registro de actividades",
+       "d": "Qué datos tratáis, para qué y cuánto tiempo.",
+       "ia": false
+      },
+      {
+       "t": "Contratos con proveedores",
+       "d": "Encargados del tratamiento bien firmados.",
+       "ia": false
+      },
+      {
+       "t": "Web y cookies",
+       "d": "Aviso legal, privacidad y banner de cookies correctos.",
+       "ia": false
+      },
+      {
+       "t": "Medidas de seguridad",
+       "d": "Copias, accesos y cifrado alineados con el RGPD.",
+       "ia": false
+      },
+      {
+       "t": "Derechos de las personas",
+       "d": "Cómo responder a una solicitud de acceso o supresión.",
+       "ia": false
+      },
+      {
+       "t": "Brechas de seguridad",
+       "d": "Qué hacer y cuándo avisar a la AEPD.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Clínicas y centros de salud",
+       "d": "Datos de salud de pacientes."
+      },
+      {
+       "t": "Despachos y asesorías",
+       "d": "Información de clientes."
+      },
+      {
+       "t": "Centros educativos",
+       "d": "Datos de menores y familias."
+      },
+      {
+       "t": "Tiendas online",
+       "d": "Clientes, pagos y cookies."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre consultoría RGPD.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Necesito un Delegado de Protección de Datos?",
+       "a": [
+        "Depende de la actividad. Si lo necesitas, tenemos el servicio de DPD certificado."
+       ]
+      },
+      {
+       "q": "¿Incluye la web?",
+       "a": [
+        "Sí: textos legales y banner de cookies."
+       ]
+      },
+      {
+       "q": "¿Cada cuánto hay que revisarlo?",
+       "a": [
+        "Cuando cambie la actividad y, como mínimo, una vez al año."
+       ]
+      },
+      {
+       "q": "¿Hacéis también la parte técnica?",
+       "a": [
+        "Sí, y ahí está la diferencia: aplicamos las medidas, no solo las escribimos."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Delegado de Protección de Datos",
+       "h": "/delegado-proteccion-datos/"
+      },
+      {
+       "t": "Esquema Nacional de Seguridad",
+       "h": "/ciberseguridad-para-empresas/esquema-nacional-de-seguridad/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

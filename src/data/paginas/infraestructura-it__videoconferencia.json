@@ -1,0 +1,245 @@
+{
+ "u": "/infraestructura-it/videoconferencia/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Sistemas de videoconferencia para empresas | DonDigital",
+  "d": "Videoconferencia para empresas: salas de reuniones con cámara, micrófonos y pantalla, listas para Teams, Meet o Zoom.",
+  "ogt": "Sistemas de videoconferencia para empresas | DonDigital",
+  "ogd": "Videoconferencia para empresas: salas de reuniones con cámara, micrófonos y pantalla, listas para Teams, Meet o Zoom.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/videoconferencia/#service\", \"name\": \"Videoconferencia\", \"serviceType\": \"Videoconferencia\", \"url\": \"https://dondigital.es/infraestructura-it/videoconferencia/\", \"description\": \"Videoconferencia para empresas: salas de reuniones con cámara, micrófonos y pantalla, listas para Teams, Meet o Zoom.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/videoconferencia/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué plataforma recomendáis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"La que ya uséis. Teams, Meet y Zoom funcionan bien con estos equipos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hace falta un ordenador en la sala?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende del sistema; algunos funcionan sin él.\"}}, {\"@type\": \"Question\", \"name\": \"¿Instaláis la pantalla?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con soporte y cableado.\"}}, {\"@type\": \"Question\", \"name\": \"¿Funciona con portátiles de invitados?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, para compartir pantalla.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Videoconferencia para empresas, <em>reuniones sin pelearse con la tecnología.</em>",
+  "lead": "Equipamos salas de reuniones con cámara, micrófonos y pantalla para que las videollamadas empiecen a la primera.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Estudio de la sala",
+       "d": "Tamaño, acústica y número de personas.",
+       "ia": false
+      },
+      {
+       "t": "Cámara y micrófonos",
+       "d": "Que se vea y se oiga bien a todos.",
+       "ia": false
+      },
+      {
+       "t": "Pantalla",
+       "d": "Presentaciones y llamadas en grande.",
+       "ia": false
+      },
+      {
+       "t": "Teams, Meet o Zoom",
+       "d": "Configurado con la plataforma que uséis.",
+       "ia": false
+      },
+      {
+       "t": "Compartir pantalla",
+       "d": "Sin cables ni adaptadores.",
+       "ia": false
+      },
+      {
+       "t": "Formación",
+       "d": "Cómo empezar una reunión en un minuto.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Salas de reuniones",
+       "d": "Pequeñas o grandes."
+      },
+      {
+       "t": "Empresas con sedes",
+       "d": "Reuniones entre oficinas."
+      },
+      {
+       "t": "Despachos",
+       "d": "Videollamadas con clientes."
+      },
+      {
+       "t": "Formación",
+       "d": "Aulas y sesiones en remoto."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre videoconferencia.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué plataforma recomendáis?",
+       "a": [
+        "La que ya uséis. Teams, Meet y Zoom funcionan bien con estos equipos."
+       ]
+      },
+      {
+       "q": "¿Hace falta un ordenador en la sala?",
+       "a": [
+        "Depende del sistema; algunos funcionan sin él."
+       ]
+      },
+      {
+       "q": "¿Instaláis la pantalla?",
+       "a": [
+        "Sí, con soporte y cableado."
+       ]
+      },
+      {
+       "q": "¿Funciona con portátiles de invitados?",
+       "a": [
+        "Sí, para compartir pantalla."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Redes y wifi",
+       "h": "/infraestructura-it/redes-y-wifi/"
+      },
+      {
+       "t": "Videovigilancia",
+       "h": "/infraestructura-it/videovigilancia/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

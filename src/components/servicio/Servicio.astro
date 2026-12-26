@@ -48,10 +48,10 @@ const SERVICIO_POR_URL: [RegExp, string][] = [
   [/posicionamiento-seo/, 'Posicionamiento SEO'],
   [/campana|publicidad/, 'Google Ads y Meta Ads'],
   [/redes-sociales|audiovisual/, 'Vídeos y redes sociales'],
-  [/informaticos|ciberseguridad|threatdown/, 'Informática y ciberseguridad'],
+  [/informaticos|ciberseguridad|threatdown|servicios-it|infraestructura-it|backup-y-continuidad/, 'Informática y ciberseguridad'],
   [/inteligencia-artificial/, 'Inteligencia artificial'],
   [/digitalizacion/, 'Digitalización de empresas'],
-  [/proteccion-datos/, 'Protección de datos (DPO)'],
+  [/delegado-proteccion-datos/, 'Protección de datos (DPO)'],
   [/kit-digital|agente-digitalizador/, 'Kit Digital'],
 ];
 const servicio = SERVICIO_POR_URL.find(([r]) => r.test(p.u))?.[1] ?? '';

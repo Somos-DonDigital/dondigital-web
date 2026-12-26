@@ -1,0 +1,347 @@
+[
+ {
+  "area": "Servicios IT",
+  "u": "/servicios-it/",
+  "grupos": [
+   {
+    "g": "Mantenimiento y soporte",
+    "s": [
+     {
+      "n": "Mantenimiento informático",
+      "d": "Equipos, redes y usuarios al día",
+      "u": "/servicios-informaticos/"
+     },
+     {
+      "n": "Soporte técnico",
+      "d": "Remoto en el momento o presencial",
+      "u": "/servicios-it/soporte-tecnico-informatico/"
+     },
+     {
+      "n": "Mantenimiento preventivo",
+      "d": "Revisiones para que nada falle",
+      "u": "/servicios-it/mantenimiento-preventivo/"
+     },
+     {
+      "n": "Despliegues y puesta en marcha",
+      "d": "Equipos y sistemas nuevos sin parar",
+      "u": "/servicios-it/despliegues-y-puesta-en-marcha/"
+     }
+    ]
+   },
+   {
+    "g": "Atención al usuario",
+    "s": [
+     {
+      "n": "Service Desk y CAU",
+      "d": "Un punto único para las incidencias",
+      "u": "/servicios-it/service-desk/"
+     },
+     {
+      "n": "Soporte para franquicias",
+      "d": "El mismo soporte en cada tienda",
+      "u": "/servicios-it/soporte-informatico-para-franquicias/"
+     }
+    ]
+   },
+   {
+    "g": "Servicios gestionados",
+    "s": [
+     {
+      "n": "Gestión de sistemas",
+      "d": "Servidores y servicios cuidados",
+      "u": "/servicios-it/gestion-de-sistemas/"
+     },
+     {
+      "n": "Monitorización y alertas",
+      "d": "Avisos antes de que algo falle",
+      "u": "/servicios-it/monitorizacion-y-alertas/"
+     }
+    ]
+   },
+   {
+    "g": "Outsourcing IT",
+    "s": [
+     {
+      "n": "Outsourcing IT",
+      "d": "Tu departamento IT, externo",
+      "u": "/servicios-it/outsourcing-it/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "area": "Ciberseguridad",
+  "u": "/ciberseguridad-para-empresas/",
+  "grupos": [
+   {
+    "g": "Consultoría y concienciación",
+    "s": [
+     {
+      "n": "Auditoría de seguridad",
+      "d": "Dónde estás expuesto y qué mejorar",
+      "u": "/ciberseguridad-para-empresas/auditoria-de-seguridad-informatica/"
+     },
+     {
+      "n": "Gestión de vulnerabilidades",
+      "d": "Fallos detectados y corregidos",
+      "u": "/ciberseguridad-para-empresas/gestion-de-vulnerabilidades/"
+     },
+     {
+      "n": "Formación y concienciación",
+      "d": "Tu equipo, la primera defensa",
+      "u": "/ciberseguridad-para-empresas/formacion-y-concienciacion/"
+     }
+    ]
+   },
+   {
+    "g": "Protección de infraestructura y datos",
+    "s": [
+     {
+      "n": "Antivirus ThreatDown",
+      "d": "Protección de equipos, partner oficial",
+      "u": "/threatdown/"
+     },
+     {
+      "n": "Seguridad del correo",
+      "d": "Phishing y suplantaciones fuera",
+      "u": "/ciberseguridad-para-empresas/seguridad-del-correo/"
+     },
+     {
+      "n": "Protección frente al ransomware",
+      "d": "Prevenir, detectar y recuperar",
+      "u": "/ciberseguridad-para-empresas/proteccion-ransomware/"
+     },
+     {
+      "n": "Borrado seguro de datos",
+      "d": "Equipos retirados sin riesgo",
+      "u": "/ciberseguridad-para-empresas/borrado-seguro-de-datos/"
+     }
+    ]
+   },
+   {
+    "g": "Cumplimiento normativo",
+    "s": [
+     {
+      "n": "Delegado de Protección de Datos",
+      "d": "DPD certificado, desde 475 € al año",
+      "u": "/delegado-proteccion-datos/"
+     },
+     {
+      "n": "Consultoría RGPD",
+      "d": "Documentación y medidas al día",
+      "u": "/ciberseguridad-para-empresas/consultoria-rgpd/"
+     },
+     {
+      "n": "Esquema Nacional de Seguridad",
+      "d": "Adecuación al ENS",
+      "u": "/ciberseguridad-para-empresas/esquema-nacional-de-seguridad/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "area": "Infraestructura IT",
+  "u": "/infraestructura-it/",
+  "grupos": [
+   {
+    "g": "Servidores y cloud",
+    "s": [
+     {
+      "n": "Servidores para empresas",
+      "d": "Físicos o virtuales, bien dimensionados",
+      "u": "/infraestructura-it/servidores-para-empresas/"
+     },
+     {
+      "n": "Cloud y migración a la nube",
+      "d": "Trabaja desde cualquier sitio",
+      "u": "/infraestructura-it/cloud-y-migracion/"
+     },
+     {
+      "n": "NAS y almacenamiento",
+      "d": "Datos centralizados y protegidos",
+      "u": "/infraestructura-it/nas-y-almacenamiento/"
+     }
+    ]
+   },
+   {
+    "g": "Hardware y puesto de trabajo",
+    "s": [
+     {
+      "n": "Hardware para empresas",
+      "d": "PC, Mac, portátiles y SAI",
+      "u": "/infraestructura-it/hardware-para-empresas/"
+     },
+     {
+      "n": "Renting tecnológico",
+      "d": "Equipos por una cuota mensual",
+      "u": "/infraestructura-it/renting-tecnologico/"
+     },
+     {
+      "n": "Onboarding y offboarding IT",
+      "d": "Altas y bajas de empleados",
+      "u": "/infraestructura-it/onboarding-y-offboarding-it/"
+     }
+    ]
+   },
+   {
+    "g": "Redes y seguridad física",
+    "s": [
+     {
+      "n": "Redes y wifi",
+      "d": "Cableado, switches y wifi profesional",
+      "u": "/infraestructura-it/redes-y-wifi/"
+     },
+     {
+      "n": "Videovigilancia",
+      "d": "Cámaras IP para tu negocio",
+      "u": "/infraestructura-it/videovigilancia/"
+     },
+     {
+      "n": "Videoconferencia",
+      "d": "Salas de reuniones que funcionan",
+      "u": "/infraestructura-it/videoconferencia/"
+     }
+    ]
+   },
+   {
+    "g": "Microsoft 365",
+    "s": [
+     {
+      "n": "Microsoft 365 para empresas",
+      "d": "Migración, seguridad y gestión",
+      "u": "/infraestructura-it/microsoft-365-para-empresas/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "area": "Backup y continuidad",
+  "u": "/backup-y-continuidad/",
+  "grupos": [
+   {
+    "g": "Backup empresarial",
+    "s": [
+     {
+      "n": "Copias de seguridad",
+      "d": "En la nube e inmutables",
+      "u": "/backup-y-continuidad/copias-de-seguridad-para-empresas/"
+     },
+     {
+      "n": "Recuperación ante desastres",
+      "d": "Volver a trabajar en horas",
+      "u": "/backup-y-continuidad/recuperacion-ante-desastres/"
+     },
+     {
+      "n": "Plan de continuidad de negocio",
+      "d": "Qué hacer si algo para la empresa",
+      "u": "/backup-y-continuidad/plan-de-continuidad-de-negocio/"
+     }
+    ]
+   },
+   {
+    "g": "Recuperación de datos",
+    "s": [
+     {
+      "n": "Recuperación de datos",
+      "d": "Discos, NAS y archivos borrados",
+      "u": "/backup-y-continuidad/recuperacion-de-datos/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "area": "Web y marketing",
+  "u": "/marketing-digital/",
+  "grupos": [
+   {
+    "g": "Diseño y web",
+    "s": [
+     {
+      "n": "Diseño web",
+      "d": "Webs a medida que traen clientes",
+      "u": "/servicios/diseno-web/"
+     },
+     {
+      "n": "Diseño web WordPress",
+      "d": "Fáciles de gestionar por tu equipo",
+      "u": "/diseno-web-wordpress/"
+     },
+     {
+      "n": "Tiendas online",
+      "d": "Listas para vender desde el primer día",
+      "u": "/diseno-tienda-online/"
+     },
+     {
+      "n": "Ecommerce a medida",
+      "d": "Catálogos y procesos complejos",
+      "u": "/diseno-ecommerce/"
+     },
+     {
+      "n": "Mantenimiento web",
+      "d": "Actualizaciones, copias y seguridad",
+      "u": "/mantenimiento-web/"
+     },
+     {
+      "n": "Mantenimiento WordPress",
+      "d": "Plugins, rendimiento y soporte",
+      "u": "/mantenimiento-wordpress/"
+     }
+    ]
+   },
+   {
+    "g": "Marketing digital",
+    "s": [
+     {
+      "n": "Posicionamiento SEO",
+      "d": "Aparece en Google donde te buscan",
+      "u": "/posicionamiento-seo/"
+     },
+     {
+      "n": "Google Ads y Meta Ads",
+      "d": "Campañas medidas por resultados",
+      "u": "/gestion-de-campana/"
+     },
+     {
+      "n": "Redes sociales",
+      "d": "Grabamos, editamos y publicamos",
+      "u": "/gestion-de-redes-sociales/"
+     }
+    ]
+   },
+   {
+    "g": "Marca y vídeo",
+    "s": [
+     {
+      "n": "Branding y logotipo",
+      "d": "Una identidad de marca coherente",
+      "u": "/branding-e-identidad-de-marca/"
+     },
+     {
+      "n": "Producción audiovisual",
+      "d": "Vídeo corporativo, reels y foto",
+      "u": "/produccion-audiovisual/"
+     }
+    ]
+   },
+   {
+    "g": "IA y digitalización",
+    "s": [
+     {
+      "n": "Inteligencia artificial",
+      "d": "Automatiza tareas con IA",
+      "u": "/inteligencia-artificial-para-empresas/"
+     },
+     {
+      "n": "Digitalización de empresas",
+      "d": "Procesos, CRM y automatización",
+      "u": "/digitalizacion-de-empresas/"
+     }
+    ]
+   }
+  ]
+ }
+]

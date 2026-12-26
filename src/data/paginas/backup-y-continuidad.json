@@ -1,0 +1,161 @@
+{
+ "u": "/backup-y-continuidad/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Backup y continuidad de negocio para empresas | DonDigital",
+  "d": "Backup y continuidad para empresas: copias de seguridad en la nube e inmutables, recuperación ante desastres, plan de continuidad y recuperación de datos.",
+  "ogt": "Backup y continuidad de negocio para empresas | DonDigital",
+  "ogd": "Backup y continuidad para empresas: copias de seguridad en la nube e inmutables, recuperación ante desastres, plan de continuidad y recuperación de datos.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/backup-y-continuidad/#service\", \"name\": \"Backup y continuidad\", \"serviceType\": \"Backup y continuidad\", \"url\": \"https://dondigital.es/backup-y-continuidad/\", \"description\": \"Backup y continuidad para empresas: copias de seguridad en la nube e inmutables, recuperación ante desastres, plan de continuidad y recuperación de datos.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Backup y continuidad, <em>para volver a trabajar rápido.</em>",
+  "lead": "Copias que funcionan, pruebas de recuperación y un plan para seguir trabajando si falla un equipo, llega un ataque o hay un desastre.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#servicios"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Backup empresarial.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Copias de seguridad",
+       "d": "Copiamos equipos, servidores, NAS y Microsoft 365 fuera de la oficina, de forma inmutable, y probamos que se pueden recuperar.",
+       "href": "/backup-y-continuidad/copias-de-seguridad-para-empresas/"
+      },
+      {
+       "t": "Recuperación ante desastres",
+       "d": "Si se quema la oficina, roban el servidor o llega un ataque, tus sistemas pueden arrancar desde una copia preparada para eso.",
+       "href": "/backup-y-continuidad/recuperacion-ante-desastres/"
+      },
+      {
+       "t": "Plan de continuidad de negocio",
+       "d": "Identificamos lo que no puede pararse en tu empresa y preparamos alternativas y procedimientos para seguir trabajando ante un incidente.",
+       "href": "/backup-y-continuidad/plan-de-continuidad-de-negocio/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "",
+   "h2": "Recuperación de datos.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Recuperación de datos",
+       "d": "Discos que no arrancan, archivos borrados, NAS averiados o datos cifrados. Valoramos el caso y te decimos qué se puede recuperar.",
+       "href": "/backup-y-continuidad/recuperacion-de-datos/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos son críticos y cuánto tiempo podéis estar sin ellos."
+      },
+      {
+       "t": "Diseño de las copias",
+       "d": "Qué se copia, cada cuánto, dónde y cuánto tiempo se guarda."
+      },
+      {
+       "t": "Puesta en marcha",
+       "d": "Configuramos las copias y hacemos la primera restauración de prueba."
+      },
+      {
+       "t": "Vigilancia y pruebas",
+       "d": "Revisamos que las copias terminan bien y probamos a recuperar."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

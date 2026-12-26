@@ -1,0 +1,245 @@
+{
+ "u": "/infraestructura-it/onboarding-y-offboarding-it/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Onboarding y offboarding IT de empleados | DonDigital",
+  "d": "Onboarding y offboarding IT: equipo, cuentas y accesos listos el primer día, y retirada ordenada de accesos y datos cuando alguien se va.",
+  "ogt": "Onboarding y offboarding IT de empleados | DonDigital",
+  "ogd": "Onboarding y offboarding IT: equipo, cuentas y accesos listos el primer día, y retirada ordenada de accesos y datos cuando alguien se va.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/onboarding-y-offboarding-it/#service\", \"name\": \"Onboarding y offboarding IT\", \"serviceType\": \"Onboarding y offboarding IT\", \"url\": \"https://dondigital.es/infraestructura-it/onboarding-y-offboarding-it/\", \"description\": \"Onboarding y offboarding IT: equipo, cuentas y accesos listos el primer día, y retirada ordenada de accesos y datos cuando alguien se va.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/onboarding-y-offboarding-it/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Con cuánto tiempo hay que avisar?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Con unos días basta para preparar el equipo y las cuentas.\"}}, {\"@type\": \"Question\", \"name\": \"¿Enviáis equipos a casa?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, configurados y listos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué pasa con el correo de quien se va?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Se conserva y se redirige según nos digáis.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo hacéis aunque no tengamos mantenimiento?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, como servicio puntual.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Onboarding y offboarding IT, <em>altas y bajas sin olvidos.</em>",
+  "lead": "Cuando alguien entra, su equipo y sus cuentas están listos el primer día. Cuando se va, retiramos accesos y recuperamos el equipo y los datos.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Equipo preparado",
+       "d": "Portátil o PC con programas y seguridad.",
+       "ia": false
+      },
+      {
+       "t": "Cuentas y accesos",
+       "d": "Correo, carpetas y programas con los permisos justos.",
+       "ia": false
+      },
+      {
+       "t": "Pack de bienvenida",
+       "d": "Equipo, periféricos y una guía rápida.",
+       "ia": false
+      },
+      {
+       "t": "Bajas ordenadas",
+       "d": "Accesos retirados el mismo día.",
+       "ia": false
+      },
+      {
+       "t": "Datos y correo",
+       "d": "Se conservan y se pasan a quien corresponda.",
+       "ia": false
+      },
+      {
+       "t": "Equipo devuelto",
+       "d": "Revisado, borrado y listo para otra persona.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con rotación",
+       "d": "Altas y bajas frecuentes."
+      },
+      {
+       "t": "Teletrabajo",
+       "d": "Equipos enviados a casa."
+      },
+      {
+       "t": "Temporadas",
+       "d": "Refuerzos de verano o campaña."
+      },
+      {
+       "t": "Seguridad",
+       "d": "Antiguos empleados sin acceso."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre onboarding y offboarding IT.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Con cuánto tiempo hay que avisar?",
+       "a": [
+        "Con unos días basta para preparar el equipo y las cuentas."
+       ]
+      },
+      {
+       "q": "¿Enviáis equipos a casa?",
+       "a": [
+        "Sí, configurados y listos."
+       ]
+      },
+      {
+       "q": "¿Qué pasa con el correo de quien se va?",
+       "a": [
+        "Se conserva y se redirige según nos digáis."
+       ]
+      },
+      {
+       "q": "¿Lo hacéis aunque no tengamos mantenimiento?",
+       "a": [
+        "Sí, como servicio puntual."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Hardware para empresas",
+       "h": "/infraestructura-it/hardware-para-empresas/"
+      },
+      {
+       "t": "Renting tecnológico",
+       "h": "/infraestructura-it/renting-tecnologico/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

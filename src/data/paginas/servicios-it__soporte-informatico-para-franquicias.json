@@ -1,0 +1,241 @@
+{
+ "u": "/servicios-it/soporte-informatico-para-franquicias/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Soporte informático para franquicias y cadenas | DonDigital",
+  "d": "Soporte informático para franquicias y cadenas: TPV, red, equipos y usuarios de todas las tiendas con un único punto de contacto.",
+  "ogt": "Soporte informático para franquicias y cadenas | DonDigital",
+  "ogd": "Soporte informático para franquicias y cadenas: TPV, red, equipos y usuarios de todas las tiendas con un único punto de contacto.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/soporte-informatico-para-franquicias/#service\", \"name\": \"Soporte para franquicias\", \"serviceType\": \"Soporte para franquicias\", \"url\": \"https://dondigital.es/servicios-it/soporte-informatico-para-franquicias/\", \"description\": \"Soporte informático para franquicias y cadenas: TPV, red, equipos y usuarios de todas las tiendas con un único punto de contacto.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/servicios-it/soporte-informatico-para-franquicias/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Atendéis tiendas en toda España?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, en remoto. Para lo presencial lo valoramos según la zona.\"}}, {\"@type\": \"Question\", \"name\": \"¿Podéis preparar la apertura de un local?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí: red, equipos, TPV y pruebas antes de abrir.\"}}, {\"@type\": \"Question\", \"name\": \"¿La central puede ver las incidencias?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, por local, en el centro de soporte.\"}}, {\"@type\": \"Question\", \"name\": \"¿Trabajáis con nuestro TPV?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Trabajamos con los habituales; lo revisamos en la videollamada inicial.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Soporte informático para franquicias, <em>igual en cada tienda.</em>",
+  "lead": "TPV, red, impresoras y equipos de todos los locales con el mismo procedimiento, el mismo contacto y un inventario común.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "TPV y caja",
+       "d": "Puestos de venta, impresoras de tickets y datáfonos conectados.",
+       "ia": false
+      },
+      {
+       "t": "Red de cada local",
+       "d": "Router, wifi y conexión con la central.",
+       "ia": false
+      },
+      {
+       "t": "Aperturas",
+       "d": "Equipos y red listos para inaugurar una tienda nueva.",
+       "ia": false
+      },
+      {
+       "t": "Inventario común",
+       "d": "Qué equipos hay en cada local y su estado.",
+       "ia": false
+      },
+      {
+       "t": "Soporte remoto",
+       "d": "La mayoría de problemas se resuelven sin desplazarse.",
+       "ia": false
+      },
+      {
+       "t": "Procedimientos iguales",
+       "d": "Cada tienda funciona y se configura de la misma manera.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Franquicias",
+       "d": "La central controla y cada tienda está atendida."
+      },
+      {
+       "t": "Cadenas de tiendas",
+       "d": "Locales en varias ciudades."
+      },
+      {
+       "t": "Restauración",
+       "d": "Comanderas, TPV e impresoras de cocina."
+      },
+      {
+       "t": "Clínicas en red",
+       "d": "Varias consultas con el mismo sistema."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre soporte para franquicias.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Atendéis tiendas en toda España?",
+       "a": [
+        "Sí, en remoto. Para lo presencial lo valoramos según la zona."
+       ]
+      },
+      {
+       "q": "¿Podéis preparar la apertura de un local?",
+       "a": [
+        "Sí: red, equipos, TPV y pruebas antes de abrir."
+       ]
+      },
+      {
+       "q": "¿La central puede ver las incidencias?",
+       "a": [
+        "Sí, por local, en el centro de soporte."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con nuestro TPV?",
+       "a": [
+        "Trabajamos con los habituales; lo revisamos en la videollamada inicial."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Service Desk y CAU",
+       "h": "/servicios-it/service-desk/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

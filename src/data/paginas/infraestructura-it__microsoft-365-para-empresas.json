@@ -1,0 +1,261 @@
+{
+ "u": "/infraestructura-it/microsoft-365-para-empresas/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Microsoft 365 para empresas: migración y gestión | DonDigital",
+  "d": "Microsoft 365 para empresas: licencias, migración de correo y archivos, seguridad, copias y administración de Teams, OneDrive y SharePoint.",
+  "ogt": "Microsoft 365 para empresas: migración y gestión | DonDigital",
+  "ogd": "Microsoft 365 para empresas: licencias, migración de correo y archivos, seguridad, copias y administración de Teams, OneDrive y SharePoint.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/microsoft-365-para-empresas/#service\", \"name\": \"Microsoft 365 para empresas\", \"serviceType\": \"Microsoft 365 para empresas\", \"url\": \"https://dondigital.es/infraestructura-it/microsoft-365-para-empresas/\", \"description\": \"Microsoft 365 para empresas: licencias, migración de correo y archivos, seguridad, copias y administración de Teams, OneDrive y SharePoint.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/microsoft-365-para-empresas/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Microsoft hace copia de mis datos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Mantiene el servicio, pero no sustituye a una copia propia. Recomendamos copiar también Microsoft 365.\"}}, {\"@type\": \"Question\", \"name\": \"¿Podéis migrar desde Gmail u otro correo?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con todos los mensajes y carpetas.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué licencia necesito?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende de si necesitáis las aplicaciones de escritorio, el correo o la seguridad avanzada.\"}}, {\"@type\": \"Question\", \"name\": \"¿Configuráis Copilot?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, revisando antes los permisos para no exponer información.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Microsoft 365 para empresas, <em>bien configurado.</em>",
+  "lead": "Licencias, migración, seguridad y administración de Microsoft 365: correo, Teams, OneDrive y SharePoint funcionando y protegidos.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Licencias",
+       "d": "El plan adecuado para cada usuario.",
+       "ia": false
+      },
+      {
+       "t": "Migración",
+       "d": "Correo y archivos desde el proveedor actual.",
+       "ia": false
+      },
+      {
+       "t": "Seguridad",
+       "d": "Doble factor, acceso condicional y protección del correo.",
+       "ia": false
+      },
+      {
+       "t": "Teams y SharePoint",
+       "d": "Equipos, canales y archivos organizados.",
+       "ia": false
+      },
+      {
+       "t": "Copias de Microsoft 365",
+       "d": "Copias propias del correo y OneDrive.",
+       "ia": false
+      },
+      {
+       "t": "Administración",
+       "d": "Altas, bajas y soporte a usuarios.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas que llegan de otro correo",
+       "d": "Migración sin perder mensajes."
+      },
+      {
+       "t": "Teletrabajo",
+       "d": "Archivos y reuniones desde cualquier sitio."
+      },
+      {
+       "t": "Empresas que ya lo tienen",
+       "d": "Sacarle partido y protegerlo."
+      },
+      {
+       "t": "Copilot",
+       "d": "Prepararlo con permisos bien puestos."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre microsoft 365 para empresas.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Microsoft hace copia de mis datos?",
+       "a": [
+        "Mantiene el servicio, pero no sustituye a una copia propia. Recomendamos copiar también Microsoft 365."
+       ]
+      },
+      {
+       "q": "¿Podéis migrar desde Gmail u otro correo?",
+       "a": [
+        "Sí, con todos los mensajes y carpetas."
+       ]
+      },
+      {
+       "q": "¿Qué licencia necesito?",
+       "a": [
+        "Depende de si necesitáis las aplicaciones de escritorio, el correo o la seguridad avanzada."
+       ]
+      },
+      {
+       "q": "¿Configuráis Copilot?",
+       "a": [
+        "Sí, revisando antes los permisos para no exponer información."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Servidores para empresas",
+       "h": "/infraestructura-it/servidores-para-empresas/"
+      },
+      {
+       "t": "Cloud y migración a la nube",
+       "h": "/infraestructura-it/cloud-y-migracion/"
+      },
+      {
+       "t": "NAS y almacenamiento",
+       "h": "/infraestructura-it/nas-y-almacenamiento/"
+      },
+      {
+       "t": "Hardware para empresas",
+       "h": "/infraestructura-it/hardware-para-empresas/"
+      },
+      {
+       "t": "Renting tecnológico",
+       "h": "/infraestructura-it/renting-tecnologico/"
+      },
+      {
+       "t": "Onboarding y offboarding IT",
+       "h": "/infraestructura-it/onboarding-y-offboarding-it/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

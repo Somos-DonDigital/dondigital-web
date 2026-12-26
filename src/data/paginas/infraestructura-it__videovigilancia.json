@@ -1,0 +1,245 @@
+{
+ "u": "/infraestructura-it/videovigilancia/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Videovigilancia y cámaras IP para empresas | DonDigital",
+  "d": "Videovigilancia para empresas: instalación de cámaras IP, grabador, acceso desde el móvil y cumplimiento del RGPD.",
+  "ogt": "Videovigilancia y cámaras IP para empresas | DonDigital",
+  "ogd": "Videovigilancia para empresas: instalación de cámaras IP, grabador, acceso desde el móvil y cumplimiento del RGPD.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/videovigilancia/#service\", \"name\": \"Videovigilancia\", \"serviceType\": \"Videovigilancia\", \"url\": \"https://dondigital.es/infraestructura-it/videovigilancia/\", \"description\": \"Videovigilancia para empresas: instalación de cámaras IP, grabador, acceso desde el móvil y cumplimiento del RGPD.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/videovigilancia/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Cuánto tiempo se guardan las grabaciones?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Como norma general, un máximo de un mes según la protección de datos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Puedo grabar a los trabajadores?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Con límites y avisos. Te ayudamos a hacerlo de forma correcta.\"}}, {\"@type\": \"Question\", \"name\": \"¿Se ve desde el móvil?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con una aplicación segura.\"}}, {\"@type\": \"Question\", \"name\": \"¿Necesito cartel?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, el cartel informativo es obligatorio.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Videovigilancia para empresas, <em>y desde el móvil.</em>",
+  "lead": "Instalamos cámaras IP y grabador para tu negocio, con acceso desde el móvil y los carteles y avisos que exige la protección de datos.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Estudio de la instalación",
+       "d": "Qué zonas cubrir y con qué cámaras.",
+       "ia": false
+      },
+      {
+       "t": "Cámaras IP",
+       "d": "Interior y exterior, con visión nocturna.",
+       "ia": false
+      },
+      {
+       "t": "Grabador",
+       "d": "Grabación continua o por movimiento.",
+       "ia": false
+      },
+      {
+       "t": "Acceso desde el móvil",
+       "d": "Ver las cámaras desde cualquier sitio.",
+       "ia": false
+      },
+      {
+       "t": "Red separada",
+       "d": "Cámaras aisladas del resto de equipos.",
+       "ia": false
+      },
+      {
+       "t": "Protección de datos",
+       "d": "Carteles, plazos de grabación y registro de actividades.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Comercios",
+       "d": "Caja, almacén y entrada."
+      },
+      {
+       "t": "Naves y talleres",
+       "d": "Exterior y accesos."
+      },
+      {
+       "t": "Oficinas",
+       "d": "Recepción y zonas comunes."
+      },
+      {
+       "t": "Hostelería",
+       "d": "Sala, cocina y terraza."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre videovigilancia.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cuánto tiempo se guardan las grabaciones?",
+       "a": [
+        "Como norma general, un máximo de un mes según la protección de datos."
+       ]
+      },
+      {
+       "q": "¿Puedo grabar a los trabajadores?",
+       "a": [
+        "Con límites y avisos. Te ayudamos a hacerlo de forma correcta."
+       ]
+      },
+      {
+       "q": "¿Se ve desde el móvil?",
+       "a": [
+        "Sí, con una aplicación segura."
+       ]
+      },
+      {
+       "q": "¿Necesito cartel?",
+       "a": [
+        "Sí, el cartel informativo es obligatorio."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Redes y wifi",
+       "h": "/infraestructura-it/redes-y-wifi/"
+      },
+      {
+       "t": "Videoconferencia",
+       "h": "/infraestructura-it/videoconferencia/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ }
+}

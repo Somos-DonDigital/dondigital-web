@@ -13,8 +13,6 @@ export const DESTACADOS = [
   { t: 'Grabamos un día. Publicamos tres meses.', d: 'Grabamos en tu negocio, editamos y publicamos por ti.', b: 'Ver servicio', u: '/gestion-de-redes-sociales/' },
   { t: '¿Tu web no aparece en Google?', d: 'Vemos dónde estás y qué te falta para subir.', b: 'Ver servicio', u: '/posicionamiento-seo/' },
   { t: 'Tu web, siempre al día.', d: 'Actualizaciones, copias de seguridad y soporte cada mes.', b: 'Ver planes', u: '/mantenimiento-web/' },
-  { t: 'Que la informática no frene a tu equipo.', d: 'Soporte y mantenimiento de equipos, redes y usuarios.', b: 'Ver servicio', u: '/servicios-informaticos/' },
-  { t: '¿Tu empresa cumple el RGPD?', d: 'Delegado de Protección de Datos externo para tu empresa.', b: 'Ver servicio', u: '/delegado-proteccion-datos/' },
 ];
 
 /** Dónde trabajamos (franja inferior del megamenú y desplegable de Agencia) */
@@ -46,24 +44,14 @@ export const DESPLEGABLES = [
     ],
   },
   {
-    t: 'Kit Digital',
-    items: [
-      { n: 'Kit Digital 2026', d: 'Qué cubre la ayuda y cómo solicitarla', u: '/kit-digital/' },
-      { n: 'Agente digitalizador', d: 'Gestionamos tu Kit Digital de principio a fin', u: '/agente-digitalizador/' },
-    ],
-  },
-  {
     t: 'Agencia', zonas: true,
     items: [
       { n: 'Agencia de marketing digital', d: 'Qué hacemos y cómo trabajamos', u: '/marketing-digital/' },
       { n: 'Contacto', d: 'Formulario, teléfono y WhatsApp', u: '/contacto/' },
       { n: 'Soporte remoto', d: 'Área de clientes y asistencia', u: 'https://soporte.dondigital.es/' },
-    ],
-  },
-  {
-    t: 'Herramientas',
-    items: [
-      { n: '¿Cuál es mi IP?', d: 'Consulta tu IP pública, IPv4 e IPv6, al instante', u: 'https://ver-cual-es-mi-ip.com/' },
+      { n: 'Kit Digital 2026', d: 'Qué cubre la ayuda y cómo solicitarla', u: '/kit-digital/' },
+      { n: 'Agente digitalizador', d: 'Gestionamos tu Kit Digital de principio a fin', u: '/agente-digitalizador/' },
+      { n: '¿Cuál es mi IP?', d: 'Consulta tu IP pública al instante', u: 'https://ver-cual-es-mi-ip.com/' },
     ],
   },
 ];
