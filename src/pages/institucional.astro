@@ -30,10 +30,10 @@ const r = (n: string) => `${B}img/inst/${n}.webp`;
 
 
 const metodo = [
-  ['Nos conocemos', 'Una videollamada de 15 minutos para entender tu empresa y lo que quieres conseguir.'],
-  ['Te presentamos el plan', 'En directo, con prioridades, plazos y presupuesto cerrado.'],
-  ['Lo ponemos en marcha', 'Nuestro equipo se encarga de todo, sin terceros, de principio a fin.'],
-  ['Seguimos a tu lado', 'Soporte, mantenimiento y revisiones periódicas.'],
+  ['Evaluamos', 'Una videollamada de 15 minutos y una revisión de lo que tenéis: equipos, web, seguridad y objetivos.', '006-evaluacion-diagnostico-it', 'Técnica de DonDigital explicando una evaluación a un cliente'],
+  ['Diseñamos el plan', 'Te lo presentamos en directo, con prioridades, plazos y presupuesto.', '007-proteccion-datos-diseno', 'Técnicos de DonDigital preparando el plan de trabajo'],
+  ['Lo ponemos en marcha', 'Nuestro equipo se encarga de todo, sin terceros, sin parar tu día a día.', '008-despliegue-cloud-sistemas', 'Técnicos de DonDigital poniendo en marcha un proyecto'],
+  ['Seguimos a tu lado', 'Soporte, mantenimiento, informes y revisiones periódicas.', '009-operacion-diaria-soporte-it', 'Técnica de DonDigital dando soporte a un cliente'],
 ];
 
 /** Caso destacado: Puerto Deportivo de Benalmádena (fotos del reportaje de DonDigital en public/img/proyectos/puerto-benalmadena) */
@@ -56,6 +56,8 @@ const PROBLEMAS = [
   { t: 'Renovar equipos o redes', d: 'Planificamos equipos, redes y puestos sin compras improvisadas.', s: ['Hardware', 'Redes', 'Renting'], ir: 'Renovar equipos', u: '/infraestructura-it/hardware-y-puesto-de-trabajo/', img: '013-renovacion-renting-tecnologico', alt: 'Técnicos de DonDigital preparando portátiles nuevos' },
   { t: 'No sé qué necesito', d: 'Clasificamos el problema y te decimos por dónde empezar.', s: ['Evaluación IT', 'Revisión del entorno', 'Propuesta'], ir: 'Pedir orientación', u: '/contacto/', img: '006-evaluacion-diagnostico-it', alt: 'Técnica de DonDigital explicando una evaluación a un cliente' },
 ];
+/** Foto de cada caja de servicio: «svc:» del lote de fotos de DonDigital, «trab:» de los trabajos */
+const fotoCaja = (f: string) => (f.startsWith('svc:') ? `${B}img/servicios/${f.slice(4)}-800.webp` : `${B}img/proyectos/trabajos/${f.slice(5)}-1200.webp`);
 const trabajo = (n: string, w = 2400) => `${B}img/proyectos/trabajos/${n}-${w}.webp`;
 const trabajoSet = (n: string) => `${trabajo(n, 1200)} 1200w, ${trabajo(n, 2400)} 2400w`;
 
@@ -85,21 +87,21 @@ const marcas = [
 
 /** PROBLEMA: situaciones que nos cuentan los clientes */
 const dolores = [
-  { a: 'Soporte informático', h: '/servicios-informaticos/', q: '¿Ordenadores que fallan y nadie responde?', d: 'Soporte remoto en el momento, mantenimiento preventivo y copias de seguridad.',
-    s: [['Soporte remoto', '/servicios-informaticos/'], ['Mantenimiento preventivo', '/servicios-informaticos/'], ['Copias de seguridad', '/servicios-informaticos/'], ['Servidores, NAS y redes', '/servicios-informaticos/']] },
-  { a: 'Ciberseguridad y protección de datos', h: '/ciberseguridad-para-empresas/', q: '¿Miedo a un ataque o a una sanción?', d: 'Protegemos equipos, correo y web, y cumples el RGPD con un DPD certificado.',
+  { a: 'Servicios IT e infraestructura', h: '/servicios-it/', img: 'svc:014-servicios-it-mantenimiento', alt: 'Técnico de DonDigital reparando un ordenador', q: '¿Ordenadores que fallan y nadie responde?', d: 'Soporte y mantenimiento, servidores, redes, Microsoft 365 y copias de seguridad.',
+    s: [['Mantenimiento y soporte', '/servicios-it/mantenimiento-y-soporte/'], ['Infraestructura IT', '/infraestructura-it/'], ['Backup y continuidad', '/backup-y-continuidad/'], ['Outsourcing IT', '/servicios-it/outsourcing-it/']] },
+  { a: 'Ciberseguridad y protección de datos', h: '/ciberseguridad-para-empresas/', img: 'svc:004-ciberseguridad-gestionada', alt: 'Técnicos de DonDigital vigilando la seguridad en pantallas', q: '¿Miedo a un ataque o a una sanción?', d: 'Protegemos equipos, correo y web, y cumples el RGPD con un DPD certificado.',
     s: [['Antivirus ThreatDown', '/threatdown/'], ['Seguridad web', '/ciberseguridad-para-empresas/'], ['Delegado de Protección de Datos', '/delegado-proteccion-datos/']] },
-  { a: 'Diseño web y tiendas online', h: '/servicios/diseno-web/', q: '¿Una web que no trae clientes?', d: 'Webs y tiendas online a medida, rápidas y pensadas para vender.',
+  { a: 'Diseño web y tiendas online', h: '/servicios/diseno-web/', img: 'trab:greennap-tienda', alt: 'Tienda online de Greennap hecha por DonDigital', q: '¿Una web que no trae clientes?', d: 'Webs y tiendas online a medida, rápidas y pensadas para vender.',
     s: [['Páginas web', '/servicios/diseno-web/'], ['Tienda online', '/diseno-tienda-online/'], ['Web en WordPress', '/diseno-web-wordpress/'], ['Mantenimiento web', '/mantenimiento-web/']] },
-  { a: 'Posicionamiento SEO', h: '/posicionamiento-seo/', q: '¿Nadie te encuentra en Google?', d: 'SEO, SEO local en Google Maps y presencia en las respuestas de la IA.', r: 'Rentmacon, 1.ª posición en Google para «alquiler de maquinaria Estepona».',
+  { a: 'Posicionamiento SEO', h: '/posicionamiento-seo/', img: 'trab:antimalwares-web', alt: 'Web de Antimalwares hecha por DonDigital', q: '¿Nadie te encuentra en Google?', d: 'SEO, SEO local en Google Maps y presencia en las respuestas de la IA.', r: 'Rentmacon, 1.ª posición en Google para «alquiler de maquinaria Estepona».',
     s: [['SEO para empresas', '/posicionamiento-seo/'], ['SEO local y Google Maps', '/posicionamiento-seo/']] },
-  { a: 'Publicidad y redes sociales', h: '/marketing-digital/', q: '¿Inviertes en anuncios y no llegan clientes?', d: 'Campañas en Google Ads y Meta Ads y gestión de redes sociales con contenido que vende.',
+  { a: 'Publicidad y redes sociales', h: '/marketing-digital/', img: 'trab:greennap-valla', alt: 'Valla publicitaria de Greennap diseñada por DonDigital', q: '¿Inviertes en anuncios y no llegan clientes?', d: 'Campañas en Google Ads y Meta Ads y gestión de redes sociales con contenido que vende.',
     s: [['Google Ads y Meta Ads', '/gestion-de-campana/'], ['Gestión de redes sociales', '/gestion-de-redes-sociales/'], ['Marketing digital', '/marketing-digital/']] },
-  { a: 'Inteligencia artificial', h: '/inteligencia-artificial-para-empresas/', q: '¿La IA, sin saber por dónde empezar?', d: 'Asistentes, automatizaciones y formación a medida, con tus datos protegidos.',
+  { a: 'Inteligencia artificial', h: '/inteligencia-artificial-para-empresas/', img: 'svc:012-tecnologia-empresas-espana', alt: 'Técnico de DonDigital presentando una solución en una tableta', q: '¿La IA, sin saber por dónde empezar?', d: 'Asistentes, automatizaciones y formación a medida, con tus datos protegidos.',
     s: [['IA para empresas', '/inteligencia-artificial-para-empresas/'], ['Digitalización', '/digitalizacion-de-empresas/']] },
-  { a: 'Branding e identidad', h: '/branding-e-identidad-de-marca/', q: '¿Una imagen que no está a tu altura?', d: 'Logotipo, identidad visual y todas las piezas para que tu marca se vea profesional.',
+  { a: 'Branding e identidad', h: '/branding-e-identidad-de-marca/', img: 'trab:dialectia-mano', alt: 'Identidad de Dialectia creada por DonDigital', q: '¿Una imagen que no está a tu altura?', d: 'Logotipo, identidad visual y todas las piezas para que tu marca se vea profesional.',
     s: [['Logotipo', '/branding-e-identidad-de-marca/'], ['Identidad visual', '/branding-e-identidad-de-marca/']] },
-  { a: 'Vídeo y fotografía', h: '/produccion-audiovisual/', q: '¿Tus redes no enganchan?', d: 'Vídeo corporativo, vídeos para redes sociales y fotografía, grabados por nuestro equipo.',
+  { a: 'Vídeo y fotografía', h: '/produccion-audiovisual/', img: 'trab:obimasa', alt: 'Fotografía para Obimasa hecha por DonDigital', q: '¿Tus redes no enganchan?', d: 'Vídeo corporativo, vídeos para redes sociales y fotografía, grabados por nuestro equipo.',
     s: [['Vídeo corporativo', '/produccion-audiovisual/'], ['Vídeos para redes sociales', '/produccion-audiovisual/']] },
 ];
 
@@ -226,6 +228,7 @@ const logos = [
         {dolores.map((x, n) => (
           <li data-r>
             <article class="inst-sit__caja" aria-label={`${n + 1} de ${dolores.length}`}>
+              {x.img && <img class="inst-sit__foto" src={fotoCaja(x.img)} width="800" height="500" alt={x.alt} loading="lazy" decoding="async" />}
               <h3><a class="card-link" href={u(x.h)}><span aria-hidden="true">/</span>{x.a}</a></h3>
               <div>
                 <p class="inst-sit__q">{x.q}</p>
@@ -253,14 +256,22 @@ const logos = [
       Siempre «desde 475 € al año»; nunca «precio cerrado». */}
   {/* SOPORTE IT (como la portada de microsyscom.com): «Empieza por el problema» con tarjetas con foto que llevan a cada área */}
   <section class="inst-it" id="soporte-it" aria-labelledby="t-it">
-    <div class="wrap">
-      <div class="inst-cab" data-r>
-        <h2 id="t-it" class="inst-h2">También somos tu departamento de informática.</h2>
-        <p>Una empresa no contrata tecnología por tenerla: la contrata para no pararse, proteger sus datos, atender a su equipo y controlar costes. Empieza por el problema que quieres resolver.</p>
+    <div class="wrap inst-it__rejilla">
+      <div class="inst-it__txt" data-r>
+        <h2 id="t-it" class="inst-h2">Empieza por el problema que quieres resolver.</h2>
+        <p>Una empresa no contrata tecnología por tenerla: la contrata para no pararse, proteger sus datos, atender a su equipo y controlar costes.</p>
+        <div class="inst-acciones">
+          <button class="btn btn--azul" type="button" data-accion="presupuesto" data-servicio="Informática y ciberseguridad">Solicitar evaluación IT</button>
+          <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
+        </div>
+        <div class="inst-it__flechas">
+          <button type="button" data-prob="-1" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" /></svg></button>
+          <button type="button" data-prob="1" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></button>
+        </div>
       </div>
-      <ul class="inst-prob">
+      <ul class="inst-prob" data-prob-pista aria-label="Problemas que resolvemos">
         {PROBLEMAS.map((x) => (
-          <li class="inst-prob__caja" data-r>
+          <li class="inst-prob__caja">
             <img src={`${B}img/servicios/${x.img}-800.webp`} width="800" height="450" alt={x.alt} loading="lazy" decoding="async" />
             <div class="inst-prob__txt">
               <h3><a class="card-link" href={u(x.u)}>{x.t}</a></h3>
@@ -271,10 +282,6 @@ const logos = [
           </li>
         ))}
       </ul>
-      <div class="inst-acciones inst-it__cta" data-r>
-        <button class="btn btn--azul" type="button" data-accion="presupuesto" data-servicio="Informática y ciberseguridad">Solicitar evaluación IT</button>
-        <span>o llámanos al <a href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a></span>
-      </div>
     </div>
   </section>
 
@@ -379,7 +386,7 @@ const logos = [
         <h2 id="t-metodo" class="inst-h2">Así empezamos a trabajar juntos.</h2>
         <p>Sin letra pequeña: sabes en todo momento qué se hace, quién lo hace y cuándo.</p>
       </div>
-      <ol data-carrusel aria-label="Pasos">{metodo.map(([t, d]) => <li data-r><h3>{t}</h3><p>{d}</p></li>)}</ol>
+      <ol data-carrusel aria-label="Pasos">{metodo.map(([t, d, f, alt]) => <li data-r><img class="inst-metodo__foto" src={`${B}img/servicios/${f}-800.webp`} width="800" height="450" alt={alt} loading="lazy" decoding="async" /><h3>{t}</h3><p>{d}</p></li>)}</ol>
       <p class="inst-desliza" aria-hidden="true">Desliza para ver más<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></p>
       <div class="inst-acciones inst-metodo__cta">
         <button class="btn btn--azul" type="button" data-accion="reunion">Agendar la primera reunión</button>
@@ -495,6 +502,13 @@ const logos = [
     });
   }
 
+  // «Empieza por el problema»: flechas que mueven el carrusel una tarjeta
+  const pista = document.querySelector<HTMLElement>('[data-prob-pista]');
+  document.querySelectorAll<HTMLButtonElement>('[data-prob]').forEach((b) => b.addEventListener('click', () => {
+    const c = pista?.querySelector('li'); if (!pista || !c) return;
+    pista.scrollBy({ left: Number(b.dataset.prob) * (c.getBoundingClientRect().width + 16), behavior: quieto ? 'auto' : 'smooth' });
+  }));
+
   // WhatsApp flotante: visible cuando el hero ya no se ve
   const wa = document.querySelector<HTMLElement>('[data-wa]');
   const heroSec = document.querySelector('.inst-hero');
@@ -523,7 +537,7 @@ const logos = [
   /* HERO: frase grande arriba y el vídeo debajo, que se abre de borde a borde al hacer scroll.
      --p (0 → 1) lo pone el script; el recorte lateral empieza en el margen de la página (--lado). */
   .inst-hero { padding-top: clamp(128px, 11vw, 176px); }
-  .inst-hero__frase { max-width: 38ch; font-size: clamp(2rem, 1.1rem + 3.2vw, 4.75rem); font-weight: 400; line-height: 1.08; letter-spacing: -0.035em; color: var(--color-tinta); text-wrap: pretty; }
+  .inst-hero__frase { max-width: 38ch; font-size: clamp(2rem, 1.1rem + 3.2vw, 4.75rem); font-weight: 400; line-height: 1.08; letter-spacing: -0.035em; color: var(--color-tinta); text-wrap: pretty; text-wrap: balance; }
   .inst-hero__frase b { font-weight: 600; }
   .inst-hero__media { will-change: clip-path; --p: 0; --q: calc(1 - var(--p)); position: relative; margin-top: clamp(36px, 3.6vw, 60px); height: clamp(460px, 88svh, 940px); overflow: hidden; background: #0b1c3a; clip-path: inset(0 calc(var(--q) * var(--lado)) 0 calc(var(--q) * var(--lado))); }
   .inst-hero__media video, .inst-hero__panel > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1.12 - 0.12 * var(--p))); will-change: transform; }
@@ -597,9 +611,11 @@ const logos = [
   /* MÉTODO: gris a sangre, números grandes unidos por una línea */
   .inst-metodo { padding-block: var(--sp); }
   .inst-metodo ol { counter-reset: paso; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(24px, 3vw, 48px); margin-top: var(--sp-t); }
-  .inst-metodo li { counter-increment: paso; position: relative; padding-top: clamp(88px, 7.4vw, 124px); }
-  .inst-metodo li::before { content: counter(paso, decimal-leading-zero) '.'; position: absolute; top: 0; left: 0; font-size: clamp(3.5rem, 3.0211rem + 2.043vw, 5.25rem); line-height: 1; font-weight: 700; color: var(--color-azul); letter-spacing: -0.04em; }
-  .inst-metodo li::after { content: ''; position: absolute; top: clamp(66px, 5.6vw, 96px); left: 0; right: 0; height: 1px; background: var(--color-azul); opacity: 0.5; }
+  .inst-metodo li { counter-increment: paso; position: relative; display: flex; flex-direction: column; }
+  .inst-metodo__foto { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 20px; }
+  .inst-metodo li::before { content: counter(paso, decimal-leading-zero) '.'; order: 1; padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px solid rgb(55 113 203 / 0.5); font-size: clamp(2rem, 1.7rem + 1.2vw, 3rem); line-height: 1; font-weight: 700; color: var(--color-azul); letter-spacing: -0.04em; }
+  .inst-metodo li > h3, .inst-metodo li > p { order: 2; }
+  .inst-metodo__foto { order: 0; }
   .inst-metodo h3 { font-size: var(--t-h3); font-weight: 500; letter-spacing: -0.01em; }
   .inst-metodo li p { margin-top: 10px; font-size: var(--t-sm); line-height: 1.6; color: var(--color-tinta-2); max-width: 34ch; }
   .inst-metodo__cta { margin-top: var(--sp-t); }
@@ -675,7 +691,8 @@ const logos = [
   /* Servicios: ocho tarjetas, 4 × 2 en escritorio. Toda la tarjeta lleva al servicio (enlace del título estirado); los enlaces internos quedan por encima */
   .inst-sit { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(10px, 1vw, 16px); margin-top: var(--sp-t); }
   .inst-sit > li { display: flex; }
-  .inst-sit__caja { position: relative; display: flex; flex-direction: column; width: 100%; padding: clamp(22px, 2vw, 34px); background: #fff; transition: translate 0.35s cubic-bezier(.2, .7, .2, 1), box-shadow 0.35s; }
+  .inst-sit__foto { width: calc(100% + 2 * var(--pad-caja, clamp(20px, 1.8vw, 28px))); max-width: none; aspect-ratio: 16 / 10; object-fit: cover; margin: calc(-1 * var(--pad-caja, clamp(20px, 1.8vw, 28px))) calc(-1 * var(--pad-caja, clamp(20px, 1.8vw, 28px))) 18px; }
+  .inst-sit__caja { --pad-caja: clamp(22px, 2vw, 34px); position: relative; display: flex; flex-direction: column; width: 100%; padding: var(--pad-caja); overflow: hidden; background: #fff; transition: translate 0.35s cubic-bezier(.2, .7, .2, 1), box-shadow 0.35s; }
   .inst-sit__caja:has(a.card-link:hover) { translate: 0 -3px; box-shadow: 0 22px 44px -28px rgb(15 27 45 / 0.28); }
   .inst-sit__caja:has(a.card-link:focus-visible) { outline: 2px solid var(--color-azul); outline-offset: 3px; }
   .inst-sit__caja a.card-link:focus-visible { outline: none; }
@@ -820,9 +837,8 @@ const logos = [
     .inst-sit > li, .inst-porque__lista > li, .inst-metodo ol > li { flex: 0 0 84%; scroll-snap-align: start; }
     .inst-sit__caja:has(a.card-link:hover) { translate: none; box-shadow: none; }
     .inst-porque__lista > li { padding: 24px; background: #fff; }
-    .inst-metodo ol > li { padding: 24px; padding-top: 112px; background: #fff; }
-    .inst-metodo li::before { top: 24px; left: 24px; }
-    .inst-metodo li::after { top: 92px; left: 24px; right: 24px; }
+    .inst-metodo ol > li { padding: 0 0 24px; background: #fff; }
+    .inst-metodo ol > li > :not(img) { margin-inline: 20px; }
     .inst-metodo ol { row-gap: 0; }
     .inst-desliza { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-size: 14px; color: var(--color-tinta-2); }
     .inst-desliza svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; }
@@ -964,10 +980,18 @@ const logos = [
   :global(body:has(.inst)) { background: var(--color-gris); }
   .inst { background: transparent; position: relative; z-index: 1; }
   :global(canvas.nieve-fija) { position: fixed; inset: 0; z-index: 0; width: 100vw; height: 100vh; pointer-events: none; }
-  /* SOPORTE IT: «Empieza por el problema» */
-  .inst-it { padding-block: var(--sp); }
-  .inst-prob { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: var(--sp-t); }
-  .inst-prob__caja { position: relative; display: flex; flex-direction: column; background: #fff; overflow: hidden; }
+  /* SOPORTE IT: «Empieza por el problema» — texto a la izquierda y tarjetas con foto en carrusel a la derecha */
+  .inst-it { padding-block: var(--sp); overflow: hidden; }
+  .inst-it__rejilla { display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr); gap: clamp(32px, 5vw, 96px); align-items: center; }
+  .inst-it__txt > p { margin-top: 20px; max-width: 44ch; font-size: var(--t-lead); line-height: 1.6; color: var(--color-tinta-2); }
+  .inst-it__txt .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: var(--color-tinta-2); }
+  .inst-it__flechas { display: flex; gap: 10px; margin-top: clamp(24px, 2.4vw, 40px); }
+  .inst-it__flechas button { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgb(55 113 203 / 0.4); background: #fff; color: var(--color-azul); cursor: pointer; transition: background-color 0.2s, color 0.2s; }
+  .inst-it__flechas button:hover { background: var(--color-azul); color: #fff; }
+  .inst-it__flechas svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; }
+  .inst-prob { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; margin-right: calc(-1 * var(--lado)); padding-right: var(--lado); }
+  .inst-prob::-webkit-scrollbar { display: none; }
+  .inst-prob__caja { position: relative; flex: 0 0 clamp(260px, 26vw, 380px); display: flex; flex-direction: column; background: #fff; overflow: hidden; scroll-snap-align: start; }
   .inst-prob__caja img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: scale 0.8s cubic-bezier(.2,.7,.2,1); }
   .inst-prob__caja:hover img { scale: 1.04; }
   .inst-prob__txt { display: flex; flex: 1; flex-direction: column; gap: 10px; padding: clamp(18px, 1.6vw, 24px); }
@@ -979,8 +1003,10 @@ const logos = [
   .inst-prob__ir { margin-top: auto; padding-top: 8px; display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 600; color: var(--color-azul); }
   .inst-prob__ir svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; transition: translate 0.25s; }
   .inst-prob__caja:hover .inst-prob__ir svg { translate: 4px 0; }
-  .inst-prob__caja:focus-within { outline: 2px solid var(--color-azul); outline-offset: 2px; }
-  .inst-it__cta { margin-top: var(--sp-t); color: var(--color-tinta-2); }
-  @media (max-width: 1279px) { .inst-prob { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 640px) { .inst-prob { grid-template-columns: 1fr; } }
+  .inst-prob__caja:focus-within { outline: 2px solid var(--color-azul); outline-offset: -2px; }
+  @media (max-width: 1023px) {
+    .inst-it__rejilla { grid-template-columns: 1fr; }
+    .inst-prob { margin-inline: calc(-1 * var(--margen)); padding-inline: var(--margen); scroll-padding-inline: var(--margen); }
+    .inst-prob__caja { flex-basis: min(84%, 380px); }
+  }
 </style>
