@@ -55,19 +55,19 @@ const enlace = 'underline-offset-4 hover:underline';
     </nav>
 
     {/* 3. Contacto, redes y legales */}
-    <div class={`grid grid-cols-3 gap-8 pt-6 max-md:grid-cols-1 max-md:gap-6 ${linea}`}>
-      <div>
+    <div class={`grid grid-cols-6 gap-x-[clamp(20px,2.4vw,40px)] gap-y-6 pt-6 max-xl:grid-cols-3 max-md:grid-cols-1 ${linea}`}>
+      <div class="col-span-2 max-xl:col-span-1">
         <p class="text-[13px]">©{anio} Desarrollado por DonDigital</p>
         <dl class="mt-4 grid grid-cols-[36px_1fr] gap-y-1">
           <dt>T:</dt><dd><a class={enlace} href={`tel:${EMPRESA.telefono}`}>{EMPRESA.telefonoVisible}</a> · <a class="underline underline-offset-4" href={EMPRESA.whatsapp} target="_blank" rel="noopener">WhatsApp</a></dd>
           <dt>M:</dt><dd><a class={enlace} href={`mailto:${EMPRESA.email}`}>{EMPRESA.email}</a></dd>
         </dl>
       </div>
-      <div class="grid content-start gap-4">
+      <div class="col-span-2 grid content-start gap-4 max-xl:col-span-1">
         <p>{redes.map(([n, u], i) => <>{i > 0 && ', '}<a class="underline underline-offset-4" href={u} target="_blank" rel="noopener">{n}</a></>)}</p>
         <a class={enlace} href={`${B}politica-de-privacidad-y-aviso-legal/`}>Política de privacidad y aviso legal</a>
       </div>
-      <div class="grid content-start justify-items-end gap-1.5 max-md:justify-items-start">
+      <div class="col-span-2 grid content-start justify-items-start gap-1.5 max-xl:col-span-1">
         <a class={enlace} href={`${B}politica-de-privacidad-y-aviso-legal/#cookies`}>Política de cookies</a>
         <a class={enlace} href={`${B}mapa-del-sitio/`}>Mapa del sitio</a>
         <a class={enlace} href="https://ver-cual-es-mi-ip.com/" target="_blank" rel="noopener">¿Cuál es mi IP?</a>
