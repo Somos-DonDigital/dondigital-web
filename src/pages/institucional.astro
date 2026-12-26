@@ -42,7 +42,7 @@ const videoPuerto = `${B}video/puerto-benalmadena/`;
 /** Cinta de trabajos (fotos propias) */
 const galeria = [
   ['greennap-packaging', 'Greennap', 'Packaging'], ['rentmacon', 'Rentmacon', 'Marca y rotulación'], ['antimalwares-web', 'Antimalwares', 'Web'],
-  ['dialectia-identidad', 'Dialectia', 'Identidad visual'], ['greennap-tienda', 'Greennap', 'Tienda online'], ['obimasa', 'Obimasa', 'Fotografía'], ['greennap-valla', 'Greennap', 'Publicidad exterior'],
+  ['dialectia-mano', 'Dialectia', 'Identidad visual'], ['greennap-tienda', 'Greennap', 'Tienda online'], ['obimasa', 'Obimasa', 'Fotografía'], ['greennap-valla', 'Greennap', 'Publicidad exterior'],
 ] as const;
 /** Fotos de trabajos alojadas en la propia web (1200 y 2400 px) */
 const trabajo = (n: string, w = 2400) => `${B}img/proyectos/trabajos/${n}-${w}.webp`;
@@ -256,7 +256,23 @@ const logos = [
         </div>
       </div>
       <div class="inst-dpd__sello">
-        <img src={`${B}img/marca-esquema-aepd-dpd-azul.webp`} width="592" height="592" alt="Marca del Esquema de Certificación AEPD-DPD" loading="lazy" decoding="async" />
+        {/* Lo que se entrega: la documentación de protección de datos, en el estilo de los documentos de DonDigital */}
+        <div class="inst-doc" role="img" aria-label="Ejemplo de registro de actividades de tratamiento con la marca del Esquema de Certificación AEPD-DPD">
+          <div class="inst-doc__hoja inst-doc__hoja--atras"></div>
+          <div class="inst-doc__hoja">
+            <img class="inst-doc__logo" src={`${B}img/logo-azul.svg`} alt="" width="120" height="24" />
+            <p class="inst-doc__tit">/Registro de actividades de tratamiento</p>
+            <dl class="inst-doc__tabla">
+              <div><dt>Responsable</dt><dd>Tu empresa</dd></div>
+              <div><dt>Delegado de Protección de Datos</dt><dd>DonDigital</dd></div>
+              <div><dt>Finalidad</dt><dd><i></i></dd></div>
+              <div><dt>Base jurídica</dt><dd><i></i></dd></div>
+              <div><dt>Plazo de conservación</dt><dd><i></i></dd></div>
+            </dl>
+            <span class="inst-doc__lineas"><i></i><i></i><i></i></span>
+            <img class="inst-doc__sello" src={`${B}img/marca-esquema-aepd-dpd-azul.webp`} alt="" width="592" height="592" loading="lazy" decoding="async" />
+          </div>
+        </div>
         <p class="inst-dpd__num"><span>Desde</span><b>475 €</b><span>al año, sin IVA</span></p>
         <a class="inst-dpd__mas" href={u('/delegado-proteccion-datos/')}>Ver el servicio completo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
       </div>
@@ -654,7 +670,21 @@ const logos = [
   .inst-dpd__txt li svg { width: 18px; height: 18px; margin-top: 2px; fill: none; stroke: var(--color-azul); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .inst-dpd__txt .inst-acciones { margin-top: clamp(24px, 2.4vw, 36px); color: var(--color-tinta-2); }
   .inst-dpd__sello { display: grid; justify-items: center; text-align: center; gap: 14px; }
-  .inst-dpd__sello img { width: clamp(180px, 18vw, 280px); height: auto; }
+  .inst-doc { position: relative; width: min(100%, 400px); margin-bottom: 18px; }
+  .inst-doc__hoja { position: relative; aspect-ratio: 1 / 1.2; background: #fff; border: 1px solid #e3e7ee; padding: 9% 9% 8%; text-align: left; box-shadow: 0 30px 60px -30px rgb(10 30 70 / 0.35); rotate: 2deg; }
+  .inst-doc__hoja--atras { position: absolute; inset: 0; background: var(--color-gris); rotate: -5deg; translate: -14px 10px; box-shadow: none; }
+  .inst-doc__logo { width: 34%; height: auto; }
+  .inst-doc__tit { margin-top: 12%; font-size: clamp(14px, 1.15vw, 17px); font-weight: 600; color: var(--color-tinta); line-height: 1.3; padding-bottom: 10px; border-bottom: 1px solid rgb(55 113 203 / 0.45); }
+  .inst-doc__tabla { margin-top: 6%; display: grid; }
+  .inst-doc__tabla div { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 7px 0; border-bottom: 1px solid #edf0f4; font-size: clamp(10px, 0.78vw, 12px); }
+  .inst-doc__tabla dt { color: var(--color-tinta-2); }
+  .inst-doc__tabla dd { color: var(--color-tinta); font-weight: 600; }
+  .inst-doc__tabla i, .inst-doc__lineas i { display: block; height: 6px; margin-top: 4px; background: #e6eaf0; width: 80%; }
+  .inst-doc__lineas { display: grid; gap: 4px; margin-top: 8%; width: 62%; }
+  .inst-doc__lineas i:nth-child(2) { width: 92%; } .inst-doc__lineas i:nth-child(3) { width: 54%; }
+  .inst-doc__sello { position: absolute; right: 7%; bottom: 6%; width: 30%; height: auto; rotate: -12deg; opacity: 0.9; }
+  html.anim .inst-doc__hoja:not(.inst-doc__hoja--atras) { transition: rotate 0.6s cubic-bezier(.2,.7,.2,1); }
+  .inst-doc:hover .inst-doc__hoja:not(.inst-doc__hoja--atras) { rotate: 0deg; }
   .inst-dpd__num { display: grid; justify-items: center; color: var(--color-azul); }
   .inst-dpd__num span { font-size: var(--t-sm); color: var(--color-tinta-2); }
   .inst-dpd__num b { font-size: clamp(3rem, 2rem + 3vw, 4.75rem); font-weight: 400; line-height: 1; letter-spacing: -0.03em; white-space: nowrap; }
