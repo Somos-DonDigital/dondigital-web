@@ -1,0 +1,254 @@
+{
+ "u": "/infraestructura-it/infraestructura-de-red/equipamiento-de-red/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Equipamiento de red para empresas | DonDigital",
+  "d": "Equipamiento de red para empresas: routers, cortafuegos, switches y puntos de acceso profesionales elegidos e instalados por DonDigital.",
+  "ogt": "Equipamiento de red para empresas | DonDigital",
+  "ogd": "Equipamiento de red para empresas: routers, cortafuegos, switches y puntos de acceso profesionales elegidos e instalados por DonDigital.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/infraestructura-de-red/equipamiento-de-red/#service\", \"name\": \"Equipamiento de red\", \"serviceType\": \"Equipamiento de red\", \"url\": \"https://dondigital.es/infraestructura-it/infraestructura-de-red/equipamiento-de-red/\", \"description\": \"Equipamiento de red para empresas: routers, cortafuegos, switches y puntos de acceso profesionales elegidos e instalados por DonDigital.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/infraestructura-de-red/equipamiento-de-red/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué marcas usáis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Según el proyecto: Ubiquiti, Zyxel, D-Link, Teltonika y otras.\"}}, {\"@type\": \"Question\", \"name\": \"¿Por qué no basta el router de la operadora?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No ofrece la seguridad ni el control que necesita una empresa.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo instaláis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, y lo dejamos documentado.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo podéis gestionar después?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, en remoto.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Equipamiento de red, <em>profesional y bien elegido.</em>",
+  "lead": "Elegimos e instalamos routers, cortafuegos, switches y puntos de acceso profesionales para que la red aguante lo que le pidáis.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Routers y cortafuegos",
+       "d": "Seguridad en la entrada.",
+       "ia": false
+      },
+      {
+       "t": "Switches",
+       "d": "Gestionables y con alimentación PoE.",
+       "ia": false
+      },
+      {
+       "t": "Puntos de acceso wifi",
+       "d": "Cobertura profesional.",
+       "ia": false
+      },
+      {
+       "t": "Armario de red",
+       "d": "Ordenado y etiquetado.",
+       "ia": false
+      },
+      {
+       "t": "Línea de respaldo",
+       "d": "4G o 5G si cae la principal.",
+       "ia": false
+      },
+      {
+       "t": "Gestión centralizada",
+       "d": "Todo controlado desde un panel.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Oficinas nuevas",
+       "d": "Red bien hecha desde el principio."
+      },
+      {
+       "t": "Redes que se quedan cortas",
+       "d": "Más usuarios, más dispositivos."
+      },
+      {
+       "t": "Varias sedes",
+       "d": "Equipos iguales y gestionados."
+      },
+      {
+       "t": "Hostelería",
+       "d": "Wifi de clientes."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre equipamiento de red.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué marcas usáis?",
+       "a": [
+        "Según el proyecto: Ubiquiti, Zyxel, D-Link, Teltonika y otras."
+       ]
+      },
+      {
+       "q": "¿Por qué no basta el router de la operadora?",
+       "a": [
+        "No ofrece la seguridad ni el control que necesita una empresa."
+       ]
+      },
+      {
+       "q": "¿Lo instaláis?",
+       "a": [
+        "Sí, y lo dejamos documentado."
+       ]
+      },
+      {
+       "q": "¿Lo podéis gestionar después?",
+       "a": [
+        "Sí, en remoto."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Cableado estructurado",
+       "h": "/infraestructura-it/infraestructura-de-red/cableado-estructurado/"
+      },
+      {
+       "t": "Switches de red",
+       "h": "/infraestructura-it/infraestructura-de-red/switches-de-red/"
+      },
+      {
+       "t": "Redes inalámbricas y wifi",
+       "h": "/infraestructura-it/infraestructura-de-red/redes-inalambricas-y-wifi/"
+      },
+      {
+       "t": "Seguridad en red",
+       "h": "/infraestructura-it/infraestructura-de-red/seguridad-en-red/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

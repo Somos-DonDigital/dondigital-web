@@ -1,0 +1,200 @@
+{
+ "u": "/soluciones/por-sector/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Soluciones IT por sector | DonDigital",
+  "d": "Informática, ciberseguridad y protección de datos adaptadas a las necesidades de cada sector.",
+  "ogt": "Soluciones IT por sector | DonDigital",
+  "ogd": "Informática, ciberseguridad y protección de datos adaptadas a las necesidades de cada sector.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/soluciones/por-sector/#service\", \"name\": \"Soluciones por sector\", \"serviceType\": \"Soluciones por sector\", \"url\": \"https://dondigital.es/soluciones/por-sector/\", \"description\": \"Informática, ciberseguridad y protección de datos adaptadas a las necesidades de cada sector.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Soluciones IT <em>por sector.</em>",
+  "lead": "Informática, ciberseguridad y protección de datos adaptadas a las necesidades de cada sector.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#servicios"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Nuestros servicios de <em>soluciones por sector.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Despachos de abogados",
+       "d": "Expedientes, correo, LexNET y datos de clientes protegidos, con soporte rápido para que el despacho no se pare.",
+       "href": "/soluciones/por-sector/despachos-de-abogados/"
+      },
+      {
+       "t": "Notarías y registros",
+       "d": "Sistemas siempre disponibles, firma electrónica, documentación protegida y copias que se pueden recuperar.",
+       "href": "/soluciones/por-sector/notarias-y-registros/"
+      },
+      {
+       "t": "Sanidad y clínicas",
+       "d": "Programas de citas e historias clínicas funcionando, datos de pacientes protegidos y protección de datos al día.",
+       "href": "/soluciones/por-sector/sanidad-y-clinicas/"
+      },
+      {
+       "t": "Comercio y ecommerce",
+       "d": "TPV, red, cámaras y tienda online funcionando y protegidos, para que ni la tienda física ni la online se paren.",
+       "href": "/soluciones/por-sector/comercio-y-ecommerce/"
+      },
+      {
+       "t": "Logística y transporte",
+       "d": "Red en naves y almacenes, terminales, programas de gestión y un plan para seguir operando si algo falla.",
+       "href": "/soluciones/por-sector/logistica-y-transporte/"
+      },
+      {
+       "t": "Energía y utilities",
+       "d": "Oficinas, instalaciones remotas y redes de control protegidas, con continuidad y ciberseguridad adaptadas al sector.",
+       "href": "/soluciones/por-sector/energia-y-utilities/"
+      },
+      {
+       "t": "Defensa y aeronáutica",
+       "d": "Empresas que trabajan con información sensible necesitan seguridad reforzada, cumplimiento y control de cada acceso.",
+       "href": "/soluciones/por-sector/defensa-y-aeronautica/"
+      },
+      {
+       "t": "Industria y fabricación",
+       "d": "Oficina y planta conectadas y protegidas: servidores, red, equipos de producción y ciberseguridad OT.",
+       "href": "/soluciones/por-sector/industria-y-fabricacion/"
+      },
+      {
+       "t": "Banca y seguros",
+       "d": "Entidades y corredurías necesitan proteger datos financieros, cumplir DORA y demostrar que pueden seguir operando ante un incidente.",
+       "href": "/soluciones/por-sector/banca-y-seguros/"
+      },
+      {
+       "t": "Administraciones públicas",
+       "d": "Ayuntamientos, organismos y entidades públicas necesitan cumplir el ENS, proteger datos de ciudadanos y no interrumpir el servicio.",
+       "href": "/soluciones/por-sector/administraciones-publicas/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Otras áreas de <em>soluciones.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Soluciones",
+       "h": "/soluciones/"
+      },
+      {
+       "t": "Partners",
+       "h": "/soluciones/partners/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

@@ -1,0 +1,270 @@
+{
+ "u": "/infraestructura-it/servidores-y-cloud/almacenamiento-de-datos/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Almacenamiento de datos para empresas | DonDigital",
+  "d": "Almacenamiento de datos para empresas: NAS, cabinas y nube dimensionados para el volumen actual y el crecimiento, con copias y permisos.",
+  "ogt": "Almacenamiento de datos para empresas | DonDigital",
+  "ogd": "Almacenamiento de datos para empresas: NAS, cabinas y nube dimensionados para el volumen actual y el crecimiento, con copias y permisos.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/almacenamiento-de-datos/#service\", \"name\": \"Almacenamiento de datos\", \"serviceType\": \"Almacenamiento de datos\", \"url\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/almacenamiento-de-datos/\", \"description\": \"Almacenamiento de datos para empresas: NAS, cabinas y nube dimensionados para el volumen actual y el crecimiento, con copias y permisos.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/almacenamiento-de-datos/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿NAS o nube?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende del volumen, la conexión y cómo trabajéis; a menudo, ambos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuánto espacio necesito?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Lo calculamos con los datos reales.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué hago con los datos antiguos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Archivarlos en un almacenamiento más económico.\"}}, {\"@type\": \"Question\", \"name\": \"¿Está incluido el mantenimiento?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Se puede incluir en el plan de mantenimiento.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Almacenamiento de datos, <em>espacio para crecer.</em>",
+  "lead": "Calculamos cuántos datos tenéis y cuánto crecerán, y montamos el almacenamiento adecuado: NAS, cabinas o nube.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Estudio de volumen",
+       "d": "Datos actuales y crecimiento previsto.",
+       "ia": false
+      },
+      {
+       "t": "NAS y cabinas",
+       "d": "Almacenamiento en la oficina.",
+       "ia": false
+      },
+      {
+       "t": "Nube",
+       "d": "OneDrive, SharePoint o almacenamiento en la nube.",
+       "ia": false
+      },
+      {
+       "t": "Permisos",
+       "d": "Cada uno accede a lo suyo.",
+       "ia": false
+      },
+      {
+       "t": "Copias",
+       "d": "El almacenamiento también se copia.",
+       "ia": false
+      },
+      {
+       "t": "Archivo",
+       "d": "Datos antiguos en almacenamiento más barato.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Fotografía, vídeo y diseño",
+       "d": "Archivos muy grandes."
+      },
+      {
+       "t": "Despachos",
+       "d": "Años de expedientes."
+      },
+      {
+       "t": "Industria",
+       "d": "Planos y documentación técnica."
+      },
+      {
+       "t": "Empresas que se quedan sin espacio",
+       "d": "Ampliar con cabeza."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre almacenamiento de datos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿NAS o nube?",
+       "a": [
+        "Depende del volumen, la conexión y cómo trabajéis; a menudo, ambos."
+       ]
+      },
+      {
+       "q": "¿Cuánto espacio necesito?",
+       "a": [
+        "Lo calculamos con los datos reales."
+       ]
+      },
+      {
+       "q": "¿Qué hago con los datos antiguos?",
+       "a": [
+        "Archivarlos en un almacenamiento más económico."
+       ]
+      },
+      {
+       "q": "¿Está incluido el mantenimiento?",
+       "a": [
+        "Se puede incluir en el plan de mantenimiento."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Data Center",
+       "h": "/infraestructura-it/servidores-y-cloud/data-center/"
+      },
+      {
+       "t": "Cloud Computing",
+       "h": "/infraestructura-it/servidores-y-cloud/cloud-computing/"
+      },
+      {
+       "t": "Servidores para empresas",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-para-empresas/"
+      },
+      {
+       "t": "Servidores",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores/"
+      },
+      {
+       "t": "Servidores virtuales VPS",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-virtuales-vps/"
+      },
+      {
+       "t": "Servidores en la nube",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-en-la-nube/"
+      },
+      {
+       "t": "Escritorios virtuales VDI",
+       "h": "/infraestructura-it/servidores-y-cloud/escritorios-vdi/"
+      },
+      {
+       "t": "Contenedores y Kubernetes",
+       "h": "/infraestructura-it/servidores-y-cloud/contenedores-y-kubernetes/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

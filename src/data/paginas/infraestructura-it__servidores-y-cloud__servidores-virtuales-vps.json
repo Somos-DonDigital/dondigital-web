@@ -1,0 +1,270 @@
+{
+ "u": "/infraestructura-it/servidores-y-cloud/servidores-virtuales-vps/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Servidores virtuales VPS para empresas | DonDigital",
+  "d": "Servidores virtuales VPS para empresas: recursos dedicados en la nube para programas, webs y bases de datos, gestionados por DonDigital.",
+  "ogt": "Servidores virtuales VPS para empresas | DonDigital",
+  "ogd": "Servidores virtuales VPS para empresas: recursos dedicados en la nube para programas, webs y bases de datos, gestionados por DonDigital.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/servidores-virtuales-vps/#service\", \"name\": \"Servidores virtuales VPS\", \"serviceType\": \"Servidores virtuales VPS\", \"url\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/servidores-virtuales-vps/\", \"description\": \"Servidores virtuales VPS para empresas: recursos dedicados en la nube para programas, webs y bases de datos, gestionados por DonDigital.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/servidores-virtuales-vps/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué diferencia hay con un hosting?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"En un VPS los recursos son tuyos y puedes instalar lo que necesites.\"}}, {\"@type\": \"Question\", \"name\": \"¿Dónde está el servidor?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"En centros de datos en Europa.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo administráis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, en modalidad gestionada.\"}}, {\"@type\": \"Question\", \"name\": \"¿Puedo ampliarlo?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, sin cambiar de servidor.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Servidores virtuales VPS, <em>potencia sin hardware.</em>",
+  "lead": "Un servidor virtual con recursos dedicados para tus programas, webs o bases de datos, sin comprar hardware.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Recursos dedicados",
+       "d": "Procesador, memoria y disco reservados.",
+       "ia": false
+      },
+      {
+       "t": "Linux o Windows",
+       "d": "Según lo que necesites ejecutar.",
+       "ia": false
+      },
+      {
+       "t": "Ampliable",
+       "d": "Más recursos cuando haga falta.",
+       "ia": false
+      },
+      {
+       "t": "Copias",
+       "d": "Instantáneas y copias externas.",
+       "ia": false
+      },
+      {
+       "t": "Seguridad",
+       "d": "Cortafuegos y actualizaciones.",
+       "ia": false
+      },
+      {
+       "t": "Gestión",
+       "d": "Administración incluida si la contratas.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Programas de gestión en la nube",
+       "d": "Acceso desde cualquier sitio."
+      },
+      {
+       "t": "Webs con mucho tráfico",
+       "d": "Más que un hosting compartido."
+      },
+      {
+       "t": "Aplicaciones propias",
+       "d": "Entornos a medida."
+      },
+      {
+       "t": "Bases de datos",
+       "d": "Rendimiento estable."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre servidores virtuales VPS.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué diferencia hay con un hosting?",
+       "a": [
+        "En un VPS los recursos son tuyos y puedes instalar lo que necesites."
+       ]
+      },
+      {
+       "q": "¿Dónde está el servidor?",
+       "a": [
+        "En centros de datos en Europa."
+       ]
+      },
+      {
+       "q": "¿Lo administráis?",
+       "a": [
+        "Sí, en modalidad gestionada."
+       ]
+      },
+      {
+       "q": "¿Puedo ampliarlo?",
+       "a": [
+        "Sí, sin cambiar de servidor."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Data Center",
+       "h": "/infraestructura-it/servidores-y-cloud/data-center/"
+      },
+      {
+       "t": "Cloud Computing",
+       "h": "/infraestructura-it/servidores-y-cloud/cloud-computing/"
+      },
+      {
+       "t": "Servidores para empresas",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-para-empresas/"
+      },
+      {
+       "t": "Servidores",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores/"
+      },
+      {
+       "t": "Almacenamiento de datos",
+       "h": "/infraestructura-it/servidores-y-cloud/almacenamiento-de-datos/"
+      },
+      {
+       "t": "Servidores en la nube",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-en-la-nube/"
+      },
+      {
+       "t": "Escritorios virtuales VDI",
+       "h": "/infraestructura-it/servidores-y-cloud/escritorios-vdi/"
+      },
+      {
+       "t": "Contenedores y Kubernetes",
+       "h": "/infraestructura-it/servidores-y-cloud/contenedores-y-kubernetes/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

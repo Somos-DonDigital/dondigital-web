@@ -1,0 +1,178 @@
+{
+ "u": "/servicios-it/servicios-gestionados/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Servicios gestionados y operaciones, para empresas | DonDigital",
+  "d": "Sistemas, red e infraestructura administrados y vigilados por nosotros, para que funcionen siempre.",
+  "ogt": "Servicios gestionados y operaciones, para empresas | DonDigital",
+  "ogd": "Sistemas, red e infraestructura administrados y vigilados por nosotros, para que funcionen siempre.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/servicios-gestionados/#service\", \"name\": \"Servicios gestionados y operaciones\", \"serviceType\": \"Servicios gestionados y operaciones\", \"url\": \"https://dondigital.es/servicios-it/servicios-gestionados/\", \"description\": \"Sistemas, red e infraestructura administrados y vigilados por nosotros, para que funcionen siempre.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Servicios gestionados y operaciones, <em>para empresas.</em>",
+  "lead": "Sistemas, red e infraestructura administrados y vigilados por nosotros, para que funcionen siempre.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#servicios"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Nuestros servicios de <em>servicios gestionados y operaciones.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Gestión de sistemas",
+       "d": "Nos encargamos de tus servidores, usuarios, permisos y servicios: que estén actualizados, protegidos y funcionando.",
+       "href": "/servicios-it/servicios-gestionados/gestion-de-sistemas/"
+      },
+      {
+       "t": "Monitorización y alertas IT",
+       "d": "Vigilamos el estado de servidores, equipos, copias y conexión. Cuando algo empieza a ir mal, nos llega el aviso y actuamos.",
+       "href": "/servicios-it/servicios-gestionados/monitorizacion-y-alertas-it/"
+      },
+      {
+       "t": "Servicios gestionados de infraestructura",
+       "d": "Administramos servidores, red, copias y seguridad de tu empresa con una cuota mensual y responsabilidades claras.",
+       "href": "/servicios-it/servicios-gestionados/servicios-gestionados-de-infraestructura-it/"
+      },
+      {
+       "t": "Centro de Operaciones de Red (NOC)",
+       "d": "Vigilamos y operamos la red de tu empresa: conexiones, cortafuegos, wifi y servidores, con alertas y actuación cuando algo falla.",
+       "href": "/servicios-it/servicios-gestionados/centro-de-operaciones-de-red-noc/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Otras áreas de <em>servicios it.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Mantenimiento y soporte",
+       "h": "/servicios-it/mantenimiento-y-soporte/"
+      },
+      {
+       "t": "Atención al usuario",
+       "h": "/servicios-it/atencion-al-usuario/"
+      },
+      {
+       "t": "Outsourcing IT",
+       "h": "/servicios-it/outsourcing-it/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

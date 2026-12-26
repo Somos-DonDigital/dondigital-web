@@ -1,0 +1,270 @@
+{
+ "u": "/soluciones/por-sector/logistica-y-transporte/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Informática para logística y transporte | DonDigital",
+  "d": "Informática para logística y transporte: red en naves, terminales, programas de gestión, continuidad y ciberseguridad.",
+  "ogt": "Informática para logística y transporte | DonDigital",
+  "ogd": "Informática para logística y transporte: red en naves, terminales, programas de gestión, continuidad y ciberseguridad.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/soluciones/por-sector/logistica-y-transporte/#service\", \"name\": \"Logística y transporte\", \"serviceType\": \"Logística y transporte\", \"url\": \"https://dondigital.es/soluciones/por-sector/logistica-y-transporte/\", \"description\": \"Informática para logística y transporte: red en naves, terminales, programas de gestión, continuidad y ciberseguridad.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/soluciones/por-sector/logistica-y-transporte/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Instaláis wifi en naves grandes?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con puntos de acceso profesionales.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué pasa si cae el sistema de gestión?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Planificamos la continuidad para seguir operando.\"}}, {\"@type\": \"Question\", \"name\": \"¿Trabajáis con terminales de mano?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, en la red y la configuración.\"}}, {\"@type\": \"Question\", \"name\": \"¿Ofrecéis soporte presencial?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Según la zona.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Informática para logística, <em>que los envíos no se paren.</em>",
+  "lead": "Red en naves y almacenes, terminales, programas de gestión y un plan para seguir operando si algo falla.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Red en naves",
+       "d": "Wifi para terminales y lectores.",
+       "ia": false
+      },
+      {
+       "t": "Puestos y terminales",
+       "d": "Oficina y almacén.",
+       "ia": false
+      },
+      {
+       "t": "Programas de gestión",
+       "d": "Servidores y nube.",
+       "ia": false
+      },
+      {
+       "t": "Continuidad",
+       "d": "Seguir enviando ante un fallo.",
+       "ia": false
+      },
+      {
+       "t": "Ciberseguridad",
+       "d": "El sector es objetivo frecuente.",
+       "ia": false
+      },
+      {
+       "t": "Soporte in situ",
+       "d": "Cuando hace falta en la nave.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas de transporte",
+       "d": "Oficinas y flotas."
+      },
+      {
+       "t": "Almacenes",
+       "d": "Inventario y expediciones."
+      },
+      {
+       "t": "Transitarios",
+       "d": "Documentación y aduanas."
+      },
+      {
+       "t": "Distribución",
+       "d": "Pedidos y rutas."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre logística y transporte.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Instaláis wifi en naves grandes?",
+       "a": [
+        "Sí, con puntos de acceso profesionales."
+       ]
+      },
+      {
+       "q": "¿Qué pasa si cae el sistema de gestión?",
+       "a": [
+        "Planificamos la continuidad para seguir operando."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con terminales de mano?",
+       "a": [
+        "Sí, en la red y la configuración."
+       ]
+      },
+      {
+       "q": "¿Ofrecéis soporte presencial?",
+       "a": [
+        "Según la zona."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Soluciones",
+       "h": "/soluciones/"
+      },
+      {
+       "t": "Despachos de abogados",
+       "h": "/soluciones/por-sector/despachos-de-abogados/"
+      },
+      {
+       "t": "Notarías y registros",
+       "h": "/soluciones/por-sector/notarias-y-registros/"
+      },
+      {
+       "t": "Sanidad y clínicas",
+       "h": "/soluciones/por-sector/sanidad-y-clinicas/"
+      },
+      {
+       "t": "Comercio y ecommerce",
+       "h": "/soluciones/por-sector/comercio-y-ecommerce/"
+      },
+      {
+       "t": "Energía y utilities",
+       "h": "/soluciones/por-sector/energia-y-utilities/"
+      },
+      {
+       "t": "Defensa y aeronáutica",
+       "h": "/soluciones/por-sector/defensa-y-aeronautica/"
+      },
+      {
+       "t": "Industria y fabricación",
+       "h": "/soluciones/por-sector/industria-y-fabricacion/"
+      },
+      {
+       "t": "Banca y seguros",
+       "h": "/soluciones/por-sector/banca-y-seguros/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

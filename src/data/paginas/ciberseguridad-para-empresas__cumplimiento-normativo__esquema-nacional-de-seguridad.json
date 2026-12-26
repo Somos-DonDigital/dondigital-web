@@ -1,0 +1,258 @@
+{
+ "u": "/ciberseguridad-para-empresas/cumplimiento-normativo/esquema-nacional-de-seguridad/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Adecuación al Esquema Nacional de Seguridad (ENS) | DonDigital",
+  "d": "Adecuación al Esquema Nacional de Seguridad para empresas que trabajan con la Administración: análisis, medidas y documentación.",
+  "ogt": "Adecuación al Esquema Nacional de Seguridad (ENS) | DonDigital",
+  "ogd": "Adecuación al Esquema Nacional de Seguridad para empresas que trabajan con la Administración: análisis, medidas y documentación.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/cumplimiento-normativo/esquema-nacional-de-seguridad/#service\", \"name\": \"Esquema Nacional de Seguridad\", \"serviceType\": \"Esquema Nacional de Seguridad\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/cumplimiento-normativo/esquema-nacional-de-seguridad/\", \"description\": \"Adecuación al Esquema Nacional de Seguridad para empresas que trabajan con la Administración: análisis, medidas y documentación.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/cumplimiento-normativo/esquema-nacional-de-seguridad/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es el ENS?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"El marco de seguridad que deben cumplir la Administración y las empresas que le prestan servicios.\"}}, {\"@type\": \"Question\", \"name\": \"¿DonDigital cumple el ENS?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, DonDigital tiene la declaración de conformidad del ENS en categoría básica.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuánto se tarda?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende de la categoría y de cómo esté la empresa al empezar.\"}}, {\"@type\": \"Question\", \"name\": \"¿Es lo mismo que el RGPD?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No, aunque muchas medidas coinciden y se trabajan juntas.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Esquema Nacional de Seguridad, <em>para trabajar con la Administración.</em>",
+  "lead": "Si tu empresa presta servicios a la Administración pública, te ayudamos a adecuarte al ENS: análisis, medidas y documentación.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Análisis inicial",
+       "d": "Qué categoría os aplica y qué os falta.",
+       "ia": false
+      },
+      {
+       "t": "Política de seguridad",
+       "d": "Documentos exigidos por el esquema.",
+       "ia": false
+      },
+      {
+       "t": "Medidas técnicas",
+       "d": "Accesos, copias, registros y protección de equipos.",
+       "ia": false
+      },
+      {
+       "t": "Gestión de riesgos",
+       "d": "Riesgos identificados y su tratamiento.",
+       "ia": false
+      },
+      {
+       "t": "Preparación de la declaración o certificación",
+       "d": "Lo que pide el proceso, paso a paso.",
+       "ia": false
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Revisiones para mantener la conformidad.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Proveedores de la Administración",
+       "d": "Contratos públicos que lo exigen."
+      },
+      {
+       "t": "Empresas tecnológicas",
+       "d": "Software y servicios para entidades públicas."
+      },
+      {
+       "t": "Asociaciones y fundaciones",
+       "d": "Que gestionan servicios públicos."
+      },
+      {
+       "t": "Licitaciones",
+       "d": "Requisito para presentarse."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre esquema Nacional de Seguridad.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es el ENS?",
+       "a": [
+        "El marco de seguridad que deben cumplir la Administración y las empresas que le prestan servicios."
+       ]
+      },
+      {
+       "q": "¿DonDigital cumple el ENS?",
+       "a": [
+        "Sí, DonDigital tiene la declaración de conformidad del ENS en categoría básica."
+       ]
+      },
+      {
+       "q": "¿Cuánto se tarda?",
+       "a": [
+        "Depende de la categoría y de cómo esté la empresa al empezar."
+       ]
+      },
+      {
+       "q": "¿Es lo mismo que el RGPD?",
+       "a": [
+        "No, aunque muchas medidas coinciden y se trabajan juntas."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Consultoría RGPD",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/consultoria-rgpd/"
+      },
+      {
+       "t": "Delegado de Protección de Datos",
+       "h": "/delegado-proteccion-datos/"
+      },
+      {
+       "t": "ISO 27001",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/iso-27001/"
+      },
+      {
+       "t": "ISO 22301",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/iso-22301/"
+      },
+      {
+       "t": "DORA",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/dora/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

@@ -1,0 +1,258 @@
+{
+ "u": "/servicios-it/atencion-al-usuario/centro-de-atencion-al-usuario-cau/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Centro de Atención al Usuario (CAU) externo | DonDigital",
+  "d": "CAU externo para empresas: atención a usuarios por teléfono, correo y tickets para incidencias, peticiones y dudas informáticas.",
+  "ogt": "Centro de Atención al Usuario (CAU) externo | DonDigital",
+  "ogd": "CAU externo para empresas: atención a usuarios por teléfono, correo y tickets para incidencias, peticiones y dudas informáticas.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/atencion-al-usuario/centro-de-atencion-al-usuario-cau/#service\", \"name\": \"Centro de Atención al Usuario\", \"serviceType\": \"Centro de Atención al Usuario\", \"url\": \"https://dondigital.es/servicios-it/atencion-al-usuario/centro-de-atencion-al-usuario-cau/\", \"description\": \"CAU externo para empresas: atención a usuarios por teléfono, correo y tickets para incidencias, peticiones y dudas informáticas.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/servicios-it/atencion-al-usuario/centro-de-atencion-al-usuario-cau/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿En qué se diferencia del Service Desk?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"El CAU se centra en atender al usuario; el Service Desk incluye además la gestión de peticiones y servicios.\"}}, {\"@type\": \"Question\", \"name\": \"¿Quién atiende?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Técnicos de DonDigital.\"}}, {\"@type\": \"Question\", \"name\": \"¿Se registran todas las llamadas?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, cada caso queda como ticket.\"}}, {\"@type\": \"Question\", \"name\": \"¿Se puede contratar por horas?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con bonos o con plan mensual.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Centro de Atención al Usuario, <em>tu CAU externo.</em>",
+  "lead": "Tu equipo tiene un número y un portal donde pedir ayuda. Nosotros atendemos, resolvemos y dejamos constancia de cada caso.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Atención por varios canales",
+       "d": "Teléfono, correo, WhatsApp y portal de tickets.",
+       "ia": false
+      },
+      {
+       "t": "Incidencias",
+       "d": "Lo que deja de funcionar, resuelto en remoto.",
+       "ia": false
+      },
+      {
+       "t": "Peticiones",
+       "d": "Altas, permisos, programas y equipos nuevos.",
+       "ia": false
+      },
+      {
+       "t": "Dudas de uso",
+       "d": "Cómo hacer algo en el correo, Office o el programa de gestión.",
+       "ia": false
+      },
+      {
+       "t": "Seguimiento",
+       "d": "El usuario sabe en qué punto está su caso.",
+       "ia": false
+      },
+      {
+       "t": "Mejora continua",
+       "d": "Lo que se repite se arregla de raíz.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con oficina y teletrabajo",
+       "d": "Todos atendidos igual."
+      },
+      {
+       "t": "Franquicias",
+       "d": "Cada tienda con su punto de contacto."
+      },
+      {
+       "t": "Centros educativos",
+       "d": "Profesores y personal."
+      },
+      {
+       "t": "Clínicas",
+       "d": "Recepción y profesionales."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre centro de Atención al Usuario.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿En qué se diferencia del Service Desk?",
+       "a": [
+        "El CAU se centra en atender al usuario; el Service Desk incluye además la gestión de peticiones y servicios."
+       ]
+      },
+      {
+       "q": "¿Quién atiende?",
+       "a": [
+        "Técnicos de DonDigital."
+       ]
+      },
+      {
+       "q": "¿Se registran todas las llamadas?",
+       "a": [
+        "Sí, cada caso queda como ticket."
+       ]
+      },
+      {
+       "q": "¿Se puede contratar por horas?",
+       "a": [
+        "Sí, con bonos o con plan mensual."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Service Desk",
+       "h": "/servicios-it/atencion-al-usuario/service-desk/"
+      },
+      {
+       "t": "Centro de Soporte TIC",
+       "h": "/servicios-it/atencion-al-usuario/centro-de-soporte-tic/"
+      },
+      {
+       "t": "Técnicos in house",
+       "h": "/servicios-it/atencion-al-usuario/servicios-tecnicos-in-house/"
+      },
+      {
+       "t": "Soporte in situ",
+       "h": "/servicios-it/atencion-al-usuario/soporte-in-situ/"
+      },
+      {
+       "t": "Soporte para franquicias",
+       "h": "/servicios-it/atencion-al-usuario/soporte-informatico-para-franquicias/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

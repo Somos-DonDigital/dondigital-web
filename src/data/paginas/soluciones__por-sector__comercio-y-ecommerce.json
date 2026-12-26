@@ -1,0 +1,270 @@
+{
+ "u": "/soluciones/por-sector/comercio-y-ecommerce/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Informática para comercios y tiendas online | DonDigital",
+  "d": "Informática para comercios y ecommerce: TPV, red, cámaras, tienda online, pagos seguros y copias para vender sin interrupciones.",
+  "ogt": "Informática para comercios y tiendas online | DonDigital",
+  "ogd": "Informática para comercios y ecommerce: TPV, red, cámaras, tienda online, pagos seguros y copias para vender sin interrupciones.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/soluciones/por-sector/comercio-y-ecommerce/#service\", \"name\": \"Comercio y ecommerce\", \"serviceType\": \"Comercio y ecommerce\", \"url\": \"https://dondigital.es/soluciones/por-sector/comercio-y-ecommerce/\", \"description\": \"Informática para comercios y ecommerce: TPV, red, cámaras, tienda online, pagos seguros y copias para vender sin interrupciones.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/soluciones/por-sector/comercio-y-ecommerce/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Hacéis también la tienda online?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, diseño, SEO y mantenimiento.\"}}, {\"@type\": \"Question\", \"name\": \"¿Ponéis cámaras?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con los avisos de protección de datos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué pasa si falla el TPV un sábado?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"La cobertura se pacta en la propuesta.\"}}, {\"@type\": \"Question\", \"name\": \"¿Trabajáis con franquicias?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Informática para comercios, <em>vender sin cortes.</em>",
+  "lead": "TPV, red, cámaras y tienda online funcionando y protegidos, para que ni la tienda física ni la online se paren.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "TPV y caja",
+       "d": "Equipos, impresoras y datáfonos.",
+       "ia": false
+      },
+      {
+       "t": "Red y wifi",
+       "d": "Con red de clientes separada.",
+       "ia": false
+      },
+      {
+       "t": "Videovigilancia",
+       "d": "Cámaras con acceso desde el móvil.",
+       "ia": false
+      },
+      {
+       "t": "Tienda online",
+       "d": "Diseño, mantenimiento y seguridad.",
+       "ia": false
+      },
+      {
+       "t": "Pagos seguros",
+       "d": "Pasarelas bien configuradas.",
+       "ia": false
+      },
+      {
+       "t": "Copias",
+       "d": "Pedidos y clientes protegidos.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Tiendas físicas",
+       "d": "Caja que no falla."
+      },
+      {
+       "t": "Tiendas online",
+       "d": "WooCommerce y pagos."
+      },
+      {
+       "t": "Cadenas",
+       "d": "Varias tiendas iguales."
+      },
+      {
+       "t": "Hostelería",
+       "d": "Comanderas y TPV."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre comercio y ecommerce.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Hacéis también la tienda online?",
+       "a": [
+        "Sí, diseño, SEO y mantenimiento."
+       ]
+      },
+      {
+       "q": "¿Ponéis cámaras?",
+       "a": [
+        "Sí, con los avisos de protección de datos."
+       ]
+      },
+      {
+       "q": "¿Qué pasa si falla el TPV un sábado?",
+       "a": [
+        "La cobertura se pacta en la propuesta."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con franquicias?",
+       "a": [
+        "Sí."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Soluciones",
+       "h": "/soluciones/"
+      },
+      {
+       "t": "Despachos de abogados",
+       "h": "/soluciones/por-sector/despachos-de-abogados/"
+      },
+      {
+       "t": "Notarías y registros",
+       "h": "/soluciones/por-sector/notarias-y-registros/"
+      },
+      {
+       "t": "Sanidad y clínicas",
+       "h": "/soluciones/por-sector/sanidad-y-clinicas/"
+      },
+      {
+       "t": "Logística y transporte",
+       "h": "/soluciones/por-sector/logistica-y-transporte/"
+      },
+      {
+       "t": "Energía y utilities",
+       "h": "/soluciones/por-sector/energia-y-utilities/"
+      },
+      {
+       "t": "Defensa y aeronáutica",
+       "h": "/soluciones/por-sector/defensa-y-aeronautica/"
+      },
+      {
+       "t": "Industria y fabricación",
+       "h": "/soluciones/por-sector/industria-y-fabricacion/"
+      },
+      {
+       "t": "Banca y seguros",
+       "h": "/soluciones/por-sector/banca-y-seguros/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

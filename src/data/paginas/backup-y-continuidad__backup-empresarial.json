@@ -1,0 +1,190 @@
+{
+ "u": "/backup-y-continuidad/backup-empresarial/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Backup empresarial, para empresas | DonDigital",
+  "d": "Copias de seguridad que se pueden recuperar, recuperación ante desastres y planes de continuidad.",
+  "ogt": "Backup empresarial, para empresas | DonDigital",
+  "ogd": "Copias de seguridad que se pueden recuperar, recuperación ante desastres y planes de continuidad.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/#service\", \"name\": \"Backup empresarial\", \"serviceType\": \"Backup empresarial\", \"url\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/\", \"description\": \"Copias de seguridad que se pueden recuperar, recuperación ante desastres y planes de continuidad.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Backup empresarial, <em>para empresas.</em>",
+  "lead": "Copias de seguridad que se pueden recuperar, recuperación ante desastres y planes de continuidad.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#servicios"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Nuestros servicios de <em>backup empresarial.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Backup en la nube",
+       "d": "Copiamos automáticamente tus equipos, servidores y NAS a centros de datos en Europa, cifrados y listos para recuperar.",
+       "href": "/backup-y-continuidad/backup-empresarial/backup-en-la-nube/"
+      },
+      {
+       "t": "Copia de seguridad para empresas",
+       "d": "Copiamos equipos, servidores, NAS y Microsoft 365 fuera de la oficina, de forma inmutable, y probamos que se pueden recuperar.",
+       "href": "/backup-y-continuidad/backup-empresarial/copia-de-seguridad-para-empresas/"
+      },
+      {
+       "t": "Backup para empresas",
+       "d": "Definimos qué hay que copiar, con qué frecuencia, dónde y cuánto tiempo, y lo dejamos funcionando y vigilado.",
+       "href": "/backup-y-continuidad/backup-empresarial/backup-para-empresas/"
+      },
+      {
+       "t": "Backup inmutable",
+       "d": "Guardamos copias que no se pueden modificar ni borrar durante un tiempo, ni siquiera con una cuenta de administrador robada.",
+       "href": "/backup-y-continuidad/backup-empresarial/backup-inmutable/"
+      },
+      {
+       "t": "Backup como servicio (BaaS)",
+       "d": "Te olvidas de las copias: almacenamiento, configuración, vigilancia y restauraciones incluidos en una cuota mensual.",
+       "href": "/backup-y-continuidad/backup-empresarial/backup-como-servicio-baas/"
+      },
+      {
+       "t": "Recuperación ante desastres",
+       "d": "Si se quema la oficina, roban el servidor o llega un ataque, tus sistemas pueden arrancar desde una copia preparada para eso.",
+       "href": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres/"
+      },
+      {
+       "t": "DRaaS",
+       "d": "Replicamos tus servidores en la nube para que, si la oficina queda inutilizada, puedan arrancar allí y sigas trabajando.",
+       "href": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres-como-servicio-draas/"
+      },
+      {
+       "t": "Plan de continuidad de negocio",
+       "d": "Identificamos lo que no puede pararse en tu empresa y preparamos alternativas y procedimientos para seguir trabajando ante un incidente.",
+       "href": "/backup-y-continuidad/backup-empresarial/plan-de-continuidad-de-negocio/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos son críticos y cuánto tiempo podéis estar sin ellos."
+      },
+      {
+       "t": "Diseño de las copias",
+       "d": "Qué se copia, cada cuánto, dónde y cuánto tiempo se guarda."
+      },
+      {
+       "t": "Puesta en marcha",
+       "d": "Configuramos las copias y hacemos la primera restauración de prueba."
+      },
+      {
+       "t": "Vigilancia y pruebas",
+       "d": "Revisamos que las copias terminan bien y probamos a recuperar."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Otras áreas de <em>backup y continuidad.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Backup y continuidad",
+       "h": "/backup-y-continuidad/"
+      },
+      {
+       "t": "Recuperación de datos",
+       "h": "/backup-y-continuidad/recuperacion-de-datos/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

@@ -1,0 +1,254 @@
+{
+ "u": "/infraestructura-it/infraestructura-de-red/switches-de-red/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Switches de red para empresas | DonDigital",
+  "d": "Switches de red para empresas: gestionables, con PoE y VLAN, instalados y configurados para separar y proteger el tráfico.",
+  "ogt": "Switches de red para empresas | DonDigital",
+  "ogd": "Switches de red para empresas: gestionables, con PoE y VLAN, instalados y configurados para separar y proteger el tráfico.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/infraestructura-de-red/switches-de-red/#service\", \"name\": \"Switches de red\", \"serviceType\": \"Switches de red\", \"url\": \"https://dondigital.es/infraestructura-it/infraestructura-de-red/switches-de-red/\", \"description\": \"Switches de red para empresas: gestionables, con PoE y VLAN, instalados y configurados para separar y proteger el tráfico.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/infraestructura-de-red/switches-de-red/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es PoE?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Alimentación eléctrica por el propio cable de red.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué es una VLAN?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Una red separada dentro del mismo equipo, para aislar tráfico.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué marca recomendáis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Según el proyecto y el presupuesto.\"}}, {\"@type\": \"Question\", \"name\": \"¿Los gestionáis en remoto?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Switches de red, <em>el corazón de tu red.</em>",
+  "lead": "Instalamos y configuramos switches gestionables para conectar equipos, cámaras y puntos wifi, separando el tráfico con seguridad.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Gestionables",
+       "d": "Control y vigilancia de cada puerto.",
+       "ia": false
+      },
+      {
+       "t": "PoE",
+       "d": "Alimentan cámaras, teléfonos y wifi.",
+       "ia": false
+      },
+      {
+       "t": "VLAN",
+       "d": "Redes separadas para invitados, cámaras y oficina.",
+       "ia": false
+      },
+      {
+       "t": "Velocidad",
+       "d": "Gigabit o superior.",
+       "ia": false
+      },
+      {
+       "t": "Redundancia",
+       "d": "Enlaces de respaldo.",
+       "ia": false
+      },
+      {
+       "t": "Configuración documentada",
+       "d": "Para cualquier cambio futuro.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Oficinas con muchos equipos",
+       "d": "Más puertos."
+      },
+      {
+       "t": "Cámaras y telefonía IP",
+       "d": "Alimentación PoE."
+      },
+      {
+       "t": "Seguridad",
+       "d": "Separar redes."
+      },
+      {
+       "t": "Naves y almacenes",
+       "d": "Varios armarios."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre switches de red.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es PoE?",
+       "a": [
+        "Alimentación eléctrica por el propio cable de red."
+       ]
+      },
+      {
+       "q": "¿Qué es una VLAN?",
+       "a": [
+        "Una red separada dentro del mismo equipo, para aislar tráfico."
+       ]
+      },
+      {
+       "q": "¿Qué marca recomendáis?",
+       "a": [
+        "Según el proyecto y el presupuesto."
+       ]
+      },
+      {
+       "q": "¿Los gestionáis en remoto?",
+       "a": [
+        "Sí."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Equipamiento de red",
+       "h": "/infraestructura-it/infraestructura-de-red/equipamiento-de-red/"
+      },
+      {
+       "t": "Cableado estructurado",
+       "h": "/infraestructura-it/infraestructura-de-red/cableado-estructurado/"
+      },
+      {
+       "t": "Redes inalámbricas y wifi",
+       "h": "/infraestructura-it/infraestructura-de-red/redes-inalambricas-y-wifi/"
+      },
+      {
+       "t": "Seguridad en red",
+       "h": "/infraestructura-it/infraestructura-de-red/seguridad-en-red/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

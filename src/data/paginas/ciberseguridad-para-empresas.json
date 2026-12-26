@@ -105,8 +105,8 @@
    "id": "planes"
   },
   {
-   "fondo": "",
-   "h2": "Todos nuestros servicios <em>de ciberseguridad.</em>",
+   "fondo": "gris",
+   "h2": "Consultoría, gobierno y concienciación.",
    "intro": [],
    "bloques": [
     {
@@ -115,37 +115,238 @@
       {
        "t": "Auditoría de seguridad",
        "d": "Dónde estás expuesto y qué mejorar",
-       "href": "/ciberseguridad-para-empresas/auditoria-de-seguridad-informatica/"
+       "href": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/auditoria-de-seguridad-informatica/"
+      },
+      {
+       "t": "CISO como servicio",
+       "d": "Un responsable de seguridad externo",
+       "href": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciso-como-servicio/"
       },
       {
        "t": "Gestión de vulnerabilidades",
        "d": "Fallos detectados y corregidos",
-       "href": "/ciberseguridad-para-empresas/gestion-de-vulnerabilidades/"
+       "href": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/gestion-de-vulnerabilidades/"
       },
       {
        "t": "Formación y concienciación",
        "d": "Tu equipo, la primera defensa",
-       "href": "/ciberseguridad-para-empresas/formacion-y-concienciacion/"
+       "href": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/formacion-y-concienciacion/"
       },
       {
-       "t": "Antivirus ThreatDown",
-       "d": "Protección de equipos, partner oficial",
+       "t": "Ciberseguridad para pymes",
+       "d": "Lo esencial, bien hecho",
+       "href": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciberseguridad-para-pymes/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "grupo": true,
+   "id": "servicios"
+  },
+  {
+   "fondo": "",
+   "h2": "Seguridad ofensiva.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Pentesting",
+       "d": "Pruebas de intrusión controladas",
+       "href": "/ciberseguridad-para-empresas/seguridad-ofensiva/pentesting/"
+      },
+      {
+       "t": "Red Team",
+       "d": "Un ataque real simulado",
+       "href": "/ciberseguridad-para-empresas/seguridad-ofensiva/red-team/"
+      },
+      {
+       "t": "OSINT",
+       "d": "Qué saben de tu empresa en internet",
+       "href": "/ciberseguridad-para-empresas/seguridad-ofensiva/osint/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "grupo": true
+  },
+  {
+   "fondo": "gris",
+   "h2": "Ciberseguridad gestionada y detección.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Ciberseguridad gestionada 24x7 (MSSP)",
+       "d": "Tu seguridad gestionada día y noche",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-24x7-mssp/"
+      },
+      {
+       "t": "Servicios gestionados de ciberseguridad",
+       "d": "Protección, vigilancia y respuesta continuas",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/servicios-gestionados-ciberseguridad-24x7/"
+      },
+      {
+       "t": "Proveedor de ciberseguridad gestionada",
+       "d": "Cómo elegir y qué exigir",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proveedor-ciberseguridad-gestionada-24x7/"
+      },
+      {
+       "t": "Ciberseguridad gestionada para pymes",
+       "d": "Vigilancia continua a medida de una pyme",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-pymes-24x7/"
+      },
+      {
+       "t": "Detección y respuesta gestionada",
+       "d": "Detectar el ataque y pararlo",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/deteccion-y-respuesta-gestionada-24x7/"
+      },
+      {
+       "t": "SOC como servicio",
+       "d": "Un centro de operaciones de seguridad externo",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soc-como-servicio-mdr/"
+      },
+      {
+       "t": "SIEM y SOAR gestionado",
+       "d": "Registros centralizados y respuesta automática",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/siem-soar-gestionado/"
+      },
+      {
+       "t": "Respuesta a incidentes",
+       "d": "Ayuda inmediata ante un ataque",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/respuesta-a-incidentes/"
+      },
+      {
+       "t": "Soluciones open source",
+       "d": "Seguridad con software libre",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soluciones-ciberseguridad-open-source/"
+      },
+      {
+       "t": "Apoyo técnico para aseguradoras",
+       "d": "Seguro de ciberriesgo con respaldo técnico",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/apoyo-tecnico-aseguradora/"
+      },
+      {
+       "t": "Protección y resolución de ransomware",
+       "d": "Prevenir, detectar y recuperar",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proteccion-y-resolucion-de-ransomware/"
+      },
+      {
+       "t": "Prevención de fuga de datos (DLP)",
+       "d": "Que la información no salga",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/prevencion-fuga-de-datos-dlp/"
+      },
+      {
+       "t": "SOC gestionado (SOCaaS)",
+       "d": "Vigilancia de seguridad por suscripción",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soc-gestionado-socaas/"
+      },
+      {
+       "t": "Análisis de comportamiento (UEBA)",
+       "d": "Detectar lo que no es normal",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/analisis-de-comportamiento-ueba/"
+      },
+      {
+       "t": "Monitorización de la dark web",
+       "d": "Avisos de filtraciones de tu empresa",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/monitorizacion-dark-web/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "grupo": true
+  },
+  {
+   "fondo": "",
+   "h2": "Protección de infraestructura y datos.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Protección de endpoint ThreatDown",
+       "d": "Antivirus y EDR, partner oficial",
        "href": "/threatdown/"
       },
       {
        "t": "Seguridad del correo",
        "d": "Phishing y suplantaciones fuera",
-       "href": "/ciberseguridad-para-empresas/seguridad-del-correo/"
+       "href": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/seguridad-del-correo/"
       },
       {
-       "t": "Protección frente al ransomware",
-       "d": "Prevenir, detectar y recuperar",
-       "href": "/ciberseguridad-para-empresas/proteccion-ransomware/"
+       "t": "Firewall como servicio (FWaaS)",
+       "d": "Cortafuegos gestionado",
+       "href": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/firewall-como-servicio/"
+      },
+      {
+       "t": "SASE",
+       "d": "Seguridad y red desde la nube",
+       "href": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/sase/"
+      },
+      {
+       "t": "Gestión de derechos de información (IRM)",
+       "d": "Control de documentos aunque salgan",
+       "href": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/gestion-de-derechos-de-informacion-irm/"
+      },
+      {
+       "t": "Cifrado corporativo",
+       "d": "Datos ilegibles si se pierden",
+       "href": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/cifrado-corporativo/"
       },
       {
        "t": "Borrado seguro de datos",
        "d": "Equipos retirados sin riesgo",
-       "href": "/ciberseguridad-para-empresas/borrado-seguro-de-datos/"
+       "href": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/borrado-seguro-de-datos/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "grupo": true
+  },
+  {
+   "fondo": "gris",
+   "h2": "Ciberseguridad industrial.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Seguridad IoT y OT",
+       "d": "Dispositivos y máquinas conectados",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-industrial/seguridad-iot-y-ot/"
+      },
+      {
+       "t": "Ciberseguridad OT",
+       "d": "Redes de planta protegidas",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-industrial/ciberseguridad-ot/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "grupo": true
+  },
+  {
+   "fondo": "",
+   "h2": "Cumplimiento normativo.",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Consultoría RGPD",
+       "d": "Documentación y medidas al día",
+       "href": "/ciberseguridad-para-empresas/cumplimiento-normativo/consultoria-rgpd/"
       },
       {
        "t": "Delegado de Protección de Datos",
@@ -153,20 +354,30 @@
        "href": "/delegado-proteccion-datos/"
       },
       {
-       "t": "Consultoría RGPD",
-       "d": "Documentación y medidas al día",
-       "href": "/ciberseguridad-para-empresas/consultoria-rgpd/"
+       "t": "ISO 27001",
+       "d": "Sistema de gestión de seguridad",
+       "href": "/ciberseguridad-para-empresas/cumplimiento-normativo/iso-27001/"
       },
       {
        "t": "Esquema Nacional de Seguridad",
        "d": "Adecuación al ENS",
-       "href": "/ciberseguridad-para-empresas/esquema-nacional-de-seguridad/"
+       "href": "/ciberseguridad-para-empresas/cumplimiento-normativo/esquema-nacional-de-seguridad/"
+      },
+      {
+       "t": "ISO 22301",
+       "d": "Continuidad de negocio certificable",
+       "href": "/ciberseguridad-para-empresas/cumplimiento-normativo/iso-22301/"
+      },
+      {
+       "t": "DORA",
+       "d": "Resiliencia digital en el sector financiero",
+       "href": "/ciberseguridad-para-empresas/cumplimiento-normativo/dora/"
       }
      ]
     }
    ],
    "cta": "Te llamamos",
-   "id": "servicios"
+   "grupo": true
   },
   {
    "fondo": "",

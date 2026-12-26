@@ -1,0 +1,270 @@
+{
+ "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/deteccion-y-respuesta-gestionada-24x7/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Detección y respuesta gestionada 24x7 (MDR) | DonDigital",
+  "d": "Detección y respuesta gestionada 24x7: análisis de comportamiento en equipos, alertas investigadas y contención de amenazas.",
+  "ogt": "Detección y respuesta gestionada 24x7 (MDR) | DonDigital",
+  "ogd": "Detección y respuesta gestionada 24x7: análisis de comportamiento en equipos, alertas investigadas y contención de amenazas.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/deteccion-y-respuesta-gestionada-24x7/#service\", \"name\": \"Detección y respuesta gestionada\", \"serviceType\": \"Detección y respuesta gestionada\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/deteccion-y-respuesta-gestionada-24x7/\", \"description\": \"Detección y respuesta gestionada 24x7: análisis de comportamiento en equipos, alertas investigadas y contención de amenazas.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/deteccion-y-respuesta-gestionada-24x7/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es EDR?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Una tecnología que registra y analiza el comportamiento de los equipos para detectar ataques.\"}}, {\"@type\": \"Question\", \"name\": \"¿Y MDR?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Es EDR con un equipo que vigila y responde por ti.\"}}, {\"@type\": \"Question\", \"name\": \"¿Usáis ThreatDown?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, ThreatDown ofrece EDR y somos partner oficial.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué pasa si detectáis algo de noche?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Actuamos según la cobertura pactada, empezando por aislar el equipo.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Detección y respuesta gestionada, <em>parar el ataque a tiempo.</em>",
+  "lead": "No basta con bloquear lo conocido. Vigilamos el comportamiento de los equipos para detectar ataques nuevos y contenerlos.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "EDR en los equipos",
+       "d": "Registro del comportamiento de cada puesto.",
+       "ia": false
+      },
+      {
+       "t": "Investigación de alertas",
+       "d": "Qué ha pasado y si es grave.",
+       "ia": false
+      },
+      {
+       "t": "Contención",
+       "d": "Aislar equipos comprometidos.",
+       "ia": false
+      },
+      {
+       "t": "Búsqueda de amenazas",
+       "d": "Señales que no saltan como alerta.",
+       "ia": false
+      },
+      {
+       "t": "Recuperación",
+       "d": "Volver a la normalidad con orden.",
+       "ia": false
+      },
+      {
+       "t": "Informe del incidente",
+       "d": "Qué pasó y cómo evitar que se repita.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con servidores",
+       "d": "Objetivo preferente."
+      },
+      {
+       "t": "Empresas que ya sufrieron un ataque",
+       "d": "Que no vuelva a pasar."
+      },
+      {
+       "t": "Sectores con datos sensibles",
+       "d": "Salud, legal, finanzas."
+      },
+      {
+       "t": "Empresas con seguro de ciberriesgo",
+       "d": "Requisito habitual."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre detección y respuesta gestionada.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es EDR?",
+       "a": [
+        "Una tecnología que registra y analiza el comportamiento de los equipos para detectar ataques."
+       ]
+      },
+      {
+       "q": "¿Y MDR?",
+       "a": [
+        "Es EDR con un equipo que vigila y responde por ti."
+       ]
+      },
+      {
+       "q": "¿Usáis ThreatDown?",
+       "a": [
+        "Sí, ThreatDown ofrece EDR y somos partner oficial."
+       ]
+      },
+      {
+       "q": "¿Qué pasa si detectáis algo de noche?",
+       "a": [
+        "Actuamos según la cobertura pactada, empezando por aislar el equipo."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Ciberseguridad gestionada 24x7 (MSSP)",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-24x7-mssp/"
+      },
+      {
+       "t": "Servicios gestionados de ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/servicios-gestionados-ciberseguridad-24x7/"
+      },
+      {
+       "t": "Proveedor de ciberseguridad gestionada",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proveedor-ciberseguridad-gestionada-24x7/"
+      },
+      {
+       "t": "Ciberseguridad gestionada para pymes",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-pymes-24x7/"
+      },
+      {
+       "t": "SOC como servicio",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soc-como-servicio-mdr/"
+      },
+      {
+       "t": "SIEM y SOAR gestionado",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/siem-soar-gestionado/"
+      },
+      {
+       "t": "Respuesta a incidentes",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/respuesta-a-incidentes/"
+      },
+      {
+       "t": "Soluciones open source",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soluciones-ciberseguridad-open-source/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

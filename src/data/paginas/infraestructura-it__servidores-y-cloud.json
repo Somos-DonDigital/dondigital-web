@@ -1,0 +1,223 @@
+{
+ "u": "/infraestructura-it/servidores-y-cloud/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Servidores y cloud, para empresas | DonDigital",
+  "d": "Servidores físicos, virtuales y en la nube dimensionados para tu empresa, con migración y mantenimiento.",
+  "ogt": "Servidores y cloud, para empresas | DonDigital",
+  "ogd": "Servidores físicos, virtuales y en la nube dimensionados para tu empresa, con migración y mantenimiento.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/#service\", \"name\": \"Servidores y cloud\", \"serviceType\": \"Servidores y cloud\", \"url\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/\", \"description\": \"Servidores físicos, virtuales y en la nube dimensionados para tu empresa, con migración y mantenimiento.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Servidores y cloud, <em>para empresas.</em>",
+  "lead": "Servidores físicos, virtuales y en la nube dimensionados para tu empresa, con migración y mantenimiento.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#servicios"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Nuestros servicios de <em>servidores y cloud.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Data Center",
+       "d": "Alojamos tus servidores y sistemas en centros de datos profesionales, con energía, refrigeración y conexión redundantes.",
+       "href": "/infraestructura-it/servidores-y-cloud/data-center/"
+      },
+      {
+       "t": "Cloud Computing",
+       "d": "Servidores, almacenamiento y aplicaciones en la nube que crecen o bajan según tu necesidad, gestionados por nosotros.",
+       "href": "/infraestructura-it/servidores-y-cloud/cloud-computing/"
+      },
+      {
+       "t": "Servidores para empresas",
+       "d": "Te ayudamos a elegir, instalar y mantener el servidor que necesitas: en la oficina, virtualizado o en la nube.",
+       "href": "/infraestructura-it/servidores-y-cloud/servidores-para-empresas/"
+      },
+      {
+       "t": "Servidores",
+       "d": "Suministramos e instalamos servidores físicos de primeras marcas, con los discos, la protección eléctrica y las copias que necesitan.",
+       "href": "/infraestructura-it/servidores-y-cloud/servidores/"
+      },
+      {
+       "t": "Almacenamiento de datos",
+       "d": "Calculamos cuántos datos tenéis y cuánto crecerán, y montamos el almacenamiento adecuado: NAS, cabinas o nube.",
+       "href": "/infraestructura-it/servidores-y-cloud/almacenamiento-de-datos/"
+      },
+      {
+       "t": "Servidores virtuales VPS",
+       "d": "Un servidor virtual con recursos dedicados para tus programas, webs o bases de datos, sin comprar hardware.",
+       "href": "/infraestructura-it/servidores-y-cloud/servidores-virtuales-vps/"
+      },
+      {
+       "t": "Servidores en la nube",
+       "d": "Llevamos el servidor de tu oficina a la nube: mismos programas y carpetas, accesibles desde cualquier lugar y sin hardware que mantener.",
+       "href": "/infraestructura-it/servidores-y-cloud/servidores-en-la-nube/"
+      },
+      {
+       "t": "Escritorios virtuales VDI",
+       "d": "Cada usuario tiene su escritorio en la nube y lo abre desde cualquier ordenador, con sus programas y archivos, siempre igual y seguro.",
+       "href": "/infraestructura-it/servidores-y-cloud/escritorios-vdi/"
+      },
+      {
+       "t": "Contenedores y Kubernetes",
+       "d": "Desplegamos tus aplicaciones en contenedores con Docker y Kubernetes para que sean fáciles de actualizar, mover y escalar.",
+       "href": "/infraestructura-it/servidores-y-cloud/contenedores-y-kubernetes/"
+      },
+      {
+       "t": "Migración cloud",
+       "d": "Llevamos tus archivos, correo y servidores a la nube con orden: plan, pruebas y migración sin parar el trabajo.",
+       "href": "/infraestructura-it/servidores-y-cloud/migracion-cloud/"
+      },
+      {
+       "t": "Colocation o housing",
+       "d": "Tus servidores siguen siendo tuyos, pero viven en un centro de datos con energía, refrigeración y conexión profesionales.",
+       "href": "/infraestructura-it/servidores-y-cloud/colocation-o-housing/"
+      },
+      {
+       "t": "Servidores gestionados en la nube",
+       "d": "El servidor en la nube y toda su administración en una cuota: actualizaciones, copias, seguridad y vigilancia incluidas.",
+       "href": "/infraestructura-it/servidores-y-cloud/servidores-gestionados-cloud/"
+      },
+      {
+       "t": "Virtualización con Proxmox",
+       "d": "Montamos varios servidores virtuales en una misma máquina con Proxmox, sin licencias caras y con copias y recuperación rápidas.",
+       "href": "/infraestructura-it/servidores-y-cloud/virtualizacion-proxmox/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Otras áreas de <em>infraestructura it.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Hardware y puesto de trabajo",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/"
+      },
+      {
+       "t": "Infraestructura de red",
+       "h": "/infraestructura-it/infraestructura-de-red/"
+      },
+      {
+       "t": "Microsoft 365 para empresas",
+       "h": "/infraestructura-it/microsoft-365-para-empresas/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

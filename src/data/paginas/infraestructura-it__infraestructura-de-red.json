@@ -1,0 +1,183 @@
+{
+ "u": "/infraestructura-it/infraestructura-de-red/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Infraestructura de red, para empresas | DonDigital",
+  "d": "Cableado, switches, wifi y seguridad de red diseñados e instalados para que todo funcione.",
+  "ogt": "Infraestructura de red, para empresas | DonDigital",
+  "ogd": "Cableado, switches, wifi y seguridad de red diseñados e instalados para que todo funcione.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/infraestructura-de-red/#service\", \"name\": \"Infraestructura de red\", \"serviceType\": \"Infraestructura de red\", \"url\": \"https://dondigital.es/infraestructura-it/infraestructura-de-red/\", \"description\": \"Cableado, switches, wifi y seguridad de red diseñados e instalados para que todo funcione.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Infraestructura de red, <em>para empresas.</em>",
+  "lead": "Cableado, switches, wifi y seguridad de red diseñados e instalados para que todo funcione.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#servicios"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Nuestros servicios de <em>infraestructura de red.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Equipamiento de red",
+       "d": "Elegimos e instalamos routers, cortafuegos, switches y puntos de acceso profesionales para que la red aguante lo que le pidáis.",
+       "href": "/infraestructura-it/infraestructura-de-red/equipamiento-de-red/"
+      },
+      {
+       "t": "Cableado estructurado",
+       "d": "Tendemos el cableado de red de tu oficina, local o nave: puntos de red, armario, etiquetado y pruebas de cada toma.",
+       "href": "/infraestructura-it/infraestructura-de-red/cableado-estructurado/"
+      },
+      {
+       "t": "Switches de red",
+       "d": "Instalamos y configuramos switches gestionables para conectar equipos, cámaras y puntos wifi, separando el tráfico con seguridad.",
+       "href": "/infraestructura-it/infraestructura-de-red/switches-de-red/"
+      },
+      {
+       "t": "Redes inalámbricas y wifi",
+       "d": "Diseñamos e instalamos la red de tu oficina: cableado, switches, router y wifi profesional, con redes separadas para invitados.",
+       "href": "/infraestructura-it/infraestructura-de-red/redes-inalambricas-y-wifi/"
+      },
+      {
+       "t": "Seguridad en red",
+       "d": "Protegemos la red de tu empresa con cortafuegos, redes separadas, accesos remotos seguros y vigilancia del tráfico.",
+       "href": "/infraestructura-it/infraestructura-de-red/seguridad-en-red/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Otras áreas de <em>infraestructura it.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Servidores y cloud",
+       "h": "/infraestructura-it/servidores-y-cloud/"
+      },
+      {
+       "t": "Hardware y puesto de trabajo",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/"
+      },
+      {
+       "t": "Microsoft 365 para empresas",
+       "h": "/infraestructura-it/microsoft-365-para-empresas/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

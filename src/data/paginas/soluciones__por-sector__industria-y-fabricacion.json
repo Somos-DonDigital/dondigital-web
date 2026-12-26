@@ -1,0 +1,270 @@
+{
+ "u": "/soluciones/por-sector/industria-y-fabricacion/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Informática para industria y fabricación | DonDigital",
+  "d": "Informática para industria: equipos de oficina y planta, servidores, redes, ciberseguridad OT y continuidad de la producción.",
+  "ogt": "Informática para industria y fabricación | DonDigital",
+  "ogd": "Informática para industria: equipos de oficina y planta, servidores, redes, ciberseguridad OT y continuidad de la producción.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/soluciones/por-sector/industria-y-fabricacion/#service\", \"name\": \"Industria y fabricación\", \"serviceType\": \"Industria y fabricación\", \"url\": \"https://dondigital.es/soluciones/por-sector/industria-y-fabricacion/\", \"description\": \"Informática para industria: equipos de oficina y planta, servidores, redes, ciberseguridad OT y continuidad de la producción.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/soluciones/por-sector/industria-y-fabricacion/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Trabajáis con redes de planta?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, separándolas de la oficina.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué pasa si hay que parar máquinas?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Planificamos para no afectar a la producción.\"}}, {\"@type\": \"Question\", \"name\": \"¿Dais soporte al ERP?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Al entorno, y nos coordinamos con el proveedor.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hay soporte presencial?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Según la ubicación.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Informática para la industria, <em>que la producción no se pare.</em>",
+  "lead": "Oficina y planta conectadas y protegidas: servidores, red, equipos de producción y ciberseguridad OT.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Servidores y ERP",
+       "d": "Gestión de la producción.",
+       "ia": false
+      },
+      {
+       "t": "Red de planta",
+       "d": "Separada de la oficina.",
+       "ia": false
+      },
+      {
+       "t": "Equipos industriales",
+       "d": "Puestos en entornos exigentes.",
+       "ia": false
+      },
+      {
+       "t": "Ciberseguridad OT",
+       "d": "Máquinas protegidas.",
+       "ia": false
+      },
+      {
+       "t": "Continuidad",
+       "d": "Plan ante paradas.",
+       "ia": false
+      },
+      {
+       "t": "Soporte in situ",
+       "d": "Cuando la planta lo necesita.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Fábricas",
+       "d": "Líneas conectadas."
+      },
+      {
+       "t": "Talleres",
+       "d": "Máquinas y oficina."
+      },
+      {
+       "t": "Alimentación",
+       "d": "Trazabilidad y procesos."
+      },
+      {
+       "t": "Construcción",
+       "d": "Obras y oficinas."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre industria y fabricación.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Trabajáis con redes de planta?",
+       "a": [
+        "Sí, separándolas de la oficina."
+       ]
+      },
+      {
+       "q": "¿Qué pasa si hay que parar máquinas?",
+       "a": [
+        "Planificamos para no afectar a la producción."
+       ]
+      },
+      {
+       "q": "¿Dais soporte al ERP?",
+       "a": [
+        "Al entorno, y nos coordinamos con el proveedor."
+       ]
+      },
+      {
+       "q": "¿Hay soporte presencial?",
+       "a": [
+        "Según la ubicación."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Soluciones",
+       "h": "/soluciones/"
+      },
+      {
+       "t": "Despachos de abogados",
+       "h": "/soluciones/por-sector/despachos-de-abogados/"
+      },
+      {
+       "t": "Notarías y registros",
+       "h": "/soluciones/por-sector/notarias-y-registros/"
+      },
+      {
+       "t": "Sanidad y clínicas",
+       "h": "/soluciones/por-sector/sanidad-y-clinicas/"
+      },
+      {
+       "t": "Comercio y ecommerce",
+       "h": "/soluciones/por-sector/comercio-y-ecommerce/"
+      },
+      {
+       "t": "Logística y transporte",
+       "h": "/soluciones/por-sector/logistica-y-transporte/"
+      },
+      {
+       "t": "Energía y utilities",
+       "h": "/soluciones/por-sector/energia-y-utilities/"
+      },
+      {
+       "t": "Defensa y aeronáutica",
+       "h": "/soluciones/por-sector/defensa-y-aeronautica/"
+      },
+      {
+       "t": "Banca y seguros",
+       "h": "/soluciones/por-sector/banca-y-seguros/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

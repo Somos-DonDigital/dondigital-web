@@ -1,0 +1,258 @@
+{
+ "u": "/ciberseguridad-para-empresas/cumplimiento-normativo/iso-27001/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Consultoría e implantación de ISO 27001 | DonDigital",
+  "d": "Consultoría ISO 27001: implantación del sistema de gestión de seguridad de la información y preparación para la certificación.",
+  "ogt": "Consultoría e implantación de ISO 27001 | DonDigital",
+  "ogd": "Consultoría ISO 27001: implantación del sistema de gestión de seguridad de la información y preparación para la certificación.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/cumplimiento-normativo/iso-27001/#service\", \"name\": \"ISO 27001\", \"serviceType\": \"ISO 27001\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/cumplimiento-normativo/iso-27001/\", \"description\": \"Consultoría ISO 27001: implantación del sistema de gestión de seguridad de la información y preparación para la certificación.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/cumplimiento-normativo/iso-27001/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Cuánto se tarda en certificar?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende del tamaño y del punto de partida; normalmente varios meses.\"}}, {\"@type\": \"Question\", \"name\": \"¿Quién certifica?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Una entidad de certificación acreditada, independiente de nosotros.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué diferencia hay con el ENS?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"La ISO es internacional y voluntaria; el ENS es español y obligatorio para quien trabaja con la Administración.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hay que mantenerlo?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con auditorías anuales.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "ISO 27001, <em>seguridad que se puede certificar.</em>",
+  "lead": "Implantamos un sistema de gestión de seguridad de la información según la ISO 27001 y te preparamos para la certificación.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Análisis inicial",
+       "d": "Distancia entre lo que hay y lo que pide la norma.",
+       "ia": false
+      },
+      {
+       "t": "Alcance",
+       "d": "Qué procesos entran en el sistema.",
+       "ia": false
+      },
+      {
+       "t": "Análisis de riesgos",
+       "d": "Y plan de tratamiento.",
+       "ia": false
+      },
+      {
+       "t": "Políticas y procedimientos",
+       "d": "Documentación útil, no solo para el auditor.",
+       "ia": false
+      },
+      {
+       "t": "Medidas técnicas",
+       "d": "Las implantamos nosotros.",
+       "ia": false
+      },
+      {
+       "t": "Auditoría interna",
+       "d": "Antes de la certificación.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas tecnológicas",
+       "d": "Clientes que lo exigen."
+      },
+      {
+       "t": "Proveedores de grandes empresas",
+       "d": "Requisito de compra."
+      },
+      {
+       "t": "Licitaciones",
+       "d": "Puntúa o es obligatorio."
+      },
+      {
+       "t": "Empresas con datos sensibles",
+       "d": "Demostrar que se cuidan."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre iSO 27001.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cuánto se tarda en certificar?",
+       "a": [
+        "Depende del tamaño y del punto de partida; normalmente varios meses."
+       ]
+      },
+      {
+       "q": "¿Quién certifica?",
+       "a": [
+        "Una entidad de certificación acreditada, independiente de nosotros."
+       ]
+      },
+      {
+       "q": "¿Qué diferencia hay con el ENS?",
+       "a": [
+        "La ISO es internacional y voluntaria; el ENS es español y obligatorio para quien trabaja con la Administración."
+       ]
+      },
+      {
+       "q": "¿Hay que mantenerlo?",
+       "a": [
+        "Sí, con auditorías anuales."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Consultoría RGPD",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/consultoria-rgpd/"
+      },
+      {
+       "t": "Delegado de Protección de Datos",
+       "h": "/delegado-proteccion-datos/"
+      },
+      {
+       "t": "Esquema Nacional de Seguridad",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/esquema-nacional-de-seguridad/"
+      },
+      {
+       "t": "ISO 22301",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/iso-22301/"
+      },
+      {
+       "t": "DORA",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/dora/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

@@ -1,0 +1,579 @@
+# seg | /ciberseguridad-para-empresas/ | Ciberseguridad
+EXISTE
+
+## /ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ | Consultoría, gobierno y concienciación | Saber dónde estás, decidir con criterio y formar a tu equipo para que la seguridad no dependa de la suerte.
+< /ciberseguridad-para-empresas/auditoria-de-seguridad-informatica/ /ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/auditoria-de-seguridad-informatica/
+@ /ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciso-como-servicio/ | CISO como servicio | Un responsable de seguridad externo
+T CISO como servicio (vCISO) para empresas | DonDigital
+M CISO como servicio: un responsable de seguridad externo que define la estrategia, prioriza riesgos y coordina las medidas de ciberseguridad.
+H CISO como servicio, <em>un responsable de seguridad externo.</em>
+L Un responsable de seguridad de la información a tiempo parcial: define la estrategia, prioriza riesgos y coordina las medidas.
+I Estrategia de seguridad :: Objetivos y prioridades para los próximos meses.
+I Análisis de riesgos :: Qué puede pasar y cuánto costaría.
+I Políticas :: Normas internas claras y aplicables.
+I Coordinación :: Proveedores, equipo interno y medidas técnicas.
+I Informes a dirección :: Estado de la seguridad en lenguaje de negocio.
+I Respuesta a clientes :: Cuestionarios de seguridad y auditorías de terceros.
+P Pymes sin responsable de seguridad :: Alguien que lleve el timón.
+P Empresas con clientes grandes :: Que piden garantías.
+P Sectores regulados :: Salud, finanzas, Administración.
+P Empresas tras un incidente :: Ordenar la casa.
+F ¿Qué es un vCISO? :: Un responsable de seguridad externo que trabaja para tu empresa a tiempo parcial.
+F ¿Cuántas horas dedica? :: Las que pactemos según el tamaño y el riesgo de la empresa.
+F ¿Sustituye al informático? :: No, lo complementa: marca el rumbo y supervisa.
+F ¿Ayuda con normas como el ENS o la ISO 27001? :: Sí, coordina la adecuación.
+
+< /ciberseguridad-para-empresas/gestion-de-vulnerabilidades/ /ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/gestion-de-vulnerabilidades/
+< /ciberseguridad-para-empresas/formacion-y-concienciacion/ /ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/formacion-y-concienciacion/
+@ /ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciberseguridad-para-pymes/ | Ciberseguridad para pymes | Lo esencial, bien hecho
+T Ciberseguridad para pymes: protección esencial | DonDigital
+M Ciberseguridad para pymes: antivirus gestionado, copias, correo seguro, contraseñas y formación, con un plan adaptado al tamaño de tu empresa.
+H Ciberseguridad para pymes, <em>lo esencial bien hecho.</em>
+L Las pymes son el objetivo más fácil para los ataques. Te ayudamos a cubrir lo esencial sin gastar en lo que no necesitas.
+I Antivirus gestionado :: ThreatDown en todos los equipos.
+I Copias fuera de la oficina :: Y probadas.
+I Correo protegido :: Contra el phishing y las suplantaciones.
+I Contraseñas y doble factor :: Con LastPass y verificación en dos pasos.
+I Actualizaciones :: Equipos al día.
+I Formación básica :: Para todo el equipo.
+P Comercios :: Caja, correo y datos de clientes.
+P Despachos y asesorías :: Información confidencial.
+P Clínicas :: Datos de salud.
+P Autónomos con empleados :: Lo básico desde el principio.
+F ¿Una pyme necesita ciberseguridad? :: Sí: la mayoría de ataques van dirigidos a empresas pequeñas porque suelen estar menos protegidas.
+F ¿Por dónde empiezo? :: Por copias, antivirus gestionado, doble factor y formación.
+F ¿Cuánto cuesta? :: Depende del número de equipos; lo vemos en la videollamada inicial.
+F ¿Lo puede pagar el Kit Digital? :: Depende de la convocatoria vigente; te lo confirmamos en cada caso.
+
+## /ciberseguridad-para-empresas/seguridad-ofensiva/ | Seguridad ofensiva | Atacamos tu empresa de forma controlada para encontrar los fallos antes que nadie.
+@ /ciberseguridad-para-empresas/seguridad-ofensiva/pentesting/ | Pentesting | Pruebas de intrusión controladas
+T Pentesting: pruebas de intrusión para empresas | DonDigital
+M Pentesting para empresas: pruebas de intrusión controladas en web, red y sistemas para descubrir fallos explotables y corregirlos.
+H Pentesting, <em>atacamos antes que ellos.</em>
+L Simulamos el ataque de un intruso sobre tu web, tu red o tus sistemas para encontrar los fallos que se pueden explotar y corregirlos.
+I Alcance pactado :: Qué se prueba, cuándo y con qué límites.
+I Web y aplicaciones :: Formularios, accesos, tiendas online y APIs.
+I Red externa :: Lo que se ve de tu empresa desde internet.
+I Red interna :: Qué podría hacer alguien que ya está dentro.
+I Informe técnico y ejecutivo :: Fallos, pruebas y riesgo explicados.
+I Verificación :: Comprobamos que las correcciones funcionan.
+P Tiendas online :: Pagos y datos de clientes.
+P Empresas con aplicaciones propias :: Software expuesto a internet.
+P Proveedores de grandes empresas :: Que piden pruebas de seguridad.
+P Tras cambios importantes :: Nueva web, nuevo sistema.
+F ¿Puede romper algo un pentest? :: Se hace con un alcance y unas reglas pactadas para no afectar al servicio.
+F ¿Cuánto dura? :: Depende del alcance; desde unos días.
+F ¿Qué diferencia hay con una auditoría? :: La auditoría revisa configuraciones; el pentest intenta explotar los fallos de verdad.
+F ¿Cada cuánto conviene hacerlo? :: Al menos una vez al año y tras cambios importantes.
+
+@ /ciberseguridad-para-empresas/seguridad-ofensiva/red-team/ | Red Team | Un ataque real simulado
+T Red Team: simulación de ataques reales | DonDigital
+M Red Team para empresas: simulación de un ataque completo, técnico y humano, para medir la capacidad real de detección y respuesta.
+H Red Team, <em>un ataque real, pero controlado.</em>
+L Simulamos un ataque completo como lo haría un grupo real, combinando técnica y engaño, para comprobar si tu empresa lo detectaría y cómo respondería.
+I Objetivos pactados :: Qué se intenta conseguir y con qué límites.
+I Reconocimiento :: Información pública sobre la empresa y su gente.
+I Ingeniería social :: Correos y llamadas de prueba.
+I Ataque técnico :: Accesos, movimientos y escalada.
+I Medición de la detección :: Qué se vio, cuándo y quién reaccionó.
+I Informe y mejoras :: Lecciones y plan de acción.
+P Empresas con equipo de seguridad :: Poner a prueba la defensa.
+P Sectores críticos :: Industria, logística, salud.
+P Empresas que ya hacen pentesting :: El siguiente paso.
+P Dirección :: Saber cómo de preparada está la empresa.
+F ¿En qué se diferencia del pentesting? :: El pentest busca fallos concretos; el Red Team simula un ataque completo y mide la respuesta.
+F ¿Lo sabe la plantilla? :: Solo un grupo reducido, para que la prueba sea realista.
+F ¿Es legal? :: Sí, con autorización por escrito y reglas pactadas.
+F ¿Cuánto dura? :: Semanas, según los objetivos.
+
+@ /ciberseguridad-para-empresas/seguridad-ofensiva/osint/ | OSINT | Qué saben de tu empresa en internet
+T OSINT: análisis de exposición en internet | DonDigital
+M OSINT para empresas: qué información pública de tu empresa y de tu plantilla puede usar un atacante, y cómo reducir esa exposición.
+H OSINT, <em>lo que internet sabe de tu empresa.</em>
+L Buscamos la información pública de tu empresa y de tu equipo que podría usar un atacante: correos, contraseñas filtradas, documentos y servicios expuestos.
+I Correos y cuentas :: Direcciones expuestas y su uso en filtraciones.
+I Contraseñas filtradas :: Credenciales de la empresa en brechas conocidas.
+I Documentos públicos :: Archivos con datos internos.
+I Servicios expuestos :: Lo que se ve desde internet.
+I Redes sociales :: Información útil para un engaño.
+I Informe y medidas :: Qué retirar y cómo protegerse.
+P Dirección y administración :: Objetivos del fraude del CEO.
+P Empresas con mucha presencia online :: Más superficie expuesta.
+P Antes de un pentest o Red Team :: Fase de reconocimiento.
+P Tras una filtración :: Saber qué salió.
+F ¿Qué es OSINT? :: Inteligencia obtenida de fuentes abiertas: información pública en internet.
+F ¿Es legal? :: Sí, se trabaja con información pública.
+F ¿Qué hacéis con lo que encontráis? :: Te lo entregamos en un informe con medidas para reducir la exposición.
+F ¿Incluye la dark web? :: Sí, en lo relativo a credenciales filtradas.
+
+## /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ | Ciberseguridad gestionada y detección | Vigilancia continua, detección y respuesta para que un ataque no se convierta en un desastre.
+@ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-24x7-mssp/ | Ciberseguridad gestionada 24x7 (MSSP) | Tu seguridad gestionada día y noche
+T Ciberseguridad gestionada 24x7: proveedor MSSP | DonDigital
+M Ciberseguridad gestionada 24x7 como MSSP: protección, vigilancia y respuesta continuas para equipos, correo, red y servidores de tu empresa.
+H Ciberseguridad gestionada 24x7, <em>tu MSSP.</em>
+L Actuamos como tu proveedor de seguridad gestionada: protegemos, vigilamos y respondemos de forma continua.
+I Protección de equipos :: ThreatDown gestionado en todos los puestos.
+I Vigilancia continua :: Alertas de seguridad analizadas.
+I Respuesta :: Aislar equipos y contener amenazas.
+I Correo y accesos :: Protección y doble factor.
+I Parches :: Vulnerabilidades corregidas.
+I Informes :: Lo que ha pasado y cómo se ha resuelto.
+P Empresas sin equipo de seguridad :: Seguridad profesional externa.
+P Empresas con datos sensibles :: Salud, legal, finanzas.
+P Empresas con varias sedes :: Todo bajo una misma vigilancia.
+P Proveedores de grandes empresas :: Garantías de seguridad.
+F ¿Qué es un MSSP? :: Un proveedor de servicios de seguridad gestionada: se encarga de la seguridad de tu empresa de forma continua.
+F ¿Qué incluye el 24x7? :: Vigilancia de alertas continua; el alcance de la respuesta se pacta en la propuesta.
+F ¿Necesito cambiar mi antivirus? :: Lo revisamos; normalmente trabajamos con ThreatDown.
+F ¿Recibo informes? :: Sí, periódicos y con lo importante explicado en claro.
+
+@ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/servicios-gestionados-ciberseguridad-24x7/ | Servicios gestionados de ciberseguridad | Protección, vigilancia y respuesta continuas
+T Servicios gestionados de ciberseguridad 24x7 | DonDigital
+M Servicios gestionados de ciberseguridad 24x7: qué incluyen, cómo se contratan y cómo se integran con la informática de tu empresa.
+H Servicios gestionados de ciberseguridad, <em>en un solo contrato.</em>
+L Antivirus, correo, copias, parches y vigilancia contratados como un servicio, con una cuota y responsabilidades claras.
+I Paquete por niveles :: Desde lo esencial hasta la vigilancia continua.
+I Endpoint gestionado :: Equipos protegidos y vigilados.
+I Seguridad del correo :: Filtros, SPF, DKIM y DMARC.
+I Copias protegidas :: Inmutables y probadas.
+I Gestión de parches :: Actualizaciones de seguridad planificadas.
+I Revisión periódica :: Reunión de seguimiento y mejoras.
+P Pymes que crecen :: Seguridad que escala.
+P Empresas con informático propio :: La seguridad la llevamos nosotros.
+P Empresas que externalizan :: Todo integrado con su soporte.
+P Empresas con auditorías :: Evidencias para clientes y aseguradoras.
+F ¿Cómo se contrata? :: Con una cuota mensual según equipos y servicios incluidos.
+F ¿Se integra con nuestro soporte informático? :: Sí, y si el soporte también lo llevamos nosotros, mejor.
+F ¿Puedo empezar por lo básico? :: Sí, y ampliar cuando lo necesitéis.
+F ¿Hay permanencia? :: Se concreta en la propuesta.
+
+@ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proveedor-ciberseguridad-gestionada-24x7/ | Proveedor de ciberseguridad gestionada | Cómo elegir y qué exigir
+T Proveedor de ciberseguridad gestionada 24x7 | DonDigital
+M Cómo elegir un proveedor de ciberseguridad gestionada 24x7: qué exigirle, qué debe incluir y cómo trabaja DonDigital.
+H Proveedor de ciberseguridad gestionada, <em>qué exigirle.</em>
+L Elegir proveedor de seguridad es decidir quién responde cuando algo pasa. Te contamos qué exigir y cómo trabajamos nosotros.
+I Responsabilidades por escrito :: Qué hace el proveedor y qué no.
+I Tiempos de respuesta :: Pactados y medibles.
+I Tecnología reconocida :: Como ThreatDown, del que somos partner oficial.
+I Informes comprensibles :: Sin jerga innecesaria.
+I Conocimiento de tu empresa :: No solo de la herramienta.
+I Plan ante incidentes :: Qué pasa cuando hay un ataque.
+P Empresas que comparan proveedores :: Criterios claros.
+P Empresas descontentas con su proveedor :: Qué deberían recibir.
+P Licitaciones y compras :: Requisitos para el pliego.
+P Dirección :: Decidir con información.
+F ¿Qué debe incluir el contrato? :: Alcance, tiempos de respuesta, informes, confidencialidad y qué ocurre ante un incidente.
+F ¿Por qué DonDigital? :: Porque llevamos también la informática, las copias y la protección de datos: no hay terceros a los que culpar.
+F ¿Somos partner de algún fabricante? :: Sí, partner oficial de ThreatDown.
+F ¿Podemos cambiar de proveedor sin riesgo? :: Sí, planificando la transición para no dejar huecos.
+
+@ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-pymes-24x7/ | Ciberseguridad gestionada para pymes | Vigilancia continua a medida de una pyme
+T Ciberseguridad gestionada 24x7 para pymes | DonDigital
+M Ciberseguridad gestionada 24x7 para pymes: protección y vigilancia continua con un coste ajustado al tamaño de tu empresa.
+H Ciberseguridad gestionada para pymes, <em>sin precios de gran empresa.</em>
+L La vigilancia continua ya no es solo para grandes empresas. La adaptamos al tamaño y al presupuesto de una pyme.
+I Cuota por equipo :: Pagas por lo que proteges.
+I Antivirus gestionado :: ThreatDown con vigilancia.
+I Alertas analizadas :: No solo instaladas: alguien las mira.
+I Correo y contraseñas :: Las puertas de entrada más usadas.
+I Copias inmutables :: Por si todo lo demás falla.
+I Soporte cercano :: Con el mismo equipo que tu informática.
+P Pymes de 5 a 50 puestos :: Protección profesional asequible.
+P Comercios y hostelería :: Pagos y reservas.
+P Despachos :: Datos de clientes.
+P Clínicas :: Datos de salud.
+F ¿Es caro para una pyme? :: Se ajusta por equipo; lo vemos en la videollamada inicial.
+F ¿Qué diferencia hay con un antivirus normal? :: Que hay alguien vigilando y actuando, no solo un programa instalado.
+F ¿Necesito informático propio? :: No; podemos llevar también la informática.
+F ¿Cuánto se tarda en ponerlo en marcha? :: Normalmente pocos días.
+
+@ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/deteccion-y-respuesta-gestionada-24x7/ | Detección y respuesta gestionada | Detectar el ataque y pararlo
+T Detección y respuesta gestionada 24x7 (MDR) | DonDigital
+M Detección y respuesta gestionada 24x7: análisis de comportamiento en equipos, alertas investigadas y contención de amenazas.
+H Detección y respuesta gestionada, <em>parar el ataque a tiempo.</em>
+L No basta con bloquear lo conocido. Vigilamos el comportamiento de los equipos para detectar ataques nuevos y contenerlos.
+I EDR en los equipos :: Registro del comportamiento de cada puesto.
+I Investigación de alertas :: Qué ha pasado y si es grave.
+I Contención :: Aislar equipos comprometidos.
+I Búsqueda de amenazas :: Señales que no saltan como alerta.
+I Recuperación :: Volver a la normalidad con orden.
+I Informe del incidente :: Qué pasó y cómo evitar que se repita.
+P Empresas con servidores :: Objetivo preferente.
+P Empresas que ya sufrieron un ataque :: Que no vuelva a pasar.
+P Sectores con datos sensibles :: Salud, legal, finanzas.
+P Empresas con seguro de ciberriesgo :: Requisito habitual.
+F ¿Qué es EDR? :: Una tecnología que registra y analiza el comportamiento de los equipos para detectar ataques.
+F ¿Y MDR? :: Es EDR con un equipo que vigila y responde por ti.
+F ¿Usáis ThreatDown? :: Sí, ThreatDown ofrece EDR y somos partner oficial.
+F ¿Qué pasa si detectáis algo de noche? :: Actuamos según la cobertura pactada, empezando por aislar el equipo.
+
+@ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soc-como-servicio-mdr/ | SOC como servicio | Un centro de operaciones de seguridad externo
+T SOC como servicio y MDR para empresas | DonDigital
+M SOC como servicio: un centro de operaciones de seguridad externo que vigila, analiza y responde a las amenazas de tu empresa.
+H SOC como servicio, <em>sin montar uno propio.</em>
+L Un centro de operaciones de seguridad vigila tu empresa por ti: recoge alertas, las analiza y responde.
+I Recogida de alertas :: Equipos, correo, red y nube.
+I Análisis :: Falsos positivos filtrados.
+I Respuesta :: Contención y recomendaciones.
+I Procedimientos :: Qué hacer ante cada tipo de alerta.
+I Informes :: Mensuales y tras cada incidente.
+I Mejora continua :: Reglas ajustadas a tu empresa.
+P Empresas medianas :: Sin equipo de seguridad propio.
+P Sectores regulados :: Exigencias de vigilancia.
+P Empresas con nube :: Microsoft 365 y servidores en la nube.
+P Proveedores críticos :: Clientes que lo exigen.
+F ¿Qué es un SOC? :: Un centro de operaciones de seguridad: personas, procesos y herramientas que vigilan y responden a las amenazas.
+F ¿Qué es mejor, SOC propio o como servicio? :: Para la mayoría de pymes, como servicio: es mucho más asequible.
+F ¿Qué fuentes vigiláis? :: Equipos, correo, cortafuegos y servicios en la nube, según lo pactado.
+F ¿Cómo nos avisáis? :: Por teléfono y correo, según la gravedad.
+
+@ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/siem-soar-gestionado/ | SIEM y SOAR gestionado | Registros centralizados y respuesta automática
+T SIEM y SOAR gestionado para empresas | DonDigital
+M SIEM y SOAR gestionado: registros de seguridad centralizados, correlación de eventos y respuestas automáticas ante amenazas.
+H SIEM y SOAR gestionado, <em>todos los registros en un sitio.</em>
+L Centralizamos los registros de seguridad de tus sistemas, los correlacionamos para detectar ataques y automatizamos las primeras respuestas.
+I Recogida de registros :: Servidores, cortafuegos, equipos y nube.
+I Correlación :: Eventos sueltos que juntos indican un ataque.
+I Alertas priorizadas :: Lo importante primero.
+I Respuestas automáticas :: Bloquear, aislar o avisar sin esperar.
+I Conservación de registros :: Para investigaciones y normas.
+I Cuadros de mando :: Estado de la seguridad de un vistazo.
+P Empresas con muchos sistemas :: Demasiados registros para mirarlos a mano.
+P Sectores regulados :: Obligación de conservar registros.
+P Empresas con ENS :: Medidas de registro de actividad.
+P Equipos IT pequeños :: Automatizar lo repetitivo.
+F ¿Qué es un SIEM? :: Un sistema que centraliza y analiza los registros de seguridad.
+F ¿Y SOAR? :: Automatiza la respuesta ante ciertas alertas.
+F ¿Lo necesita una pyme? :: Depende de sus sistemas y obligaciones; lo valoramos contigo.
+F ¿Cuánto tiempo se guardan los registros? :: Según la normativa y lo que pactemos.
+
+@ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/respuesta-a-incidentes/ | Respuesta a incidentes | Ayuda inmediata ante un ataque
+T Respuesta a incidentes de ciberseguridad (DFIR) | DonDigital
+M Respuesta a incidentes de ciberseguridad: contención, análisis forense, recuperación e informe ante ataques, ransomware o accesos indebidos.
+H Respuesta a incidentes, <em>cuando ya ha pasado.</em>
+L Si sufres un ataque, actuamos: contenemos, investigamos qué ha pasado, recuperamos los sistemas y te ayudamos con las obligaciones legales.
+I Contención :: Aislar equipos y cortar el acceso del atacante.
+I Análisis forense :: Qué pasó, cuándo y por dónde entró.
+I Recuperación :: Sistemas y datos de vuelta.
+I Notificaciones :: Ayuda para avisar a la AEPD si hay datos personales afectados.
+I Coordinación :: Con la aseguradora y, si hace falta, con un perito.
+I Informe final :: Causas y medidas para que no se repita.
+P Ransomware :: Archivos cifrados.
+P Correo comprometido :: Cuentas usadas para estafar.
+P Accesos indebidos :: Alguien que no debería ha entrado.
+P Fugas de datos :: Información que ha salido.
+F Nos están atacando, ¿qué hacemos? :: Desconecta de la red los equipos afectados, no apagues los servidores si no es necesario y llámanos.
+F ¿Tenemos que avisar a la AEPD? :: Si hay datos personales afectados y riesgo para las personas, en un plazo de 72 horas. Te ayudamos.
+F ¿Pagamos el rescate? :: No lo recomendamos: no garantiza recuperar los datos.
+F ¿Trabajáis con peritos? :: Sí, con un perito colaborador especializado en informática forense.
+
+@ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soluciones-ciberseguridad-open-source/ | Soluciones open source | Seguridad con software libre
+T Soluciones de ciberseguridad open source | DonDigital
+M Soluciones de ciberseguridad open source para empresas: cortafuegos, detección y registros con software libre, implantado y mantenido por profesionales.
+H Ciberseguridad open source, <em>sin pagar licencias.</em>
+L Implantamos herramientas de seguridad de software libre cuando son la mejor opción, con la configuración y el mantenimiento de un profesional.
+I Cortafuegos libres :: Como pfSense u OPNsense.
+I Detección y registros :: Herramientas como Wazuh.
+I VPN :: Accesos remotos seguros con WireGuard u OpenVPN.
+I Gestión de contraseñas :: Alternativas autoalojadas.
+I Configuración segura :: Bien hecha desde el principio.
+I Mantenimiento :: Actualizaciones y vigilancia.
+P Empresas con presupuesto ajustado :: Sin coste de licencias.
+P Empresas técnicas :: Que prefieren software libre.
+P Administraciones :: Políticas de software libre.
+P Laboratorios y pruebas :: Entornos de prueba.
+F ¿El software libre es seguro? :: Sí, si se configura y mantiene bien. Ahí está nuestro trabajo.
+F ¿Es gratis? :: Las licencias sí; la implantación y el mantenimiento se presupuestan.
+F ¿Se puede combinar con soluciones comerciales? :: Sí, es lo habitual.
+F ¿Quién da soporte? :: Nosotros.
+
+@ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/apoyo-tecnico-aseguradora/ | Apoyo técnico para aseguradoras | Seguro de ciberriesgo con respaldo técnico
+T Apoyo técnico para seguros de ciberriesgo | DonDigital
+M Apoyo técnico ante seguros de ciberriesgo: cuestionarios, medidas exigidas por la aseguradora y respuesta técnica cuando hay un siniestro.
+H Apoyo técnico para tu seguro de ciberriesgo, <em>antes y después del siniestro.</em>
+L Te ayudamos a cumplir lo que pide la aseguradora, a rellenar sus cuestionarios y a responder técnicamente si hay un incidente.
+I Cuestionarios de la aseguradora :: Respuestas técnicas correctas.
+I Medidas exigidas :: Doble factor, copias, EDR y parches.
+I Evidencias :: Documentación de lo que tenéis implantado.
+I Respuesta al siniestro :: Contención y recuperación.
+I Coordinación con el perito :: Información técnica para el expediente.
+I Informe :: Para la reclamación.
+P Empresas que contratan un seguro :: Cumplir requisitos.
+P Renovaciones :: Medidas nuevas que piden.
+P Siniestros :: Ayuda técnica inmediata.
+P Corredurías :: Apoyo técnico a sus clientes.
+F ¿Qué piden normalmente las aseguradoras? :: Doble factor, copias aisladas, antivirus con EDR, actualizaciones y formación.
+F ¿Rellenáis el cuestionario? :: Te ayudamos con la parte técnica para que sea veraz.
+F ¿Trabajáis con corredurías? :: Sí, podemos coordinarnos con ellas.
+F ¿Qué pasa si hay un siniestro? :: Actuamos en la contención y documentamos todo para la aseguradora.
+
+< /ciberseguridad-para-empresas/proteccion-ransomware/ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proteccion-y-resolucion-de-ransomware/ | Protección y resolución de ransomware | Prevenir, detectar y recuperar
+@ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/prevencion-fuga-de-datos-dlp/ | Prevención de fuga de datos (DLP) | Que la información no salga
+T Prevención y mitigación de fuga de datos (DLP) | DonDigital
+M Prevención de fuga de datos (DLP): control de la información sensible en correo, USB, nube y equipos para evitar que salga de la empresa.
+H Prevención de fuga de datos, <em>que la información no salga.</em>
+L Controlamos por dónde puede salir la información sensible de tu empresa: correo, memorias USB, nube y equipos.
+I Clasificación :: Qué información es sensible.
+I Correo :: Avisos y bloqueos al enviar datos fuera.
+I USB y dispositivos :: Control de memorias externas.
+I Nube :: Compartir archivos con control.
+I Alertas :: Movimientos inusuales de información.
+I Formación :: Qué se puede compartir y cómo.
+P Despachos y asesorías :: Expedientes de clientes.
+P Clínicas :: Historias clínicas.
+P Empresas con know-how :: Diseños, fórmulas, precios.
+P Bajas de empleados :: Evitar que se lleven información.
+F ¿Qué es DLP? :: Un conjunto de medidas y herramientas para evitar que la información sensible salga de la empresa.
+F ¿Espía a los empleados? :: No: controla la información, no a las personas, y se informa a la plantilla.
+F ¿Funciona con Microsoft 365? :: Sí, Microsoft 365 incluye herramientas de DLP según la licencia.
+F ¿Ayuda con el RGPD? :: Sí, es una medida de protección de datos.
+
+@ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soc-gestionado-socaas/ | SOC gestionado (SOCaaS) | Vigilancia de seguridad por suscripción
+T SOC gestionado (SOCaaS) por suscripción | DonDigital
+M SOC gestionado por suscripción: vigilancia, análisis y respuesta de seguridad con una cuota mensual, sin inversión inicial.
+H SOC gestionado por suscripción, <em>vigilancia con cuota mensual.</em>
+L Un SOC por suscripción: pagas una cuota según lo que vigilamos y te olvidas de montar infraestructura y equipo.
+I Cuota mensual :: Sin inversión inicial.
+I Alta rápida :: Conectamos tus sistemas en pocos días.
+I Vigilancia y análisis :: Alertas revisadas por técnicos.
+I Respuesta :: Contención según lo pactado.
+I Escalable :: Más fuentes cuando las necesites.
+I Informes mensuales :: Actividad y recomendaciones.
+P Pymes :: Un SOC sin coste de SOC.
+P Empresas que crecen :: Ampliar sin cambiar de modelo.
+P Proyectos con plazo :: Vigilancia temporal.
+P Empresas con nube :: Microsoft 365 vigilado.
+F ¿Qué diferencia hay con el SOC como servicio? :: Es el mismo concepto contratado por suscripción, con cuota según fuentes vigiladas.
+F ¿Hay permanencia? :: Se concreta en la propuesta.
+F ¿Qué hace falta instalar? :: Agentes en los equipos y conexión con los sistemas que se vigilan.
+F ¿Puedo empezar con poco? :: Sí, con los equipos y el correo, y ampliar después.
+
+@ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/analisis-de-comportamiento-ueba/ | Análisis de comportamiento (UEBA) | Detectar lo que no es normal
+T Análisis de comportamiento de usuarios (UEBA) | DonDigital
+M Análisis de comportamiento de usuarios y entidades (UEBA): detección de accesos y actividades anómalas que indican cuentas comprometidas.
+H Análisis de comportamiento, <em>detectar lo que no es normal.</em>
+L Aprendemos cómo trabaja tu empresa para detectar lo que se sale de lo normal: accesos de madrugada, descargas masivas o inicios de sesión imposibles.
+I Línea base :: Cómo trabaja normalmente cada usuario.
+I Accesos anómalos :: Horas, lugares y equipos inusuales.
+I Cuentas comprometidas :: Señales de robo de credenciales.
+I Movimientos de datos :: Descargas o envíos masivos.
+I Alertas priorizadas :: Según el riesgo.
+I Investigación :: Qué ha pasado y qué hacer.
+P Empresas con teletrabajo :: Accesos desde muchos sitios.
+P Microsoft 365 :: Cuentas en la nube.
+P Datos sensibles :: Quién accede a qué.
+P Empresas con rotación :: Cuentas de antiguos empleados.
+F ¿Qué es UEBA? :: Análisis del comportamiento de usuarios y equipos para detectar actividad anómala.
+F ¿Invade la privacidad? :: Se centra en la seguridad de las cuentas y se informa a la plantilla.
+F ¿Necesita mucho tiempo para aprender? :: Unas semanas para tener una línea base fiable.
+F ¿Funciona con Microsoft 365? :: Sí.
+
+@ /ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/monitorizacion-dark-web/ | Monitorización de la dark web | Avisos de filtraciones de tu empresa
+T Monitorización de la dark web para empresas | DonDigital
+M Monitorización de la dark web: avisos cuando aparecen credenciales o datos de tu empresa en filtraciones y foros de ciberdelincuentes.
+H Monitorización de la dark web, <em>saber si te han filtrado.</em>
+L Vigilamos filtraciones y foros de ciberdelincuentes para avisarte si aparecen contraseñas o datos de tu empresa.
+I Credenciales filtradas :: Correos y contraseñas de la empresa.
+I Dominios suplantados :: Webs falsas parecidas a la tuya.
+I Datos de la empresa :: Información interna a la venta.
+I Avisos inmediatos :: En cuanto aparece algo.
+I Medidas :: Cambio de contraseñas y doble factor.
+I Informe periódico :: Exposición de la empresa.
+P Cualquier empresa con dominio :: Correos en filtraciones.
+P Tiendas online :: Datos de clientes.
+P Dirección :: Cuentas más atacadas.
+P Tras una brecha :: Vigilar qué sale.
+F ¿Qué es la dark web? :: Una parte de internet no indexada donde se venden datos robados, entre otras cosas.
+F ¿Podéis borrar lo que aparece? :: Normalmente no, pero sí cambiar contraseñas y cerrar el acceso antes de que se use.
+F ¿Qué hago si aparece mi contraseña? :: Cambiarla, activar el doble factor y revisar la cuenta.
+F ¿Lo vigiláis de forma continua? :: Sí, con avisos cuando hay novedades.
+
+## /ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/ | Protección de infraestructura y datos | Equipos, correo, red y datos protegidos con tecnología gestionada por nosotros.
+= /threatdown/ | Protección de endpoint ThreatDown | Antivirus y EDR, partner oficial
+< /ciberseguridad-para-empresas/seguridad-del-correo/ /ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/seguridad-del-correo/
+@ /ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/firewall-como-servicio/ | Firewall como servicio (FWaaS) | Cortafuegos gestionado
+T Firewall como servicio (FWaaS) para empresas | DonDigital
+M Firewall como servicio: cortafuegos de nueva generación instalado, configurado y gestionado por DonDigital con una cuota mensual.
+H Firewall como servicio, <em>tu cortafuegos gestionado.</em>
+L Un cortafuegos profesional instalado, configurado y vigilado por nosotros, con una cuota mensual que incluye el equipo y la gestión.
+I Cortafuegos de nueva generación :: Control de tráfico y aplicaciones.
+I Filtrado web :: Bloqueo de webs peligrosas.
+I VPN :: Accesos remotos y entre sedes.
+I Actualizaciones :: Firmas y firmware al día.
+I Cambios gestionados :: Reglas nuevas cuando las necesites.
+I Informes :: Amenazas bloqueadas.
+P Oficinas con servidores :: Puertas cerradas.
+P Varias sedes :: Conexiones seguras.
+P Teletrabajo :: VPN para el equipo.
+P Hostelería y comercio :: Wifi de clientes separado.
+F ¿Qué es FWaaS? :: Un cortafuegos contratado como servicio, con la gestión incluida.
+F ¿El router de la operadora no basta? :: Para una empresa, normalmente no: no filtra ni segmenta como un cortafuegos.
+F ¿El equipo es nuestro? :: Depende de la modalidad; se concreta en la propuesta.
+F ¿Quién hace los cambios? :: Nosotros, a petición vuestra.
+
+@ /ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/sase/ | SASE | Seguridad y red desde la nube
+T SASE: acceso seguro desde cualquier lugar | DonDigital
+M SASE para empresas: red y seguridad desde la nube para que el equipo trabaje seguro desde la oficina, casa o cualquier lugar.
+H SASE, <em>trabaja seguro desde cualquier sitio.</em>
+L Unimos red y seguridad en la nube: el equipo se conecta igual de protegido desde la oficina, desde casa o de viaje.
+I Acceso de confianza cero :: Cada acceso se verifica.
+I VPN moderna :: Sin la lentitud de la VPN tradicional.
+I Filtrado web :: Protección esté donde esté el usuario.
+I Control de aplicaciones :: Quién usa qué.
+I Sedes conectadas :: Oficinas unidas por la nube.
+I Gestión centralizada :: Todo desde un panel.
+P Teletrabajo :: Equipos fuera de la oficina.
+P Varias sedes :: Sin montar una red compleja.
+P Empresas en la nube :: Aplicaciones SaaS.
+P Comerciales en ruta :: Seguridad en cualquier wifi.
+F ¿Qué es SASE? :: Un modelo que combina red y seguridad en un servicio en la nube.
+F ¿Sustituye a la VPN? :: Sí, con un acceso más seguro y normalmente más rápido.
+F ¿Es para pymes? :: Sí, especialmente si trabajáis en remoto o con varias sedes.
+F ¿Qué fabricantes usáis? :: Lo elegimos según el caso.
+
+@ /ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/gestion-de-derechos-de-informacion-irm/ | Gestión de derechos de información (IRM) | Control de documentos aunque salgan
+T Gestión de derechos de información (IRM) | DonDigital
+M IRM para empresas: protege documentos sensibles con permisos que viajan con el archivo, aunque salga de la empresa.
+H Gestión de derechos de información, <em>tus documentos bajo control.</em>
+L Protegemos los documentos sensibles con permisos que viajan con el archivo: quién puede abrirlo, editarlo o imprimirlo, aunque salga de la empresa.
+I Permisos en el archivo :: Leer, editar, imprimir o reenviar.
+I Caducidad :: Documentos que dejan de abrirse.
+I Revocación :: Retirar el acceso aunque ya se haya enviado.
+I Registro de accesos :: Quién lo abrió y cuándo.
+I Integración con Office :: Word, Excel, PDF y correo.
+I Formación :: Cómo proteger un documento.
+P Despachos :: Documentación de clientes.
+P Recursos humanos :: Nóminas y contratos.
+P Industria :: Planos y fórmulas.
+P Dirección :: Documentos estratégicos.
+F ¿Qué es IRM? :: Una tecnología que protege documentos con permisos que viajan con ellos.
+F ¿Funciona fuera de la empresa? :: Sí, ese es su objetivo.
+F ¿Necesita licencias? :: Según la solución; Microsoft 365 incluye opciones según el plan.
+F ¿Es complicado para el usuario? :: Se configura para que proteger un documento sea un clic.
+
+@ /ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/cifrado-corporativo/ | Cifrado corporativo | Datos ilegibles si se pierden
+T Cifrado corporativo de equipos y datos | DonDigital
+M Cifrado corporativo: discos de portátiles, memorias y archivos cifrados para que los datos sean ilegibles si un equipo se pierde o se roba.
+H Cifrado corporativo, <em>si se pierde, no se lee.</em>
+L Ciframos los discos de portátiles y equipos, las memorias externas y los archivos sensibles. Si un equipo se pierde, los datos no se pueden leer.
+I Discos de portátiles :: BitLocker y FileVault gestionados.
+I Claves de recuperación :: Guardadas de forma segura.
+I Memorias USB :: Cifradas o bloqueadas.
+I Archivos y correo :: Cifrado de lo más sensible.
+I Móviles de empresa :: Datos protegidos.
+I Informe de estado :: Qué equipos están cifrados.
+P Portátiles que salen de la oficina :: Comerciales y teletrabajo.
+P Despachos y clínicas :: Datos especialmente protegidos.
+P Empresas con RGPD exigente :: Medida recomendada.
+P Robos y pérdidas :: Evitar una brecha de datos.
+F ¿Ralentiza el equipo? :: En equipos actuales, prácticamente nada.
+F ¿Qué pasa si olvidamos la clave? :: Las claves de recuperación quedan guardadas de forma segura.
+F ¿Si roban un portátil cifrado hay que avisar a la AEPD? :: Si los datos estaban cifrados correctamente, el riesgo es mucho menor; lo valoramos en cada caso.
+F ¿Funciona en Mac? :: Sí, con FileVault.
+
+< /ciberseguridad-para-empresas/borrado-seguro-de-datos/ /ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/borrado-seguro-de-datos/
+
+## /ciberseguridad-para-empresas/ciberseguridad-industrial/ | Ciberseguridad industrial | Protección de redes de planta, máquinas y dispositivos conectados sin parar la producción.
+@ /ciberseguridad-para-empresas/ciberseguridad-industrial/seguridad-iot-y-ot/ | Seguridad IoT y OT | Dispositivos y máquinas conectados
+T Seguridad IoT y OT para empresas | DonDigital
+M Seguridad IoT y OT: inventario y protección de dispositivos conectados, cámaras, sensores y máquinas en la red de la empresa.
+H Seguridad IoT y OT, <em>cada dispositivo conectado cuenta.</em>
+L Cámaras, sensores, impresoras y máquinas conectadas también son una puerta de entrada. Los identificamos y los protegemos.
+I Inventario de dispositivos :: Qué hay conectado en la red.
+I Segmentación :: Dispositivos separados de los equipos de oficina.
+I Contraseñas por defecto :: Cambiadas.
+I Actualizaciones :: Firmware al día cuando es posible.
+I Accesos remotos :: Fabricantes conectados con control.
+I Vigilancia :: Comportamientos anómalos.
+P Industria :: Máquinas conectadas.
+P Edificios :: Climatización, accesos y cámaras.
+P Comercio :: Cámaras y sensores.
+P Logística :: Terminales y lectores.
+F ¿Qué es OT? :: La tecnología que controla procesos físicos: máquinas, sensores y autómatas.
+F ¿Por qué son un riesgo las cámaras? :: Muchas vienen con contraseñas débiles y fallos sin corregir.
+F ¿Hay que parar la producción? :: No; se planifica para no afectarla.
+F ¿Trabajáis con el fabricante de la máquina? :: Sí, coordinamos los accesos remotos.
+
+@ /ciberseguridad-para-empresas/ciberseguridad-industrial/ciberseguridad-ot/ | Ciberseguridad OT | Redes de planta protegidas
+T Ciberseguridad OT para la industria | DonDigital
+M Ciberseguridad OT: protección de redes industriales, autómatas y sistemas de control, con segmentación y accesos seguros.
+H Ciberseguridad OT, <em>que la planta no se pare.</em>
+L Protegemos redes industriales, autómatas y sistemas de control frente a ataques, sin poner en riesgo la producción.
+I Análisis de la red de planta :: Qué hay y cómo se comunica.
+I Separación IT/OT :: Oficina y planta en redes distintas.
+I Accesos remotos seguros :: Mantenimiento de fabricantes controlado.
+I Copias de configuraciones :: Autómatas y sistemas.
+I Plan de recuperación :: Volver a producir tras un incidente.
+I Formación :: Para el personal de planta.
+P Fábricas :: Líneas de producción.
+P Alimentación :: Procesos continuos.
+P Agua y energía :: Instalaciones críticas.
+P Logística automatizada :: Almacenes con automatismos.
+F ¿Se puede aplicar un antivirus en planta? :: No siempre; por eso se trabaja con segmentación y vigilancia.
+F ¿Hay que parar máquinas? :: Se planifica para evitarlo.
+F ¿Qué normas aplican? :: Depende del sector; las vemos en la evaluación.
+F ¿Trabajáis con integradores? :: Sí, nos coordinamos con ellos.
+
+## /ciberseguridad-para-empresas/cumplimiento-normativo/ | Cumplimiento normativo | RGPD, ENS, ISO y DORA: cumplir con lo que te exigen y demostrarlo.
+< /ciberseguridad-para-empresas/consultoria-rgpd/ /ciberseguridad-para-empresas/cumplimiento-normativo/consultoria-rgpd/
+= /delegado-proteccion-datos/ | Delegado de Protección de Datos | DPD certificado, desde 475 € al año
+@ /ciberseguridad-para-empresas/cumplimiento-normativo/iso-27001/ | ISO 27001 | Sistema de gestión de seguridad
+T Consultoría e implantación de ISO 27001 | DonDigital
+M Consultoría ISO 27001: implantación del sistema de gestión de seguridad de la información y preparación para la certificación.
+H ISO 27001, <em>seguridad que se puede certificar.</em>
+L Implantamos un sistema de gestión de seguridad de la información según la ISO 27001 y te preparamos para la certificación.
+I Análisis inicial :: Distancia entre lo que hay y lo que pide la norma.
+I Alcance :: Qué procesos entran en el sistema.
+I Análisis de riesgos :: Y plan de tratamiento.
+I Políticas y procedimientos :: Documentación útil, no solo para el auditor.
+I Medidas técnicas :: Las implantamos nosotros.
+I Auditoría interna :: Antes de la certificación.
+P Empresas tecnológicas :: Clientes que lo exigen.
+P Proveedores de grandes empresas :: Requisito de compra.
+P Licitaciones :: Puntúa o es obligatorio.
+P Empresas con datos sensibles :: Demostrar que se cuidan.
+F ¿Cuánto se tarda en certificar? :: Depende del tamaño y del punto de partida; normalmente varios meses.
+F ¿Quién certifica? :: Una entidad de certificación acreditada, independiente de nosotros.
+F ¿Qué diferencia hay con el ENS? :: La ISO es internacional y voluntaria; el ENS es español y obligatorio para quien trabaja con la Administración.
+F ¿Hay que mantenerlo? :: Sí, con auditorías anuales.
+
+< /ciberseguridad-para-empresas/esquema-nacional-de-seguridad/ /ciberseguridad-para-empresas/cumplimiento-normativo/esquema-nacional-de-seguridad/
+@ /ciberseguridad-para-empresas/cumplimiento-normativo/iso-22301/ | ISO 22301 | Continuidad de negocio certificable
+T Consultoría e implantación de ISO 22301 | DonDigital
+M Consultoría ISO 22301: implantación del sistema de gestión de continuidad de negocio y preparación para la certificación.
+H ISO 22301, <em>continuidad de negocio certificable.</em>
+L Implantamos un sistema de gestión de continuidad de negocio según la ISO 22301 para que tu empresa siga funcionando ante cualquier incidente.
+I Análisis de impacto :: Procesos críticos y tiempos máximos de parada.
+I Estrategias de continuidad :: Alternativas para cada proceso.
+I Planes :: Continuidad y recuperación.
+I Pruebas y simulacros :: Comprobar que funcionan.
+I Documentación :: La que pide la norma.
+I Auditoría interna :: Antes de certificar.
+P Proveedores críticos :: Empresas de las que dependen otras.
+P Logística y transporte :: Servicio continuo.
+P Salud :: Atención que no puede pararse.
+P Licitaciones :: Requisito de continuidad.
+F ¿Qué es la ISO 22301? :: La norma internacional de gestión de la continuidad de negocio.
+F ¿Se puede combinar con la ISO 27001? :: Sí, comparten estructura y muchas tareas.
+F ¿Quién certifica? :: Una entidad acreditada, independiente de nosotros.
+F ¿Tiene que ver con las copias de seguridad? :: Sí, pero va mucho más allá: abarca personas, procesos y proveedores.
+
+@ /ciberseguridad-para-empresas/cumplimiento-normativo/dora/ | DORA | Resiliencia digital en el sector financiero
+T Consultoría e implantación de DORA | DonDigital
+M Consultoría DORA para entidades financieras y sus proveedores TIC: gestión de riesgos, incidentes, pruebas y terceros.
+H DORA, <em>resiliencia digital en finanzas.</em>
+L El reglamento DORA exige a entidades financieras y a sus proveedores tecnológicos gestionar el riesgo digital. Te ayudamos a cumplirlo.
+I Análisis de aplicabilidad :: Si os afecta y en qué medida.
+I Gestión del riesgo TIC :: Marco y controles.
+I Incidentes :: Clasificación y notificación.
+I Pruebas de resiliencia :: Planificación y ejecución.
+I Proveedores TIC :: Contratos y control de terceros.
+I Documentación :: Evidencias para el supervisor.
+P Entidades financieras :: Bancos, aseguradoras, gestoras.
+P Proveedores TIC del sector :: Empresas que les prestan servicios.
+P Fintech :: Nuevas entidades.
+P Corredurías :: Según su tamaño.
+F ¿Qué es DORA? :: El reglamento europeo de resiliencia operativa digital del sector financiero.
+F ¿Afecta a proveedores tecnológicos? :: Sí, a los que prestan servicios TIC a entidades financieras.
+F ¿Desde cuándo se aplica? :: Desde enero de 2025.
+F ¿Se relaciona con la ISO 27001? :: Sí, muchas medidas se solapan.

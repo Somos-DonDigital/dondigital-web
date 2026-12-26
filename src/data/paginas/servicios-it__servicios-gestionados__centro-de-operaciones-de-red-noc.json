@@ -1,0 +1,250 @@
+{
+ "u": "/servicios-it/servicios-gestionados/centro-de-operaciones-de-red-noc/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Centro de Operaciones de Red (NOC) para empresas | DonDigital",
+  "d": "NOC para empresas: vigilancia y operación de la red, conexiones, cortafuegos y servidores, con alertas y actuación ante incidencias.",
+  "ogt": "Centro de Operaciones de Red (NOC) para empresas | DonDigital",
+  "ogd": "NOC para empresas: vigilancia y operación de la red, conexiones, cortafuegos y servidores, con alertas y actuación ante incidencias.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/servicios-gestionados/centro-de-operaciones-de-red-noc/#service\", \"name\": \"Centro de Operaciones de Red (NOC)\", \"serviceType\": \"Centro de Operaciones de Red (NOC)\", \"url\": \"https://dondigital.es/servicios-it/servicios-gestionados/centro-de-operaciones-de-red-noc/\", \"description\": \"NOC para empresas: vigilancia y operación de la red, conexiones, cortafuegos y servidores, con alertas y actuación ante incidencias.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/servicios-it/servicios-gestionados/centro-de-operaciones-de-red-noc/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es un NOC?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Un servicio que vigila y opera la red y la infraestructura de forma continua.\"}}, {\"@type\": \"Question\", \"name\": \"¿Llamáis vosotros a la operadora?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, gestionamos la incidencia con ella.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué equipos vigiláis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Routers, cortafuegos, switches, puntos wifi y servidores.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué cobertura horaria tiene?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Se define en la propuesta según vuestras necesidades.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Centro de Operaciones de Red, <em>tu red vigilada.</em>",
+  "lead": "Vigilamos y operamos la red de tu empresa: conexiones, cortafuegos, wifi y servidores, con alertas y actuación cuando algo falla.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Vigilancia de conexiones",
+       "d": "Caídas de internet, latencia y saturación.",
+       "ia": false
+      },
+      {
+       "t": "Cortafuegos y VPN",
+       "d": "Estado y cambios controlados.",
+       "ia": false
+      },
+      {
+       "t": "Wifi y switches",
+       "d": "Equipos de red vigilados.",
+       "ia": false
+      },
+      {
+       "t": "Alertas",
+       "d": "Avisos en cuanto algo se sale de lo normal.",
+       "ia": false
+      },
+      {
+       "t": "Actuación",
+       "d": "Diagnóstico y solución de incidencias de red.",
+       "ia": false
+      },
+      {
+       "t": "Gestión con operadoras",
+       "d": "Incidencias con el proveedor de internet.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Varias sedes",
+       "d": "Oficinas conectadas entre sí."
+      },
+      {
+       "t": "Comercio y logística",
+       "d": "Conexión que no puede caer."
+      },
+      {
+       "t": "Hostelería",
+       "d": "Wifi de clientes y TPV."
+      },
+      {
+       "t": "Industria",
+       "d": "Redes de planta."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre centro de Operaciones de Red (NOC).</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es un NOC?",
+       "a": [
+        "Un servicio que vigila y opera la red y la infraestructura de forma continua."
+       ]
+      },
+      {
+       "q": "¿Llamáis vosotros a la operadora?",
+       "a": [
+        "Sí, gestionamos la incidencia con ella."
+       ]
+      },
+      {
+       "q": "¿Qué equipos vigiláis?",
+       "a": [
+        "Routers, cortafuegos, switches, puntos wifi y servidores."
+       ]
+      },
+      {
+       "q": "¿Qué cobertura horaria tiene?",
+       "a": [
+        "Se define en la propuesta según vuestras necesidades."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Gestión de sistemas",
+       "h": "/servicios-it/servicios-gestionados/gestion-de-sistemas/"
+      },
+      {
+       "t": "Monitorización y alertas IT",
+       "h": "/servicios-it/servicios-gestionados/monitorizacion-y-alertas-it/"
+      },
+      {
+       "t": "Servicios gestionados de infraestructura",
+       "h": "/servicios-it/servicios-gestionados/servicios-gestionados-de-infraestructura-it/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

@@ -1,0 +1,266 @@
+{
+ "u": "/backup-y-continuidad/backup-empresarial/backup-como-servicio-baas/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Backup como servicio (BaaS) | DonDigital",
+  "d": "Backup como servicio: copias de seguridad gestionadas por DonDigital con una cuota mensual que incluye almacenamiento, vigilancia y restauraciones.",
+  "ogt": "Backup como servicio (BaaS) | DonDigital",
+  "ogd": "Backup como servicio: copias de seguridad gestionadas por DonDigital con una cuota mensual que incluye almacenamiento, vigilancia y restauraciones.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/backup-como-servicio-baas/#service\", \"name\": \"Backup como servicio (BaaS)\", \"serviceType\": \"Backup como servicio (BaaS)\", \"url\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/backup-como-servicio-baas/\", \"description\": \"Backup como servicio: copias de seguridad gestionadas por DonDigital con una cuota mensual que incluye almacenamiento, vigilancia y restauraciones.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/backup-como-servicio-baas/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué incluye la cuota?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Almacenamiento, gestión, vigilancia y restauraciones.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué pasa si crece el volumen?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Se ajusta la cuota.\"}}, {\"@type\": \"Question\", \"name\": \"¿Quién hace la restauración?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nosotros.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hay permanencia?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Se concreta en la propuesta.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Backup como servicio, <em>copias gestionadas por cuota.</em>",
+  "lead": "Te olvidas de las copias: almacenamiento, configuración, vigilancia y restauraciones incluidos en una cuota mensual.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Almacenamiento incluido",
+       "d": "Según el volumen contratado.",
+       "ia": false
+      },
+      {
+       "t": "Configuración",
+       "d": "Qué se copia y cuándo.",
+       "ia": false
+      },
+      {
+       "t": "Vigilancia diaria",
+       "d": "Cada copia revisada.",
+       "ia": false
+      },
+      {
+       "t": "Restauraciones",
+       "d": "Las hacemos nosotros cuando las necesitas.",
+       "ia": false
+      },
+      {
+       "t": "Pruebas periódicas",
+       "d": "Recuperaciones de prueba.",
+       "ia": false
+      },
+      {
+       "t": "Informe",
+       "d": "Estado de las copias.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Pymes sin informático",
+       "d": "Copias sin preocupaciones."
+      },
+      {
+       "t": "Empresas con varias sedes",
+       "d": "Todo centralizado."
+      },
+      {
+       "t": "Microsoft 365",
+       "d": "Copia del correo y OneDrive."
+      },
+      {
+       "t": "Empresas que quieren coste fijo",
+       "d": "Cuota previsible."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos son críticos y cuánto tiempo podéis estar sin ellos."
+      },
+      {
+       "t": "Diseño de las copias",
+       "d": "Qué se copia, cada cuánto, dónde y cuánto tiempo se guarda."
+      },
+      {
+       "t": "Puesta en marcha",
+       "d": "Configuramos las copias y hacemos la primera restauración de prueba."
+      },
+      {
+       "t": "Vigilancia y pruebas",
+       "d": "Revisamos que las copias terminan bien y probamos a recuperar."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre backup como servicio (BaaS).</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué incluye la cuota?",
+       "a": [
+        "Almacenamiento, gestión, vigilancia y restauraciones."
+       ]
+      },
+      {
+       "q": "¿Qué pasa si crece el volumen?",
+       "a": [
+        "Se ajusta la cuota."
+       ]
+      },
+      {
+       "q": "¿Quién hace la restauración?",
+       "a": [
+        "Nosotros."
+       ]
+      },
+      {
+       "q": "¿Hay permanencia?",
+       "a": [
+        "Se concreta en la propuesta."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Backup y continuidad",
+       "h": "/backup-y-continuidad/"
+      },
+      {
+       "t": "Backup en la nube",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-en-la-nube/"
+      },
+      {
+       "t": "Copia de seguridad para empresas",
+       "h": "/backup-y-continuidad/backup-empresarial/copia-de-seguridad-para-empresas/"
+      },
+      {
+       "t": "Backup para empresas",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-para-empresas/"
+      },
+      {
+       "t": "Backup inmutable",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-inmutable/"
+      },
+      {
+       "t": "Recuperación ante desastres",
+       "h": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres/"
+      },
+      {
+       "t": "DRaaS",
+       "h": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres-como-servicio-draas/"
+      },
+      {
+       "t": "Plan de continuidad de negocio",
+       "h": "/backup-y-continuidad/backup-empresarial/plan-de-continuidad-de-negocio/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

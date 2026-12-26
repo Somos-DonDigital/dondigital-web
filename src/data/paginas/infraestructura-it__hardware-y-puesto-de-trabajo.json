@@ -1,0 +1,223 @@
+{
+ "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Hardware y puesto de trabajo, para empresas | DonDigital",
+  "d": "Equipos, periféricos y software para cada puesto, con altas, bajas y renovaciones bien organizadas.",
+  "ogt": "Hardware y puesto de trabajo, para empresas | DonDigital",
+  "ogd": "Equipos, periféricos y software para cada puesto, con altas, bajas y renovaciones bien organizadas.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/hardware-y-puesto-de-trabajo/#service\", \"name\": \"Hardware y puesto de trabajo\", \"serviceType\": \"Hardware y puesto de trabajo\", \"url\": \"https://dondigital.es/infraestructura-it/hardware-y-puesto-de-trabajo/\", \"description\": \"Equipos, periféricos y software para cada puesto, con altas, bajas y renovaciones bien organizadas.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Hardware y puesto de trabajo, <em>para empresas.</em>",
+  "lead": "Equipos, periféricos y software para cada puesto, con altas, bajas y renovaciones bien organizadas.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#servicios"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Nuestros servicios de <em>hardware y puesto de trabajo.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Suministro y gestión de hardware",
+       "d": "Te asesoramos y suministramos ordenadores, portátiles, monitores, SAI y periféricos, y te los entregamos configurados.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/suministro-y-gestion-integral-de-hardware/"
+      },
+      {
+       "t": "Portátiles y accesorios",
+       "d": "Portátiles profesionales con sus accesorios, configurados con programas, cifrado y copias para trabajar en la oficina o fuera.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/portatiles-y-accesorios/"
+      },
+      {
+       "t": "Estaciones de trabajo",
+       "d": "Equipos potentes para diseño, vídeo, arquitectura o ingeniería, elegidos y configurados para el software que usáis.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/estaciones-de-trabajo/"
+      },
+      {
+       "t": "PC, Mac y tabletas",
+       "d": "Ordenadores de sobremesa, Mac y tabletas elegidos según el trabajo de cada persona, configurados y gestionados por nosotros.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/pc-mac-y-tabletas/"
+      },
+      {
+       "t": "NAS, cabinas y cintas",
+       "d": "Instalamos y configuramos un NAS para centralizar los archivos de la empresa, con permisos, copias y acceso seguro desde fuera.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/nas-cabinas-y-sistemas-de-cintas/"
+      },
+      {
+       "t": "Videovigilancia",
+       "d": "Instalamos cámaras IP y grabador para tu negocio, con acceso desde el móvil y los carteles y avisos que exige la protección de datos.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/videovigilancia/"
+      },
+      {
+       "t": "SAI",
+       "d": "Protegemos servidores, equipos y red frente a cortes y picos de luz, con apagado ordenado y baterías vigiladas.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/sistema-de-alimentacion-ininterrumpida/"
+      },
+      {
+       "t": "Videoconferencia",
+       "d": "Equipamos salas de reuniones con cámara, micrófonos y pantalla para que las videollamadas empiecen a la primera.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/videoconferencia/"
+      },
+      {
+       "t": "Software para empresas",
+       "d": "Te ayudamos a elegir, comprar, instalar y renovar el software de tu empresa, y a no pagar licencias que no usas.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/software-para-empresas/"
+      },
+      {
+       "t": "Welcome packs IT",
+       "d": "Cada persona que entra recibe su kit: portátil configurado, periféricos y una guía rápida para empezar a trabajar desde el primer minuto.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/welcome-packs-it/"
+      },
+      {
+       "t": "Onboarding IT para empleados",
+       "d": "Cuando alguien entra, su equipo y sus cuentas están listos el primer día. Cuando se va, retiramos accesos y recuperamos el equipo y los datos.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/onboarding-it-para-empleados/"
+      },
+      {
+       "t": "Offboarding IT de empleados",
+       "d": "Cuando alguien deja la empresa, retiramos sus accesos el mismo día, conservamos su correo y datos y recogemos su equipo.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/offboarding-it-de-empleados/"
+      },
+      {
+       "t": "Renting tecnológico",
+       "d": "Ordenadores, portátiles y servidores por una cuota mensual. Al terminar el contrato, renuevas los equipos.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/renting-tecnologico/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Otras áreas de <em>infraestructura it.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Servidores y cloud",
+       "h": "/infraestructura-it/servidores-y-cloud/"
+      },
+      {
+       "t": "Infraestructura de red",
+       "h": "/infraestructura-it/infraestructura-de-red/"
+      },
+      {
+       "t": "Microsoft 365 para empresas",
+       "h": "/infraestructura-it/microsoft-365-para-empresas/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

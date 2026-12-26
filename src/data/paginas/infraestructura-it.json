@@ -3,12 +3,12 @@
  "tipo": "servicio",
  "seo": {
   "t": "Infraestructura IT para empresas: servidores, redes y equipos | DonDigital",
-  "d": "Infraestructura IT para empresas: servidores y cloud, hardware y puesto de trabajo, redes y wifi, videovigilancia y Microsoft 365.",
+  "d": "Infraestructura IT para empresas: servidores y cloud, hardware y puesto de trabajo, infraestructura de red y Microsoft 365.",
   "ogt": "Infraestructura IT para empresas: servidores, redes y equipos | DonDigital",
-  "ogd": "Infraestructura IT para empresas: servidores y cloud, hardware y puesto de trabajo, redes y wifi, videovigilancia y Microsoft 365.",
+  "ogd": "Infraestructura IT para empresas: servidores y cloud, hardware y puesto de trabajo, infraestructura de red y Microsoft 365.",
   "og": "",
   "ld": [
-   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/#service\", \"name\": \"Infraestructura IT\", \"serviceType\": \"Infraestructura IT\", \"url\": \"https://dondigital.es/infraestructura-it/\", \"description\": \"Infraestructura IT para empresas: servidores y cloud, hardware y puesto de trabajo, redes y wifi, videovigilancia y Microsoft 365.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/#service\", \"name\": \"Infraestructura IT\", \"serviceType\": \"Infraestructura IT\", \"url\": \"https://dondigital.es/infraestructura-it/\", \"description\": \"Infraestructura IT para empresas: servidores y cloud, hardware y puesto de trabajo, infraestructura de red y Microsoft 365.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
   ]
  },
  "hero": {
@@ -32,25 +32,77 @@
   {
    "fondo": "gris",
    "h2": "Servidores y cloud.",
-   "intro": [],
+   "intro": [
+    "Servidores físicos, virtuales y en la nube dimensionados para tu empresa, con migración y mantenimiento."
+   ],
    "bloques": [
     {
      "tipo": "servicios",
      "items": [
       {
+       "t": "Data Center",
+       "d": "Alojamos tus servidores y sistemas en centros de datos profesionales, con energía, refrigeración y conexión redundantes.",
+       "href": "/infraestructura-it/servidores-y-cloud/data-center/"
+      },
+      {
+       "t": "Cloud Computing",
+       "d": "Servidores, almacenamiento y aplicaciones en la nube que crecen o bajan según tu necesidad, gestionados por nosotros.",
+       "href": "/infraestructura-it/servidores-y-cloud/cloud-computing/"
+      },
+      {
        "t": "Servidores para empresas",
        "d": "Te ayudamos a elegir, instalar y mantener el servidor que necesitas: en la oficina, virtualizado o en la nube.",
-       "href": "/infraestructura-it/servidores-para-empresas/"
+       "href": "/infraestructura-it/servidores-y-cloud/servidores-para-empresas/"
       },
       {
-       "t": "Cloud y migración a la nube",
+       "t": "Servidores",
+       "d": "Suministramos e instalamos servidores físicos de primeras marcas, con los discos, la protección eléctrica y las copias que necesitan.",
+       "href": "/infraestructura-it/servidores-y-cloud/servidores/"
+      },
+      {
+       "t": "Almacenamiento de datos",
+       "d": "Calculamos cuántos datos tenéis y cuánto crecerán, y montamos el almacenamiento adecuado: NAS, cabinas o nube.",
+       "href": "/infraestructura-it/servidores-y-cloud/almacenamiento-de-datos/"
+      },
+      {
+       "t": "Servidores virtuales VPS",
+       "d": "Un servidor virtual con recursos dedicados para tus programas, webs o bases de datos, sin comprar hardware.",
+       "href": "/infraestructura-it/servidores-y-cloud/servidores-virtuales-vps/"
+      },
+      {
+       "t": "Servidores en la nube",
+       "d": "Llevamos el servidor de tu oficina a la nube: mismos programas y carpetas, accesibles desde cualquier lugar y sin hardware que mantener.",
+       "href": "/infraestructura-it/servidores-y-cloud/servidores-en-la-nube/"
+      },
+      {
+       "t": "Escritorios virtuales VDI",
+       "d": "Cada usuario tiene su escritorio en la nube y lo abre desde cualquier ordenador, con sus programas y archivos, siempre igual y seguro.",
+       "href": "/infraestructura-it/servidores-y-cloud/escritorios-vdi/"
+      },
+      {
+       "t": "Contenedores y Kubernetes",
+       "d": "Desplegamos tus aplicaciones en contenedores con Docker y Kubernetes para que sean fáciles de actualizar, mover y escalar.",
+       "href": "/infraestructura-it/servidores-y-cloud/contenedores-y-kubernetes/"
+      },
+      {
+       "t": "Migración cloud",
        "d": "Llevamos tus archivos, correo y servidores a la nube con orden: plan, pruebas y migración sin parar el trabajo.",
-       "href": "/infraestructura-it/cloud-y-migracion/"
+       "href": "/infraestructura-it/servidores-y-cloud/migracion-cloud/"
       },
       {
-       "t": "NAS y almacenamiento",
-       "d": "Instalamos y configuramos un NAS para centralizar los archivos de la empresa, con permisos, copias y acceso seguro desde fuera.",
-       "href": "/infraestructura-it/nas-y-almacenamiento/"
+       "t": "Colocation o housing",
+       "d": "Tus servidores siguen siendo tuyos, pero viven en un centro de datos con energía, refrigeración y conexión profesionales.",
+       "href": "/infraestructura-it/servidores-y-cloud/colocation-o-housing/"
+      },
+      {
+       "t": "Servidores gestionados en la nube",
+       "d": "El servidor en la nube y toda su administración en una cuota: actualizaciones, copias, seguridad y vigilancia incluidas.",
+       "href": "/infraestructura-it/servidores-y-cloud/servidores-gestionados-cloud/"
+      },
+      {
+       "t": "Virtualización con Proxmox",
+       "d": "Montamos varios servidores virtuales en una misma máquina con Proxmox, sin licencias caras y con copias y recuperación rápidas.",
+       "href": "/infraestructura-it/servidores-y-cloud/virtualizacion-proxmox/"
       }
      ]
     }
@@ -61,25 +113,77 @@
   {
    "fondo": "",
    "h2": "Hardware y puesto de trabajo.",
-   "intro": [],
+   "intro": [
+    "Equipos, periféricos y software para cada puesto, con altas, bajas y renovaciones bien organizadas."
+   ],
    "bloques": [
     {
      "tipo": "servicios",
      "items": [
       {
-       "t": "Hardware para empresas",
+       "t": "Suministro y gestión de hardware",
        "d": "Te asesoramos y suministramos ordenadores, portátiles, monitores, SAI y periféricos, y te los entregamos configurados.",
-       "href": "/infraestructura-it/hardware-para-empresas/"
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/suministro-y-gestion-integral-de-hardware/"
+      },
+      {
+       "t": "Portátiles y accesorios",
+       "d": "Portátiles profesionales con sus accesorios, configurados con programas, cifrado y copias para trabajar en la oficina o fuera.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/portatiles-y-accesorios/"
+      },
+      {
+       "t": "Estaciones de trabajo",
+       "d": "Equipos potentes para diseño, vídeo, arquitectura o ingeniería, elegidos y configurados para el software que usáis.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/estaciones-de-trabajo/"
+      },
+      {
+       "t": "PC, Mac y tabletas",
+       "d": "Ordenadores de sobremesa, Mac y tabletas elegidos según el trabajo de cada persona, configurados y gestionados por nosotros.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/pc-mac-y-tabletas/"
+      },
+      {
+       "t": "NAS, cabinas y cintas",
+       "d": "Instalamos y configuramos un NAS para centralizar los archivos de la empresa, con permisos, copias y acceso seguro desde fuera.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/nas-cabinas-y-sistemas-de-cintas/"
+      },
+      {
+       "t": "Videovigilancia",
+       "d": "Instalamos cámaras IP y grabador para tu negocio, con acceso desde el móvil y los carteles y avisos que exige la protección de datos.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/videovigilancia/"
+      },
+      {
+       "t": "SAI",
+       "d": "Protegemos servidores, equipos y red frente a cortes y picos de luz, con apagado ordenado y baterías vigiladas.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/sistema-de-alimentacion-ininterrumpida/"
+      },
+      {
+       "t": "Videoconferencia",
+       "d": "Equipamos salas de reuniones con cámara, micrófonos y pantalla para que las videollamadas empiecen a la primera.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/videoconferencia/"
+      },
+      {
+       "t": "Software para empresas",
+       "d": "Te ayudamos a elegir, comprar, instalar y renovar el software de tu empresa, y a no pagar licencias que no usas.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/software-para-empresas/"
+      },
+      {
+       "t": "Welcome packs IT",
+       "d": "Cada persona que entra recibe su kit: portátil configurado, periféricos y una guía rápida para empezar a trabajar desde el primer minuto.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/welcome-packs-it/"
+      },
+      {
+       "t": "Onboarding IT para empleados",
+       "d": "Cuando alguien entra, su equipo y sus cuentas están listos el primer día. Cuando se va, retiramos accesos y recuperamos el equipo y los datos.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/onboarding-it-para-empleados/"
+      },
+      {
+       "t": "Offboarding IT de empleados",
+       "d": "Cuando alguien deja la empresa, retiramos sus accesos el mismo día, conservamos su correo y datos y recogemos su equipo.",
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/offboarding-it-de-empleados/"
       },
       {
        "t": "Renting tecnológico",
        "d": "Ordenadores, portátiles y servidores por una cuota mensual. Al terminar el contrato, renuevas los equipos.",
-       "href": "/infraestructura-it/renting-tecnologico/"
-      },
-      {
-       "t": "Onboarding y offboarding IT",
-       "d": "Cuando alguien entra, su equipo y sus cuentas están listos el primer día. Cuando se va, retiramos accesos y recuperamos el equipo y los datos.",
-       "href": "/infraestructura-it/onboarding-y-offboarding-it/"
+       "href": "/infraestructura-it/hardware-y-puesto-de-trabajo/renting-tecnologico/"
       }
      ]
     }
@@ -88,26 +192,38 @@
   },
   {
    "fondo": "gris",
-   "h2": "Redes y seguridad física.",
-   "intro": [],
+   "h2": "Infraestructura de red.",
+   "intro": [
+    "Cableado, switches, wifi y seguridad de red diseñados e instalados para que todo funcione."
+   ],
    "bloques": [
     {
      "tipo": "servicios",
      "items": [
       {
-       "t": "Redes y wifi",
+       "t": "Equipamiento de red",
+       "d": "Elegimos e instalamos routers, cortafuegos, switches y puntos de acceso profesionales para que la red aguante lo que le pidáis.",
+       "href": "/infraestructura-it/infraestructura-de-red/equipamiento-de-red/"
+      },
+      {
+       "t": "Cableado estructurado",
+       "d": "Tendemos el cableado de red de tu oficina, local o nave: puntos de red, armario, etiquetado y pruebas de cada toma.",
+       "href": "/infraestructura-it/infraestructura-de-red/cableado-estructurado/"
+      },
+      {
+       "t": "Switches de red",
+       "d": "Instalamos y configuramos switches gestionables para conectar equipos, cámaras y puntos wifi, separando el tráfico con seguridad.",
+       "href": "/infraestructura-it/infraestructura-de-red/switches-de-red/"
+      },
+      {
+       "t": "Redes inalámbricas y wifi",
        "d": "Diseñamos e instalamos la red de tu oficina: cableado, switches, router y wifi profesional, con redes separadas para invitados.",
-       "href": "/infraestructura-it/redes-y-wifi/"
+       "href": "/infraestructura-it/infraestructura-de-red/redes-inalambricas-y-wifi/"
       },
       {
-       "t": "Videovigilancia",
-       "d": "Instalamos cámaras IP y grabador para tu negocio, con acceso desde el móvil y los carteles y avisos que exige la protección de datos.",
-       "href": "/infraestructura-it/videovigilancia/"
-      },
-      {
-       "t": "Videoconferencia",
-       "d": "Equipamos salas de reuniones con cámara, micrófonos y pantalla para que las videollamadas empiecen a la primera.",
-       "href": "/infraestructura-it/videoconferencia/"
+       "t": "Seguridad en red",
+       "d": "Protegemos la red de tu empresa con cortafuegos, redes separadas, accesos remotos seguros y vigilancia del tráfico.",
+       "href": "/infraestructura-it/infraestructura-de-red/seguridad-en-red/"
       }
      ]
     }
@@ -116,16 +232,33 @@
   },
   {
    "fondo": "",
-   "h2": "Microsoft 365.",
-   "intro": [],
+   "h2": "Microsoft 365 para empresas.",
+   "intro": [
+    "Migración, seguridad, copias y proyectos con Microsoft 365, bien configurado desde el principio."
+   ],
    "bloques": [
     {
      "tipo": "servicios",
      "items": [
       {
-       "t": "Microsoft 365 para empresas",
+       "t": "Migración e implementación",
        "d": "Licencias, migración, seguridad y administración de Microsoft 365: correo, Teams, OneDrive y SharePoint funcionando y protegidos.",
-       "href": "/infraestructura-it/microsoft-365-para-empresas/"
+       "href": "/infraestructura-it/microsoft-365-para-empresas/migracion-e-implementacion-microsoft-365/"
+      },
+      {
+       "t": "Seguridad Microsoft 365",
+       "d": "Microsoft 365 trae mucha seguridad, pero hay que activarla. Configuramos doble factor, acceso condicional, protección del correo y permisos.",
+       "href": "/infraestructura-it/microsoft-365-para-empresas/seguridad-microsoft-365/"
+      },
+      {
+       "t": "Backup de Microsoft 365",
+       "d": "Copiamos el correo, OneDrive, SharePoint y Teams fuera de Microsoft para recuperar lo que se borre, se pierda o se cifre.",
+       "href": "/infraestructura-it/microsoft-365-para-empresas/backup-microsoft-365/"
+      },
+      {
+       "t": "Proyectos Microsoft 365",
+       "d": "Organizamos Teams y SharePoint, automatizamos tareas con Power Automate y preparamos Copilot para que tu empresa trabaje mejor.",
+       "href": "/infraestructura-it/microsoft-365-para-empresas/proyectos-microsoft-365/"
       }
      ]
     }
@@ -213,5 +346,6 @@
  "contacto": {
   "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
   "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
- }
+ },
+ "gen": true
 }

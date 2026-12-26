@@ -1,0 +1,270 @@
+{
+ "u": "/infraestructura-it/servidores-y-cloud/servidores-gestionados-cloud/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Servidores gestionados en la nube | DonDigital",
+  "d": "Servidores gestionados en la nube: alojamiento, administración, actualizaciones, copias y vigilancia incluidos en una cuota mensual.",
+  "ogt": "Servidores gestionados en la nube | DonDigital",
+  "ogd": "Servidores gestionados en la nube: alojamiento, administración, actualizaciones, copias y vigilancia incluidos en una cuota mensual.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/servidores-gestionados-cloud/#service\", \"name\": \"Servidores gestionados en la nube\", \"serviceType\": \"Servidores gestionados en la nube\", \"url\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/servidores-gestionados-cloud/\", \"description\": \"Servidores gestionados en la nube: alojamiento, administración, actualizaciones, copias y vigilancia incluidos en una cuota mensual.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/servidores-gestionados-cloud/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué incluye la gestión?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Administración, actualizaciones, copias, vigilancia y soporte.\"}}, {\"@type\": \"Question\", \"name\": \"¿Puedo pedir cambios?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, se piden por ticket.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hay permanencia?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Se concreta en la propuesta.\"}}, {\"@type\": \"Question\", \"name\": \"¿Puedo migrar mi servidor actual?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, nos encargamos.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Servidores gestionados en la nube, <em>tú solo lo usas.</em>",
+  "lead": "El servidor en la nube y toda su administración en una cuota: actualizaciones, copias, seguridad y vigilancia incluidas.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Alojamiento",
+       "d": "En centros de datos en Europa.",
+       "ia": false
+      },
+      {
+       "t": "Administración",
+       "d": "Sistema y servicios.",
+       "ia": false
+      },
+      {
+       "t": "Actualizaciones",
+       "d": "Planificadas.",
+       "ia": false
+      },
+      {
+       "t": "Copias",
+       "d": "Diarias y probadas.",
+       "ia": false
+      },
+      {
+       "t": "Vigilancia",
+       "d": "Alertas ante cualquier problema.",
+       "ia": false
+      },
+      {
+       "t": "Soporte",
+       "d": "Para cualquier duda o cambio.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas sin informático",
+       "d": "Despreocuparse del servidor."
+      },
+      {
+       "t": "Webs y tiendas",
+       "d": "Rendimiento y seguridad."
+      },
+      {
+       "t": "Programas de gestión",
+       "d": "Siempre disponibles."
+      },
+      {
+       "t": "Agencias y desarrolladores",
+       "d": "Servidores para sus clientes."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre servidores gestionados en la nube.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué incluye la gestión?",
+       "a": [
+        "Administración, actualizaciones, copias, vigilancia y soporte."
+       ]
+      },
+      {
+       "q": "¿Puedo pedir cambios?",
+       "a": [
+        "Sí, se piden por ticket."
+       ]
+      },
+      {
+       "q": "¿Hay permanencia?",
+       "a": [
+        "Se concreta en la propuesta."
+       ]
+      },
+      {
+       "q": "¿Puedo migrar mi servidor actual?",
+       "a": [
+        "Sí, nos encargamos."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Data Center",
+       "h": "/infraestructura-it/servidores-y-cloud/data-center/"
+      },
+      {
+       "t": "Cloud Computing",
+       "h": "/infraestructura-it/servidores-y-cloud/cloud-computing/"
+      },
+      {
+       "t": "Servidores para empresas",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-para-empresas/"
+      },
+      {
+       "t": "Servidores",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores/"
+      },
+      {
+       "t": "Almacenamiento de datos",
+       "h": "/infraestructura-it/servidores-y-cloud/almacenamiento-de-datos/"
+      },
+      {
+       "t": "Servidores virtuales VPS",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-virtuales-vps/"
+      },
+      {
+       "t": "Servidores en la nube",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-en-la-nube/"
+      },
+      {
+       "t": "Escritorios virtuales VDI",
+       "h": "/infraestructura-it/servidores-y-cloud/escritorios-vdi/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

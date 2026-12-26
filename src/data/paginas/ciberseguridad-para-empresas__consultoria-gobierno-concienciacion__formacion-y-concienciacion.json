@@ -1,0 +1,254 @@
+{
+ "u": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/formacion-y-concienciacion/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Formación en ciberseguridad para empleados | DonDigital",
+  "d": "Formación y concienciación en ciberseguridad para empleados: phishing, contraseñas, correo y buenas prácticas, con sesiones y simulaciones.",
+  "ogt": "Formación en ciberseguridad para empleados | DonDigital",
+  "ogd": "Formación y concienciación en ciberseguridad para empleados: phishing, contraseñas, correo y buenas prácticas, con sesiones y simulaciones.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/formacion-y-concienciacion/#service\", \"name\": \"Formación y concienciación\", \"serviceType\": \"Formación y concienciación\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/formacion-y-concienciacion/\", \"description\": \"Formación y concienciación en ciberseguridad para empleados: phishing, contraseñas, correo y buenas prácticas, con sesiones y simulaciones.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/formacion-y-concienciacion/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Cuánto dura una sesión?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Entre una y dos horas, adaptadas al nivel del equipo.\"}}, {\"@type\": \"Question\", \"name\": \"¿Es presencial?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Puede ser presencial o en videollamada.\"}}, {\"@type\": \"Question\", \"name\": \"¿Entregáis certificado de asistencia?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, para que quede constancia de la formación.\"}}, {\"@type\": \"Question\", \"name\": \"¿Sirve para el RGPD?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, la formación del personal es una de las medidas que se recomiendan.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Formación en ciberseguridad, <em>para todo tu equipo.</em>",
+  "lead": "La mayoría de ataques empiezan con un correo o una contraseña débil. Formamos a tu equipo para que sepa reconocerlos y qué hacer.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Sesiones prácticas",
+       "d": "En remoto o en la oficina, con ejemplos reales del sector.",
+       "ia": false
+      },
+      {
+       "t": "Phishing",
+       "d": "Cómo reconocer correos, SMS y llamadas fraudulentas.",
+       "ia": false
+      },
+      {
+       "t": "Contraseñas y doble factor",
+       "d": "Gestores de contraseñas como LastPass y verificación en dos pasos.",
+       "ia": false
+      },
+      {
+       "t": "Simulaciones",
+       "d": "Correos de prueba para medir y mejorar.",
+       "ia": false
+      },
+      {
+       "t": "Teletrabajo y móviles",
+       "d": "Buenas prácticas fuera de la oficina.",
+       "ia": false
+      },
+      {
+       "t": "Qué hacer ante un incidente",
+       "d": "A quién avisar y qué no tocar.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Toda la plantilla",
+       "d": "Cualquiera puede abrir el correo equivocado."
+      },
+      {
+       "t": "Administración y contabilidad",
+       "d": "Fraude del CEO y facturas falsas."
+      },
+      {
+       "t": "Dirección",
+       "d": "Riesgos y responsabilidades."
+      },
+      {
+       "t": "Nuevas incorporaciones",
+       "d": "Formación al entrar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre formación y concienciación.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cuánto dura una sesión?",
+       "a": [
+        "Entre una y dos horas, adaptadas al nivel del equipo."
+       ]
+      },
+      {
+       "q": "¿Es presencial?",
+       "a": [
+        "Puede ser presencial o en videollamada."
+       ]
+      },
+      {
+       "q": "¿Entregáis certificado de asistencia?",
+       "a": [
+        "Sí, para que quede constancia de la formación."
+       ]
+      },
+      {
+       "q": "¿Sirve para el RGPD?",
+       "a": [
+        "Sí, la formación del personal es una de las medidas que se recomiendan."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Auditoría de seguridad",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/auditoria-de-seguridad-informatica/"
+      },
+      {
+       "t": "CISO como servicio",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciso-como-servicio/"
+      },
+      {
+       "t": "Gestión de vulnerabilidades",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/gestion-de-vulnerabilidades/"
+      },
+      {
+       "t": "Ciberseguridad para pymes",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciberseguridad-para-pymes/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

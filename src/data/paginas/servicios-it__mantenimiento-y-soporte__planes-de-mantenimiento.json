@@ -1,0 +1,258 @@
+{
+ "u": "/servicios-it/mantenimiento-y-soporte/planes-de-mantenimiento/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Planes de mantenimiento informático para empresas | DonDigital",
+  "d": "Planes de mantenimiento informático por cuota mensual: soporte, mantenimiento preventivo, copias y protección según el número de equipos.",
+  "ogt": "Planes de mantenimiento informático para empresas | DonDigital",
+  "ogd": "Planes de mantenimiento informático por cuota mensual: soporte, mantenimiento preventivo, copias y protección según el número de equipos.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/mantenimiento-y-soporte/planes-de-mantenimiento/#service\", \"name\": \"Planes de mantenimiento\", \"serviceType\": \"Planes de mantenimiento\", \"url\": \"https://dondigital.es/servicios-it/mantenimiento-y-soporte/planes-de-mantenimiento/\", \"description\": \"Planes de mantenimiento informático por cuota mensual: soporte, mantenimiento preventivo, copias y protección según el número de equipos.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/servicios-it/mantenimiento-y-soporte/planes-de-mantenimiento/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Cuánto cuesta un plan de mantenimiento?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende del número de equipos y servidores. Te damos el precio tras la videollamada inicial.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hay permanencia?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Lo concretamos en la propuesta, según el alcance del plan.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué no incluye?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Las piezas, las licencias y los proyectos nuevos se presupuestan aparte.\"}}, {\"@type\": \"Question\", \"name\": \"¿Puedo cambiar de plan?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, el plan se ajusta cuando crece o baja el número de equipos.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Planes de mantenimiento informático, <em>una cuota y sin sorpresas.</em>",
+  "lead": "Pagas una cuota mensual según tus equipos y servidores, y nos encargamos de que todo funcione: soporte, revisiones, copias y protección.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Cuota por equipo",
+       "d": "El precio depende de cuántos ordenadores y servidores tenéis.",
+       "ia": false
+      },
+      {
+       "t": "Soporte incluido",
+       "d": "Asistencia remota con uso responsable y tickets en nuestro centro de soporte.",
+       "ia": false
+      },
+      {
+       "t": "Mantenimiento preventivo",
+       "d": "Revisión mensual de cada equipo.",
+       "ia": false
+      },
+      {
+       "t": "Copias de seguridad",
+       "d": "Configuradas y vigiladas; el almacenamiento se presupuesta aparte.",
+       "ia": false
+      },
+      {
+       "t": "Antivirus gestionado",
+       "d": "Licencias de ThreatDown instaladas y vigiladas por nosotros.",
+       "ia": false
+      },
+      {
+       "t": "Informe mensual",
+       "d": "Lo que se ha hecho y lo que conviene mejorar.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Pymes sin informático",
+       "d": "Saber cuánto cuesta la informática cada mes."
+      },
+      {
+       "t": "Despachos y asesorías",
+       "d": "Equipos y datos de clientes cuidados."
+      },
+      {
+       "t": "Clínicas",
+       "d": "Recepción y consultas siempre listas."
+      },
+      {
+       "t": "Comercios con varios puestos",
+       "d": "TPV, oficina y almacén."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre planes de mantenimiento.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cuánto cuesta un plan de mantenimiento?",
+       "a": [
+        "Depende del número de equipos y servidores. Te damos el precio tras la videollamada inicial."
+       ]
+      },
+      {
+       "q": "¿Hay permanencia?",
+       "a": [
+        "Lo concretamos en la propuesta, según el alcance del plan."
+       ]
+      },
+      {
+       "q": "¿Qué no incluye?",
+       "a": [
+        "Las piezas, las licencias y los proyectos nuevos se presupuestan aparte."
+       ]
+      },
+      {
+       "q": "¿Puedo cambiar de plan?",
+       "a": [
+        "Sí, el plan se ajusta cuando crece o baja el número de equipos."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Mantenimiento informático",
+       "h": "/servicios-informaticos/"
+      },
+      {
+       "t": "Soporte informático en Ceuta",
+       "h": "/servicios-informaticos/ceuta/"
+      },
+      {
+       "t": "Soporte técnico",
+       "h": "/servicios-it/mantenimiento-y-soporte/soporte-tecnico-informatico/"
+      },
+      {
+       "t": "Despliegues y mantenimiento",
+       "h": "/servicios-it/mantenimiento-y-soporte/despliegues-y-mantenimiento/"
+      },
+      {
+       "t": "Mantenimiento preventivo",
+       "h": "/servicios-it/mantenimiento-y-soporte/mantenimiento-preventivo/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

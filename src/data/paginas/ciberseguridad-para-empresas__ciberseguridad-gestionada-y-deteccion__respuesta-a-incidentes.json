@@ -1,0 +1,270 @@
+{
+ "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/respuesta-a-incidentes/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Respuesta a incidentes de ciberseguridad (DFIR) | DonDigital",
+  "d": "Respuesta a incidentes de ciberseguridad: contención, análisis forense, recuperación e informe ante ataques, ransomware o accesos indebidos.",
+  "ogt": "Respuesta a incidentes de ciberseguridad (DFIR) | DonDigital",
+  "ogd": "Respuesta a incidentes de ciberseguridad: contención, análisis forense, recuperación e informe ante ataques, ransomware o accesos indebidos.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/respuesta-a-incidentes/#service\", \"name\": \"Respuesta a incidentes\", \"serviceType\": \"Respuesta a incidentes\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/respuesta-a-incidentes/\", \"description\": \"Respuesta a incidentes de ciberseguridad: contención, análisis forense, recuperación e informe ante ataques, ransomware o accesos indebidos.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/respuesta-a-incidentes/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Nos están atacando, ¿qué hacemos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Desconecta de la red los equipos afectados, no apagues los servidores si no es necesario y llámanos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Tenemos que avisar a la AEPD?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Si hay datos personales afectados y riesgo para las personas, en un plazo de 72 horas. Te ayudamos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Pagamos el rescate?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No lo recomendamos: no garantiza recuperar los datos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Trabajáis con peritos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con un perito colaborador especializado en informática forense.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Respuesta a incidentes, <em>cuando ya ha pasado.</em>",
+  "lead": "Si sufres un ataque, actuamos: contenemos, investigamos qué ha pasado, recuperamos los sistemas y te ayudamos con las obligaciones legales.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Contención",
+       "d": "Aislar equipos y cortar el acceso del atacante.",
+       "ia": false
+      },
+      {
+       "t": "Análisis forense",
+       "d": "Qué pasó, cuándo y por dónde entró.",
+       "ia": false
+      },
+      {
+       "t": "Recuperación",
+       "d": "Sistemas y datos de vuelta.",
+       "ia": false
+      },
+      {
+       "t": "Notificaciones",
+       "d": "Ayuda para avisar a la AEPD si hay datos personales afectados.",
+       "ia": false
+      },
+      {
+       "t": "Coordinación",
+       "d": "Con la aseguradora y, si hace falta, con un perito.",
+       "ia": false
+      },
+      {
+       "t": "Informe final",
+       "d": "Causas y medidas para que no se repita.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Ransomware",
+       "d": "Archivos cifrados."
+      },
+      {
+       "t": "Correo comprometido",
+       "d": "Cuentas usadas para estafar."
+      },
+      {
+       "t": "Accesos indebidos",
+       "d": "Alguien que no debería ha entrado."
+      },
+      {
+       "t": "Fugas de datos",
+       "d": "Información que ha salido."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre respuesta a incidentes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "Nos están atacando, ¿qué hacemos?",
+       "a": [
+        "Desconecta de la red los equipos afectados, no apagues los servidores si no es necesario y llámanos."
+       ]
+      },
+      {
+       "q": "¿Tenemos que avisar a la AEPD?",
+       "a": [
+        "Si hay datos personales afectados y riesgo para las personas, en un plazo de 72 horas. Te ayudamos."
+       ]
+      },
+      {
+       "q": "¿Pagamos el rescate?",
+       "a": [
+        "No lo recomendamos: no garantiza recuperar los datos."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con peritos?",
+       "a": [
+        "Sí, con un perito colaborador especializado en informática forense."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Ciberseguridad gestionada 24x7 (MSSP)",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-24x7-mssp/"
+      },
+      {
+       "t": "Servicios gestionados de ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/servicios-gestionados-ciberseguridad-24x7/"
+      },
+      {
+       "t": "Proveedor de ciberseguridad gestionada",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proveedor-ciberseguridad-gestionada-24x7/"
+      },
+      {
+       "t": "Ciberseguridad gestionada para pymes",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-pymes-24x7/"
+      },
+      {
+       "t": "Detección y respuesta gestionada",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/deteccion-y-respuesta-gestionada-24x7/"
+      },
+      {
+       "t": "SOC como servicio",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soc-como-servicio-mdr/"
+      },
+      {
+       "t": "SIEM y SOAR gestionado",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/siem-soar-gestionado/"
+      },
+      {
+       "t": "Soluciones open source",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soluciones-ciberseguridad-open-source/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

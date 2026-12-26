@@ -1,0 +1,188 @@
+{
+ "u": "/servicios-it/mantenimiento-y-soporte/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Mantenimiento y soporte, para empresas | DonDigital",
+  "d": "Revisión de equipos, soporte técnico y atención a incidencias para empresas que dependen de sus ordenadores, sistemas y redes.",
+  "ogt": "Mantenimiento y soporte, para empresas | DonDigital",
+  "ogd": "Revisión de equipos, soporte técnico y atención a incidencias para empresas que dependen de sus ordenadores, sistemas y redes.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/mantenimiento-y-soporte/#service\", \"name\": \"Mantenimiento y soporte\", \"serviceType\": \"Mantenimiento y soporte\", \"url\": \"https://dondigital.es/servicios-it/mantenimiento-y-soporte/\", \"description\": \"Revisión de equipos, soporte técnico y atención a incidencias para empresas que dependen de sus ordenadores, sistemas y redes.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Mantenimiento y soporte, <em>para empresas.</em>",
+  "lead": "Revisión de equipos, soporte técnico y atención a incidencias para empresas que dependen de sus ordenadores, sistemas y redes.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#servicios"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Nuestros servicios de <em>mantenimiento y soporte.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Mantenimiento informático",
+       "d": "Equipos, redes y usuarios al día",
+       "href": "/servicios-informaticos/"
+      },
+      {
+       "t": "Soporte informático en Ceuta",
+       "d": "Técnicos en Ceuta y soporte remoto",
+       "href": "/servicios-informaticos/ceuta/"
+      },
+      {
+       "t": "Soporte técnico",
+       "d": "Cuando un equipo, el correo o la impresora fallan, nos conectamos en remoto y lo resolvemos. Si hace falta, vamos a tu empresa.",
+       "href": "/servicios-it/mantenimiento-y-soporte/soporte-tecnico-informatico/"
+      },
+      {
+       "t": "Despliegues y mantenimiento",
+       "d": "Equipos nuevos, cambio de servidor, mudanza de oficina o una sede más. Lo planificamos y lo instalamos en el orden y el horario que menos os afecte.",
+       "href": "/servicios-it/mantenimiento-y-soporte/despliegues-y-mantenimiento/"
+      },
+      {
+       "t": "Mantenimiento preventivo",
+       "d": "Revisamos tus equipos cada mes: actualizaciones, discos, copias y protección. Así los problemas se arreglan antes de parar el trabajo.",
+       "href": "/servicios-it/mantenimiento-y-soporte/mantenimiento-preventivo/"
+      },
+      {
+       "t": "Planes de mantenimiento",
+       "d": "Pagas una cuota mensual según tus equipos y servidores, y nos encargamos de que todo funcione: soporte, revisiones, copias y protección.",
+       "href": "/servicios-it/mantenimiento-y-soporte/planes-de-mantenimiento/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Otras áreas de <em>servicios it.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Atención al usuario",
+       "h": "/servicios-it/atencion-al-usuario/"
+      },
+      {
+       "t": "Servicios gestionados y operaciones",
+       "h": "/servicios-it/servicios-gestionados/"
+      },
+      {
+       "t": "Outsourcing IT",
+       "h": "/servicios-it/outsourcing-it/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

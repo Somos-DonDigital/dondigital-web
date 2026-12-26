@@ -1,0 +1,270 @@
+{
+ "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proveedor-ciberseguridad-gestionada-24x7/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Proveedor de ciberseguridad gestionada 24x7 | DonDigital",
+  "d": "Cómo elegir un proveedor de ciberseguridad gestionada 24x7: qué exigirle, qué debe incluir y cómo trabaja DonDigital.",
+  "ogt": "Proveedor de ciberseguridad gestionada 24x7 | DonDigital",
+  "ogd": "Cómo elegir un proveedor de ciberseguridad gestionada 24x7: qué exigirle, qué debe incluir y cómo trabaja DonDigital.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proveedor-ciberseguridad-gestionada-24x7/#service\", \"name\": \"Proveedor de ciberseguridad gestionada\", \"serviceType\": \"Proveedor de ciberseguridad gestionada\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proveedor-ciberseguridad-gestionada-24x7/\", \"description\": \"Cómo elegir un proveedor de ciberseguridad gestionada 24x7: qué exigirle, qué debe incluir y cómo trabaja DonDigital.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proveedor-ciberseguridad-gestionada-24x7/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué debe incluir el contrato?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Alcance, tiempos de respuesta, informes, confidencialidad y qué ocurre ante un incidente.\"}}, {\"@type\": \"Question\", \"name\": \"¿Por qué DonDigital?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Porque llevamos también la informática, las copias y la protección de datos: no hay terceros a los que culpar.\"}}, {\"@type\": \"Question\", \"name\": \"¿Somos partner de algún fabricante?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, partner oficial de ThreatDown.\"}}, {\"@type\": \"Question\", \"name\": \"¿Podemos cambiar de proveedor sin riesgo?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, planificando la transición para no dejar huecos.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Proveedor de ciberseguridad gestionada, <em>qué exigirle.</em>",
+  "lead": "Elegir proveedor de seguridad es decidir quién responde cuando algo pasa. Te contamos qué exigir y cómo trabajamos nosotros.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Responsabilidades por escrito",
+       "d": "Qué hace el proveedor y qué no.",
+       "ia": false
+      },
+      {
+       "t": "Tiempos de respuesta",
+       "d": "Pactados y medibles.",
+       "ia": false
+      },
+      {
+       "t": "Tecnología reconocida",
+       "d": "Como ThreatDown, del que somos partner oficial.",
+       "ia": false
+      },
+      {
+       "t": "Informes comprensibles",
+       "d": "Sin jerga innecesaria.",
+       "ia": false
+      },
+      {
+       "t": "Conocimiento de tu empresa",
+       "d": "No solo de la herramienta.",
+       "ia": false
+      },
+      {
+       "t": "Plan ante incidentes",
+       "d": "Qué pasa cuando hay un ataque.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas que comparan proveedores",
+       "d": "Criterios claros."
+      },
+      {
+       "t": "Empresas descontentas con su proveedor",
+       "d": "Qué deberían recibir."
+      },
+      {
+       "t": "Licitaciones y compras",
+       "d": "Requisitos para el pliego."
+      },
+      {
+       "t": "Dirección",
+       "d": "Decidir con información."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre proveedor de ciberseguridad gestionada.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué debe incluir el contrato?",
+       "a": [
+        "Alcance, tiempos de respuesta, informes, confidencialidad y qué ocurre ante un incidente."
+       ]
+      },
+      {
+       "q": "¿Por qué DonDigital?",
+       "a": [
+        "Porque llevamos también la informática, las copias y la protección de datos: no hay terceros a los que culpar."
+       ]
+      },
+      {
+       "q": "¿Somos partner de algún fabricante?",
+       "a": [
+        "Sí, partner oficial de ThreatDown."
+       ]
+      },
+      {
+       "q": "¿Podemos cambiar de proveedor sin riesgo?",
+       "a": [
+        "Sí, planificando la transición para no dejar huecos."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Ciberseguridad gestionada 24x7 (MSSP)",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-24x7-mssp/"
+      },
+      {
+       "t": "Servicios gestionados de ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/servicios-gestionados-ciberseguridad-24x7/"
+      },
+      {
+       "t": "Ciberseguridad gestionada para pymes",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-pymes-24x7/"
+      },
+      {
+       "t": "Detección y respuesta gestionada",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/deteccion-y-respuesta-gestionada-24x7/"
+      },
+      {
+       "t": "SOC como servicio",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soc-como-servicio-mdr/"
+      },
+      {
+       "t": "SIEM y SOAR gestionado",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/siem-soar-gestionado/"
+      },
+      {
+       "t": "Respuesta a incidentes",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/respuesta-a-incidentes/"
+      },
+      {
+       "t": "Soluciones open source",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soluciones-ciberseguridad-open-source/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

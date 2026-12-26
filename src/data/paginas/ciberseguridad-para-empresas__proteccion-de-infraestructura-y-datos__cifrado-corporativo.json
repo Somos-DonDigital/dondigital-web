@@ -1,0 +1,262 @@
+{
+ "u": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/cifrado-corporativo/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Cifrado corporativo de equipos y datos | DonDigital",
+  "d": "Cifrado corporativo: discos de portátiles, memorias y archivos cifrados para que los datos sean ilegibles si un equipo se pierde o se roba.",
+  "ogt": "Cifrado corporativo de equipos y datos | DonDigital",
+  "ogd": "Cifrado corporativo: discos de portátiles, memorias y archivos cifrados para que los datos sean ilegibles si un equipo se pierde o se roba.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/cifrado-corporativo/#service\", \"name\": \"Cifrado corporativo\", \"serviceType\": \"Cifrado corporativo\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/cifrado-corporativo/\", \"description\": \"Cifrado corporativo: discos de portátiles, memorias y archivos cifrados para que los datos sean ilegibles si un equipo se pierde o se roba.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/cifrado-corporativo/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Ralentiza el equipo?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"En equipos actuales, prácticamente nada.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué pasa si olvidamos la clave?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Las claves de recuperación quedan guardadas de forma segura.\"}}, {\"@type\": \"Question\", \"name\": \"¿Si roban un portátil cifrado hay que avisar a la AEPD?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Si los datos estaban cifrados correctamente, el riesgo es mucho menor; lo valoramos en cada caso.\"}}, {\"@type\": \"Question\", \"name\": \"¿Funciona en Mac?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con FileVault.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Cifrado corporativo, <em>si se pierde, no se lee.</em>",
+  "lead": "Ciframos los discos de portátiles y equipos, las memorias externas y los archivos sensibles. Si un equipo se pierde, los datos no se pueden leer.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Discos de portátiles",
+       "d": "BitLocker y FileVault gestionados.",
+       "ia": false
+      },
+      {
+       "t": "Claves de recuperación",
+       "d": "Guardadas de forma segura.",
+       "ia": false
+      },
+      {
+       "t": "Memorias USB",
+       "d": "Cifradas o bloqueadas.",
+       "ia": false
+      },
+      {
+       "t": "Archivos y correo",
+       "d": "Cifrado de lo más sensible.",
+       "ia": false
+      },
+      {
+       "t": "Móviles de empresa",
+       "d": "Datos protegidos.",
+       "ia": false
+      },
+      {
+       "t": "Informe de estado",
+       "d": "Qué equipos están cifrados.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Portátiles que salen de la oficina",
+       "d": "Comerciales y teletrabajo."
+      },
+      {
+       "t": "Despachos y clínicas",
+       "d": "Datos especialmente protegidos."
+      },
+      {
+       "t": "Empresas con RGPD exigente",
+       "d": "Medida recomendada."
+      },
+      {
+       "t": "Robos y pérdidas",
+       "d": "Evitar una brecha de datos."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre cifrado corporativo.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Ralentiza el equipo?",
+       "a": [
+        "En equipos actuales, prácticamente nada."
+       ]
+      },
+      {
+       "q": "¿Qué pasa si olvidamos la clave?",
+       "a": [
+        "Las claves de recuperación quedan guardadas de forma segura."
+       ]
+      },
+      {
+       "q": "¿Si roban un portátil cifrado hay que avisar a la AEPD?",
+       "a": [
+        "Si los datos estaban cifrados correctamente, el riesgo es mucho menor; lo valoramos en cada caso."
+       ]
+      },
+      {
+       "q": "¿Funciona en Mac?",
+       "a": [
+        "Sí, con FileVault."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Protección de endpoint ThreatDown",
+       "h": "/threatdown/"
+      },
+      {
+       "t": "Seguridad del correo",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/seguridad-del-correo/"
+      },
+      {
+       "t": "Firewall como servicio (FWaaS)",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/firewall-como-servicio/"
+      },
+      {
+       "t": "SASE",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/sase/"
+      },
+      {
+       "t": "Gestión de derechos de información (IRM)",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/gestion-de-derechos-de-informacion-irm/"
+      },
+      {
+       "t": "Borrado seguro de datos",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/borrado-seguro-de-datos/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

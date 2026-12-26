@@ -5,20 +5,20 @@
  */
 export const AREAS = [
   { t: 'Servicios IT', h: '/servicios-it/', s: [
-    ['Mantenimiento informático', '/servicios-informaticos/'], ['Soporte técnico', '/servicios-it/soporte-tecnico-informatico/'], ['Mantenimiento preventivo', '/servicios-it/mantenimiento-preventivo/'],
-    ['Service Desk y CAU', '/servicios-it/service-desk/'], ['Gestión de sistemas', '/servicios-it/gestion-de-sistemas/'], ['Outsourcing IT', '/servicios-it/outsourcing-it/'],
+    ['Mantenimiento informático', '/servicios-informaticos/'], ['Soporte técnico', '/servicios-it/mantenimiento-y-soporte/soporte-tecnico-informatico/'], ['Mantenimiento preventivo', '/servicios-it/mantenimiento-y-soporte/mantenimiento-preventivo/'],
+    ['Service Desk y CAU', '/servicios-it/atencion-al-usuario/service-desk/'], ['Gestión de sistemas', '/servicios-it/servicios-gestionados/gestion-de-sistemas/'], ['Outsourcing IT', '/servicios-it/outsourcing-it/outsourcing/'],
   ] },
   { t: 'Ciberseguridad', h: '/ciberseguridad-para-empresas/', s: [
-    ['Auditoría de seguridad', '/ciberseguridad-para-empresas/auditoria-de-seguridad-informatica/'], ['Antivirus ThreatDown', '/threatdown/'], ['Seguridad del correo', '/ciberseguridad-para-empresas/seguridad-del-correo/'],
-    ['Protección frente al ransomware', '/ciberseguridad-para-empresas/proteccion-ransomware/'], ['Consultoría RGPD', '/ciberseguridad-para-empresas/consultoria-rgpd/'], ['Delegado de Protección de Datos', '/delegado-proteccion-datos/'],
+    ['Auditoría de seguridad', '/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/auditoria-de-seguridad-informatica/'], ['Antivirus ThreatDown', '/threatdown/'], ['Seguridad del correo', '/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/seguridad-del-correo/'],
+    ['Protección frente al ransomware', '/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proteccion-y-resolucion-de-ransomware/'], ['Consultoría RGPD', '/ciberseguridad-para-empresas/cumplimiento-normativo/consultoria-rgpd/'], ['Delegado de Protección de Datos', '/delegado-proteccion-datos/'],
   ] },
   { t: 'Infraestructura', h: '/infraestructura-it/', s: [
-    ['Servidores para empresas', '/infraestructura-it/servidores-para-empresas/'], ['Cloud y migración', '/infraestructura-it/cloud-y-migracion/'], ['Hardware y renting', '/infraestructura-it/hardware-para-empresas/'],
-    ['Redes y wifi', '/infraestructura-it/redes-y-wifi/'], ['Microsoft 365', '/infraestructura-it/microsoft-365-para-empresas/'], ['Videovigilancia', '/infraestructura-it/videovigilancia/'],
+    ['Servidores para empresas', '/infraestructura-it/servidores-y-cloud/servidores-para-empresas/'], ['Cloud y migración', '/infraestructura-it/servidores-y-cloud/migracion-cloud/'], ['Hardware y renting', '/infraestructura-it/hardware-y-puesto-de-trabajo/suministro-y-gestion-integral-de-hardware/'],
+    ['Redes y wifi', '/infraestructura-it/infraestructura-de-red/redes-inalambricas-y-wifi/'], ['Microsoft 365', '/infraestructura-it/microsoft-365-para-empresas/'], ['Videovigilancia', '/infraestructura-it/hardware-y-puesto-de-trabajo/videovigilancia/'],
   ] },
   { t: 'Backup', h: '/backup-y-continuidad/', s: [
-    ['Copias de seguridad', '/backup-y-continuidad/copias-de-seguridad-para-empresas/'], ['Recuperación ante desastres', '/backup-y-continuidad/recuperacion-ante-desastres/'],
-    ['Plan de continuidad', '/backup-y-continuidad/plan-de-continuidad-de-negocio/'], ['Recuperación de datos', '/backup-y-continuidad/recuperacion-de-datos/'],
+    ['Copias de seguridad', '/backup-y-continuidad/backup-empresarial/copia-de-seguridad-para-empresas/'], ['Recuperación ante desastres', '/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres/'],
+    ['Plan de continuidad', '/backup-y-continuidad/backup-empresarial/plan-de-continuidad-de-negocio/'], ['Recuperación de datos', '/backup-y-continuidad/recuperacion-de-datos/servicio-recuperacion-datos/'],
   ] },
   { t: 'Web', h: '/servicios/diseno-web/', s: [
     ['Diseño web', '/servicios/diseno-web/'], ['Tienda online', '/diseno-tienda-online/'], ['Web en WordPress', '/diseno-web-wordpress/'], ['Mantenimiento web', '/mantenimiento-web/'],

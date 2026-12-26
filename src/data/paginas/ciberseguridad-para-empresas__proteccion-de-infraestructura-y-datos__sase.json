@@ -1,0 +1,262 @@
+{
+ "u": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/sase/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "SASE: acceso seguro desde cualquier lugar | DonDigital",
+  "d": "SASE para empresas: red y seguridad desde la nube para que el equipo trabaje seguro desde la oficina, casa o cualquier lugar.",
+  "ogt": "SASE: acceso seguro desde cualquier lugar | DonDigital",
+  "ogd": "SASE para empresas: red y seguridad desde la nube para que el equipo trabaje seguro desde la oficina, casa o cualquier lugar.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/sase/#service\", \"name\": \"SASE\", \"serviceType\": \"SASE\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/sase/\", \"description\": \"SASE para empresas: red y seguridad desde la nube para que el equipo trabaje seguro desde la oficina, casa o cualquier lugar.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/sase/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es SASE?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Un modelo que combina red y seguridad en un servicio en la nube.\"}}, {\"@type\": \"Question\", \"name\": \"¿Sustituye a la VPN?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con un acceso más seguro y normalmente más rápido.\"}}, {\"@type\": \"Question\", \"name\": \"¿Es para pymes?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, especialmente si trabajáis en remoto o con varias sedes.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué fabricantes usáis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Lo elegimos según el caso.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "SASE, <em>trabaja seguro desde cualquier sitio.</em>",
+  "lead": "Unimos red y seguridad en la nube: el equipo se conecta igual de protegido desde la oficina, desde casa o de viaje.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Acceso de confianza cero",
+       "d": "Cada acceso se verifica.",
+       "ia": false
+      },
+      {
+       "t": "VPN moderna",
+       "d": "Sin la lentitud de la VPN tradicional.",
+       "ia": false
+      },
+      {
+       "t": "Filtrado web",
+       "d": "Protección esté donde esté el usuario.",
+       "ia": false
+      },
+      {
+       "t": "Control de aplicaciones",
+       "d": "Quién usa qué.",
+       "ia": false
+      },
+      {
+       "t": "Sedes conectadas",
+       "d": "Oficinas unidas por la nube.",
+       "ia": false
+      },
+      {
+       "t": "Gestión centralizada",
+       "d": "Todo desde un panel.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Teletrabajo",
+       "d": "Equipos fuera de la oficina."
+      },
+      {
+       "t": "Varias sedes",
+       "d": "Sin montar una red compleja."
+      },
+      {
+       "t": "Empresas en la nube",
+       "d": "Aplicaciones SaaS."
+      },
+      {
+       "t": "Comerciales en ruta",
+       "d": "Seguridad en cualquier wifi."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre sASE.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es SASE?",
+       "a": [
+        "Un modelo que combina red y seguridad en un servicio en la nube."
+       ]
+      },
+      {
+       "q": "¿Sustituye a la VPN?",
+       "a": [
+        "Sí, con un acceso más seguro y normalmente más rápido."
+       ]
+      },
+      {
+       "q": "¿Es para pymes?",
+       "a": [
+        "Sí, especialmente si trabajáis en remoto o con varias sedes."
+       ]
+      },
+      {
+       "q": "¿Qué fabricantes usáis?",
+       "a": [
+        "Lo elegimos según el caso."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Protección de endpoint ThreatDown",
+       "h": "/threatdown/"
+      },
+      {
+       "t": "Seguridad del correo",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/seguridad-del-correo/"
+      },
+      {
+       "t": "Firewall como servicio (FWaaS)",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/firewall-como-servicio/"
+      },
+      {
+       "t": "Gestión de derechos de información (IRM)",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/gestion-de-derechos-de-informacion-irm/"
+      },
+      {
+       "t": "Cifrado corporativo",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/cifrado-corporativo/"
+      },
+      {
+       "t": "Borrado seguro de datos",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/borrado-seguro-de-datos/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

@@ -1,0 +1,270 @@
+{
+ "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/estaciones-de-trabajo/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Estaciones de trabajo para empresas | DonDigital",
+  "d": "Estaciones de trabajo para diseño, vídeo, arquitectura e ingeniería: equipos potentes configurados para el software que usáis.",
+  "ogt": "Estaciones de trabajo para empresas | DonDigital",
+  "ogd": "Estaciones de trabajo para diseño, vídeo, arquitectura e ingeniería: equipos potentes configurados para el software que usáis.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/hardware-y-puesto-de-trabajo/estaciones-de-trabajo/#service\", \"name\": \"Estaciones de trabajo\", \"serviceType\": \"Estaciones de trabajo\", \"url\": \"https://dondigital.es/infraestructura-it/hardware-y-puesto-de-trabajo/estaciones-de-trabajo/\", \"description\": \"Estaciones de trabajo para diseño, vídeo, arquitectura e ingeniería: equipos potentes configurados para el software que usáis.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/hardware-y-puesto-de-trabajo/estaciones-de-trabajo/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿PC o Mac?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende del software; lo vemos contigo.\"}}, {\"@type\": \"Question\", \"name\": \"¿Montáis equipos a medida?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, cuando compensa frente a una estación de marca.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué garantía tienen?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"La del fabricante, ampliable.\"}}, {\"@type\": \"Question\", \"name\": \"¿Instaláis el software?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con vuestras licencias.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Estaciones de trabajo, <em>potencia para trabajar sin esperas.</em>",
+  "lead": "Equipos potentes para diseño, vídeo, arquitectura o ingeniería, elegidos y configurados para el software que usáis.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Asesoramiento por software",
+       "d": "Lo que pide cada programa.",
+       "ia": false
+      },
+      {
+       "t": "Procesador y gráfica",
+       "d": "Equilibrados para tu trabajo.",
+       "ia": false
+      },
+      {
+       "t": "Memoria y discos rápidos",
+       "d": "Proyectos grandes sin esperas.",
+       "ia": false
+      },
+      {
+       "t": "Monitores profesionales",
+       "d": "Color fiel.",
+       "ia": false
+      },
+      {
+       "t": "Refrigeración y ruido",
+       "d": "Equipos silenciosos.",
+       "ia": false
+      },
+      {
+       "t": "Garantía profesional",
+       "d": "Con atención in situ.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Estudios de diseño",
+       "d": "Adobe y 3D."
+      },
+      {
+       "t": "Productoras de vídeo",
+       "d": "Edición y color."
+      },
+      {
+       "t": "Arquitectura e ingeniería",
+       "d": "CAD y BIM."
+      },
+      {
+       "t": "Análisis de datos",
+       "d": "Cálculo intensivo."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre estaciones de trabajo.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿PC o Mac?",
+       "a": [
+        "Depende del software; lo vemos contigo."
+       ]
+      },
+      {
+       "q": "¿Montáis equipos a medida?",
+       "a": [
+        "Sí, cuando compensa frente a una estación de marca."
+       ]
+      },
+      {
+       "q": "¿Qué garantía tienen?",
+       "a": [
+        "La del fabricante, ampliable."
+       ]
+      },
+      {
+       "q": "¿Instaláis el software?",
+       "a": [
+        "Sí, con vuestras licencias."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Suministro y gestión de hardware",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/suministro-y-gestion-integral-de-hardware/"
+      },
+      {
+       "t": "Portátiles y accesorios",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/portatiles-y-accesorios/"
+      },
+      {
+       "t": "PC, Mac y tabletas",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/pc-mac-y-tabletas/"
+      },
+      {
+       "t": "NAS, cabinas y cintas",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/nas-cabinas-y-sistemas-de-cintas/"
+      },
+      {
+       "t": "Videovigilancia",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/videovigilancia/"
+      },
+      {
+       "t": "SAI",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/sistema-de-alimentacion-ininterrumpida/"
+      },
+      {
+       "t": "Videoconferencia",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/videoconferencia/"
+      },
+      {
+       "t": "Software para empresas",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/software-para-empresas/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

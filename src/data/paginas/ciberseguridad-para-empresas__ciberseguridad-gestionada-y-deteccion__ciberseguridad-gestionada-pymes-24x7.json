@@ -1,0 +1,270 @@
+{
+ "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-pymes-24x7/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Ciberseguridad gestionada 24x7 para pymes | DonDigital",
+  "d": "Ciberseguridad gestionada 24x7 para pymes: protección y vigilancia continua con un coste ajustado al tamaño de tu empresa.",
+  "ogt": "Ciberseguridad gestionada 24x7 para pymes | DonDigital",
+  "ogd": "Ciberseguridad gestionada 24x7 para pymes: protección y vigilancia continua con un coste ajustado al tamaño de tu empresa.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-pymes-24x7/#service\", \"name\": \"Ciberseguridad gestionada para pymes\", \"serviceType\": \"Ciberseguridad gestionada para pymes\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-pymes-24x7/\", \"description\": \"Ciberseguridad gestionada 24x7 para pymes: protección y vigilancia continua con un coste ajustado al tamaño de tu empresa.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-pymes-24x7/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Es caro para una pyme?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Se ajusta por equipo; lo vemos en la videollamada inicial.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué diferencia hay con un antivirus normal?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Que hay alguien vigilando y actuando, no solo un programa instalado.\"}}, {\"@type\": \"Question\", \"name\": \"¿Necesito informático propio?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No; podemos llevar también la informática.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuánto se tarda en ponerlo en marcha?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Normalmente pocos días.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Ciberseguridad gestionada para pymes, <em>sin precios de gran empresa.</em>",
+  "lead": "La vigilancia continua ya no es solo para grandes empresas. La adaptamos al tamaño y al presupuesto de una pyme.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Cuota por equipo",
+       "d": "Pagas por lo que proteges.",
+       "ia": false
+      },
+      {
+       "t": "Antivirus gestionado",
+       "d": "ThreatDown con vigilancia.",
+       "ia": false
+      },
+      {
+       "t": "Alertas analizadas",
+       "d": "No solo instaladas: alguien las mira.",
+       "ia": false
+      },
+      {
+       "t": "Correo y contraseñas",
+       "d": "Las puertas de entrada más usadas.",
+       "ia": false
+      },
+      {
+       "t": "Copias inmutables",
+       "d": "Por si todo lo demás falla.",
+       "ia": false
+      },
+      {
+       "t": "Soporte cercano",
+       "d": "Con el mismo equipo que tu informática.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Pymes de 5 a 50 puestos",
+       "d": "Protección profesional asequible."
+      },
+      {
+       "t": "Comercios y hostelería",
+       "d": "Pagos y reservas."
+      },
+      {
+       "t": "Despachos",
+       "d": "Datos de clientes."
+      },
+      {
+       "t": "Clínicas",
+       "d": "Datos de salud."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre ciberseguridad gestionada para pymes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Es caro para una pyme?",
+       "a": [
+        "Se ajusta por equipo; lo vemos en la videollamada inicial."
+       ]
+      },
+      {
+       "q": "¿Qué diferencia hay con un antivirus normal?",
+       "a": [
+        "Que hay alguien vigilando y actuando, no solo un programa instalado."
+       ]
+      },
+      {
+       "q": "¿Necesito informático propio?",
+       "a": [
+        "No; podemos llevar también la informática."
+       ]
+      },
+      {
+       "q": "¿Cuánto se tarda en ponerlo en marcha?",
+       "a": [
+        "Normalmente pocos días."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Ciberseguridad gestionada 24x7 (MSSP)",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-24x7-mssp/"
+      },
+      {
+       "t": "Servicios gestionados de ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/servicios-gestionados-ciberseguridad-24x7/"
+      },
+      {
+       "t": "Proveedor de ciberseguridad gestionada",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proveedor-ciberseguridad-gestionada-24x7/"
+      },
+      {
+       "t": "Detección y respuesta gestionada",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/deteccion-y-respuesta-gestionada-24x7/"
+      },
+      {
+       "t": "SOC como servicio",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soc-como-servicio-mdr/"
+      },
+      {
+       "t": "SIEM y SOAR gestionado",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/siem-soar-gestionado/"
+      },
+      {
+       "t": "Respuesta a incidentes",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/respuesta-a-incidentes/"
+      },
+      {
+       "t": "Soluciones open source",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soluciones-ciberseguridad-open-source/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

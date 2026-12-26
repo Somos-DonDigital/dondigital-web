@@ -1,0 +1,254 @@
+{
+ "u": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/gestion-de-vulnerabilidades/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Gestión de vulnerabilidades para empresas | DonDigital",
+  "d": "Gestión de vulnerabilidades: análisis periódico de equipos, servidores y web, priorización de fallos y corrección planificada.",
+  "ogt": "Gestión de vulnerabilidades para empresas | DonDigital",
+  "ogd": "Gestión de vulnerabilidades: análisis periódico de equipos, servidores y web, priorización de fallos y corrección planificada.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/gestion-de-vulnerabilidades/#service\", \"name\": \"Gestión de vulnerabilidades\", \"serviceType\": \"Gestión de vulnerabilidades\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/gestion-de-vulnerabilidades/\", \"description\": \"Gestión de vulnerabilidades: análisis periódico de equipos, servidores y web, priorización de fallos y corrección planificada.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/gestion-de-vulnerabilidades/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Cada cuánto analizáis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Lo habitual es mensual; los sistemas críticos, con más frecuencia.\"}}, {\"@type\": \"Question\", \"name\": \"¿Puede romper algo el análisis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Se hace de forma controlada y se avisa antes de cualquier prueba con riesgo.\"}}, {\"@type\": \"Question\", \"name\": \"¿Corregís vosotros los fallos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, o se los pasamos a vuestro proveedor con instrucciones claras.\"}}, {\"@type\": \"Question\", \"name\": \"¿Incluye la web?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, la web y la tienda online se pueden incluir.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Gestión de vulnerabilidades, <em>antes de que alguien las use.</em>",
+  "lead": "Analizamos periódicamente equipos, servidores y web en busca de fallos conocidos, los ordenamos por riesgo y los corregimos.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Análisis periódico",
+       "d": "Escaneos programados de equipos, servidores y servicios.",
+       "ia": false
+      },
+      {
+       "t": "Priorización",
+       "d": "Primero lo que es grave y está expuesto a internet.",
+       "ia": false
+      },
+      {
+       "t": "Parches y actualizaciones",
+       "d": "Corrección planificada de los fallos.",
+       "ia": false
+      },
+      {
+       "t": "Web y WordPress",
+       "d": "Plugins, temas y versiones con fallos conocidos.",
+       "ia": false
+      },
+      {
+       "t": "Seguimiento",
+       "d": "Qué se ha corregido y qué queda pendiente.",
+       "ia": false
+      },
+      {
+       "t": "Informe",
+       "d": "Evolución de los riesgos mes a mes.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con servidores",
+       "d": "Servicios accesibles desde internet."
+      },
+      {
+       "t": "Webs y tiendas online",
+       "d": "WordPress y WooCommerce expuestos."
+      },
+      {
+       "t": "Sectores regulados",
+       "d": "Clínicas, despachos, asesorías."
+      },
+      {
+       "t": "Empresas con ENS",
+       "d": "Requisito de medidas de seguridad."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre gestión de vulnerabilidades.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cada cuánto analizáis?",
+       "a": [
+        "Lo habitual es mensual; los sistemas críticos, con más frecuencia."
+       ]
+      },
+      {
+       "q": "¿Puede romper algo el análisis?",
+       "a": [
+        "Se hace de forma controlada y se avisa antes de cualquier prueba con riesgo."
+       ]
+      },
+      {
+       "q": "¿Corregís vosotros los fallos?",
+       "a": [
+        "Sí, o se los pasamos a vuestro proveedor con instrucciones claras."
+       ]
+      },
+      {
+       "q": "¿Incluye la web?",
+       "a": [
+        "Sí, la web y la tienda online se pueden incluir."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Auditoría de seguridad",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/auditoria-de-seguridad-informatica/"
+      },
+      {
+       "t": "CISO como servicio",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciso-como-servicio/"
+      },
+      {
+       "t": "Formación y concienciación",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/formacion-y-concienciacion/"
+      },
+      {
+       "t": "Ciberseguridad para pymes",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciberseguridad-para-pymes/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

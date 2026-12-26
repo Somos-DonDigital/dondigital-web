@@ -1,0 +1,600 @@
+@ /servicios-it/soporte-tecnico-informatico/ | Soporte técnico | Remoto en el momento o presencial
+T Soporte técnico informático para empresas | DonDigital
+M Soporte técnico informático para empresas: asistencia remota en el momento, visitas presenciales y centro de soporte con tickets.
+H Soporte técnico informático, <em>cuando lo necesitas.</em>
+L Cuando un equipo, el correo o la impresora fallan, nos conectamos en remoto y lo resolvemos. Si hace falta, vamos a tu empresa.
+I Asistencia remota :: Nos conectamos al equipo con tu permiso y lo resolvemos en el momento.
+I Visitas presenciales :: Para averías de hardware, instalaciones o cuando el remoto no basta.
+I Centro de soporte con tickets :: Cada incidencia queda registrada y ves en qué punto está.
+I Correo y accesos :: Contraseñas, cuentas, buzones y permisos que dejan de funcionar.
+I Impresoras y periféricos :: Drivers, escáneres, impresoras de red y TPV.
+I Programas de gestión :: Instalación y problemas con el software que usáis cada día.
+P Oficinas y despachos :: Equipos que no pueden parar en plena jornada.
+P Clínicas :: Programas de citas, historias y recepción siempre en marcha.
+P Comercios :: TPV, impresoras de tickets y conexión.
+P Equipos en remoto :: Usuarios que teletrabajan desde casa.
+F ¿Cuánto tardáis en atender una incidencia? :: Depende del plan contratado y de la urgencia. Las incidencias que paran el trabajo se atienden primero.
+F ¿Tengo que estar delante del ordenador? :: Solo para dar permiso de conexión. Después puedes seguir con otra cosa.
+F ¿Atendéis empresas sin contrato? :: Sí, con bonos de horas. Si la informática os da guerra a menudo, sale mejor un plan de mantenimiento.
+F ¿Trabajáis con Mac y Windows? :: Sí, con los dos, y con servidores, NAS y móviles de empresa.
+
+@ /servicios-it/mantenimiento-preventivo/ | Mantenimiento preventivo | Revisiones para que nada falle
+T Mantenimiento informático preventivo para empresas | DonDigital
+M Mantenimiento preventivo de ordenadores, servidores y redes: actualizaciones, revisión de copias, antivirus y estado del hardware cada mes.
+H Mantenimiento preventivo, <em>para que no haya averías.</em>
+L Revisamos tus equipos cada mes: actualizaciones, discos, copias y protección. Así los problemas se arreglan antes de parar el trabajo.
+I Actualizaciones :: Sistema operativo y programas al día, en horarios que no molestan.
+I Estado del hardware :: Discos, memoria y temperaturas antes de que avisen con una avería.
+I Copias de seguridad :: Comprobamos que terminan bien y que se pueden recuperar.
+I Antivirus :: Protección activa en todos los equipos y amenazas revisadas.
+I Limpieza y rendimiento :: Arranque, espacio en disco y programas que sobran.
+I Informe mensual :: Qué se ha revisado, qué se ha corregido y qué conviene renovar.
+P Empresas sin informático :: Alguien que vigile los equipos por vosotros.
+P Despachos y asesorías :: Datos de clientes que no se pueden perder.
+P Clínicas :: Equipos de recepción y consulta siempre listos.
+P Asociaciones :: Ordenadores compartidos y un NAS común.
+F ¿Cada cuánto hacéis la revisión? :: Una vez al mes como norma, y antes si la monitorización detecta algo.
+F ¿Se para el trabajo mientras revisáis? :: No. La mayoría de tareas se hacen en remoto y fuera de horas punta.
+F ¿Qué pasa si encontráis un problema? :: Si está incluido en el plan, lo corregimos. Si hay que cambiar una pieza, te lo proponemos antes.
+F ¿Sirve para equipos antiguos? :: Sí, y te diremos cuáles compensa renovar y cuáles aguantan.
+
+@ /servicios-it/despliegues-y-puesta-en-marcha/ | Despliegues y puesta en marcha | Equipos y sistemas nuevos sin parar
+T Despliegues IT y puesta en marcha de equipos | DonDigital
+M Despliegue de ordenadores, sistemas y servicios en empresas: preparación, migración de datos e instalación sin parar el trabajo diario.
+H Despliegues IT, <em>sin parar tu empresa.</em>
+L Equipos nuevos, cambio de servidor, mudanza de oficina o una sede más. Lo planificamos y lo instalamos en el orden y el horario que menos os afecte.
+I Planificación :: Calendario, ventanas de trabajo y qué se hace en cada paso.
+I Preparación de equipos :: Sistema, programas, usuarios y seguridad listos antes de llegar.
+I Migración de datos :: Archivos, correo y configuraciones del equipo viejo al nuevo.
+I Instalación en la oficina :: Montaje, cableado y pruebas en cada puesto.
+I Nuevas sedes :: Red, equipos y accesos para abrir una oficina más.
+I Retirada de equipos viejos :: Con borrado seguro de los datos antes de reciclarlos.
+P Renovación de equipos :: Cambiar varios ordenadores a la vez.
+P Mudanzas de oficina :: Que el lunes todo funcione en la nueva.
+P Empresas que crecen :: Nuevos puestos y nuevas sedes.
+P Cambio de servidor :: Pasar a un servidor nuevo o a la nube.
+F ¿Podéis trabajar fuera de horario? :: Sí. Los cambios que afectan a todos se hacen por la tarde o en fin de semana si hace falta.
+F ¿Os encargáis de comprar los equipos? :: Sí, podemos suministrarlos o preparar los que ya tengáis.
+F ¿Se pierde algo al migrar? :: Hacemos copia antes de empezar y comprobamos que todo está en su sitio al terminar.
+F ¿Qué hacéis con los equipos viejos? :: Borramos los datos de forma segura y os ayudamos a reciclarlos o reutilizarlos.
+
+@ /servicios-it/service-desk/ | Service Desk y CAU | Un punto único para las incidencias
+T Service Desk y CAU para empresas | DonDigital
+M Service Desk y Centro de Atención al Usuario para empresas: un punto único para incidencias y peticiones, con tickets, prioridades e informes.
+H Service Desk y CAU, <em>un solo sitio para pedir ayuda.</em>
+L Tu equipo abre la incidencia por teléfono, correo o en nuestro centro de soporte. Nosotros la clasificamos, la resolvemos y os informamos.
+I Centro de soporte propio :: Tickets en soporte.dondigital.es, con el historial de cada caso.
+I Varios canales :: Teléfono, correo, WhatsApp y portal de tickets.
+I Prioridades claras :: Lo que para el trabajo va primero.
+I Altas y bajas de usuarios :: Cuentas, permisos y equipos para quien entra y sale.
+I Base de conocimiento :: Las dudas frecuentes resueltas para que el equipo gane autonomía.
+I Informes :: Qué se ha pedido, cuánto se ha tardado y qué se repite.
+P Empresas con muchos usuarios :: Que nadie se quede esperando sin saber a quién llamar.
+P Franquicias y cadenas :: El mismo soporte para todas las tiendas.
+P Empresas con varias sedes :: Un único punto de contacto.
+P Departamentos IT pequeños :: Quitamos el primer nivel de encima a vuestro informático.
+F ¿Qué diferencia hay entre Service Desk y CAU? :: En la práctica, ambos son el punto donde los usuarios piden ayuda. Nosotros lo llevamos con tickets y prioridades.
+F ¿Los usuarios hablan con una persona? :: Sí. El ticket queda registrado, pero hablas con un técnico de DonDigital.
+F ¿Podemos ver las incidencias abiertas? :: Sí, en el centro de soporte se ve el estado de cada una.
+F ¿Atendéis en otros idiomas? :: Consultadlo en la videollamada inicial según el caso.
+
+@ /servicios-it/soporte-informatico-para-franquicias/ | Soporte para franquicias | El mismo soporte en cada tienda
+T Soporte informático para franquicias y cadenas | DonDigital
+M Soporte informático para franquicias y cadenas: TPV, red, equipos y usuarios de todas las tiendas con un único punto de contacto.
+H Soporte informático para franquicias, <em>igual en cada tienda.</em>
+L TPV, red, impresoras y equipos de todos los locales con el mismo procedimiento, el mismo contacto y un inventario común.
+I TPV y caja :: Puestos de venta, impresoras de tickets y datáfonos conectados.
+I Red de cada local :: Router, wifi y conexión con la central.
+I Aperturas :: Equipos y red listos para inaugurar una tienda nueva.
+I Inventario común :: Qué equipos hay en cada local y su estado.
+I Soporte remoto :: La mayoría de problemas se resuelven sin desplazarse.
+I Procedimientos iguales :: Cada tienda funciona y se configura de la misma manera.
+P Franquicias :: La central controla y cada tienda está atendida.
+P Cadenas de tiendas :: Locales en varias ciudades.
+P Restauración :: Comanderas, TPV e impresoras de cocina.
+P Clínicas en red :: Varias consultas con el mismo sistema.
+F ¿Atendéis tiendas en toda España? :: Sí, en remoto. Para lo presencial lo valoramos según la zona.
+F ¿Podéis preparar la apertura de un local? :: Sí: red, equipos, TPV y pruebas antes de abrir.
+F ¿La central puede ver las incidencias? :: Sí, por local, en el centro de soporte.
+F ¿Trabajáis con nuestro TPV? :: Trabajamos con los habituales; lo revisamos en la videollamada inicial.
+
+@ /servicios-it/gestion-de-sistemas/ | Gestión de sistemas | Servidores y servicios cuidados
+T Gestión de sistemas informáticos para empresas | DonDigital
+M Gestión de sistemas para empresas: servidores, usuarios, permisos, actualizaciones y copias administrados por DonDigital.
+H Gestión de sistemas, <em>administrada por nosotros.</em>
+L Nos encargamos de tus servidores, usuarios, permisos y servicios: que estén actualizados, protegidos y funcionando.
+I Servidores Windows y Linux :: Administración, actualizaciones y revisión del rendimiento.
+I Usuarios y permisos :: Quién accede a qué, con orden y sin cuentas olvidadas.
+I Directorio y correo :: Cuentas de Microsoft 365, Google Workspace o servidor propio.
+I Actualizaciones planificadas :: Parches de seguridad sin sorpresas.
+I Copias y recuperación :: Copias de los sistemas y pruebas de restauración.
+I Documentación :: Qué hay, cómo está configurado y cómo se recupera.
+P Empresas con servidor propio :: Que alguien lo cuide de verdad.
+P Empresas en la nube :: Microsoft 365 o Google bien administrados.
+P Despachos :: Carpetas y permisos por cliente.
+P Industria :: Sistemas que no pueden parar.
+F ¿Necesito un servidor? :: No siempre. Te diremos si os conviene uno propio, la nube o una combinación.
+F ¿Podéis administrar nuestro servidor actual? :: Sí. Primero lo revisamos y documentamos cómo está.
+F ¿Hacéis las actualizaciones fuera de horario? :: Sí, las que requieren reinicio se programan cuando no molestan.
+F ¿Qué pasa si se cae un servidor? :: Actuamos según la prioridad pactada y, si hace falta, recuperamos desde la copia.
+
+@ /servicios-it/monitorizacion-y-alertas/ | Monitorización y alertas | Avisos antes de que algo falle
+T Monitorización de equipos y alertas IT | DonDigital
+M Monitorización de servidores, equipos, copias y red: alertas cuando algo empieza a fallar para actuar antes de que pare el trabajo.
+H Monitorización y alertas, <em>antes de que falle.</em>
+L Vigilamos el estado de servidores, equipos, copias y conexión. Cuando algo empieza a ir mal, nos llega el aviso y actuamos.
+I Estado de servidores :: Disco, memoria, procesador y servicios caídos.
+I Copias de seguridad :: Aviso si una copia no termina bien.
+I Discos y hardware :: Señales de que un disco va a fallar.
+I Conexión y red :: Caídas de internet, del router o de la VPN.
+I Antivirus :: Amenazas detectadas y equipos sin protección.
+I Informes :: Lo que ha pasado en el mes y lo que se ha hecho.
+P Empresas con servidor :: Saber al momento si algo deja de funcionar.
+P Copias críticas :: No descubrir un año después que no se hacían.
+P Varias sedes :: Todas las conexiones vigiladas.
+P Comercio online :: Equipos y conexión que no pueden caerse.
+F ¿Vigiláis también por la noche? :: Las alertas llegan siempre; la respuesta depende de la cobertura del plan contratado.
+F ¿Hay que instalar algo? :: Un agente ligero en cada equipo o servidor que queremos vigilar.
+F ¿Recibo yo también los avisos? :: Si quieres, sí, o solo un resumen mensual.
+F ¿Afecta al rendimiento? :: No. El agente consume muy pocos recursos.
+
+@ /servicios-it/outsourcing-it/ | Outsourcing IT | Tu departamento IT, externo
+T Outsourcing IT: departamento informático externo | DonDigital
+M Outsourcing IT para empresas: soporte, sistemas, seguridad y proyectos con un departamento informático externo a tu medida.
+H Outsourcing IT, <em>un departamento informático externo.</em>
+L Todo lo que haría un departamento de informática, sin tener que contratarlo: soporte, sistemas, seguridad, compras y proyectos.
+I Soporte a usuarios :: Incidencias y peticiones del día a día.
+I Sistemas y servidores :: Administración y mantenimiento.
+I Ciberseguridad :: Protección de equipos, correo y copias.
+I Compras y renovaciones :: Qué comprar, cuándo y a qué precio.
+I Proyectos :: Migraciones, nuevas sedes, cambios de programa.
+I Asesoría a dirección :: Criterio técnico para decidir qué hacer y cuándo.
+P Empresas de 5 a 100 puestos :: Demasiado grandes para improvisar, pequeñas para un departamento propio.
+P Empresas con un informático :: Reforzamos a vuestro técnico cuando no llega.
+P Empresas en crecimiento :: Escala sin contratar de golpe.
+P Dirección :: Que la informática deje de ser un problema.
+F ¿Es más caro que tener un informático? :: Normalmente no: pagas por un equipo completo con distintos perfiles sin los costes de una contratación.
+F ¿Podéis trabajar con nuestro informático? :: Sí, como apoyo en lo que necesite.
+F ¿Venís a la empresa? :: Cuando hace falta. El resto se resuelve en remoto.
+F ¿Qué permanencia tiene? :: Lo concretamos en la propuesta, según el alcance.
+
+@ /ciberseguridad-para-empresas/auditoria-de-seguridad-informatica/ | Auditoría de seguridad | Dónde estás expuesto y qué mejorar
+T Auditoría de seguridad informática para empresas | DonDigital
+M Auditoría de seguridad informática: equipos, red, correo, contraseñas, copias y accesos revisados, con un plan de mejoras por prioridad.
+H Auditoría de seguridad informática, <em>para saber dónde estás.</em>
+L Revisamos equipos, red, correo, contraseñas, copias y accesos. Te entregamos un informe con los riesgos y un plan de mejoras por prioridad.
+I Equipos y servidores :: Actualizaciones, antivirus, cifrado y usuarios con permisos de más.
+I Red y wifi :: Router, puertos abiertos, wifi de invitados y accesos remotos.
+I Correo :: Configuración, suplantación y protección contra el phishing.
+I Contraseñas y accesos :: Doble factor, cuentas compartidas y antiguos empleados.
+I Copias de seguridad :: Si existen, si están fuera de la oficina y si se pueden recuperar.
+I Informe y plan :: Riesgos explicados en claro y qué hacer primero.
+P Empresas que nunca lo han revisado :: Saber de dónde partís.
+P Tras un susto :: Un correo raro, un virus o un acceso extraño.
+P Clientes que lo exigen :: Proveedores a los que piden garantías.
+P Antes de un seguro :: Las aseguradoras de ciberriesgo lo preguntan.
+F ¿Cuánto dura la auditoría? :: Depende del tamaño. En una pyme suele resolverse en pocos días.
+F ¿Afecta al trabajo? :: No. Se hace en remoto y con poca intervención de vuestro equipo.
+F ¿Qué recibo al final? :: Un informe con los riesgos, su prioridad y las medidas recomendadas.
+F ¿Corregís lo que encontráis? :: Si quieres, sí; te presentamos el presupuesto de las mejoras.
+
+@ /ciberseguridad-para-empresas/gestion-de-vulnerabilidades/ | Gestión de vulnerabilidades | Fallos detectados y corregidos
+T Gestión de vulnerabilidades para empresas | DonDigital
+M Gestión de vulnerabilidades: análisis periódico de equipos, servidores y web, priorización de fallos y corrección planificada.
+H Gestión de vulnerabilidades, <em>antes de que alguien las use.</em>
+L Analizamos periódicamente equipos, servidores y web en busca de fallos conocidos, los ordenamos por riesgo y los corregimos.
+I Análisis periódico :: Escaneos programados de equipos, servidores y servicios.
+I Priorización :: Primero lo que es grave y está expuesto a internet.
+I Parches y actualizaciones :: Corrección planificada de los fallos.
+I Web y WordPress :: Plugins, temas y versiones con fallos conocidos.
+I Seguimiento :: Qué se ha corregido y qué queda pendiente.
+I Informe :: Evolución de los riesgos mes a mes.
+P Empresas con servidores :: Servicios accesibles desde internet.
+P Webs y tiendas online :: WordPress y WooCommerce expuestos.
+P Sectores regulados :: Clínicas, despachos, asesorías.
+P Empresas con ENS :: Requisito de medidas de seguridad.
+F ¿Cada cuánto analizáis? :: Lo habitual es mensual; los sistemas críticos, con más frecuencia.
+F ¿Puede romper algo el análisis? :: Se hace de forma controlada y se avisa antes de cualquier prueba con riesgo.
+F ¿Corregís vosotros los fallos? :: Sí, o se los pasamos a vuestro proveedor con instrucciones claras.
+F ¿Incluye la web? :: Sí, la web y la tienda online se pueden incluir.
+
+@ /ciberseguridad-para-empresas/formacion-y-concienciacion/ | Formación y concienciación | Tu equipo, la primera defensa
+T Formación en ciberseguridad para empleados | DonDigital
+M Formación y concienciación en ciberseguridad para empleados: phishing, contraseñas, correo y buenas prácticas, con sesiones y simulaciones.
+H Formación en ciberseguridad, <em>para todo tu equipo.</em>
+L La mayoría de ataques empiezan con un correo o una contraseña débil. Formamos a tu equipo para que sepa reconocerlos y qué hacer.
+I Sesiones prácticas :: En remoto o en la oficina, con ejemplos reales del sector.
+I Phishing :: Cómo reconocer correos, SMS y llamadas fraudulentas.
+I Contraseñas y doble factor :: Gestores de contraseñas como LastPass y verificación en dos pasos.
+I Simulaciones :: Correos de prueba para medir y mejorar.
+I Teletrabajo y móviles :: Buenas prácticas fuera de la oficina.
+I Qué hacer ante un incidente :: A quién avisar y qué no tocar.
+P Toda la plantilla :: Cualquiera puede abrir el correo equivocado.
+P Administración y contabilidad :: Fraude del CEO y facturas falsas.
+P Dirección :: Riesgos y responsabilidades.
+P Nuevas incorporaciones :: Formación al entrar.
+F ¿Cuánto dura una sesión? :: Entre una y dos horas, adaptadas al nivel del equipo.
+F ¿Es presencial? :: Puede ser presencial o en videollamada.
+F ¿Entregáis certificado de asistencia? :: Sí, para que quede constancia de la formación.
+F ¿Sirve para el RGPD? :: Sí, la formación del personal es una de las medidas que se recomiendan.
+
+@ /ciberseguridad-para-empresas/seguridad-del-correo/ | Seguridad del correo | Phishing y suplantaciones fuera
+T Seguridad del correo electrónico para empresas | DonDigital
+M Seguridad del correo para empresas: filtro de phishing y spam, configuración SPF, DKIM y DMARC, y protección contra suplantaciones.
+H Seguridad del correo, <em>que no te suplanten.</em>
+L Configuramos y protegemos el correo de tu empresa para frenar el phishing, el spam y las suplantaciones de tu dominio.
+I SPF, DKIM y DMARC :: Que nadie pueda enviar correos haciéndose pasar por tu dominio.
+I Filtro antiphishing :: Correos maliciosos bloqueados antes de llegar.
+I Doble factor :: Cuentas protegidas aunque roben la contraseña.
+I Microsoft 365 y Google :: Configuración de seguridad de cada plataforma.
+I Avisos de reenvíos :: Reglas sospechosas detectadas en los buzones.
+I Formación :: Cómo reconocer un correo fraudulento.
+P Administración :: Facturas y cambios de cuenta bancaria falsos.
+P Despachos :: Información confidencial de clientes.
+P Comercio online :: Suplantaciones a clientes.
+P Cualquier empresa con dominio :: Tu marca en el remitente.
+F ¿Qué es DMARC? :: Una configuración del dominio que indica qué hacer con los correos que se hacen pasar por ti.
+F ¿Tengo que cambiar de proveedor de correo? :: No. Trabajamos con el que tengáis.
+F ¿Llegarán peor mis correos? :: Al contrario: un dominio bien configurado tiene mejor entrega.
+F ¿Protege del fraude del CEO? :: Reduce mucho el riesgo, junto con la formación del equipo.
+
+@ /ciberseguridad-para-empresas/proteccion-ransomware/ | Protección frente al ransomware | Prevenir, detectar y recuperar
+T Protección contra el ransomware para empresas | DonDigital
+M Protección frente al ransomware: antivirus gestionado, copias inmutables, actualizaciones y plan de recuperación para empresas.
+H Protección frente al ransomware, <em>y un plan si llega.</em>
+L Combinamos protección de equipos, copias que no se pueden cifrar y un plan para volver a trabajar si ocurre lo peor.
+I Antivirus gestionado :: ThreatDown en todos los equipos, vigilado por nosotros.
+I Copias inmutables :: Copias que el ransomware no puede borrar ni cifrar.
+I Actualizaciones :: Los fallos que usan los atacantes, corregidos.
+I Accesos remotos seguros :: Escritorios remotos y VPN bien cerrados.
+I Plan de recuperación :: Qué se restaura primero y en cuánto tiempo.
+I Respuesta ante incidentes :: Aislar, investigar y recuperar con orden.
+P Empresas con servidor :: El objetivo preferido de los ataques.
+P Despachos y clínicas :: Datos que no se pueden perder.
+P Industria y logística :: Producción que no puede parar.
+P Empresas que ya lo han sufrido :: Que no vuelva a pasar.
+F ¿Basta con un antivirus? :: No. Hacen falta también copias aisladas, actualizaciones y accesos bien protegidos.
+F ¿Qué es una copia inmutable? :: Una copia que no se puede modificar ni borrar durante un tiempo, ni siquiera con una cuenta de administrador.
+F Nos han cifrado los datos, ¿qué hacemos? :: Desconecta los equipos de la red, no pagues y llámanos cuanto antes.
+F ¿Recuperáis datos cifrados? :: Si hay copias, sí. Sin copias depende del caso, y no siempre es posible.
+
+@ /ciberseguridad-para-empresas/borrado-seguro-de-datos/ | Borrado seguro de datos | Equipos retirados sin riesgo
+T Borrado seguro de datos y discos | DonDigital
+M Borrado seguro de discos y equipos antes de reciclarlos, venderlos o reutilizarlos, con informe de lo borrado.
+H Borrado seguro de datos, <em>antes de que el equipo salga.</em>
+L Antes de reciclar, vender o reutilizar un ordenador, borramos sus datos de forma que no se puedan recuperar y te entregamos el informe.
+I Discos y SSD :: Borrado con métodos que impiden la recuperación.
+I Ordenadores y portátiles :: Antes de reciclarlos o donarlos.
+I Servidores y NAS :: Retirada de equipos con datos de toda la empresa.
+I Móviles y tabletas :: Restablecimiento seguro y cuentas desvinculadas.
+I Informe de borrado :: Qué equipo, qué disco y cuándo se borró.
+I Reciclaje :: Os ayudamos a gestionar la retirada del equipo.
+P Renovación de equipos :: Lo viejo sale limpio.
+P Bajas de empleados :: Portátiles que pasan a otra persona.
+P Despachos y clínicas :: Datos especialmente protegidos.
+P Cierre o mudanza :: Equipos que no se van a usar.
+F ¿Formatear no es suficiente? :: No. Un formateo normal deja los datos recuperables con programas sencillos.
+F ¿Puedo seguir usando el disco? :: Sí, salvo que se pida la destrucción física.
+F ¿Me dais un justificante? :: Sí, un informe con los equipos y discos borrados.
+F ¿Sirve para el RGPD? :: Sí, ayuda a demostrar que los datos se eliminaron correctamente.
+
+@ /ciberseguridad-para-empresas/consultoria-rgpd/ | Consultoría RGPD | Documentación y medidas al día
+T Consultoría RGPD y protección de datos | DonDigital
+M Consultoría RGPD para empresas: registro de actividades, contratos, textos legales de la web, cookies y medidas de seguridad.
+H Consultoría RGPD, <em>cumplir sin complicarte.</em>
+L Preparamos la documentación de protección de datos de tu empresa y de tu web, y las medidas técnicas para cumplirla de verdad.
+I Registro de actividades :: Qué datos tratáis, para qué y cuánto tiempo.
+I Contratos con proveedores :: Encargados del tratamiento bien firmados.
+I Web y cookies :: Aviso legal, privacidad y banner de cookies correctos.
+I Medidas de seguridad :: Copias, accesos y cifrado alineados con el RGPD.
+I Derechos de las personas :: Cómo responder a una solicitud de acceso o supresión.
+I Brechas de seguridad :: Qué hacer y cuándo avisar a la AEPD.
+P Clínicas y centros de salud :: Datos de salud de pacientes.
+P Despachos y asesorías :: Información de clientes.
+P Centros educativos :: Datos de menores y familias.
+P Tiendas online :: Clientes, pagos y cookies.
+F ¿Necesito un Delegado de Protección de Datos? :: Depende de la actividad. Si lo necesitas, tenemos el servicio de DPD certificado.
+F ¿Incluye la web? :: Sí: textos legales y banner de cookies.
+F ¿Cada cuánto hay que revisarlo? :: Cuando cambie la actividad y, como mínimo, una vez al año.
+F ¿Hacéis también la parte técnica? :: Sí, y ahí está la diferencia: aplicamos las medidas, no solo las escribimos.
+
+@ /ciberseguridad-para-empresas/esquema-nacional-de-seguridad/ | Esquema Nacional de Seguridad | Adecuación al ENS
+T Adecuación al Esquema Nacional de Seguridad (ENS) | DonDigital
+M Adecuación al Esquema Nacional de Seguridad para empresas que trabajan con la Administración: análisis, medidas y documentación.
+H Esquema Nacional de Seguridad, <em>para trabajar con la Administración.</em>
+L Si tu empresa presta servicios a la Administración pública, te ayudamos a adecuarte al ENS: análisis, medidas y documentación.
+I Análisis inicial :: Qué categoría os aplica y qué os falta.
+I Política de seguridad :: Documentos exigidos por el esquema.
+I Medidas técnicas :: Accesos, copias, registros y protección de equipos.
+I Gestión de riesgos :: Riesgos identificados y su tratamiento.
+I Preparación de la declaración o certificación :: Lo que pide el proceso, paso a paso.
+I Mantenimiento :: Revisiones para mantener la conformidad.
+P Proveedores de la Administración :: Contratos públicos que lo exigen.
+P Empresas tecnológicas :: Software y servicios para entidades públicas.
+P Asociaciones y fundaciones :: Que gestionan servicios públicos.
+P Licitaciones :: Requisito para presentarse.
+F ¿Qué es el ENS? :: El marco de seguridad que deben cumplir la Administración y las empresas que le prestan servicios.
+F ¿DonDigital cumple el ENS? :: Sí, DonDigital tiene la declaración de conformidad del ENS en categoría básica.
+F ¿Cuánto se tarda? :: Depende de la categoría y de cómo esté la empresa al empezar.
+F ¿Es lo mismo que el RGPD? :: No, aunque muchas medidas coinciden y se trabajan juntas.
+
+@ /infraestructura-it/servidores-para-empresas/ | Servidores para empresas | Físicos o virtuales, bien dimensionados
+T Servidores para empresas: instalación y mantenimiento | DonDigital
+M Servidores para empresas: estudio, suministro, instalación, virtualización y mantenimiento de servidores físicos y virtuales.
+H Servidores para empresas, <em>a la medida de tu trabajo.</em>
+L Te ayudamos a elegir, instalar y mantener el servidor que necesitas: en la oficina, virtualizado o en la nube.
+I Estudio de necesidades :: Usuarios, programas y datos para dimensionar bien.
+I Suministro :: Dell, HP, Lenovo y otras marcas, con garantía.
+I Virtualización :: Varios servidores en una sola máquina con Proxmox o Hyper-V.
+I Instalación y migración :: Del servidor viejo al nuevo sin perder datos.
+I Copias y SAI :: Protección ante fallos y cortes de luz.
+I Mantenimiento :: Actualizaciones, vigilancia y soporte.
+P Programas de gestión :: ERP y contabilidad en red.
+P Archivos compartidos :: Carpetas comunes con permisos.
+P Despachos :: Expedientes centralizados.
+P Industria :: Sistemas de planta.
+F ¿Servidor propio o nube? :: Depende de los programas, la conexión y el presupuesto. Lo vemos juntos en el estudio.
+F ¿Qué es virtualizar? :: Tener varios servidores independientes dentro de una misma máquina.
+F ¿Cuánto dura un servidor? :: Con mantenimiento, entre cinco y siete años de forma habitual.
+F ¿Os encargáis de la garantía? :: Sí, gestionamos las incidencias con el fabricante.
+
+@ /infraestructura-it/cloud-y-migracion/ | Cloud y migración a la nube | Trabaja desde cualquier sitio
+T Cloud y migración a la nube para empresas | DonDigital
+M Migración a la nube para empresas: archivos, correo, programas y servidores en cloud, con seguridad y sin parar el trabajo.
+H Cloud para empresas, <em>migración sin sustos.</em>
+L Llevamos tus archivos, correo y servidores a la nube con orden: plan, pruebas y migración sin parar el trabajo.
+I Estudio previo :: Qué conviene subir a la nube y qué no.
+I Archivos en la nube :: OneDrive, SharePoint o Google Drive organizados.
+I Correo :: Migración de buzones sin perder mensajes.
+I Servidores en la nube :: Servidores virtuales para programas y webs.
+I Seguridad :: Accesos, doble factor y copias de la nube.
+I Formación :: Que el equipo sepa trabajar de la nueva forma.
+P Teletrabajo :: Acceso desde casa y en movilidad.
+P Varias sedes :: Todos con los mismos archivos.
+P Servidor antiguo :: Una alternativa a renovarlo.
+P Empresas que crecen :: Pagar por lo que se usa.
+F ¿Es seguro tener los datos en la nube? :: Sí, si se configura bien: accesos, doble factor y copias propias.
+F ¿Se pierde algo al migrar? :: Hacemos copia antes y comprobamos que todo está al terminar.
+F ¿Cuánto tarda? :: Depende del volumen. Planificamos para que el trabajo no se pare.
+F ¿Qué nube usáis? :: Microsoft 365, Google Workspace o servidores virtuales, según el caso.
+
+@ /infraestructura-it/nas-y-almacenamiento/ | NAS y almacenamiento | Datos centralizados y protegidos
+T NAS y almacenamiento de datos para empresas | DonDigital
+M NAS y almacenamiento para empresas: instalación de Synology o QNAP, carpetas compartidas, permisos, copias y acceso remoto.
+H NAS y almacenamiento, <em>tus datos en su sitio.</em>
+L Instalamos y configuramos un NAS para centralizar los archivos de la empresa, con permisos, copias y acceso seguro desde fuera.
+I Elección del equipo :: Synology o QNAP, con los discos adecuados.
+I Carpetas y permisos :: Cada departamento ve lo suyo.
+I Discos en espejo :: Si falla un disco, no se pierden datos.
+I Copias fuera de la oficina :: Del NAS a la nube o a otro equipo.
+I Acceso remoto seguro :: Archivos desde fuera sin abrir la puerta a ataques.
+I Mantenimiento :: Actualizaciones y vigilancia de los discos.
+P Oficinas pequeñas :: Alternativa sencilla a un servidor.
+P Fotografía y diseño :: Archivos grandes y muchos.
+P Asociaciones :: Documentos compartidos.
+P Copias de seguridad :: Destino de las copias de los equipos.
+F ¿Un NAS es una copia de seguridad? :: No por sí solo. Hay que copiar también el NAS a otro sitio.
+F ¿Qué capacidad necesito? :: Calculamos lo que tenéis hoy y el crecimiento previsto.
+F ¿Puedo acceder desde casa? :: Sí, de forma segura.
+F ¿Qué pasa si se rompe un disco? :: Se cambia y el NAS reconstruye los datos sin perderlos.
+
+@ /infraestructura-it/hardware-para-empresas/ | Hardware para empresas | PC, Mac, portátiles y SAI
+T Hardware para empresas: ordenadores, portátiles y SAI | DonDigital
+M Suministro de hardware para empresas: ordenadores, Mac, portátiles, monitores, SAI y periféricos, preparados y listos para trabajar.
+H Hardware para empresas, <em>listo para trabajar.</em>
+L Te asesoramos y suministramos ordenadores, portátiles, monitores, SAI y periféricos, y te los entregamos configurados.
+I Asesoramiento :: El equipo justo para cada puesto, sin pagar de más.
+I PC, Mac y portátiles :: Primeras marcas con garantía.
+I Monitores y periféricos :: Puestos cómodos y completos.
+I SAI :: Que un corte de luz no tumbe servidores ni equipos.
+I Configuración previa :: Llegan con programas, usuario y seguridad.
+I Garantías :: Gestionamos las averías con el fabricante.
+P Renovación de equipos :: Cambiar varios puestos de golpe.
+P Nuevas incorporaciones :: Equipo listo el primer día.
+P Diseño y vídeo :: Estaciones de trabajo potentes.
+P Comercios :: TPV e impresoras.
+F ¿Trabajáis con marcas concretas? :: Con las principales: Dell, HP, Lenovo, Apple y otras según el uso.
+F ¿Me lo entregáis configurado? :: Sí, listo para encender y trabajar.
+F ¿Puedo pagarlo a plazos? :: Sí, con renting tecnológico.
+F ¿Qué hago con los equipos viejos? :: Borramos los datos de forma segura y os ayudamos a reciclarlos.
+
+@ /infraestructura-it/renting-tecnologico/ | Renting tecnológico | Equipos por una cuota mensual
+T Renting tecnológico para empresas | DonDigital
+M Renting tecnológico para empresas: ordenadores, portátiles, servidores y equipos por una cuota mensual, con renovación al terminar.
+H Renting tecnológico, <em>equipos nuevos sin descapitalizarte.</em>
+L Ordenadores, portátiles y servidores por una cuota mensual. Al terminar el contrato, renuevas los equipos.
+I Cuota mensual :: Sin un gran desembolso inicial.
+I Equipos nuevos :: Ordenadores, portátiles, servidores y periféricos.
+I Configuración incluida :: Te llegan listos para trabajar.
+I Mantenimiento :: Se puede sumar nuestro soporte informático.
+I Renovación :: Equipos al día al final de cada contrato.
+I Gestión con la financiera :: Nos encargamos del papeleo.
+P Empresas que crecen :: Más puestos sin tocar la tesorería.
+P Renovaciones grandes :: Cambiar todo el parque.
+P Autónomos y pymes :: Cuotas previsibles.
+P Proyectos temporales :: Equipos durante un tiempo.
+F ¿Es deducible? :: Las cuotas suelen ser gasto deducible; consúltalo con tu asesoría.
+F ¿Qué pasa al terminar? :: Puedes renovar los equipos, devolverlos o quedártelos según el contrato.
+F ¿Hay que pasar un estudio? :: Sí, la entidad financiera estudia cada operación.
+F ¿Incluye el soporte? :: Se puede combinar con nuestro mantenimiento informático.
+
+@ /infraestructura-it/onboarding-y-offboarding-it/ | Onboarding y offboarding IT | Altas y bajas de empleados
+T Onboarding y offboarding IT de empleados | DonDigital
+M Onboarding y offboarding IT: equipo, cuentas y accesos listos el primer día, y retirada ordenada de accesos y datos cuando alguien se va.
+H Onboarding y offboarding IT, <em>altas y bajas sin olvidos.</em>
+L Cuando alguien entra, su equipo y sus cuentas están listos el primer día. Cuando se va, retiramos accesos y recuperamos el equipo y los datos.
+I Equipo preparado :: Portátil o PC con programas y seguridad.
+I Cuentas y accesos :: Correo, carpetas y programas con los permisos justos.
+I Pack de bienvenida :: Equipo, periféricos y una guía rápida.
+I Bajas ordenadas :: Accesos retirados el mismo día.
+I Datos y correo :: Se conservan y se pasan a quien corresponda.
+I Equipo devuelto :: Revisado, borrado y listo para otra persona.
+P Empresas con rotación :: Altas y bajas frecuentes.
+P Teletrabajo :: Equipos enviados a casa.
+P Temporadas :: Refuerzos de verano o campaña.
+P Seguridad :: Antiguos empleados sin acceso.
+F ¿Con cuánto tiempo hay que avisar? :: Con unos días basta para preparar el equipo y las cuentas.
+F ¿Enviáis equipos a casa? :: Sí, configurados y listos.
+F ¿Qué pasa con el correo de quien se va? :: Se conserva y se redirige según nos digáis.
+F ¿Lo hacéis aunque no tengamos mantenimiento? :: Sí, como servicio puntual.
+
+@ /infraestructura-it/redes-y-wifi/ | Redes y wifi | Cableado, switches y wifi profesional
+T Redes y wifi para empresas: cableado y switches | DonDigital
+M Redes para empresas: cableado estructurado, switches, routers, wifi profesional y redes separadas para invitados.
+H Redes y wifi para empresas, <em>que llegue a todos lados.</em>
+L Diseñamos e instalamos la red de tu oficina: cableado, switches, router y wifi profesional, con redes separadas para invitados.
+I Cableado estructurado :: Puntos de red ordenados y etiquetados.
+I Switches y armario :: El corazón de la red, bien montado.
+I Wifi profesional :: Cobertura en toda la oficina, sin cortes.
+I Red de invitados :: Clientes conectados sin acceso a vuestros equipos.
+I VPN y sedes :: Conexión segura entre oficinas y desde casa.
+I Cortafuegos :: Router y firewall configurados con seguridad.
+P Oficinas nuevas :: La red bien hecha desde el principio.
+P Wifi que no llega :: Zonas sin cobertura.
+P Hoteles y restaurantes :: Wifi para clientes.
+P Naves y almacenes :: Cobertura en espacios grandes.
+F ¿Hacéis el cableado? :: Sí, y la instalación del armario de red.
+F ¿Por qué el wifi va lento? :: Suele ser el número o la posición de los puntos de acceso. Lo medimos y lo corregimos.
+F ¿Es seguro dar wifi a clientes? :: Sí, con una red de invitados separada.
+F ¿Conectáis varias oficinas? :: Sí, con VPN entre sedes.
+
+@ /infraestructura-it/videovigilancia/ | Videovigilancia | Cámaras IP para tu negocio
+T Videovigilancia y cámaras IP para empresas | DonDigital
+M Videovigilancia para empresas: instalación de cámaras IP, grabador, acceso desde el móvil y cumplimiento del RGPD.
+H Videovigilancia para empresas, <em>y desde el móvil.</em>
+L Instalamos cámaras IP y grabador para tu negocio, con acceso desde el móvil y los carteles y avisos que exige la protección de datos.
+I Estudio de la instalación :: Qué zonas cubrir y con qué cámaras.
+I Cámaras IP :: Interior y exterior, con visión nocturna.
+I Grabador :: Grabación continua o por movimiento.
+I Acceso desde el móvil :: Ver las cámaras desde cualquier sitio.
+I Red separada :: Cámaras aisladas del resto de equipos.
+I Protección de datos :: Carteles, plazos de grabación y registro de actividades.
+P Comercios :: Caja, almacén y entrada.
+P Naves y talleres :: Exterior y accesos.
+P Oficinas :: Recepción y zonas comunes.
+P Hostelería :: Sala, cocina y terraza.
+F ¿Cuánto tiempo se guardan las grabaciones? :: Como norma general, un máximo de un mes según la protección de datos.
+F ¿Puedo grabar a los trabajadores? :: Con límites y avisos. Te ayudamos a hacerlo de forma correcta.
+F ¿Se ve desde el móvil? :: Sí, con una aplicación segura.
+F ¿Necesito cartel? :: Sí, el cartel informativo es obligatorio.
+
+@ /infraestructura-it/videoconferencia/ | Videoconferencia | Salas de reuniones que funcionan
+T Sistemas de videoconferencia para empresas | DonDigital
+M Videoconferencia para empresas: salas de reuniones con cámara, micrófonos y pantalla, listas para Teams, Meet o Zoom.
+H Videoconferencia para empresas, <em>reuniones sin pelearse con la tecnología.</em>
+L Equipamos salas de reuniones con cámara, micrófonos y pantalla para que las videollamadas empiecen a la primera.
+I Estudio de la sala :: Tamaño, acústica y número de personas.
+I Cámara y micrófonos :: Que se vea y se oiga bien a todos.
+I Pantalla :: Presentaciones y llamadas en grande.
+I Teams, Meet o Zoom :: Configurado con la plataforma que uséis.
+I Compartir pantalla :: Sin cables ni adaptadores.
+I Formación :: Cómo empezar una reunión en un minuto.
+P Salas de reuniones :: Pequeñas o grandes.
+P Empresas con sedes :: Reuniones entre oficinas.
+P Despachos :: Videollamadas con clientes.
+P Formación :: Aulas y sesiones en remoto.
+F ¿Qué plataforma recomendáis? :: La que ya uséis. Teams, Meet y Zoom funcionan bien con estos equipos.
+F ¿Hace falta un ordenador en la sala? :: Depende del sistema; algunos funcionan sin él.
+F ¿Instaláis la pantalla? :: Sí, con soporte y cableado.
+F ¿Funciona con portátiles de invitados? :: Sí, para compartir pantalla.
+
+@ /infraestructura-it/microsoft-365-para-empresas/ | Microsoft 365 para empresas | Migración, seguridad y gestión
+T Microsoft 365 para empresas: migración y gestión | DonDigital
+M Microsoft 365 para empresas: licencias, migración de correo y archivos, seguridad, copias y administración de Teams, OneDrive y SharePoint.
+H Microsoft 365 para empresas, <em>bien configurado.</em>
+L Licencias, migración, seguridad y administración de Microsoft 365: correo, Teams, OneDrive y SharePoint funcionando y protegidos.
+I Licencias :: El plan adecuado para cada usuario.
+I Migración :: Correo y archivos desde el proveedor actual.
+I Seguridad :: Doble factor, acceso condicional y protección del correo.
+I Teams y SharePoint :: Equipos, canales y archivos organizados.
+I Copias de Microsoft 365 :: Copias propias del correo y OneDrive.
+I Administración :: Altas, bajas y soporte a usuarios.
+P Empresas que llegan de otro correo :: Migración sin perder mensajes.
+P Teletrabajo :: Archivos y reuniones desde cualquier sitio.
+P Empresas que ya lo tienen :: Sacarle partido y protegerlo.
+P Copilot :: Prepararlo con permisos bien puestos.
+F ¿Microsoft hace copia de mis datos? :: Mantiene el servicio, pero no sustituye a una copia propia. Recomendamos copiar también Microsoft 365.
+F ¿Podéis migrar desde Gmail u otro correo? :: Sí, con todos los mensajes y carpetas.
+F ¿Qué licencia necesito? :: Depende de si necesitáis las aplicaciones de escritorio, el correo o la seguridad avanzada.
+F ¿Configuráis Copilot? :: Sí, revisando antes los permisos para no exponer información.
+
+@ /backup-y-continuidad/copias-de-seguridad-para-empresas/ | Copias de seguridad | En la nube e inmutables
+T Copias de seguridad para empresas: nube e inmutables | DonDigital
+M Copias de seguridad para empresas: equipos, servidores, NAS y Microsoft 365 copiados en la nube y de forma inmutable, con pruebas de restauración.
+H Copias de seguridad para empresas, <em>que se pueden recuperar.</em>
+L Copiamos equipos, servidores, NAS y Microsoft 365 fuera de la oficina, de forma inmutable, y probamos que se pueden recuperar.
+I Regla 3-2-1 :: Tres copias, en dos soportes, una fuera de la oficina.
+I Copias en la nube :: Fuera de la oficina y cifradas.
+I Copias inmutables :: Que el ransomware no pueda borrarlas.
+I Servidores y NAS :: Sistemas completos, no solo archivos.
+I Microsoft 365 :: Correo, OneDrive y SharePoint.
+I Pruebas de restauración :: Comprobamos que se pueden recuperar.
+P Cualquier empresa :: Todas tienen datos que no pueden perder.
+P Despachos y clínicas :: Datos de clientes y pacientes.
+P Empresas con servidor :: Sistemas completos.
+P Tiendas online :: Pedidos y clientes.
+F ¿Cada cuánto se hacen las copias? :: Lo habitual es a diario; los datos críticos pueden copiarse varias veces al día.
+F ¿Dónde se guardan? :: En centros de datos en Europa, cifradas.
+F ¿Cuánto tiempo se guardan? :: Lo definimos según vuestras necesidades y obligaciones legales.
+F ¿Cómo sé que funcionan? :: Vigilamos cada copia y hacemos restauraciones de prueba.
+
+@ /backup-y-continuidad/recuperacion-ante-desastres/ | Recuperación ante desastres | Volver a trabajar en horas
+T Recuperación ante desastres para empresas | DonDigital
+M Recuperación ante desastres: sistemas replicados y procedimientos para volver a trabajar en horas tras un incendio, un ataque o una avería grave.
+H Recuperación ante desastres, <em>volver a trabajar en horas.</em>
+L Si se quema la oficina, roban el servidor o llega un ataque, tus sistemas pueden arrancar desde una copia preparada para eso.
+I Análisis de impacto :: Qué sistemas son críticos y cuánto podéis esperar.
+I Réplica de sistemas :: Servidores listos para arrancar fuera de la oficina.
+I Procedimiento escrito :: Qué hacer, quién y en qué orden.
+I Pruebas periódicas :: Simulamos el desastre para comprobar que funciona.
+I Comunicación :: A quién avisar: equipo, clientes, proveedores.
+I Vuelta a la normalidad :: Recuperar el sistema original cuando sea posible.
+P Empresas que no pueden parar :: Cada hora parada cuesta dinero.
+P Industria y logística :: Producción y envíos.
+P Clínicas :: Agenda e historias clínicas.
+P Tiendas online :: Ventas 24 horas.
+F ¿En cuánto tiempo volvemos a trabajar? :: Depende de lo que se contrate. Lo definimos con vosotros al principio.
+F ¿Es lo mismo que una copia? :: No. La copia guarda los datos; la recuperación ante desastres permite seguir trabajando.
+F ¿Lo probáis? :: Sí, con pruebas periódicas planificadas.
+F ¿Es solo para grandes empresas? :: No; hay soluciones adaptadas a pymes.
+
+@ /backup-y-continuidad/plan-de-continuidad-de-negocio/ | Plan de continuidad de negocio | Qué hacer si algo para la empresa
+T Plan de continuidad de negocio para empresas | DonDigital
+M Plan de continuidad de negocio: riesgos, procesos críticos, alternativas y procedimientos para que la empresa siga funcionando ante un incidente.
+H Plan de continuidad de negocio, <em>que la empresa no se pare.</em>
+L Identificamos lo que no puede pararse en tu empresa y preparamos alternativas y procedimientos para seguir trabajando ante un incidente.
+I Procesos críticos :: Qué no puede pararse y cuánto tiempo aguanta.
+I Riesgos :: Averías, ataques, cortes, incendios, bajas.
+I Alternativas :: Cómo seguir trabajando mientras se recupera.
+I Procedimientos :: Pasos claros para cada caso.
+I Responsables :: Quién decide y quién actúa.
+I Pruebas y revisión :: Simulacros y actualización anual.
+P Empresas con clientes exigentes :: Que piden garantías de servicio.
+P Sectores regulados :: Banca, salud, Administración.
+P Proveedores críticos :: Empresas de las que dependen otras.
+P Seguros :: Aseguradoras que lo valoran.
+F ¿Qué diferencia hay con la recuperación ante desastres? :: La recuperación es la parte técnica; el plan de continuidad abarca toda la empresa.
+F ¿Lo exige alguna norma? :: Lo piden normas como el ENS o la ISO 22301 y muchos clientes grandes.
+F ¿Cuánto se tarda en hacerlo? :: Depende del tamaño de la empresa; en una pyme, pocas semanas.
+F ¿Hay que revisarlo? :: Sí, al menos una vez al año o cuando cambia la empresa.
+
+@ /backup-y-continuidad/recuperacion-de-datos/ | Recuperación de datos | Discos, NAS y archivos borrados
+T Recuperación de datos para empresas | DonDigital
+M Recuperación de datos de discos dañados, NAS, servidores, archivos borrados y ataques de ransomware, con valoración previa.
+H Recuperación de datos, <em>cuando no hay copia.</em>
+L Discos que no arrancan, archivos borrados, NAS averiados o datos cifrados. Valoramos el caso y te decimos qué se puede recuperar.
+I Valoración previa :: Qué ha pasado y qué posibilidades hay.
+I Discos y SSD :: Averías lógicas y físicas, con laboratorio colaborador.
+I NAS y servidores :: RAID rotos y volúmenes dañados.
+I Archivos borrados :: Carpetas eliminadas por error.
+I Ransomware :: Análisis de lo que se puede salvar.
+I Copias para el futuro :: Que no vuelva a hacer falta.
+P Discos averiados :: Ruidos, golpes o que no arrancan.
+P Borrados por error :: Carpetas que ya no están.
+P NAS que no responde :: Datos de toda la oficina.
+P Ataques :: Archivos cifrados.
+F ¿Siempre se pueden recuperar los datos? :: No siempre. Por eso hacemos una valoración antes de empezar.
+F ¿Qué hago si el disco hace ruido? :: Apágalo y no lo intentes encender más: cada intento puede empeorarlo.
+F ¿Cuánto cuesta? :: Depende de la avería; te damos el precio tras la valoración.
+F ¿Los datos son confidenciales? :: Sí, se tratan con confidencialidad y se devuelven solo a la empresa.
+

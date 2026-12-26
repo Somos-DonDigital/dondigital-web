@@ -1,0 +1,266 @@
+{
+ "u": "/backup-y-continuidad/backup-empresarial/copia-de-seguridad-para-empresas/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Copias de seguridad para empresas: nube e inmutables | DonDigital",
+  "d": "Copias de seguridad para empresas: equipos, servidores, NAS y Microsoft 365 copiados en la nube y de forma inmutable, con pruebas de restauración.",
+  "ogt": "Copias de seguridad para empresas: nube e inmutables | DonDigital",
+  "ogd": "Copias de seguridad para empresas: equipos, servidores, NAS y Microsoft 365 copiados en la nube y de forma inmutable, con pruebas de restauración.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/copia-de-seguridad-para-empresas/#service\", \"name\": \"Copia de seguridad para empresas\", \"serviceType\": \"Copia de seguridad para empresas\", \"url\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/copia-de-seguridad-para-empresas/\", \"description\": \"Copias de seguridad para empresas: equipos, servidores, NAS y Microsoft 365 copiados en la nube y de forma inmutable, con pruebas de restauración.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/copia-de-seguridad-para-empresas/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Cada cuánto se hacen las copias?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Lo habitual es a diario; los datos críticos pueden copiarse varias veces al día.\"}}, {\"@type\": \"Question\", \"name\": \"¿Dónde se guardan?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"En centros de datos en Europa, cifradas.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuánto tiempo se guardan?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Lo definimos según vuestras necesidades y obligaciones legales.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cómo sé que funcionan?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Vigilamos cada copia y hacemos restauraciones de prueba.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Copias de seguridad para empresas, <em>que se pueden recuperar.</em>",
+  "lead": "Copiamos equipos, servidores, NAS y Microsoft 365 fuera de la oficina, de forma inmutable, y probamos que se pueden recuperar.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Regla 3-2-1",
+       "d": "Tres copias, en dos soportes, una fuera de la oficina.",
+       "ia": false
+      },
+      {
+       "t": "Copias en la nube",
+       "d": "Fuera de la oficina y cifradas.",
+       "ia": false
+      },
+      {
+       "t": "Copias inmutables",
+       "d": "Que el ransomware no pueda borrarlas.",
+       "ia": false
+      },
+      {
+       "t": "Servidores y NAS",
+       "d": "Sistemas completos, no solo archivos.",
+       "ia": false
+      },
+      {
+       "t": "Microsoft 365",
+       "d": "Correo, OneDrive y SharePoint.",
+       "ia": false
+      },
+      {
+       "t": "Pruebas de restauración",
+       "d": "Comprobamos que se pueden recuperar.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Cualquier empresa",
+       "d": "Todas tienen datos que no pueden perder."
+      },
+      {
+       "t": "Despachos y clínicas",
+       "d": "Datos de clientes y pacientes."
+      },
+      {
+       "t": "Empresas con servidor",
+       "d": "Sistemas completos."
+      },
+      {
+       "t": "Tiendas online",
+       "d": "Pedidos y clientes."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos son críticos y cuánto tiempo podéis estar sin ellos."
+      },
+      {
+       "t": "Diseño de las copias",
+       "d": "Qué se copia, cada cuánto, dónde y cuánto tiempo se guarda."
+      },
+      {
+       "t": "Puesta en marcha",
+       "d": "Configuramos las copias y hacemos la primera restauración de prueba."
+      },
+      {
+       "t": "Vigilancia y pruebas",
+       "d": "Revisamos que las copias terminan bien y probamos a recuperar."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre copia de seguridad para empresas.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cada cuánto se hacen las copias?",
+       "a": [
+        "Lo habitual es a diario; los datos críticos pueden copiarse varias veces al día."
+       ]
+      },
+      {
+       "q": "¿Dónde se guardan?",
+       "a": [
+        "En centros de datos en Europa, cifradas."
+       ]
+      },
+      {
+       "q": "¿Cuánto tiempo se guardan?",
+       "a": [
+        "Lo definimos según vuestras necesidades y obligaciones legales."
+       ]
+      },
+      {
+       "q": "¿Cómo sé que funcionan?",
+       "a": [
+        "Vigilamos cada copia y hacemos restauraciones de prueba."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Backup y continuidad",
+       "h": "/backup-y-continuidad/"
+      },
+      {
+       "t": "Backup en la nube",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-en-la-nube/"
+      },
+      {
+       "t": "Backup para empresas",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-para-empresas/"
+      },
+      {
+       "t": "Backup inmutable",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-inmutable/"
+      },
+      {
+       "t": "Backup como servicio (BaaS)",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-como-servicio-baas/"
+      },
+      {
+       "t": "Recuperación ante desastres",
+       "h": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres/"
+      },
+      {
+       "t": "DRaaS",
+       "h": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres-como-servicio-draas/"
+      },
+      {
+       "t": "Plan de continuidad de negocio",
+       "h": "/backup-y-continuidad/backup-empresarial/plan-de-continuidad-de-negocio/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

@@ -1,0 +1,113 @@
+# bak | /backup-y-continuidad/ | Backup y continuidad
+TA Backup y continuidad de negocio para empresas | DonDigital
+MA Backup y continuidad para empresas: copias en la nube e inmutables, BaaS, recuperación ante desastres, DRaaS, plan de continuidad y recuperación de datos.
+HA Backup y continuidad, <em>para volver a trabajar rápido.</em>
+LA Copias que funcionan, pruebas de recuperación y un plan para seguir trabajando si falla un equipo, llega un ataque o hay un desastre.
+
+## /backup-y-continuidad/backup-empresarial/ | Backup empresarial | Copias de seguridad que se pueden recuperar, recuperación ante desastres y planes de continuidad.
+@ /backup-y-continuidad/backup-empresarial/backup-en-la-nube/ | Backup en la nube | Copias fuera de la oficina
+T Backup en la nube para empresas | DonDigital
+M Backup en la nube para empresas: copias automáticas y cifradas de equipos, servidores y NAS en centros de datos en Europa.
+H Backup en la nube, <em>tus datos fuera de la oficina.</em>
+L Copiamos automáticamente tus equipos, servidores y NAS a centros de datos en Europa, cifrados y listos para recuperar.
+I Copias automáticas :: Sin depender de que alguien se acuerde.
+I Cifrado :: Solo tu empresa puede leerlas.
+I Centros de datos en Europa :: Cumpliendo el RGPD.
+I Versiones :: Recupera un archivo tal como estaba hace días.
+I Vigilancia :: Aviso si una copia falla.
+I Restauraciones de prueba :: Comprobamos que funcionan.
+P Oficinas sin copia externa :: El mayor riesgo.
+P Teletrabajo :: Portátiles fuera de la oficina.
+P Empresas con NAS :: Copia del NAS fuera.
+P Pymes :: Copia profesional sin hardware.
+F ¿Necesito mucha conexión? :: La primera copia es la más grande; después solo se envían los cambios.
+F ¿Es seguro? :: Sí, cifrado antes de salir de tu empresa.
+F ¿Cuánto cuesta? :: Depende del volumen de datos.
+F ¿Cuánto tarda en recuperarse todo? :: Depende del volumen; para urgencias se puede restaurar lo crítico primero.
+
+< /backup-y-continuidad/copias-de-seguridad-para-empresas/ /backup-y-continuidad/backup-empresarial/copia-de-seguridad-para-empresas/ | Copia de seguridad para empresas | La regla 3-2-1 bien aplicada
+@ /backup-y-continuidad/backup-empresarial/backup-para-empresas/ | Backup para empresas | Estrategia de copias completa
+T Backup para empresas: estrategia de copias | DonDigital
+M Backup para empresas: qué copiar, cada cuánto, dónde y durante cuánto tiempo, con una estrategia de copias pensada para tu negocio.
+H Backup para empresas, <em>una estrategia, no solo un programa.</em>
+L Definimos qué hay que copiar, con qué frecuencia, dónde y cuánto tiempo, y lo dejamos funcionando y vigilado.
+I Inventario de datos :: Qué es crítico y dónde está.
+I Frecuencia :: Según cuánto podéis permitiros perder.
+I Retención :: Cuánto tiempo se guarda cada copia.
+I Varios destinos :: Local, nube e inmutable.
+I Documentación :: Cómo se recupera cada sistema.
+I Revisión periódica :: La estrategia cambia con la empresa.
+P Empresas sin estrategia :: Copias sueltas y sin control.
+P Empresas que crecen :: Más datos, más sistemas.
+P Sectores regulados :: Plazos de conservación.
+P Auditorías :: Demostrar que se hace bien.
+F ¿Qué es la regla 3-2-1? :: Tres copias, en dos soportes distintos, una de ellas fuera de la oficina.
+F ¿Qué diferencia hay entre copia y sincronización? :: La sincronización replica también los borrados; la copia guarda versiones.
+F ¿Cada cuánto se revisa? :: Al menos una vez al año.
+F ¿Qué programa usáis? :: Según el entorno; trabajamos con soluciones profesionales como Acronis o Veeam.
+
+@ /backup-y-continuidad/backup-empresarial/backup-inmutable/ | Backup inmutable | Copias que nadie puede borrar
+T Backup inmutable contra ransomware | DonDigital
+M Backup inmutable: copias que no se pueden modificar ni borrar durante un periodo, ni siquiera con credenciales de administrador.
+H Backup inmutable, <em>copias que nadie puede borrar.</em>
+L Guardamos copias que no se pueden modificar ni borrar durante un tiempo, ni siquiera con una cuenta de administrador robada.
+I Inmutabilidad :: Bloqueo por tiempo de cada copia.
+I Protección frente al ransomware :: Aunque cifren la red.
+I Aislamiento :: Separado de los sistemas de la empresa.
+I Retención configurable :: Días, semanas o meses.
+I Restauración rápida :: Volver a un punto limpio.
+I Vigilancia :: Aviso si algo falla.
+P Empresas con servidores :: El blanco del ransomware.
+P Empresas con seguro de ciberriesgo :: Suele ser requisito.
+P Despachos y clínicas :: Datos irrecuperables.
+P Cualquier empresa :: La última línea de defensa.
+F ¿Qué es una copia inmutable? :: Una copia que no se puede alterar ni borrar hasta que pase el tiempo fijado.
+F ¿Ni siquiera un administrador puede borrarla? :: No, ese es el objetivo.
+F ¿Sustituye a las demás copias? :: No, las complementa.
+F ¿Lo piden las aseguradoras? :: Cada vez más.
+
+@ /backup-y-continuidad/backup-empresarial/backup-como-servicio-baas/ | Backup como servicio (BaaS) | Copias gestionadas por cuota
+T Backup como servicio (BaaS) | DonDigital
+M Backup como servicio: copias de seguridad gestionadas por DonDigital con una cuota mensual que incluye almacenamiento, vigilancia y restauraciones.
+H Backup como servicio, <em>copias gestionadas por cuota.</em>
+L Te olvidas de las copias: almacenamiento, configuración, vigilancia y restauraciones incluidos en una cuota mensual.
+I Almacenamiento incluido :: Según el volumen contratado.
+I Configuración :: Qué se copia y cuándo.
+I Vigilancia diaria :: Cada copia revisada.
+I Restauraciones :: Las hacemos nosotros cuando las necesitas.
+I Pruebas periódicas :: Recuperaciones de prueba.
+I Informe :: Estado de las copias.
+P Pymes sin informático :: Copias sin preocupaciones.
+P Empresas con varias sedes :: Todo centralizado.
+P Microsoft 365 :: Copia del correo y OneDrive.
+P Empresas que quieren coste fijo :: Cuota previsible.
+F ¿Qué incluye la cuota? :: Almacenamiento, gestión, vigilancia y restauraciones.
+F ¿Qué pasa si crece el volumen? :: Se ajusta la cuota.
+F ¿Quién hace la restauración? :: Nosotros.
+F ¿Hay permanencia? :: Se concreta en la propuesta.
+
+< /backup-y-continuidad/recuperacion-ante-desastres/ /backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres/
+@ /backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres-como-servicio-draas/ | DRaaS | Recuperación ante desastres como servicio
+T Recuperación ante desastres como servicio (DRaaS) | DonDigital
+M DRaaS: tus servidores replicados en la nube y listos para arrancar si la oficina queda inutilizada, con una cuota mensual.
+H DRaaS, <em>tus servidores listos para arrancar en la nube.</em>
+L Replicamos tus servidores en la nube para que, si la oficina queda inutilizada, puedan arrancar allí y sigas trabajando.
+I Réplica continua :: Servidores copiados en la nube.
+I Arranque en la nube :: Sistemas funcionando fuera de la oficina.
+I Acceso para el equipo :: Trabajar mientras se recupera la oficina.
+I Pruebas :: Simulacros planificados.
+I Vuelta atrás :: Regresar a la oficina cuando esté lista.
+I Cuota mensual :: Sin segunda infraestructura propia.
+P Empresas que no pueden parar :: Producción, ventas o atención.
+P Clínicas :: Agenda e historias.
+P Logística :: Pedidos y envíos.
+P Empresas con un solo servidor :: Punto único de fallo.
+F ¿En cuánto tiempo arranca? :: Depende de lo contratado; lo definimos al principio.
+F ¿Es lo mismo que una copia en la nube? :: No: la copia guarda datos; el DRaaS permite arrancar los sistemas.
+F ¿Se prueba? :: Sí, con simulacros.
+F ¿Es asequible para una pyme? :: Hay modalidades adaptadas a pymes.
+
+< /backup-y-continuidad/plan-de-continuidad-de-negocio/ /backup-y-continuidad/backup-empresarial/plan-de-continuidad-de-negocio/
+
+## /backup-y-continuidad/recuperacion-de-datos/ | Recuperación de datos | Cuando no hay copia: discos, NAS, servidores y archivos borrados.
+< /backup-y-continuidad/recuperacion-de-datos/ /backup-y-continuidad/recuperacion-de-datos/servicio-recuperacion-datos/ | Servicio de recuperación de datos | Discos, NAS y archivos borrados

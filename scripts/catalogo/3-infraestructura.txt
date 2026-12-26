@@ -1,0 +1,520 @@
+# inf | /infraestructura-it/ | Infraestructura IT
+TA Infraestructura IT para empresas: servidores, redes y equipos | DonDigital
+MA Infraestructura IT para empresas: servidores y cloud, hardware y puesto de trabajo, infraestructura de red y Microsoft 365.
+HA Infraestructura IT, <em>preparada para crecer.</em>
+LA Servidores, nube, equipos, redes y Microsoft 365 pensados para cómo trabaja tu empresa, instalados y mantenidos por nosotros.
+
+## /infraestructura-it/servidores-y-cloud/ | Servidores y cloud | Servidores físicos, virtuales y en la nube dimensionados para tu empresa, con migración y mantenimiento.
+@ /infraestructura-it/servidores-y-cloud/data-center/ | Data Center | Tus sistemas en un centro de datos
+T Data Center: alojamiento en centro de datos | DonDigital
+M Servicios de data center para empresas: servidores y sistemas alojados en centros de datos con energía, refrigeración y conexión redundantes.
+H Data Center, <em>tus sistemas en un sitio seguro.</em>
+L Alojamos tus servidores y sistemas en centros de datos profesionales, con energía, refrigeración y conexión redundantes.
+I Centros de datos en Europa :: Datos dentro de la Unión Europea.
+I Energía redundante :: SAI y generadores.
+I Conexión de alta capacidad :: Varias operadoras.
+I Seguridad física :: Accesos controlados y vigilancia.
+I Gestión remota :: Administramos tus sistemas desde fuera.
+I Copias y réplicas :: Entre ubicaciones.
+P Empresas con servidores críticos :: Que no pueden depender de la oficina.
+P Tiendas online :: Disponibilidad continua.
+P Empresas con varias sedes :: Un punto central.
+P Recuperación ante desastres :: Una segunda ubicación.
+F ¿Dónde están los centros de datos? :: En Europa; lo concretamos en la propuesta.
+F ¿Puedo visitar mis equipos? :: En modalidad de colocation, según las normas del centro.
+F ¿Quién administra los servidores? :: Nosotros, o vuestro equipo si lo preferís.
+F ¿Es mejor que tener el servidor en la oficina? :: Para sistemas críticos, sí: energía, conexión y seguridad de nivel profesional.
+
+@ /infraestructura-it/servidores-y-cloud/cloud-computing/ | Cloud Computing | Recursos en la nube a demanda
+T Cloud computing para empresas | DonDigital
+M Cloud computing para empresas: servidores, almacenamiento y aplicaciones en la nube, con pago por uso y gestión profesional.
+H Cloud computing, <em>paga por lo que usas.</em>
+L Servidores, almacenamiento y aplicaciones en la nube que crecen o bajan según tu necesidad, gestionados por nosotros.
+I Servidores en la nube :: Para programas, webs y bases de datos.
+I Almacenamiento :: Archivos y copias.
+I Escalabilidad :: Más recursos en minutos.
+I Seguridad :: Accesos, cortafuegos y copias.
+I Control de costes :: Revisamos el gasto cada mes.
+I Gestión :: Actualizaciones y vigilancia.
+P Empresas que crecen :: Sin comprar servidores.
+P Teletrabajo :: Acceso desde cualquier lugar.
+P Temporadas :: Más capacidad cuando hace falta.
+P Desarrollo de software :: Entornos de prueba.
+F ¿Qué nube usáis? :: Según el caso: Microsoft Azure, proveedores europeos u otros.
+F ¿Es más caro que un servidor propio? :: Depende del uso; lo comparamos contigo.
+F ¿Mis datos están en España? :: Elegimos centros de datos en Europa.
+F ¿Quién lo gestiona? :: Nosotros.
+
+< /infraestructura-it/servidores-para-empresas/ /infraestructura-it/servidores-y-cloud/servidores-para-empresas/
+@ /infraestructura-it/servidores-y-cloud/servidores/ | Servidores | Físicos, con garantía y bien montados
+T Servidores físicos: suministro e instalación | DonDigital
+M Servidores físicos para empresas: Dell, HP, Lenovo y Supermicro, configurados con RAID, SAI y copias, instalados y mantenidos por DonDigital.
+H Servidores físicos, <em>bien elegidos y bien montados.</em>
+L Suministramos e instalamos servidores físicos de primeras marcas, con los discos, la protección eléctrica y las copias que necesitan.
+I Primeras marcas :: Dell, HP, Lenovo y Supermicro.
+I Discos en RAID :: Si falla un disco, no se pierde nada.
+I SAI :: Apagado ordenado ante cortes de luz.
+I Armario o torre :: Según el espacio.
+I Garantía in situ :: Gestionada con el fabricante.
+I Puesta en marcha :: Sistema, roles y migración.
+P Oficinas con programa de gestión :: ERP en red.
+P Industria :: Servidores en planta.
+P Despachos :: Expedientes centralizados.
+P Clínicas :: Historias clínicas.
+F ¿Torre o rack? :: Torre para oficinas pequeñas; rack si hay armario de red.
+F ¿Qué garantía tiene? :: La del fabricante, ampliable a varios años con atención in situ.
+F ¿Lo instaláis vosotros? :: Sí, incluida la migración de datos.
+F ¿Qué sistema operativo? :: Windows Server, Linux o virtualización, según el uso.
+
+@ /infraestructura-it/servidores-y-cloud/almacenamiento-de-datos/ | Almacenamiento de datos | Espacio seguro para crecer
+T Almacenamiento de datos para empresas | DonDigital
+M Almacenamiento de datos para empresas: NAS, cabinas y nube dimensionados para el volumen actual y el crecimiento, con copias y permisos.
+H Almacenamiento de datos, <em>espacio para crecer.</em>
+L Calculamos cuántos datos tenéis y cuánto crecerán, y montamos el almacenamiento adecuado: NAS, cabinas o nube.
+I Estudio de volumen :: Datos actuales y crecimiento previsto.
+I NAS y cabinas :: Almacenamiento en la oficina.
+I Nube :: OneDrive, SharePoint o almacenamiento en la nube.
+I Permisos :: Cada uno accede a lo suyo.
+I Copias :: El almacenamiento también se copia.
+I Archivo :: Datos antiguos en almacenamiento más barato.
+P Fotografía, vídeo y diseño :: Archivos muy grandes.
+P Despachos :: Años de expedientes.
+P Industria :: Planos y documentación técnica.
+P Empresas que se quedan sin espacio :: Ampliar con cabeza.
+F ¿NAS o nube? :: Depende del volumen, la conexión y cómo trabajéis; a menudo, ambos.
+F ¿Cuánto espacio necesito? :: Lo calculamos con los datos reales.
+F ¿Qué hago con los datos antiguos? :: Archivarlos en un almacenamiento más económico.
+F ¿Está incluido el mantenimiento? :: Se puede incluir en el plan de mantenimiento.
+
+@ /infraestructura-it/servidores-y-cloud/servidores-virtuales-vps/ | Servidores virtuales VPS | Servidores en la nube a buen precio
+T Servidores virtuales VPS para empresas | DonDigital
+M Servidores virtuales VPS para empresas: recursos dedicados en la nube para programas, webs y bases de datos, gestionados por DonDigital.
+H Servidores virtuales VPS, <em>potencia sin hardware.</em>
+L Un servidor virtual con recursos dedicados para tus programas, webs o bases de datos, sin comprar hardware.
+I Recursos dedicados :: Procesador, memoria y disco reservados.
+I Linux o Windows :: Según lo que necesites ejecutar.
+I Ampliable :: Más recursos cuando haga falta.
+I Copias :: Instantáneas y copias externas.
+I Seguridad :: Cortafuegos y actualizaciones.
+I Gestión :: Administración incluida si la contratas.
+P Programas de gestión en la nube :: Acceso desde cualquier sitio.
+P Webs con mucho tráfico :: Más que un hosting compartido.
+P Aplicaciones propias :: Entornos a medida.
+P Bases de datos :: Rendimiento estable.
+F ¿Qué diferencia hay con un hosting? :: En un VPS los recursos son tuyos y puedes instalar lo que necesites.
+F ¿Dónde está el servidor? :: En centros de datos en Europa.
+F ¿Lo administráis? :: Sí, en modalidad gestionada.
+F ¿Puedo ampliarlo? :: Sí, sin cambiar de servidor.
+
+@ /infraestructura-it/servidores-y-cloud/servidores-en-la-nube/ | Servidores en la nube | Tu servidor de oficina, en la nube
+T Servidores en la nube para empresas | DonDigital
+M Servidores en la nube para empresas: lleva el servidor de tu oficina a la nube y accede desde cualquier sitio, con copias y seguridad.
+H Servidores en la nube, <em>tu servidor sin oficina.</em>
+L Llevamos el servidor de tu oficina a la nube: mismos programas y carpetas, accesibles desde cualquier lugar y sin hardware que mantener.
+I Migración del servidor actual :: Programas, datos y usuarios.
+I Acceso remoto seguro :: Desde la oficina, casa o de viaje.
+I Escritorio remoto :: Programas que solo funcionan en Windows.
+I Copias automáticas :: Fuera del propio servidor.
+I Rendimiento ajustable :: Según los usuarios.
+I Mantenimiento :: Actualizaciones y vigilancia.
+P Servidor viejo :: Una alternativa a renovarlo.
+P Teletrabajo :: Todos con acceso.
+P Varias sedes :: Un servidor común.
+P Oficinas pequeñas :: Sin sala de servidores.
+F ¿Funcionará mi programa de gestión? :: La mayoría sí; lo comprobamos antes de migrar.
+F ¿Qué pasa si se cae internet? :: Sin conexión no hay acceso; por eso conviene una línea de respaldo.
+F ¿Es seguro? :: Sí, con accesos cifrados, doble factor y copias.
+F ¿Cuánto cuesta al mes? :: Depende de los usuarios y los recursos; te lo calculamos.
+
+@ /infraestructura-it/servidores-y-cloud/escritorios-vdi/ | Escritorios virtuales VDI | El puesto de trabajo en la nube
+T Escritorios virtuales VDI para empresas | DonDigital
+M Escritorios virtuales VDI: el puesto de trabajo completo en la nube, accesible desde cualquier equipo con la misma configuración y seguridad.
+H Escritorios virtuales, <em>tu puesto en cualquier equipo.</em>
+L Cada usuario tiene su escritorio en la nube y lo abre desde cualquier ordenador, con sus programas y archivos, siempre igual y seguro.
+I Escritorio completo :: Programas, archivos y configuración.
+I Acceso desde cualquier equipo :: Oficina, casa o portátil.
+I Gestión centralizada :: Actualizaciones una sola vez.
+I Seguridad :: Los datos no salen del centro de datos.
+I Altas rápidas :: Un puesto nuevo en minutos.
+I Copias :: De todos los escritorios.
+P Teletrabajo :: Sin preocuparse del equipo de casa.
+P Centros de atención telefónica :: Puestos iguales.
+P Equipos temporales :: Altas y bajas rápidas.
+P Datos sensibles :: Que no se guarden en el portátil.
+F ¿Qué es VDI? :: Infraestructura de escritorios virtuales: el escritorio se ejecuta en un servidor y se ve en tu equipo.
+F ¿Funciona con internet lento? :: Necesita una conexión estable; lo revisamos antes.
+F ¿Sirve con equipos viejos? :: Sí, es una forma de alargar su vida.
+F ¿Funciona en Mac? :: Sí, con el cliente adecuado.
+
+@ /infraestructura-it/servidores-y-cloud/contenedores-y-kubernetes/ | Contenedores y Kubernetes | Aplicaciones modernas desplegadas
+T Contenedores y Kubernetes para empresas | DonDigital
+M Contenedores y Kubernetes: despliegue y gestión de aplicaciones en contenedores con Docker y Kubernetes, escalables y fáciles de actualizar.
+H Contenedores y Kubernetes, <em>aplicaciones que escalan.</em>
+L Desplegamos tus aplicaciones en contenedores con Docker y Kubernetes para que sean fáciles de actualizar, mover y escalar.
+I Contenerización :: Aplicaciones empaquetadas con Docker.
+I Kubernetes :: Orquestación y escalado automático.
+I Despliegue continuo :: Actualizaciones sin parar el servicio.
+I Monitorización :: Estado de cada servicio.
+I Seguridad :: Imágenes revisadas y accesos controlados.
+I Copias :: Datos persistentes protegidos.
+P Empresas de software :: Aplicaciones propias.
+P Plataformas web :: Tráfico variable.
+P Equipos de desarrollo :: Entornos iguales en pruebas y producción.
+P Migraciones :: Aplicaciones antiguas modernizadas.
+F ¿Qué es un contenedor? :: Una forma de empaquetar una aplicación con todo lo que necesita para funcionar igual en cualquier sitio.
+F ¿Necesito Kubernetes? :: No siempre; para aplicaciones pequeñas puede bastar con Docker.
+F ¿Dónde se ejecuta? :: En tus servidores o en la nube.
+F ¿Lo mantenéis? :: Sí, en modalidad gestionada.
+
+< /infraestructura-it/cloud-y-migracion/ /infraestructura-it/servidores-y-cloud/migracion-cloud/ | Migración cloud | Llevar tu empresa a la nube
+@ /infraestructura-it/servidores-y-cloud/colocation-o-housing/ | Colocation o housing | Tu servidor en un centro de datos
+T Colocation o housing de servidores | DonDigital
+M Colocation o housing: aloja tus propios servidores en un centro de datos con energía, refrigeración, conexión y seguridad profesionales.
+H Colocation o housing, <em>tu servidor, nuestro centro de datos.</em>
+L Tus servidores siguen siendo tuyos, pero viven en un centro de datos con energía, refrigeración y conexión profesionales.
+I Espacio en rack :: Unidades según tus equipos.
+I Energía redundante :: Sin cortes de luz.
+I Conexión :: Ancho de banda y direcciones IP.
+I Seguridad física :: Acceso controlado.
+I Manos remotas :: Reinicios y cambios de discos.
+I Traslado e instalación :: Desde tu oficina al centro de datos.
+P Empresas con servidores propios :: Sacarlos de la oficina.
+P Proveedores de software :: Servicio a sus clientes.
+P Recuperación ante desastres :: Segunda ubicación.
+P Oficinas sin sala técnica :: Calor y ruido fuera.
+F ¿Qué diferencia hay entre housing y hosting? :: En housing el servidor es tuyo; en hosting alquilas el del proveedor.
+F ¿Quién lleva el servidor? :: Nos encargamos del traslado y la instalación.
+F ¿Puedo seguir administrándolo yo? :: Sí, o lo administramos nosotros.
+F ¿Qué pasa si hay que cambiar un disco? :: El servicio de manos remotas lo hace por ti.
+
+@ /infraestructura-it/servidores-y-cloud/servidores-gestionados-cloud/ | Servidores gestionados en la nube | Nosotros lo administramos todo
+T Servidores gestionados en la nube | DonDigital
+M Servidores gestionados en la nube: alojamiento, administración, actualizaciones, copias y vigilancia incluidos en una cuota mensual.
+H Servidores gestionados en la nube, <em>tú solo lo usas.</em>
+L El servidor en la nube y toda su administración en una cuota: actualizaciones, copias, seguridad y vigilancia incluidas.
+I Alojamiento :: En centros de datos en Europa.
+I Administración :: Sistema y servicios.
+I Actualizaciones :: Planificadas.
+I Copias :: Diarias y probadas.
+I Vigilancia :: Alertas ante cualquier problema.
+I Soporte :: Para cualquier duda o cambio.
+P Empresas sin informático :: Despreocuparse del servidor.
+P Webs y tiendas :: Rendimiento y seguridad.
+P Programas de gestión :: Siempre disponibles.
+P Agencias y desarrolladores :: Servidores para sus clientes.
+F ¿Qué incluye la gestión? :: Administración, actualizaciones, copias, vigilancia y soporte.
+F ¿Puedo pedir cambios? :: Sí, se piden por ticket.
+F ¿Hay permanencia? :: Se concreta en la propuesta.
+F ¿Puedo migrar mi servidor actual? :: Sí, nos encargamos.
+
+@ /infraestructura-it/servidores-y-cloud/virtualizacion-proxmox/ | Virtualización con Proxmox | Varios servidores en una máquina
+T Virtualización para empresas con Proxmox | DonDigital
+M Virtualización con Proxmox para empresas: varios servidores en una misma máquina, con copias, alta disponibilidad y sin coste de licencias.
+H Virtualización con Proxmox, <em>más servidores, menos máquinas.</em>
+L Montamos varios servidores virtuales en una misma máquina con Proxmox, sin licencias caras y con copias y recuperación rápidas.
+I Proxmox VE :: Virtualización sin coste de licencias.
+I Varios servidores :: Cada uno con su función.
+I Copias con Proxmox Backup :: Rápidas y fiables.
+I Alta disponibilidad :: Con varios nodos, si se necesita.
+I Migración desde VMware :: Sin cambiar de hardware.
+I Mantenimiento :: Actualizaciones y vigilancia.
+P Empresas con VMware :: Alternativa a sus nuevas licencias.
+P Pymes con varios servidores :: Ahorro en hardware.
+P Laboratorios y pruebas :: Entornos rápidos.
+P Recuperación ante desastres :: Restauraciones rápidas.
+F ¿Qué es Proxmox? :: Una plataforma de virtualización de código abierto, estable y muy usada en empresas.
+F ¿Podéis migrar desde VMware? :: Sí, planificando la migración de cada máquina.
+F ¿Necesita licencias? :: El software es libre; la suscripción de soporte es opcional.
+F ¿Lo mantenéis? :: Sí.
+
+## /infraestructura-it/hardware-y-puesto-de-trabajo/ | Hardware y puesto de trabajo | Equipos, periféricos y software para cada puesto, con altas, bajas y renovaciones bien organizadas.
+< /infraestructura-it/hardware-para-empresas/ /infraestructura-it/hardware-y-puesto-de-trabajo/suministro-y-gestion-integral-de-hardware/ | Suministro y gestión de hardware | Compra, configuración y control del parque
+@ /infraestructura-it/hardware-y-puesto-de-trabajo/portatiles-y-accesorios/ | Portátiles y accesorios | Para trabajar en cualquier sitio
+T Portátiles y accesorios para empresas | DonDigital
+M Portátiles para empresas: equipos profesionales, bases, monitores y accesorios, configurados con seguridad y listos para trabajar.
+H Portátiles para empresas, <em>listos desde el primer día.</em>
+L Portátiles profesionales con sus accesorios, configurados con programas, cifrado y copias para trabajar en la oficina o fuera.
+I Gamas profesionales :: Más duraderas que las domésticas.
+I Bases y monitores :: Puesto cómodo en la oficina.
+I Cifrado del disco :: Si se pierde, no se lee.
+I Configuración :: Programas, usuario y seguridad.
+I Garantía ampliada :: Con atención rápida.
+I Accesorios :: Ratones, auriculares, mochilas.
+P Comerciales :: Trabajo en ruta.
+P Teletrabajo :: Casa y oficina.
+P Directivos :: Equipos ligeros.
+P Formación :: Portátiles para aulas.
+F ¿Qué marca recomendáis? :: Depende del uso; trabajamos con Dell, HP, Lenovo y Apple.
+F ¿Lo entregáis configurado? :: Sí.
+F ¿Ciframos el disco? :: Sí, en todos los portátiles de empresa.
+F ¿Se puede pagar en renting? :: Sí.
+
+@ /infraestructura-it/hardware-y-puesto-de-trabajo/estaciones-de-trabajo/ | Estaciones de trabajo | Potencia para diseño, vídeo e ingeniería
+T Estaciones de trabajo para empresas | DonDigital
+M Estaciones de trabajo para diseño, vídeo, arquitectura e ingeniería: equipos potentes configurados para el software que usáis.
+H Estaciones de trabajo, <em>potencia para trabajar sin esperas.</em>
+L Equipos potentes para diseño, vídeo, arquitectura o ingeniería, elegidos y configurados para el software que usáis.
+I Asesoramiento por software :: Lo que pide cada programa.
+I Procesador y gráfica :: Equilibrados para tu trabajo.
+I Memoria y discos rápidos :: Proyectos grandes sin esperas.
+I Monitores profesionales :: Color fiel.
+I Refrigeración y ruido :: Equipos silenciosos.
+I Garantía profesional :: Con atención in situ.
+P Estudios de diseño :: Adobe y 3D.
+P Productoras de vídeo :: Edición y color.
+P Arquitectura e ingeniería :: CAD y BIM.
+P Análisis de datos :: Cálculo intensivo.
+F ¿PC o Mac? :: Depende del software; lo vemos contigo.
+F ¿Montáis equipos a medida? :: Sí, cuando compensa frente a una estación de marca.
+F ¿Qué garantía tienen? :: La del fabricante, ampliable.
+F ¿Instaláis el software? :: Sí, con vuestras licencias.
+
+@ /infraestructura-it/hardware-y-puesto-de-trabajo/pc-mac-y-tabletas/ | PC, Mac y tabletas | Equipos para cada puesto
+T PC, Mac y tabletas para empresas | DonDigital
+M Ordenadores de sobremesa, Mac y tabletas para empresas: el equipo adecuado para cada puesto, configurado y gestionado.
+H PC, Mac y tabletas, <em>el equipo justo para cada puesto.</em>
+L Ordenadores de sobremesa, Mac y tabletas elegidos según el trabajo de cada persona, configurados y gestionados por nosotros.
+I Sobremesas :: Para puestos fijos.
+I Mac :: Configurados y gestionados como cualquier equipo de empresa.
+I Tabletas :: Para comercio, almacén o firma.
+I Gestión de dispositivos :: Configuración y seguridad a distancia.
+I Programas y usuarios :: Listos al entregar.
+I Garantías :: Gestionadas por nosotros.
+P Oficinas :: Puestos administrativos.
+P Comercios :: Tabletas para vender.
+P Clínicas :: Firma de consentimientos.
+P Almacenes :: Inventario con tableta.
+F ¿Gestionáis Mac? :: Sí, igual que los PC.
+F ¿Qué tableta recomendáis? :: iPad o Android según la aplicación que vayáis a usar.
+F ¿Se pueden controlar a distancia? :: Sí, con gestión de dispositivos.
+F ¿Qué hacéis con los equipos viejos? :: Borrado seguro y reciclaje.
+
+< /infraestructura-it/nas-y-almacenamiento/ /infraestructura-it/hardware-y-puesto-de-trabajo/nas-cabinas-y-sistemas-de-cintas/ | NAS, cabinas y cintas | Datos centralizados y protegidos
+< /infraestructura-it/videovigilancia/ /infraestructura-it/hardware-y-puesto-de-trabajo/videovigilancia/
+@ /infraestructura-it/hardware-y-puesto-de-trabajo/sistema-de-alimentacion-ininterrumpida/ | SAI | Que un apagón no tumbe nada
+T Sistemas de alimentación ininterrumpida (SAI) | DonDigital
+M SAI para empresas: protección de servidores, equipos y red ante cortes de luz, con apagado ordenado y mantenimiento de baterías.
+H SAI, <em>que un apagón no tumbe nada.</em>
+L Protegemos servidores, equipos y red frente a cortes y picos de luz, con apagado ordenado y baterías vigiladas.
+I Dimensionado :: Según lo que hay que proteger y cuánto tiempo.
+I Servidores y red :: Lo primero que se protege.
+I Apagado automático :: Los servidores se apagan solos y bien.
+I Avisos :: Cortes de luz y estado de baterías.
+I Cambio de baterías :: Antes de que fallen.
+I Marcas reconocidas :: Como Eaton o Vertiv.
+P Empresas con servidor :: Evitar corrupción de datos.
+P Comercios :: TPV y caja.
+P Zonas con cortes frecuentes :: Picos y microcortes.
+P Clínicas :: Equipos que no pueden apagarse de golpe.
+F ¿Cuánto aguanta un SAI? :: Desde minutos hasta horas, según el modelo y la carga.
+F ¿Cada cuánto se cambian las baterías? :: Normalmente cada tres a cinco años.
+F ¿Lo instaláis? :: Sí, con el apagado automático configurado.
+F ¿Protege de picos de tensión? :: Sí.
+
+< /infraestructura-it/videoconferencia/ /infraestructura-it/hardware-y-puesto-de-trabajo/videoconferencia/
+@ /infraestructura-it/hardware-y-puesto-de-trabajo/software-para-empresas/ | Software para empresas | Licencias y programas en regla
+T Software y licencias para empresas | DonDigital
+M Software para empresas: licencias de Microsoft, antivirus, gestión y diseño, con instalación, renovaciones y control de lo que se paga.
+H Software para empresas, <em>licencias en regla.</em>
+L Te ayudamos a elegir, comprar, instalar y renovar el software de tu empresa, y a no pagar licencias que no usas.
+I Microsoft 365 y Windows :: Licencias adecuadas a cada usuario.
+I Antivirus :: ThreatDown, como partner oficial.
+I Gestores de contraseñas :: LastPass para empresas.
+I Programas de gestión :: Instalación y soporte.
+I Inventario de licencias :: Qué tenéis y cuándo caduca.
+I Ahorro :: Licencias que sobran, fuera.
+P Empresas con licencias desordenadas :: Saber qué se paga.
+P Nuevas oficinas :: Todo en regla desde el principio.
+P Auditorías de software :: Estar preparados.
+P Empresas que crecen :: Licencias que escalan.
+F ¿Vendéis licencias? :: Sí, de los principales fabricantes.
+F ¿Revisáis las que ya tenemos? :: Sí, y te decimos dónde se puede ahorrar.
+F ¿Instaláis el software? :: Sí.
+F ¿Avisáis de las renovaciones? :: Sí, antes de que caduquen.
+
+@ /infraestructura-it/hardware-y-puesto-de-trabajo/welcome-packs-it/ | Welcome packs IT | El kit de bienvenida tecnológico
+T Welcome packs IT para nuevos empleados | DonDigital
+M Welcome packs IT: portátil, periféricos y accesos listos para que cada nueva incorporación empiece a trabajar el primer día.
+H Welcome packs IT, <em>todo listo el primer día.</em>
+L Cada persona que entra recibe su kit: portátil configurado, periféricos y una guía rápida para empezar a trabajar desde el primer minuto.
+I Portátil configurado :: Programas, usuario y seguridad.
+I Periféricos :: Ratón, auriculares, base o monitor.
+I Accesos :: Correo y aplicaciones listos.
+I Guía rápida :: Cómo conectarse y pedir ayuda.
+I Envío a casa :: Para quien trabaja en remoto.
+I Imagen de marca :: Presentación cuidada.
+P Empresas que contratan a menudo :: Altas sin improvisar.
+P Teletrabajo :: Kits enviados a domicilio.
+P Startups :: Primera impresión que cuenta.
+P Temporadas :: Refuerzos listos.
+F ¿Lo enviáis a casa del empleado? :: Sí.
+F ¿Con cuánto tiempo hay que pedirlo? :: Con unos días, según la disponibilidad de equipos.
+F ¿Se puede personalizar? :: Sí, con el material que elijáis.
+F ¿Qué pasa cuando se va el empleado? :: Recogemos el equipo con el servicio de offboarding.
+
+< /infraestructura-it/onboarding-y-offboarding-it/ /infraestructura-it/hardware-y-puesto-de-trabajo/onboarding-it-para-empleados/ | Onboarding IT para empleados | Altas sin olvidos
+@ /infraestructura-it/hardware-y-puesto-de-trabajo/offboarding-it-de-empleados/ | Offboarding IT de empleados | Bajas ordenadas y seguras
+T Offboarding IT: bajas de empleados seguras | DonDigital
+M Offboarding IT: retirada de accesos, conservación de correo y datos, recogida y borrado del equipo cuando un empleado deja la empresa.
+H Offboarding IT, <em>bajas sin cabos sueltos.</em>
+L Cuando alguien deja la empresa, retiramos sus accesos el mismo día, conservamos su correo y datos y recogemos su equipo.
+I Accesos retirados :: Correo, programas, VPN y nube.
+I Contraseñas compartidas :: Cambiadas.
+I Correo conservado :: Y redirigido a quien corresponda.
+I Archivos :: Traspasados al responsable.
+I Recogida del equipo :: Revisado y borrado.
+I Registro :: Qué se hizo y cuándo.
+P Bajas voluntarias :: Traspaso ordenado.
+P Despidos :: Accesos cortados en el momento.
+P Fin de temporada :: Varias bajas a la vez.
+P Empresas con datos sensibles :: Evitar fugas.
+F ¿Con cuánta antelación hay que avisar? :: Cuanto antes; en despidos, lo hacemos en el momento.
+F ¿Se pierde el correo de la persona? :: No, se conserva y se redirige.
+F ¿Recogéis el portátil? :: Sí, o lo recibimos y lo preparamos para otra persona.
+F ¿Borráis los datos del equipo? :: Sí, de forma segura.
+
+< /infraestructura-it/renting-tecnologico/ /infraestructura-it/hardware-y-puesto-de-trabajo/renting-tecnologico/
+
+## /infraestructura-it/infraestructura-de-red/ | Infraestructura de red | Cableado, switches, wifi y seguridad de red diseñados e instalados para que todo funcione.
+@ /infraestructura-it/infraestructura-de-red/equipamiento-de-red/ | Equipamiento de red | Routers, cortafuegos y puntos de acceso
+T Equipamiento de red para empresas | DonDigital
+M Equipamiento de red para empresas: routers, cortafuegos, switches y puntos de acceso profesionales elegidos e instalados por DonDigital.
+H Equipamiento de red, <em>profesional y bien elegido.</em>
+L Elegimos e instalamos routers, cortafuegos, switches y puntos de acceso profesionales para que la red aguante lo que le pidáis.
+I Routers y cortafuegos :: Seguridad en la entrada.
+I Switches :: Gestionables y con alimentación PoE.
+I Puntos de acceso wifi :: Cobertura profesional.
+I Armario de red :: Ordenado y etiquetado.
+I Línea de respaldo :: 4G o 5G si cae la principal.
+I Gestión centralizada :: Todo controlado desde un panel.
+P Oficinas nuevas :: Red bien hecha desde el principio.
+P Redes que se quedan cortas :: Más usuarios, más dispositivos.
+P Varias sedes :: Equipos iguales y gestionados.
+P Hostelería :: Wifi de clientes.
+F ¿Qué marcas usáis? :: Según el proyecto: Ubiquiti, Zyxel, D-Link, Teltonika y otras.
+F ¿Por qué no basta el router de la operadora? :: No ofrece la seguridad ni el control que necesita una empresa.
+F ¿Lo instaláis? :: Sí, y lo dejamos documentado.
+F ¿Lo podéis gestionar después? :: Sí, en remoto.
+
+@ /infraestructura-it/infraestructura-de-red/cableado-estructurado/ | Cableado estructurado | Puntos de red ordenados
+T Cableado estructurado para oficinas y naves | DonDigital
+M Cableado estructurado: tendido, rosetas, armario y certificación de puntos de red en oficinas, locales y naves.
+H Cableado estructurado, <em>la base de una buena red.</em>
+L Tendemos el cableado de red de tu oficina, local o nave: puntos de red, armario, etiquetado y pruebas de cada toma.
+I Estudio del espacio :: Dónde va cada punto.
+I Cable de categoría adecuada :: Para la velocidad que necesitas.
+I Rosetas y canaletas :: Instalación limpia.
+I Armario de red :: Paneles y organización.
+I Etiquetado :: Cada toma identificada.
+I Pruebas :: Comprobación de cada punto.
+P Oficinas nuevas o reformas :: Antes de pintar.
+P Locales comerciales :: TPV y cámaras.
+P Naves :: Largas distancias.
+P Redes desordenadas :: Poner orden en el armario.
+F ¿Qué categoría de cable usáis? :: Normalmente Cat 6 o superior.
+F ¿Hacéis obras? :: Instalación con canaletas; para obra mayor nos coordinamos con vuestro instalador.
+F ¿Ordenáis armarios existentes? :: Sí.
+F ¿Se puede hacer fuera de horario? :: Sí.
+
+@ /infraestructura-it/infraestructura-de-red/switches-de-red/ | Switches de red | El corazón de tu red
+T Switches de red para empresas | DonDigital
+M Switches de red para empresas: gestionables, con PoE y VLAN, instalados y configurados para separar y proteger el tráfico.
+H Switches de red, <em>el corazón de tu red.</em>
+L Instalamos y configuramos switches gestionables para conectar equipos, cámaras y puntos wifi, separando el tráfico con seguridad.
+I Gestionables :: Control y vigilancia de cada puerto.
+I PoE :: Alimentan cámaras, teléfonos y wifi.
+I VLAN :: Redes separadas para invitados, cámaras y oficina.
+I Velocidad :: Gigabit o superior.
+I Redundancia :: Enlaces de respaldo.
+I Configuración documentada :: Para cualquier cambio futuro.
+P Oficinas con muchos equipos :: Más puertos.
+P Cámaras y telefonía IP :: Alimentación PoE.
+P Seguridad :: Separar redes.
+P Naves y almacenes :: Varios armarios.
+F ¿Qué es PoE? :: Alimentación eléctrica por el propio cable de red.
+F ¿Qué es una VLAN? :: Una red separada dentro del mismo equipo, para aislar tráfico.
+F ¿Qué marca recomendáis? :: Según el proyecto y el presupuesto.
+F ¿Los gestionáis en remoto? :: Sí.
+
+< /infraestructura-it/redes-y-wifi/ /infraestructura-it/infraestructura-de-red/redes-inalambricas-y-wifi/ | Redes inalámbricas y wifi | Wifi profesional sin cortes
+@ /infraestructura-it/infraestructura-de-red/seguridad-en-red/ | Seguridad en red | Que nadie entre donde no debe
+T Seguridad en red para empresas | DonDigital
+M Seguridad en red: cortafuegos, segmentación, VPN, wifi seguro y vigilancia para que nadie acceda donde no debe.
+H Seguridad en red, <em>que nadie entre donde no debe.</em>
+L Protegemos la red de tu empresa con cortafuegos, redes separadas, accesos remotos seguros y vigilancia del tráfico.
+I Cortafuegos :: Filtrado de entrada y salida.
+I Segmentación :: Oficina, invitados, cámaras y servidores separados.
+I VPN :: Accesos remotos cifrados.
+I Wifi seguro :: WPA3 y red de invitados.
+I Puertos cerrados :: Solo lo imprescindible abierto a internet.
+I Vigilancia :: Tráfico sospechoso detectado.
+P Empresas con servidores :: Accesos controlados.
+P Teletrabajo :: VPN segura.
+P Comercio y hostelería :: Wifi de clientes aislado.
+P Empresas con ENS o RGPD :: Medidas exigidas.
+F ¿Qué es segmentar la red? :: Separarla en partes para que un problema en una no afecte al resto.
+F ¿Es segura la VPN? :: Sí, bien configurada y con doble factor.
+F ¿Revisáis nuestra red actual? :: Sí, con una auditoría de red.
+F ¿Lo vigiláis después? :: Sí, con alertas.
+
+## /infraestructura-it/microsoft-365-para-empresas/ | Microsoft 365 para empresas | Migración, seguridad, copias y proyectos con Microsoft 365, bien configurado desde el principio.
+< /infraestructura-it/microsoft-365-para-empresas/ /infraestructura-it/microsoft-365-para-empresas/migracion-e-implementacion-microsoft-365/ | Migración e implementación | Llegar a Microsoft 365 sin perder nada
+@ /infraestructura-it/microsoft-365-para-empresas/seguridad-microsoft-365/ | Seguridad Microsoft 365 | Cuentas y datos protegidos
+T Seguridad en Microsoft 365 para empresas | DonDigital
+M Seguridad en Microsoft 365: doble factor, acceso condicional, protección del correo, Defender y revisión de permisos para proteger cuentas y datos.
+H Seguridad en Microsoft 365, <em>bien configurada.</em>
+L Microsoft 365 trae mucha seguridad, pero hay que activarla. Configuramos doble factor, acceso condicional, protección del correo y permisos.
+I Doble factor :: En todas las cuentas.
+I Acceso condicional :: Desde dónde y con qué equipo se entra.
+I Defender para Office :: Protección del correo y los adjuntos.
+I Permisos y compartición :: Qué se comparte fuera.
+I Revisión de seguridad :: Puntuación y mejoras.
+I Alertas :: Inicios de sesión sospechosos.
+P Empresas recién migradas :: Configurar lo que falta.
+P Teletrabajo :: Accesos desde cualquier sitio.
+P Datos sensibles :: Compartición controlada.
+P Tras un correo comprometido :: Cerrar la puerta.
+F ¿Microsoft 365 no es seguro por defecto? :: Tiene buenas bases, pero muchas protecciones hay que activarlas y ajustarlas.
+F ¿Necesito una licencia superior? :: Depende de lo que quieras activar; te lo explicamos.
+F ¿Revisáis una configuración existente? :: Sí, con una revisión de seguridad.
+F ¿Afecta a los usuarios? :: Poco: el cambio más visible es el doble factor.
+
+@ /infraestructura-it/microsoft-365-para-empresas/backup-microsoft-365/ | Backup de Microsoft 365 | Copias propias del correo y OneDrive
+T Backup de Microsoft 365 para empresas | DonDigital
+M Backup de Microsoft 365: copias propias de Exchange, OneDrive, SharePoint y Teams para recuperar lo borrado o cifrado.
+H Backup de Microsoft 365, <em>porque Microsoft no lo hace por ti.</em>
+L Copiamos el correo, OneDrive, SharePoint y Teams fuera de Microsoft para recuperar lo que se borre, se pierda o se cifre.
+I Exchange :: Correos, calendarios y contactos.
+I OneDrive :: Archivos de cada usuario.
+I SharePoint y Teams :: Sitios y archivos compartidos.
+I Copias automáticas :: Varias veces al día.
+I Restauración :: Un correo, una carpeta o un buzón entero.
+I Retención :: El tiempo que necesites.
+P Cualquier empresa con Microsoft 365 :: Los datos son tuyos y tu responsabilidad.
+P Bajas de empleados :: Conservar buzones.
+P Ransomware :: Archivos de OneDrive cifrados.
+P Obligaciones legales :: Conservación de correos.
+F ¿Microsoft no hace copia? :: Mantiene el servicio y una papelera temporal, pero no sustituye a una copia propia.
+F ¿Cada cuánto se copia? :: Varias veces al día.
+F ¿Dónde se guardan las copias? :: En centros de datos en Europa, fuera de Microsoft.
+F ¿Puedo recuperar un correo de hace meses? :: Sí, según el periodo de retención contratado.
+
+@ /infraestructura-it/microsoft-365-para-empresas/proyectos-microsoft-365/ | Proyectos Microsoft 365 | Sacar partido a Teams, SharePoint y Copilot
+T Proyectos con Microsoft 365: Teams, SharePoint y Copilot | DonDigital
+M Proyectos con Microsoft 365: intranets en SharePoint, Teams organizado, automatizaciones con Power Automate y puesta en marcha de Copilot.
+H Proyectos con Microsoft 365, <em>sácale todo el partido.</em>
+L Organizamos Teams y SharePoint, automatizamos tareas con Power Automate y preparamos Copilot para que tu empresa trabaje mejor.
+I Intranet en SharePoint :: Documentos y noticias en un sitio.
+I Teams organizado :: Equipos y canales con sentido.
+I Power Automate :: Tareas repetitivas automatizadas.
+I Formularios y listas :: Procesos sin papel.
+I Copilot :: Preparado con los permisos correctos.
+I Formación :: Para que el equipo lo use de verdad.
+P Empresas con Microsoft 365 infrautilizado :: Pagar por algo que no se usa.
+P Procesos en papel o Excel :: Digitalizarlos.
+P Varias sedes :: Trabajo en común.
+P Empresas que quieren IA :: Copilot bien implantado.
+F ¿Qué es Power Automate? :: La herramienta de Microsoft para automatizar tareas entre aplicaciones.
+F ¿Copilot puede ver todos los datos? :: Ve lo que el usuario puede ver; por eso revisamos los permisos antes.
+F ¿Incluye formación? :: Sí.
+F ¿Lo puede pagar el Kit Digital? :: Depende de la convocatoria vigente.

@@ -1,0 +1,241 @@
+{
+ "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Ciberseguridad gestionada y detección, para empresas | DonDigital",
+  "d": "Vigilancia continua, detección y respuesta para que un ataque no se convierta en un desastre.",
+  "ogt": "Ciberseguridad gestionada y detección, para empresas | DonDigital",
+  "ogd": "Vigilancia continua, detección y respuesta para que un ataque no se convierta en un desastre.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/#service\", \"name\": \"Ciberseguridad gestionada y detección\", \"serviceType\": \"Ciberseguridad gestionada y detección\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/\", \"description\": \"Vigilancia continua, detección y respuesta para que un ataque no se convierta en un desastre.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Ciberseguridad gestionada y detección, <em>para empresas.</em>",
+  "lead": "Vigilancia continua, detección y respuesta para que un ataque no se convierta en un desastre.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#servicios"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Nuestros servicios de <em>ciberseguridad gestionada y detección.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Ciberseguridad gestionada 24x7 (MSSP)",
+       "d": "Actuamos como tu proveedor de seguridad gestionada: protegemos, vigilamos y respondemos de forma continua.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-24x7-mssp/"
+      },
+      {
+       "t": "Servicios gestionados de ciberseguridad",
+       "d": "Antivirus, correo, copias, parches y vigilancia contratados como un servicio, con una cuota y responsabilidades claras.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/servicios-gestionados-ciberseguridad-24x7/"
+      },
+      {
+       "t": "Proveedor de ciberseguridad gestionada",
+       "d": "Elegir proveedor de seguridad es decidir quién responde cuando algo pasa. Te contamos qué exigir y cómo trabajamos nosotros.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proveedor-ciberseguridad-gestionada-24x7/"
+      },
+      {
+       "t": "Ciberseguridad gestionada para pymes",
+       "d": "La vigilancia continua ya no es solo para grandes empresas. La adaptamos al tamaño y al presupuesto de una pyme.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-pymes-24x7/"
+      },
+      {
+       "t": "Detección y respuesta gestionada",
+       "d": "No basta con bloquear lo conocido. Vigilamos el comportamiento de los equipos para detectar ataques nuevos y contenerlos.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/deteccion-y-respuesta-gestionada-24x7/"
+      },
+      {
+       "t": "SOC como servicio",
+       "d": "Un centro de operaciones de seguridad vigila tu empresa por ti: recoge alertas, las analiza y responde.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soc-como-servicio-mdr/"
+      },
+      {
+       "t": "SIEM y SOAR gestionado",
+       "d": "Centralizamos los registros de seguridad de tus sistemas, los correlacionamos para detectar ataques y automatizamos las primeras respuestas.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/siem-soar-gestionado/"
+      },
+      {
+       "t": "Respuesta a incidentes",
+       "d": "Si sufres un ataque, actuamos: contenemos, investigamos qué ha pasado, recuperamos los sistemas y te ayudamos con las obligaciones legales.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/respuesta-a-incidentes/"
+      },
+      {
+       "t": "Soluciones open source",
+       "d": "Implantamos herramientas de seguridad de software libre cuando son la mejor opción, con la configuración y el mantenimiento de un profesional.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soluciones-ciberseguridad-open-source/"
+      },
+      {
+       "t": "Apoyo técnico para aseguradoras",
+       "d": "Te ayudamos a cumplir lo que pide la aseguradora, a rellenar sus cuestionarios y a responder técnicamente si hay un incidente.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/apoyo-tecnico-aseguradora/"
+      },
+      {
+       "t": "Protección y resolución de ransomware",
+       "d": "Combinamos protección de equipos, copias que no se pueden cifrar y un plan para volver a trabajar si ocurre lo peor.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proteccion-y-resolucion-de-ransomware/"
+      },
+      {
+       "t": "Prevención de fuga de datos (DLP)",
+       "d": "Controlamos por dónde puede salir la información sensible de tu empresa: correo, memorias USB, nube y equipos.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/prevencion-fuga-de-datos-dlp/"
+      },
+      {
+       "t": "SOC gestionado (SOCaaS)",
+       "d": "Un SOC por suscripción: pagas una cuota según lo que vigilamos y te olvidas de montar infraestructura y equipo.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soc-gestionado-socaas/"
+      },
+      {
+       "t": "Análisis de comportamiento (UEBA)",
+       "d": "Aprendemos cómo trabaja tu empresa para detectar lo que se sale de lo normal: accesos de madrugada, descargas masivas o inicios de sesión imposibles.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/analisis-de-comportamiento-ueba/"
+      },
+      {
+       "t": "Monitorización de la dark web",
+       "d": "Vigilamos filtraciones y foros de ciberdelincuentes para avisarte si aparecen contraseñas o datos de tu empresa.",
+       "href": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/monitorizacion-dark-web/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Otras áreas de <em>ciberseguridad.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Consultoría, gobierno y concienciación",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/"
+      },
+      {
+       "t": "Seguridad ofensiva",
+       "h": "/ciberseguridad-para-empresas/seguridad-ofensiva/"
+      },
+      {
+       "t": "Protección de infraestructura y datos",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/"
+      },
+      {
+       "t": "Ciberseguridad industrial",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-industrial/"
+      },
+      {
+       "t": "Cumplimiento normativo",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

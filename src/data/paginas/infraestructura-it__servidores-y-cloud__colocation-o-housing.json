@@ -1,0 +1,270 @@
+{
+ "u": "/infraestructura-it/servidores-y-cloud/colocation-o-housing/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Colocation o housing de servidores | DonDigital",
+  "d": "Colocation o housing: aloja tus propios servidores en un centro de datos con energía, refrigeración, conexión y seguridad profesionales.",
+  "ogt": "Colocation o housing de servidores | DonDigital",
+  "ogd": "Colocation o housing: aloja tus propios servidores en un centro de datos con energía, refrigeración, conexión y seguridad profesionales.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/colocation-o-housing/#service\", \"name\": \"Colocation o housing\", \"serviceType\": \"Colocation o housing\", \"url\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/colocation-o-housing/\", \"description\": \"Colocation o housing: aloja tus propios servidores en un centro de datos con energía, refrigeración, conexión y seguridad profesionales.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/colocation-o-housing/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué diferencia hay entre housing y hosting?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"En housing el servidor es tuyo; en hosting alquilas el del proveedor.\"}}, {\"@type\": \"Question\", \"name\": \"¿Quién lleva el servidor?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nos encargamos del traslado y la instalación.\"}}, {\"@type\": \"Question\", \"name\": \"¿Puedo seguir administrándolo yo?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, o lo administramos nosotros.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué pasa si hay que cambiar un disco?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"El servicio de manos remotas lo hace por ti.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Colocation o housing, <em>tu servidor, nuestro centro de datos.</em>",
+  "lead": "Tus servidores siguen siendo tuyos, pero viven en un centro de datos con energía, refrigeración y conexión profesionales.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Espacio en rack",
+       "d": "Unidades según tus equipos.",
+       "ia": false
+      },
+      {
+       "t": "Energía redundante",
+       "d": "Sin cortes de luz.",
+       "ia": false
+      },
+      {
+       "t": "Conexión",
+       "d": "Ancho de banda y direcciones IP.",
+       "ia": false
+      },
+      {
+       "t": "Seguridad física",
+       "d": "Acceso controlado.",
+       "ia": false
+      },
+      {
+       "t": "Manos remotas",
+       "d": "Reinicios y cambios de discos.",
+       "ia": false
+      },
+      {
+       "t": "Traslado e instalación",
+       "d": "Desde tu oficina al centro de datos.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con servidores propios",
+       "d": "Sacarlos de la oficina."
+      },
+      {
+       "t": "Proveedores de software",
+       "d": "Servicio a sus clientes."
+      },
+      {
+       "t": "Recuperación ante desastres",
+       "d": "Segunda ubicación."
+      },
+      {
+       "t": "Oficinas sin sala técnica",
+       "d": "Calor y ruido fuera."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre colocation o housing.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué diferencia hay entre housing y hosting?",
+       "a": [
+        "En housing el servidor es tuyo; en hosting alquilas el del proveedor."
+       ]
+      },
+      {
+       "q": "¿Quién lleva el servidor?",
+       "a": [
+        "Nos encargamos del traslado y la instalación."
+       ]
+      },
+      {
+       "q": "¿Puedo seguir administrándolo yo?",
+       "a": [
+        "Sí, o lo administramos nosotros."
+       ]
+      },
+      {
+       "q": "¿Qué pasa si hay que cambiar un disco?",
+       "a": [
+        "El servicio de manos remotas lo hace por ti."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Data Center",
+       "h": "/infraestructura-it/servidores-y-cloud/data-center/"
+      },
+      {
+       "t": "Cloud Computing",
+       "h": "/infraestructura-it/servidores-y-cloud/cloud-computing/"
+      },
+      {
+       "t": "Servidores para empresas",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-para-empresas/"
+      },
+      {
+       "t": "Servidores",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores/"
+      },
+      {
+       "t": "Almacenamiento de datos",
+       "h": "/infraestructura-it/servidores-y-cloud/almacenamiento-de-datos/"
+      },
+      {
+       "t": "Servidores virtuales VPS",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-virtuales-vps/"
+      },
+      {
+       "t": "Servidores en la nube",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-en-la-nube/"
+      },
+      {
+       "t": "Escritorios virtuales VDI",
+       "h": "/infraestructura-it/servidores-y-cloud/escritorios-vdi/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

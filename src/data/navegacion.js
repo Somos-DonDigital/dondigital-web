@@ -47,6 +47,7 @@ export const DESPLEGABLES = [
     t: 'Agencia', zonas: true,
     items: [
       { n: 'Agencia de marketing digital', d: 'Qué hacemos y cómo trabajamos', u: '/marketing-digital/' },
+      { n: 'Soluciones por sector', d: 'Despachos, sanidad, comercio, industria…', u: '/soluciones/por-sector/' },
       { n: 'Contacto', d: 'Formulario, teléfono y WhatsApp', u: '/contacto/' },
       { n: 'Soporte remoto', d: 'Área de clientes y asistencia', u: 'https://soporte.dondigital.es/' },
       { n: 'Kit Digital 2026', d: 'Qué cubre la ayuda y cómo solicitarla', u: '/kit-digital/' },

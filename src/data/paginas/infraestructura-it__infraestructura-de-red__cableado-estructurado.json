@@ -1,0 +1,254 @@
+{
+ "u": "/infraestructura-it/infraestructura-de-red/cableado-estructurado/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Cableado estructurado para oficinas y naves | DonDigital",
+  "d": "Cableado estructurado: tendido, rosetas, armario y certificación de puntos de red en oficinas, locales y naves.",
+  "ogt": "Cableado estructurado para oficinas y naves | DonDigital",
+  "ogd": "Cableado estructurado: tendido, rosetas, armario y certificación de puntos de red en oficinas, locales y naves.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/infraestructura-de-red/cableado-estructurado/#service\", \"name\": \"Cableado estructurado\", \"serviceType\": \"Cableado estructurado\", \"url\": \"https://dondigital.es/infraestructura-it/infraestructura-de-red/cableado-estructurado/\", \"description\": \"Cableado estructurado: tendido, rosetas, armario y certificación de puntos de red en oficinas, locales y naves.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/infraestructura-de-red/cableado-estructurado/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué categoría de cable usáis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Normalmente Cat 6 o superior.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hacéis obras?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Instalación con canaletas; para obra mayor nos coordinamos con vuestro instalador.\"}}, {\"@type\": \"Question\", \"name\": \"¿Ordenáis armarios existentes?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí.\"}}, {\"@type\": \"Question\", \"name\": \"¿Se puede hacer fuera de horario?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Cableado estructurado, <em>la base de una buena red.</em>",
+  "lead": "Tendemos el cableado de red de tu oficina, local o nave: puntos de red, armario, etiquetado y pruebas de cada toma.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Estudio del espacio",
+       "d": "Dónde va cada punto.",
+       "ia": false
+      },
+      {
+       "t": "Cable de categoría adecuada",
+       "d": "Para la velocidad que necesitas.",
+       "ia": false
+      },
+      {
+       "t": "Rosetas y canaletas",
+       "d": "Instalación limpia.",
+       "ia": false
+      },
+      {
+       "t": "Armario de red",
+       "d": "Paneles y organización.",
+       "ia": false
+      },
+      {
+       "t": "Etiquetado",
+       "d": "Cada toma identificada.",
+       "ia": false
+      },
+      {
+       "t": "Pruebas",
+       "d": "Comprobación de cada punto.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Oficinas nuevas o reformas",
+       "d": "Antes de pintar."
+      },
+      {
+       "t": "Locales comerciales",
+       "d": "TPV y cámaras."
+      },
+      {
+       "t": "Naves",
+       "d": "Largas distancias."
+      },
+      {
+       "t": "Redes desordenadas",
+       "d": "Poner orden en el armario."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre cableado estructurado.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué categoría de cable usáis?",
+       "a": [
+        "Normalmente Cat 6 o superior."
+       ]
+      },
+      {
+       "q": "¿Hacéis obras?",
+       "a": [
+        "Instalación con canaletas; para obra mayor nos coordinamos con vuestro instalador."
+       ]
+      },
+      {
+       "q": "¿Ordenáis armarios existentes?",
+       "a": [
+        "Sí."
+       ]
+      },
+      {
+       "q": "¿Se puede hacer fuera de horario?",
+       "a": [
+        "Sí."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Equipamiento de red",
+       "h": "/infraestructura-it/infraestructura-de-red/equipamiento-de-red/"
+      },
+      {
+       "t": "Switches de red",
+       "h": "/infraestructura-it/infraestructura-de-red/switches-de-red/"
+      },
+      {
+       "t": "Redes inalámbricas y wifi",
+       "h": "/infraestructura-it/infraestructura-de-red/redes-inalambricas-y-wifi/"
+      },
+      {
+       "t": "Seguridad en red",
+       "h": "/infraestructura-it/infraestructura-de-red/seguridad-en-red/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

@@ -1,0 +1,246 @@
+{
+ "u": "/ciberseguridad-para-empresas/seguridad-ofensiva/red-team/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Red Team: simulación de ataques reales | DonDigital",
+  "d": "Red Team para empresas: simulación de un ataque completo, técnico y humano, para medir la capacidad real de detección y respuesta.",
+  "ogt": "Red Team: simulación de ataques reales | DonDigital",
+  "ogd": "Red Team para empresas: simulación de un ataque completo, técnico y humano, para medir la capacidad real de detección y respuesta.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/seguridad-ofensiva/red-team/#service\", \"name\": \"Red Team\", \"serviceType\": \"Red Team\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/seguridad-ofensiva/red-team/\", \"description\": \"Red Team para empresas: simulación de un ataque completo, técnico y humano, para medir la capacidad real de detección y respuesta.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/seguridad-ofensiva/red-team/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿En qué se diferencia del pentesting?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"El pentest busca fallos concretos; el Red Team simula un ataque completo y mide la respuesta.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo sabe la plantilla?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Solo un grupo reducido, para que la prueba sea realista.\"}}, {\"@type\": \"Question\", \"name\": \"¿Es legal?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con autorización por escrito y reglas pactadas.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuánto dura?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Semanas, según los objetivos.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Red Team, <em>un ataque real, pero controlado.</em>",
+  "lead": "Simulamos un ataque completo como lo haría un grupo real, combinando técnica y engaño, para comprobar si tu empresa lo detectaría y cómo respondería.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Objetivos pactados",
+       "d": "Qué se intenta conseguir y con qué límites.",
+       "ia": false
+      },
+      {
+       "t": "Reconocimiento",
+       "d": "Información pública sobre la empresa y su gente.",
+       "ia": false
+      },
+      {
+       "t": "Ingeniería social",
+       "d": "Correos y llamadas de prueba.",
+       "ia": false
+      },
+      {
+       "t": "Ataque técnico",
+       "d": "Accesos, movimientos y escalada.",
+       "ia": false
+      },
+      {
+       "t": "Medición de la detección",
+       "d": "Qué se vio, cuándo y quién reaccionó.",
+       "ia": false
+      },
+      {
+       "t": "Informe y mejoras",
+       "d": "Lecciones y plan de acción.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con equipo de seguridad",
+       "d": "Poner a prueba la defensa."
+      },
+      {
+       "t": "Sectores críticos",
+       "d": "Industria, logística, salud."
+      },
+      {
+       "t": "Empresas que ya hacen pentesting",
+       "d": "El siguiente paso."
+      },
+      {
+       "t": "Dirección",
+       "d": "Saber cómo de preparada está la empresa."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre red Team.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿En qué se diferencia del pentesting?",
+       "a": [
+        "El pentest busca fallos concretos; el Red Team simula un ataque completo y mide la respuesta."
+       ]
+      },
+      {
+       "q": "¿Lo sabe la plantilla?",
+       "a": [
+        "Solo un grupo reducido, para que la prueba sea realista."
+       ]
+      },
+      {
+       "q": "¿Es legal?",
+       "a": [
+        "Sí, con autorización por escrito y reglas pactadas."
+       ]
+      },
+      {
+       "q": "¿Cuánto dura?",
+       "a": [
+        "Semanas, según los objetivos."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Pentesting",
+       "h": "/ciberseguridad-para-empresas/seguridad-ofensiva/pentesting/"
+      },
+      {
+       "t": "OSINT",
+       "h": "/ciberseguridad-para-empresas/seguridad-ofensiva/osint/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

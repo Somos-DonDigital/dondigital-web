@@ -1,0 +1,270 @@
+{
+ "u": "/soluciones/por-sector/defensa-y-aeronautica/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Informática y ciberseguridad para defensa y aeronáutica | DonDigital",
+  "d": "Informática y ciberseguridad para empresas del sector de defensa y aeronáutica: seguridad reforzada, ENS y protección de la información.",
+  "ogt": "Informática y ciberseguridad para defensa y aeronáutica | DonDigital",
+  "ogd": "Informática y ciberseguridad para empresas del sector de defensa y aeronáutica: seguridad reforzada, ENS y protección de la información.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/soluciones/por-sector/defensa-y-aeronautica/#service\", \"name\": \"Defensa y aeronáutica\", \"serviceType\": \"Defensa y aeronáutica\", \"url\": \"https://dondigital.es/soluciones/por-sector/defensa-y-aeronautica/\", \"description\": \"Informática y ciberseguridad para empresas del sector de defensa y aeronáutica: seguridad reforzada, ENS y protección de la información.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/soluciones/por-sector/defensa-y-aeronautica/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Ayudáis con el ENS?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con la adecuación y la documentación.\"}}, {\"@type\": \"Question\", \"name\": \"¿Protegéis documentación técnica?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con cifrado y gestión de derechos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Trabajáis con normas específicas del sector?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Lo valoramos según los requisitos de cada cliente.\"}}, {\"@type\": \"Question\", \"name\": \"¿Se puede auditar?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con registros y evidencias.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Informática para defensa y aeronáutica, <em>seguridad exigente.</em>",
+  "lead": "Empresas que trabajan con información sensible necesitan seguridad reforzada, cumplimiento y control de cada acceso.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Seguridad reforzada",
+       "d": "Accesos y equipos controlados.",
+       "ia": false
+      },
+      {
+       "t": "ENS",
+       "d": "Adecuación para trabajar con la Administración.",
+       "ia": false
+      },
+      {
+       "t": "Protección de la información",
+       "d": "Cifrado y control de documentos.",
+       "ia": false
+      },
+      {
+       "t": "Proveedores",
+       "d": "Control de terceros.",
+       "ia": false
+      },
+      {
+       "t": "Registros",
+       "d": "Trazabilidad de accesos.",
+       "ia": false
+      },
+      {
+       "t": "Formación",
+       "d": "Concienciación del personal.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Proveedores de defensa",
+       "d": "Requisitos de seguridad."
+      },
+      {
+       "t": "Talleres aeronáuticos",
+       "d": "Documentación técnica."
+      },
+      {
+       "t": "Ingenierías",
+       "d": "Proyectos confidenciales."
+      },
+      {
+       "t": "Subcontratas",
+       "d": "Cumplir lo que exige el cliente."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre defensa y aeronáutica.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Ayudáis con el ENS?",
+       "a": [
+        "Sí, con la adecuación y la documentación."
+       ]
+      },
+      {
+       "q": "¿Protegéis documentación técnica?",
+       "a": [
+        "Sí, con cifrado y gestión de derechos."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con normas específicas del sector?",
+       "a": [
+        "Lo valoramos según los requisitos de cada cliente."
+       ]
+      },
+      {
+       "q": "¿Se puede auditar?",
+       "a": [
+        "Sí, con registros y evidencias."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Soluciones",
+       "h": "/soluciones/"
+      },
+      {
+       "t": "Despachos de abogados",
+       "h": "/soluciones/por-sector/despachos-de-abogados/"
+      },
+      {
+       "t": "Notarías y registros",
+       "h": "/soluciones/por-sector/notarias-y-registros/"
+      },
+      {
+       "t": "Sanidad y clínicas",
+       "h": "/soluciones/por-sector/sanidad-y-clinicas/"
+      },
+      {
+       "t": "Comercio y ecommerce",
+       "h": "/soluciones/por-sector/comercio-y-ecommerce/"
+      },
+      {
+       "t": "Logística y transporte",
+       "h": "/soluciones/por-sector/logistica-y-transporte/"
+      },
+      {
+       "t": "Energía y utilities",
+       "h": "/soluciones/por-sector/energia-y-utilities/"
+      },
+      {
+       "t": "Industria y fabricación",
+       "h": "/soluciones/por-sector/industria-y-fabricacion/"
+      },
+      {
+       "t": "Banca y seguros",
+       "h": "/soluciones/por-sector/banca-y-seguros/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

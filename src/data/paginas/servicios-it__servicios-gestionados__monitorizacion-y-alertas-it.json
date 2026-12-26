@@ -1,0 +1,250 @@
+{
+ "u": "/servicios-it/servicios-gestionados/monitorizacion-y-alertas-it/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Monitorización de equipos y alertas IT | DonDigital",
+  "d": "Monitorización de servidores, equipos, copias y red: alertas cuando algo empieza a fallar para actuar antes de que pare el trabajo.",
+  "ogt": "Monitorización de equipos y alertas IT | DonDigital",
+  "ogd": "Monitorización de servidores, equipos, copias y red: alertas cuando algo empieza a fallar para actuar antes de que pare el trabajo.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/servicios-gestionados/monitorizacion-y-alertas-it/#service\", \"name\": \"Monitorización y alertas IT\", \"serviceType\": \"Monitorización y alertas IT\", \"url\": \"https://dondigital.es/servicios-it/servicios-gestionados/monitorizacion-y-alertas-it/\", \"description\": \"Monitorización de servidores, equipos, copias y red: alertas cuando algo empieza a fallar para actuar antes de que pare el trabajo.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/servicios-it/servicios-gestionados/monitorizacion-y-alertas-it/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Vigiláis también por la noche?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Las alertas llegan siempre; la respuesta depende de la cobertura del plan contratado.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hay que instalar algo?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Un agente ligero en cada equipo o servidor que queremos vigilar.\"}}, {\"@type\": \"Question\", \"name\": \"¿Recibo yo también los avisos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Si quieres, sí, o solo un resumen mensual.\"}}, {\"@type\": \"Question\", \"name\": \"¿Afecta al rendimiento?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. El agente consume muy pocos recursos.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Monitorización y alertas, <em>antes de que falle.</em>",
+  "lead": "Vigilamos el estado de servidores, equipos, copias y conexión. Cuando algo empieza a ir mal, nos llega el aviso y actuamos.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Estado de servidores",
+       "d": "Disco, memoria, procesador y servicios caídos.",
+       "ia": false
+      },
+      {
+       "t": "Copias de seguridad",
+       "d": "Aviso si una copia no termina bien.",
+       "ia": false
+      },
+      {
+       "t": "Discos y hardware",
+       "d": "Señales de que un disco va a fallar.",
+       "ia": false
+      },
+      {
+       "t": "Conexión y red",
+       "d": "Caídas de internet, del router o de la VPN.",
+       "ia": false
+      },
+      {
+       "t": "Antivirus",
+       "d": "Amenazas detectadas y equipos sin protección.",
+       "ia": false
+      },
+      {
+       "t": "Informes",
+       "d": "Lo que ha pasado en el mes y lo que se ha hecho.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con servidor",
+       "d": "Saber al momento si algo deja de funcionar."
+      },
+      {
+       "t": "Copias críticas",
+       "d": "No descubrir un año después que no se hacían."
+      },
+      {
+       "t": "Varias sedes",
+       "d": "Todas las conexiones vigiladas."
+      },
+      {
+       "t": "Comercio online",
+       "d": "Equipos y conexión que no pueden caerse."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre monitorización y alertas IT.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Vigiláis también por la noche?",
+       "a": [
+        "Las alertas llegan siempre; la respuesta depende de la cobertura del plan contratado."
+       ]
+      },
+      {
+       "q": "¿Hay que instalar algo?",
+       "a": [
+        "Un agente ligero en cada equipo o servidor que queremos vigilar."
+       ]
+      },
+      {
+       "q": "¿Recibo yo también los avisos?",
+       "a": [
+        "Si quieres, sí, o solo un resumen mensual."
+       ]
+      },
+      {
+       "q": "¿Afecta al rendimiento?",
+       "a": [
+        "No. El agente consume muy pocos recursos."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Gestión de sistemas",
+       "h": "/servicios-it/servicios-gestionados/gestion-de-sistemas/"
+      },
+      {
+       "t": "Servicios gestionados de infraestructura",
+       "h": "/servicios-it/servicios-gestionados/servicios-gestionados-de-infraestructura-it/"
+      },
+      {
+       "t": "Centro de Operaciones de Red (NOC)",
+       "h": "/servicios-it/servicios-gestionados/centro-de-operaciones-de-red-noc/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

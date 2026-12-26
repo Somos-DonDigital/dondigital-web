@@ -1,0 +1,238 @@
+{
+ "u": "/backup-y-continuidad/recuperacion-de-datos/servicio-recuperacion-datos/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Recuperación de datos para empresas | DonDigital",
+  "d": "Recuperación de datos de discos dañados, NAS, servidores, archivos borrados y ataques de ransomware, con valoración previa.",
+  "ogt": "Recuperación de datos para empresas | DonDigital",
+  "ogd": "Recuperación de datos de discos dañados, NAS, servidores, archivos borrados y ataques de ransomware, con valoración previa.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/backup-y-continuidad/recuperacion-de-datos/servicio-recuperacion-datos/#service\", \"name\": \"Servicio de recuperación de datos\", \"serviceType\": \"Servicio de recuperación de datos\", \"url\": \"https://dondigital.es/backup-y-continuidad/recuperacion-de-datos/servicio-recuperacion-datos/\", \"description\": \"Recuperación de datos de discos dañados, NAS, servidores, archivos borrados y ataques de ransomware, con valoración previa.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/backup-y-continuidad/recuperacion-de-datos/servicio-recuperacion-datos/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Siempre se pueden recuperar los datos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No siempre. Por eso hacemos una valoración antes de empezar.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué hago si el disco hace ruido?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Apágalo y no lo intentes encender más: cada intento puede empeorarlo.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuánto cuesta?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende de la avería; te damos el precio tras la valoración.\"}}, {\"@type\": \"Question\", \"name\": \"¿Los datos son confidenciales?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, se tratan con confidencialidad y se devuelven solo a la empresa.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Recuperación de datos, <em>cuando no hay copia.</em>",
+  "lead": "Discos que no arrancan, archivos borrados, NAS averiados o datos cifrados. Valoramos el caso y te decimos qué se puede recuperar.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Valoración previa",
+       "d": "Qué ha pasado y qué posibilidades hay.",
+       "ia": false
+      },
+      {
+       "t": "Discos y SSD",
+       "d": "Averías lógicas y físicas, con laboratorio colaborador.",
+       "ia": false
+      },
+      {
+       "t": "NAS y servidores",
+       "d": "RAID rotos y volúmenes dañados.",
+       "ia": false
+      },
+      {
+       "t": "Archivos borrados",
+       "d": "Carpetas eliminadas por error.",
+       "ia": false
+      },
+      {
+       "t": "Ransomware",
+       "d": "Análisis de lo que se puede salvar.",
+       "ia": false
+      },
+      {
+       "t": "Copias para el futuro",
+       "d": "Que no vuelva a hacer falta.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Discos averiados",
+       "d": "Ruidos, golpes o que no arrancan."
+      },
+      {
+       "t": "Borrados por error",
+       "d": "Carpetas que ya no están."
+      },
+      {
+       "t": "NAS que no responde",
+       "d": "Datos de toda la oficina."
+      },
+      {
+       "t": "Ataques",
+       "d": "Archivos cifrados."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos son críticos y cuánto tiempo podéis estar sin ellos."
+      },
+      {
+       "t": "Diseño de las copias",
+       "d": "Qué se copia, cada cuánto, dónde y cuánto tiempo se guarda."
+      },
+      {
+       "t": "Puesta en marcha",
+       "d": "Configuramos las copias y hacemos la primera restauración de prueba."
+      },
+      {
+       "t": "Vigilancia y pruebas",
+       "d": "Revisamos que las copias terminan bien y probamos a recuperar."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre servicio de recuperación de datos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Siempre se pueden recuperar los datos?",
+       "a": [
+        "No siempre. Por eso hacemos una valoración antes de empezar."
+       ]
+      },
+      {
+       "q": "¿Qué hago si el disco hace ruido?",
+       "a": [
+        "Apágalo y no lo intentes encender más: cada intento puede empeorarlo."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta?",
+       "a": [
+        "Depende de la avería; te damos el precio tras la valoración."
+       ]
+      },
+      {
+       "q": "¿Los datos son confidenciales?",
+       "a": [
+        "Sí, se tratan con confidencialidad y se devuelven solo a la empresa."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Backup y continuidad",
+       "h": "/backup-y-continuidad/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

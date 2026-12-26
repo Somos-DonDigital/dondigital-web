@@ -1,0 +1,270 @@
+{
+ "u": "/infraestructura-it/servidores-y-cloud/contenedores-y-kubernetes/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Contenedores y Kubernetes para empresas | DonDigital",
+  "d": "Contenedores y Kubernetes: despliegue y gestión de aplicaciones en contenedores con Docker y Kubernetes, escalables y fáciles de actualizar.",
+  "ogt": "Contenedores y Kubernetes para empresas | DonDigital",
+  "ogd": "Contenedores y Kubernetes: despliegue y gestión de aplicaciones en contenedores con Docker y Kubernetes, escalables y fáciles de actualizar.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/contenedores-y-kubernetes/#service\", \"name\": \"Contenedores y Kubernetes\", \"serviceType\": \"Contenedores y Kubernetes\", \"url\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/contenedores-y-kubernetes/\", \"description\": \"Contenedores y Kubernetes: despliegue y gestión de aplicaciones en contenedores con Docker y Kubernetes, escalables y fáciles de actualizar.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/contenedores-y-kubernetes/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es un contenedor?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Una forma de empaquetar una aplicación con todo lo que necesita para funcionar igual en cualquier sitio.\"}}, {\"@type\": \"Question\", \"name\": \"¿Necesito Kubernetes?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No siempre; para aplicaciones pequeñas puede bastar con Docker.\"}}, {\"@type\": \"Question\", \"name\": \"¿Dónde se ejecuta?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"En tus servidores o en la nube.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo mantenéis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, en modalidad gestionada.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Contenedores y Kubernetes, <em>aplicaciones que escalan.</em>",
+  "lead": "Desplegamos tus aplicaciones en contenedores con Docker y Kubernetes para que sean fáciles de actualizar, mover y escalar.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Contenerización",
+       "d": "Aplicaciones empaquetadas con Docker.",
+       "ia": false
+      },
+      {
+       "t": "Kubernetes",
+       "d": "Orquestación y escalado automático.",
+       "ia": false
+      },
+      {
+       "t": "Despliegue continuo",
+       "d": "Actualizaciones sin parar el servicio.",
+       "ia": false
+      },
+      {
+       "t": "Monitorización",
+       "d": "Estado de cada servicio.",
+       "ia": false
+      },
+      {
+       "t": "Seguridad",
+       "d": "Imágenes revisadas y accesos controlados.",
+       "ia": false
+      },
+      {
+       "t": "Copias",
+       "d": "Datos persistentes protegidos.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas de software",
+       "d": "Aplicaciones propias."
+      },
+      {
+       "t": "Plataformas web",
+       "d": "Tráfico variable."
+      },
+      {
+       "t": "Equipos de desarrollo",
+       "d": "Entornos iguales en pruebas y producción."
+      },
+      {
+       "t": "Migraciones",
+       "d": "Aplicaciones antiguas modernizadas."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre contenedores y Kubernetes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es un contenedor?",
+       "a": [
+        "Una forma de empaquetar una aplicación con todo lo que necesita para funcionar igual en cualquier sitio."
+       ]
+      },
+      {
+       "q": "¿Necesito Kubernetes?",
+       "a": [
+        "No siempre; para aplicaciones pequeñas puede bastar con Docker."
+       ]
+      },
+      {
+       "q": "¿Dónde se ejecuta?",
+       "a": [
+        "En tus servidores o en la nube."
+       ]
+      },
+      {
+       "q": "¿Lo mantenéis?",
+       "a": [
+        "Sí, en modalidad gestionada."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Data Center",
+       "h": "/infraestructura-it/servidores-y-cloud/data-center/"
+      },
+      {
+       "t": "Cloud Computing",
+       "h": "/infraestructura-it/servidores-y-cloud/cloud-computing/"
+      },
+      {
+       "t": "Servidores para empresas",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-para-empresas/"
+      },
+      {
+       "t": "Servidores",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores/"
+      },
+      {
+       "t": "Almacenamiento de datos",
+       "h": "/infraestructura-it/servidores-y-cloud/almacenamiento-de-datos/"
+      },
+      {
+       "t": "Servidores virtuales VPS",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-virtuales-vps/"
+      },
+      {
+       "t": "Servidores en la nube",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-en-la-nube/"
+      },
+      {
+       "t": "Escritorios virtuales VDI",
+       "h": "/infraestructura-it/servidores-y-cloud/escritorios-vdi/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

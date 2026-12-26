@@ -1,0 +1,266 @@
+{
+ "u": "/backup-y-continuidad/backup-empresarial/backup-en-la-nube/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Backup en la nube para empresas | DonDigital",
+  "d": "Backup en la nube para empresas: copias automáticas y cifradas de equipos, servidores y NAS en centros de datos en Europa.",
+  "ogt": "Backup en la nube para empresas | DonDigital",
+  "ogd": "Backup en la nube para empresas: copias automáticas y cifradas de equipos, servidores y NAS en centros de datos en Europa.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/backup-en-la-nube/#service\", \"name\": \"Backup en la nube\", \"serviceType\": \"Backup en la nube\", \"url\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/backup-en-la-nube/\", \"description\": \"Backup en la nube para empresas: copias automáticas y cifradas de equipos, servidores y NAS en centros de datos en Europa.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/backup-en-la-nube/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Necesito mucha conexión?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"La primera copia es la más grande; después solo se envían los cambios.\"}}, {\"@type\": \"Question\", \"name\": \"¿Es seguro?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, cifrado antes de salir de tu empresa.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuánto cuesta?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende del volumen de datos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuánto tarda en recuperarse todo?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende del volumen; para urgencias se puede restaurar lo crítico primero.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Backup en la nube, <em>tus datos fuera de la oficina.</em>",
+  "lead": "Copiamos automáticamente tus equipos, servidores y NAS a centros de datos en Europa, cifrados y listos para recuperar.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Copias automáticas",
+       "d": "Sin depender de que alguien se acuerde.",
+       "ia": false
+      },
+      {
+       "t": "Cifrado",
+       "d": "Solo tu empresa puede leerlas.",
+       "ia": false
+      },
+      {
+       "t": "Centros de datos en Europa",
+       "d": "Cumpliendo el RGPD.",
+       "ia": false
+      },
+      {
+       "t": "Versiones",
+       "d": "Recupera un archivo tal como estaba hace días.",
+       "ia": false
+      },
+      {
+       "t": "Vigilancia",
+       "d": "Aviso si una copia falla.",
+       "ia": false
+      },
+      {
+       "t": "Restauraciones de prueba",
+       "d": "Comprobamos que funcionan.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Oficinas sin copia externa",
+       "d": "El mayor riesgo."
+      },
+      {
+       "t": "Teletrabajo",
+       "d": "Portátiles fuera de la oficina."
+      },
+      {
+       "t": "Empresas con NAS",
+       "d": "Copia del NAS fuera."
+      },
+      {
+       "t": "Pymes",
+       "d": "Copia profesional sin hardware."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos son críticos y cuánto tiempo podéis estar sin ellos."
+      },
+      {
+       "t": "Diseño de las copias",
+       "d": "Qué se copia, cada cuánto, dónde y cuánto tiempo se guarda."
+      },
+      {
+       "t": "Puesta en marcha",
+       "d": "Configuramos las copias y hacemos la primera restauración de prueba."
+      },
+      {
+       "t": "Vigilancia y pruebas",
+       "d": "Revisamos que las copias terminan bien y probamos a recuperar."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre backup en la nube.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Necesito mucha conexión?",
+       "a": [
+        "La primera copia es la más grande; después solo se envían los cambios."
+       ]
+      },
+      {
+       "q": "¿Es seguro?",
+       "a": [
+        "Sí, cifrado antes de salir de tu empresa."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta?",
+       "a": [
+        "Depende del volumen de datos."
+       ]
+      },
+      {
+       "q": "¿Cuánto tarda en recuperarse todo?",
+       "a": [
+        "Depende del volumen; para urgencias se puede restaurar lo crítico primero."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Backup y continuidad",
+       "h": "/backup-y-continuidad/"
+      },
+      {
+       "t": "Copia de seguridad para empresas",
+       "h": "/backup-y-continuidad/backup-empresarial/copia-de-seguridad-para-empresas/"
+      },
+      {
+       "t": "Backup para empresas",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-para-empresas/"
+      },
+      {
+       "t": "Backup inmutable",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-inmutable/"
+      },
+      {
+       "t": "Backup como servicio (BaaS)",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-como-servicio-baas/"
+      },
+      {
+       "t": "Recuperación ante desastres",
+       "h": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres/"
+      },
+      {
+       "t": "DRaaS",
+       "h": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres-como-servicio-draas/"
+      },
+      {
+       "t": "Plan de continuidad de negocio",
+       "h": "/backup-y-continuidad/backup-empresarial/plan-de-continuidad-de-negocio/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

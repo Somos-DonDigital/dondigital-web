@@ -1,0 +1,262 @@
+{
+ "u": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/firewall-como-servicio/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Firewall como servicio (FWaaS) para empresas | DonDigital",
+  "d": "Firewall como servicio: cortafuegos de nueva generación instalado, configurado y gestionado por DonDigital con una cuota mensual.",
+  "ogt": "Firewall como servicio (FWaaS) para empresas | DonDigital",
+  "ogd": "Firewall como servicio: cortafuegos de nueva generación instalado, configurado y gestionado por DonDigital con una cuota mensual.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/firewall-como-servicio/#service\", \"name\": \"Firewall como servicio (FWaaS)\", \"serviceType\": \"Firewall como servicio (FWaaS)\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/firewall-como-servicio/\", \"description\": \"Firewall como servicio: cortafuegos de nueva generación instalado, configurado y gestionado por DonDigital con una cuota mensual.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/firewall-como-servicio/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es FWaaS?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Un cortafuegos contratado como servicio, con la gestión incluida.\"}}, {\"@type\": \"Question\", \"name\": \"¿El router de la operadora no basta?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Para una empresa, normalmente no: no filtra ni segmenta como un cortafuegos.\"}}, {\"@type\": \"Question\", \"name\": \"¿El equipo es nuestro?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende de la modalidad; se concreta en la propuesta.\"}}, {\"@type\": \"Question\", \"name\": \"¿Quién hace los cambios?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nosotros, a petición vuestra.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Firewall como servicio, <em>tu cortafuegos gestionado.</em>",
+  "lead": "Un cortafuegos profesional instalado, configurado y vigilado por nosotros, con una cuota mensual que incluye el equipo y la gestión.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Cortafuegos de nueva generación",
+       "d": "Control de tráfico y aplicaciones.",
+       "ia": false
+      },
+      {
+       "t": "Filtrado web",
+       "d": "Bloqueo de webs peligrosas.",
+       "ia": false
+      },
+      {
+       "t": "VPN",
+       "d": "Accesos remotos y entre sedes.",
+       "ia": false
+      },
+      {
+       "t": "Actualizaciones",
+       "d": "Firmas y firmware al día.",
+       "ia": false
+      },
+      {
+       "t": "Cambios gestionados",
+       "d": "Reglas nuevas cuando las necesites.",
+       "ia": false
+      },
+      {
+       "t": "Informes",
+       "d": "Amenazas bloqueadas.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Oficinas con servidores",
+       "d": "Puertas cerradas."
+      },
+      {
+       "t": "Varias sedes",
+       "d": "Conexiones seguras."
+      },
+      {
+       "t": "Teletrabajo",
+       "d": "VPN para el equipo."
+      },
+      {
+       "t": "Hostelería y comercio",
+       "d": "Wifi de clientes separado."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre firewall como servicio (FWaaS).</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es FWaaS?",
+       "a": [
+        "Un cortafuegos contratado como servicio, con la gestión incluida."
+       ]
+      },
+      {
+       "q": "¿El router de la operadora no basta?",
+       "a": [
+        "Para una empresa, normalmente no: no filtra ni segmenta como un cortafuegos."
+       ]
+      },
+      {
+       "q": "¿El equipo es nuestro?",
+       "a": [
+        "Depende de la modalidad; se concreta en la propuesta."
+       ]
+      },
+      {
+       "q": "¿Quién hace los cambios?",
+       "a": [
+        "Nosotros, a petición vuestra."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Protección de endpoint ThreatDown",
+       "h": "/threatdown/"
+      },
+      {
+       "t": "Seguridad del correo",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/seguridad-del-correo/"
+      },
+      {
+       "t": "SASE",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/sase/"
+      },
+      {
+       "t": "Gestión de derechos de información (IRM)",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/gestion-de-derechos-de-informacion-irm/"
+      },
+      {
+       "t": "Cifrado corporativo",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/cifrado-corporativo/"
+      },
+      {
+       "t": "Borrado seguro de datos",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/borrado-seguro-de-datos/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

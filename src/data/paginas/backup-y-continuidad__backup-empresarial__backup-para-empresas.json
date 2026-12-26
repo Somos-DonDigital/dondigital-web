@@ -1,0 +1,266 @@
+{
+ "u": "/backup-y-continuidad/backup-empresarial/backup-para-empresas/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Backup para empresas: estrategia de copias | DonDigital",
+  "d": "Backup para empresas: qué copiar, cada cuánto, dónde y durante cuánto tiempo, con una estrategia de copias pensada para tu negocio.",
+  "ogt": "Backup para empresas: estrategia de copias | DonDigital",
+  "ogd": "Backup para empresas: qué copiar, cada cuánto, dónde y durante cuánto tiempo, con una estrategia de copias pensada para tu negocio.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/backup-para-empresas/#service\", \"name\": \"Backup para empresas\", \"serviceType\": \"Backup para empresas\", \"url\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/backup-para-empresas/\", \"description\": \"Backup para empresas: qué copiar, cada cuánto, dónde y durante cuánto tiempo, con una estrategia de copias pensada para tu negocio.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/backup-para-empresas/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es la regla 3-2-1?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Tres copias, en dos soportes distintos, una de ellas fuera de la oficina.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué diferencia hay entre copia y sincronización?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"La sincronización replica también los borrados; la copia guarda versiones.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cada cuánto se revisa?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Al menos una vez al año.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué programa usáis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Según el entorno; trabajamos con soluciones profesionales como Acronis o Veeam.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Backup para empresas, <em>una estrategia, no solo un programa.</em>",
+  "lead": "Definimos qué hay que copiar, con qué frecuencia, dónde y cuánto tiempo, y lo dejamos funcionando y vigilado.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Inventario de datos",
+       "d": "Qué es crítico y dónde está.",
+       "ia": false
+      },
+      {
+       "t": "Frecuencia",
+       "d": "Según cuánto podéis permitiros perder.",
+       "ia": false
+      },
+      {
+       "t": "Retención",
+       "d": "Cuánto tiempo se guarda cada copia.",
+       "ia": false
+      },
+      {
+       "t": "Varios destinos",
+       "d": "Local, nube e inmutable.",
+       "ia": false
+      },
+      {
+       "t": "Documentación",
+       "d": "Cómo se recupera cada sistema.",
+       "ia": false
+      },
+      {
+       "t": "Revisión periódica",
+       "d": "La estrategia cambia con la empresa.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas sin estrategia",
+       "d": "Copias sueltas y sin control."
+      },
+      {
+       "t": "Empresas que crecen",
+       "d": "Más datos, más sistemas."
+      },
+      {
+       "t": "Sectores regulados",
+       "d": "Plazos de conservación."
+      },
+      {
+       "t": "Auditorías",
+       "d": "Demostrar que se hace bien."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos son críticos y cuánto tiempo podéis estar sin ellos."
+      },
+      {
+       "t": "Diseño de las copias",
+       "d": "Qué se copia, cada cuánto, dónde y cuánto tiempo se guarda."
+      },
+      {
+       "t": "Puesta en marcha",
+       "d": "Configuramos las copias y hacemos la primera restauración de prueba."
+      },
+      {
+       "t": "Vigilancia y pruebas",
+       "d": "Revisamos que las copias terminan bien y probamos a recuperar."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre backup para empresas.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es la regla 3-2-1?",
+       "a": [
+        "Tres copias, en dos soportes distintos, una de ellas fuera de la oficina."
+       ]
+      },
+      {
+       "q": "¿Qué diferencia hay entre copia y sincronización?",
+       "a": [
+        "La sincronización replica también los borrados; la copia guarda versiones."
+       ]
+      },
+      {
+       "q": "¿Cada cuánto se revisa?",
+       "a": [
+        "Al menos una vez al año."
+       ]
+      },
+      {
+       "q": "¿Qué programa usáis?",
+       "a": [
+        "Según el entorno; trabajamos con soluciones profesionales como Acronis o Veeam."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Backup y continuidad",
+       "h": "/backup-y-continuidad/"
+      },
+      {
+       "t": "Backup en la nube",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-en-la-nube/"
+      },
+      {
+       "t": "Copia de seguridad para empresas",
+       "h": "/backup-y-continuidad/backup-empresarial/copia-de-seguridad-para-empresas/"
+      },
+      {
+       "t": "Backup inmutable",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-inmutable/"
+      },
+      {
+       "t": "Backup como servicio (BaaS)",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-como-servicio-baas/"
+      },
+      {
+       "t": "Recuperación ante desastres",
+       "h": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres/"
+      },
+      {
+       "t": "DRaaS",
+       "h": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres-como-servicio-draas/"
+      },
+      {
+       "t": "Plan de continuidad de negocio",
+       "h": "/backup-y-continuidad/backup-empresarial/plan-de-continuidad-de-negocio/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

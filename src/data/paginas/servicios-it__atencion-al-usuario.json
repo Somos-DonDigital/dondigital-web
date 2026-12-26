@@ -1,0 +1,188 @@
+{
+ "u": "/servicios-it/atencion-al-usuario/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Atención al usuario, para empresas | DonDigital",
+  "d": "Un punto único para que tu equipo pida ayuda: Service Desk, CAU, técnicos en tu oficina y soporte en cada sede.",
+  "ogt": "Atención al usuario, para empresas | DonDigital",
+  "ogd": "Un punto único para que tu equipo pida ayuda: Service Desk, CAU, técnicos en tu oficina y soporte en cada sede.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/atencion-al-usuario/#service\", \"name\": \"Atención al usuario\", \"serviceType\": \"Atención al usuario\", \"url\": \"https://dondigital.es/servicios-it/atencion-al-usuario/\", \"description\": \"Un punto único para que tu equipo pida ayuda: Service Desk, CAU, técnicos en tu oficina y soporte en cada sede.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Atención al usuario, <em>para empresas.</em>",
+  "lead": "Un punto único para que tu equipo pida ayuda: Service Desk, CAU, técnicos en tu oficina y soporte en cada sede.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#servicios"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Nuestros servicios de <em>atención al usuario.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Service Desk",
+       "d": "Tu equipo abre la incidencia por teléfono, correo o en nuestro centro de soporte. Nosotros la clasificamos, la resolvemos y os informamos.",
+       "href": "/servicios-it/atencion-al-usuario/service-desk/"
+      },
+      {
+       "t": "Centro de Soporte TIC",
+       "d": "Organizamos el soporte de tu empresa por niveles: las dudas sencillas se resuelven al momento y lo complejo pasa al técnico especialista.",
+       "href": "/servicios-it/atencion-al-usuario/centro-de-soporte-tic/"
+      },
+      {
+       "t": "Centro de Atención al Usuario",
+       "d": "Tu equipo tiene un número y un portal donde pedir ayuda. Nosotros atendemos, resolvemos y dejamos constancia de cada caso.",
+       "href": "/servicios-it/atencion-al-usuario/centro-de-atencion-al-usuario-cau/"
+      },
+      {
+       "t": "Técnicos in house",
+       "d": "Un técnico de DonDigital trabaja en tus oficinas los días pactados, con el respaldo remoto del resto del equipo.",
+       "href": "/servicios-it/atencion-al-usuario/servicios-tecnicos-in-house/"
+      },
+      {
+       "t": "Soporte in situ",
+       "d": "Cuando el remoto no basta, enviamos un técnico a tu oficina, tienda o nave para instalar, reparar o poner en marcha.",
+       "href": "/servicios-it/atencion-al-usuario/soporte-in-situ/"
+      },
+      {
+       "t": "Soporte para franquicias",
+       "d": "TPV, red, impresoras y equipos de todos los locales con el mismo procedimiento, el mismo contacto y un inventario común.",
+       "href": "/servicios-it/atencion-al-usuario/soporte-informatico-para-franquicias/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Otras áreas de <em>servicios it.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Mantenimiento y soporte",
+       "h": "/servicios-it/mantenimiento-y-soporte/"
+      },
+      {
+       "t": "Servicios gestionados y operaciones",
+       "h": "/servicios-it/servicios-gestionados/"
+      },
+      {
+       "t": "Outsourcing IT",
+       "h": "/servicios-it/outsourcing-it/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

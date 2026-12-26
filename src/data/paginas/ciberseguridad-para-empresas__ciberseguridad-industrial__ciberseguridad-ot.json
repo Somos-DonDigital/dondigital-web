@@ -1,0 +1,242 @@
+{
+ "u": "/ciberseguridad-para-empresas/ciberseguridad-industrial/ciberseguridad-ot/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Ciberseguridad OT para la industria | DonDigital",
+  "d": "Ciberseguridad OT: protección de redes industriales, autómatas y sistemas de control, con segmentación y accesos seguros.",
+  "ogt": "Ciberseguridad OT para la industria | DonDigital",
+  "ogd": "Ciberseguridad OT: protección de redes industriales, autómatas y sistemas de control, con segmentación y accesos seguros.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-industrial/ciberseguridad-ot/#service\", \"name\": \"Ciberseguridad OT\", \"serviceType\": \"Ciberseguridad OT\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-industrial/ciberseguridad-ot/\", \"description\": \"Ciberseguridad OT: protección de redes industriales, autómatas y sistemas de control, con segmentación y accesos seguros.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-industrial/ciberseguridad-ot/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Se puede aplicar un antivirus en planta?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No siempre; por eso se trabaja con segmentación y vigilancia.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hay que parar máquinas?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Se planifica para evitarlo.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué normas aplican?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende del sector; las vemos en la evaluación.\"}}, {\"@type\": \"Question\", \"name\": \"¿Trabajáis con integradores?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, nos coordinamos con ellos.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Ciberseguridad OT, <em>que la planta no se pare.</em>",
+  "lead": "Protegemos redes industriales, autómatas y sistemas de control frente a ataques, sin poner en riesgo la producción.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Análisis de la red de planta",
+       "d": "Qué hay y cómo se comunica.",
+       "ia": false
+      },
+      {
+       "t": "Separación IT/OT",
+       "d": "Oficina y planta en redes distintas.",
+       "ia": false
+      },
+      {
+       "t": "Accesos remotos seguros",
+       "d": "Mantenimiento de fabricantes controlado.",
+       "ia": false
+      },
+      {
+       "t": "Copias de configuraciones",
+       "d": "Autómatas y sistemas.",
+       "ia": false
+      },
+      {
+       "t": "Plan de recuperación",
+       "d": "Volver a producir tras un incidente.",
+       "ia": false
+      },
+      {
+       "t": "Formación",
+       "d": "Para el personal de planta.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Fábricas",
+       "d": "Líneas de producción."
+      },
+      {
+       "t": "Alimentación",
+       "d": "Procesos continuos."
+      },
+      {
+       "t": "Agua y energía",
+       "d": "Instalaciones críticas."
+      },
+      {
+       "t": "Logística automatizada",
+       "d": "Almacenes con automatismos."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre ciberseguridad OT.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Se puede aplicar un antivirus en planta?",
+       "a": [
+        "No siempre; por eso se trabaja con segmentación y vigilancia."
+       ]
+      },
+      {
+       "q": "¿Hay que parar máquinas?",
+       "a": [
+        "Se planifica para evitarlo."
+       ]
+      },
+      {
+       "q": "¿Qué normas aplican?",
+       "a": [
+        "Depende del sector; las vemos en la evaluación."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con integradores?",
+       "a": [
+        "Sí, nos coordinamos con ellos."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Seguridad IoT y OT",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-industrial/seguridad-iot-y-ot/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

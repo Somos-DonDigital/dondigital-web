@@ -1,0 +1,258 @@
+{
+ "u": "/ciberseguridad-para-empresas/cumplimiento-normativo/iso-22301/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Consultoría e implantación de ISO 22301 | DonDigital",
+  "d": "Consultoría ISO 22301: implantación del sistema de gestión de continuidad de negocio y preparación para la certificación.",
+  "ogt": "Consultoría e implantación de ISO 22301 | DonDigital",
+  "ogd": "Consultoría ISO 22301: implantación del sistema de gestión de continuidad de negocio y preparación para la certificación.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/cumplimiento-normativo/iso-22301/#service\", \"name\": \"ISO 22301\", \"serviceType\": \"ISO 22301\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/cumplimiento-normativo/iso-22301/\", \"description\": \"Consultoría ISO 22301: implantación del sistema de gestión de continuidad de negocio y preparación para la certificación.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/cumplimiento-normativo/iso-22301/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es la ISO 22301?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"La norma internacional de gestión de la continuidad de negocio.\"}}, {\"@type\": \"Question\", \"name\": \"¿Se puede combinar con la ISO 27001?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, comparten estructura y muchas tareas.\"}}, {\"@type\": \"Question\", \"name\": \"¿Quién certifica?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Una entidad acreditada, independiente de nosotros.\"}}, {\"@type\": \"Question\", \"name\": \"¿Tiene que ver con las copias de seguridad?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, pero va mucho más allá: abarca personas, procesos y proveedores.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "ISO 22301, <em>continuidad de negocio certificable.</em>",
+  "lead": "Implantamos un sistema de gestión de continuidad de negocio según la ISO 22301 para que tu empresa siga funcionando ante cualquier incidente.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Análisis de impacto",
+       "d": "Procesos críticos y tiempos máximos de parada.",
+       "ia": false
+      },
+      {
+       "t": "Estrategias de continuidad",
+       "d": "Alternativas para cada proceso.",
+       "ia": false
+      },
+      {
+       "t": "Planes",
+       "d": "Continuidad y recuperación.",
+       "ia": false
+      },
+      {
+       "t": "Pruebas y simulacros",
+       "d": "Comprobar que funcionan.",
+       "ia": false
+      },
+      {
+       "t": "Documentación",
+       "d": "La que pide la norma.",
+       "ia": false
+      },
+      {
+       "t": "Auditoría interna",
+       "d": "Antes de certificar.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Proveedores críticos",
+       "d": "Empresas de las que dependen otras."
+      },
+      {
+       "t": "Logística y transporte",
+       "d": "Servicio continuo."
+      },
+      {
+       "t": "Salud",
+       "d": "Atención que no puede pararse."
+      },
+      {
+       "t": "Licitaciones",
+       "d": "Requisito de continuidad."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre iSO 22301.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es la ISO 22301?",
+       "a": [
+        "La norma internacional de gestión de la continuidad de negocio."
+       ]
+      },
+      {
+       "q": "¿Se puede combinar con la ISO 27001?",
+       "a": [
+        "Sí, comparten estructura y muchas tareas."
+       ]
+      },
+      {
+       "q": "¿Quién certifica?",
+       "a": [
+        "Una entidad acreditada, independiente de nosotros."
+       ]
+      },
+      {
+       "q": "¿Tiene que ver con las copias de seguridad?",
+       "a": [
+        "Sí, pero va mucho más allá: abarca personas, procesos y proveedores."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Consultoría RGPD",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/consultoria-rgpd/"
+      },
+      {
+       "t": "Delegado de Protección de Datos",
+       "h": "/delegado-proteccion-datos/"
+      },
+      {
+       "t": "ISO 27001",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/iso-27001/"
+      },
+      {
+       "t": "Esquema Nacional de Seguridad",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/esquema-nacional-de-seguridad/"
+      },
+      {
+       "t": "DORA",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/dora/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

@@ -53,18 +53,22 @@ const item = 'group block rounded-[14px] px-3 py-2.5 transition-colors hover:bg-
     <nav class="flex items-center gap-[clamp(14px,1.5vw,28px)] max-3xl:hidden" aria-label="Principal">
 
       {/* Áreas de servicio (como microsyscom.com): cada una abre un megamenú a todo el ancho con sus grupos */}
-      {MENU_AREAS.map((a, k) => (
+      {MENU_AREAS.filter((a) => a.area !== 'Soluciones').map((a, k) => (
         <div data-dd>
           <button class={boton} type="button" aria-expanded="false" aria-controls={`dd-area-${k}`}>{CORTO[a.area] ?? a.area} <Icono n="abajo" t={16} grosor={2} class="transition-transform duration-300 in-aria-expanded:rotate-180" /></button>
           <div id={`dd-area-${k}`} class="dd dd--mega" hidden>
             <div class="wrap">
               <div class="grid grid-cols-[minmax(0,3fr)_minmax(260px,1fr)] gap-[clamp(24px,3vw,56px)] py-8">
-                <div class:list={['grid gap-x-6 gap-y-5', a.grupos.length >= 4 ? 'grid-cols-4' : 'grid-cols-3']}>
+                <div class:list={['grid gap-x-6 gap-y-6', a.grupos.length >= 4 ? 'grid-cols-4' : 'grid-cols-3']}>
                   {a.grupos.map((g) => (
                     <div>
-                      <p class="mb-2 ml-3 inline-block border-b border-current pb-0.5 text-[13px] font-semibold text-tinta-2">{g.g}</p>
+                      {g.u && g.u !== a.u
+                        ? <a class="mb-2 ml-3 inline-block border-b border-current pb-0.5 text-[13px] font-semibold text-tinta-2 transition-colors hover:text-azul" href={url(g.u)}>{g.g}</a>
+                        : <p class="mb-2 ml-3 inline-block border-b border-current pb-0.5 text-[13px] font-semibold text-tinta-2">{g.g}</p>}
                       <ul>{g.s.map((x) => (
-                        <li><a class={item} href={url(x.u)}><span class="block text-[15px] font-semibold group-hover:text-azul">{x.n}</span><span class="block text-[13px] leading-[1.35] text-tinta-2">{x.d}</span></a></li>
+                        g.s.length > 6
+                          ? <li><a class="block rounded-[10px] px-3 py-1.5 text-[14px] font-medium transition-colors hover:bg-gris hover:text-azul" href={url(x.u)}>{x.n}</a></li>
+                          : <li><a class={item} href={url(x.u)}><span class="block text-[15px] font-semibold group-hover:text-azul">{x.n}</span><span class="block text-[13px] leading-[1.35] text-tinta-2">{x.d}</span></a></li>
                       ))}</ul>
                     </div>
                   ))}

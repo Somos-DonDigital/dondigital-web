@@ -1,0 +1,258 @@
+{
+ "u": "/ciberseguridad-para-empresas/cumplimiento-normativo/dora/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Consultoría e implantación de DORA | DonDigital",
+  "d": "Consultoría DORA para entidades financieras y sus proveedores TIC: gestión de riesgos, incidentes, pruebas y terceros.",
+  "ogt": "Consultoría e implantación de DORA | DonDigital",
+  "ogd": "Consultoría DORA para entidades financieras y sus proveedores TIC: gestión de riesgos, incidentes, pruebas y terceros.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/cumplimiento-normativo/dora/#service\", \"name\": \"DORA\", \"serviceType\": \"DORA\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/cumplimiento-normativo/dora/\", \"description\": \"Consultoría DORA para entidades financieras y sus proveedores TIC: gestión de riesgos, incidentes, pruebas y terceros.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/cumplimiento-normativo/dora/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es DORA?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"El reglamento europeo de resiliencia operativa digital del sector financiero.\"}}, {\"@type\": \"Question\", \"name\": \"¿Afecta a proveedores tecnológicos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, a los que prestan servicios TIC a entidades financieras.\"}}, {\"@type\": \"Question\", \"name\": \"¿Desde cuándo se aplica?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Desde enero de 2025.\"}}, {\"@type\": \"Question\", \"name\": \"¿Se relaciona con la ISO 27001?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, muchas medidas se solapan.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "DORA, <em>resiliencia digital en finanzas.</em>",
+  "lead": "El reglamento DORA exige a entidades financieras y a sus proveedores tecnológicos gestionar el riesgo digital. Te ayudamos a cumplirlo.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Análisis de aplicabilidad",
+       "d": "Si os afecta y en qué medida.",
+       "ia": false
+      },
+      {
+       "t": "Gestión del riesgo TIC",
+       "d": "Marco y controles.",
+       "ia": false
+      },
+      {
+       "t": "Incidentes",
+       "d": "Clasificación y notificación.",
+       "ia": false
+      },
+      {
+       "t": "Pruebas de resiliencia",
+       "d": "Planificación y ejecución.",
+       "ia": false
+      },
+      {
+       "t": "Proveedores TIC",
+       "d": "Contratos y control de terceros.",
+       "ia": false
+      },
+      {
+       "t": "Documentación",
+       "d": "Evidencias para el supervisor.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Entidades financieras",
+       "d": "Bancos, aseguradoras, gestoras."
+      },
+      {
+       "t": "Proveedores TIC del sector",
+       "d": "Empresas que les prestan servicios."
+      },
+      {
+       "t": "Fintech",
+       "d": "Nuevas entidades."
+      },
+      {
+       "t": "Corredurías",
+       "d": "Según su tamaño."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre dORA.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es DORA?",
+       "a": [
+        "El reglamento europeo de resiliencia operativa digital del sector financiero."
+       ]
+      },
+      {
+       "q": "¿Afecta a proveedores tecnológicos?",
+       "a": [
+        "Sí, a los que prestan servicios TIC a entidades financieras."
+       ]
+      },
+      {
+       "q": "¿Desde cuándo se aplica?",
+       "a": [
+        "Desde enero de 2025."
+       ]
+      },
+      {
+       "q": "¿Se relaciona con la ISO 27001?",
+       "a": [
+        "Sí, muchas medidas se solapan."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Consultoría RGPD",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/consultoria-rgpd/"
+      },
+      {
+       "t": "Delegado de Protección de Datos",
+       "h": "/delegado-proteccion-datos/"
+      },
+      {
+       "t": "ISO 27001",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/iso-27001/"
+      },
+      {
+       "t": "Esquema Nacional de Seguridad",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/esquema-nacional-de-seguridad/"
+      },
+      {
+       "t": "ISO 22301",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/iso-22301/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

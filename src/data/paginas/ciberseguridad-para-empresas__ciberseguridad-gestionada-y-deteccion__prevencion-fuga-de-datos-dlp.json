@@ -1,0 +1,270 @@
+{
+ "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/prevencion-fuga-de-datos-dlp/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Prevención y mitigación de fuga de datos (DLP) | DonDigital",
+  "d": "Prevención de fuga de datos (DLP): control de la información sensible en correo, USB, nube y equipos para evitar que salga de la empresa.",
+  "ogt": "Prevención y mitigación de fuga de datos (DLP) | DonDigital",
+  "ogd": "Prevención de fuga de datos (DLP): control de la información sensible en correo, USB, nube y equipos para evitar que salga de la empresa.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/prevencion-fuga-de-datos-dlp/#service\", \"name\": \"Prevención de fuga de datos (DLP)\", \"serviceType\": \"Prevención de fuga de datos (DLP)\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/prevencion-fuga-de-datos-dlp/\", \"description\": \"Prevención de fuga de datos (DLP): control de la información sensible en correo, USB, nube y equipos para evitar que salga de la empresa.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/prevencion-fuga-de-datos-dlp/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es DLP?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Un conjunto de medidas y herramientas para evitar que la información sensible salga de la empresa.\"}}, {\"@type\": \"Question\", \"name\": \"¿Espía a los empleados?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No: controla la información, no a las personas, y se informa a la plantilla.\"}}, {\"@type\": \"Question\", \"name\": \"¿Funciona con Microsoft 365?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, Microsoft 365 incluye herramientas de DLP según la licencia.\"}}, {\"@type\": \"Question\", \"name\": \"¿Ayuda con el RGPD?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, es una medida de protección de datos.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Prevención de fuga de datos, <em>que la información no salga.</em>",
+  "lead": "Controlamos por dónde puede salir la información sensible de tu empresa: correo, memorias USB, nube y equipos.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Clasificación",
+       "d": "Qué información es sensible.",
+       "ia": false
+      },
+      {
+       "t": "Correo",
+       "d": "Avisos y bloqueos al enviar datos fuera.",
+       "ia": false
+      },
+      {
+       "t": "USB y dispositivos",
+       "d": "Control de memorias externas.",
+       "ia": false
+      },
+      {
+       "t": "Nube",
+       "d": "Compartir archivos con control.",
+       "ia": false
+      },
+      {
+       "t": "Alertas",
+       "d": "Movimientos inusuales de información.",
+       "ia": false
+      },
+      {
+       "t": "Formación",
+       "d": "Qué se puede compartir y cómo.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Despachos y asesorías",
+       "d": "Expedientes de clientes."
+      },
+      {
+       "t": "Clínicas",
+       "d": "Historias clínicas."
+      },
+      {
+       "t": "Empresas con know-how",
+       "d": "Diseños, fórmulas, precios."
+      },
+      {
+       "t": "Bajas de empleados",
+       "d": "Evitar que se lleven información."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre prevención de fuga de datos (DLP).</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es DLP?",
+       "a": [
+        "Un conjunto de medidas y herramientas para evitar que la información sensible salga de la empresa."
+       ]
+      },
+      {
+       "q": "¿Espía a los empleados?",
+       "a": [
+        "No: controla la información, no a las personas, y se informa a la plantilla."
+       ]
+      },
+      {
+       "q": "¿Funciona con Microsoft 365?",
+       "a": [
+        "Sí, Microsoft 365 incluye herramientas de DLP según la licencia."
+       ]
+      },
+      {
+       "q": "¿Ayuda con el RGPD?",
+       "a": [
+        "Sí, es una medida de protección de datos."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Ciberseguridad gestionada 24x7 (MSSP)",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-24x7-mssp/"
+      },
+      {
+       "t": "Servicios gestionados de ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/servicios-gestionados-ciberseguridad-24x7/"
+      },
+      {
+       "t": "Proveedor de ciberseguridad gestionada",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proveedor-ciberseguridad-gestionada-24x7/"
+      },
+      {
+       "t": "Ciberseguridad gestionada para pymes",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-pymes-24x7/"
+      },
+      {
+       "t": "Detección y respuesta gestionada",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/deteccion-y-respuesta-gestionada-24x7/"
+      },
+      {
+       "t": "SOC como servicio",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soc-como-servicio-mdr/"
+      },
+      {
+       "t": "SIEM y SOAR gestionado",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/siem-soar-gestionado/"
+      },
+      {
+       "t": "Respuesta a incidentes",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/respuesta-a-incidentes/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

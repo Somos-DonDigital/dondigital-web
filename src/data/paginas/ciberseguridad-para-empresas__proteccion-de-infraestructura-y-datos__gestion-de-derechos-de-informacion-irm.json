@@ -1,0 +1,262 @@
+{
+ "u": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/gestion-de-derechos-de-informacion-irm/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Gestión de derechos de información (IRM) | DonDigital",
+  "d": "IRM para empresas: protege documentos sensibles con permisos que viajan con el archivo, aunque salga de la empresa.",
+  "ogt": "Gestión de derechos de información (IRM) | DonDigital",
+  "ogd": "IRM para empresas: protege documentos sensibles con permisos que viajan con el archivo, aunque salga de la empresa.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/gestion-de-derechos-de-informacion-irm/#service\", \"name\": \"Gestión de derechos de información (IRM)\", \"serviceType\": \"Gestión de derechos de información (IRM)\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/gestion-de-derechos-de-informacion-irm/\", \"description\": \"IRM para empresas: protege documentos sensibles con permisos que viajan con el archivo, aunque salga de la empresa.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/gestion-de-derechos-de-informacion-irm/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es IRM?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Una tecnología que protege documentos con permisos que viajan con ellos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Funciona fuera de la empresa?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, ese es su objetivo.\"}}, {\"@type\": \"Question\", \"name\": \"¿Necesita licencias?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Según la solución; Microsoft 365 incluye opciones según el plan.\"}}, {\"@type\": \"Question\", \"name\": \"¿Es complicado para el usuario?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Se configura para que proteger un documento sea un clic.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Gestión de derechos de información, <em>tus documentos bajo control.</em>",
+  "lead": "Protegemos los documentos sensibles con permisos que viajan con el archivo: quién puede abrirlo, editarlo o imprimirlo, aunque salga de la empresa.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Permisos en el archivo",
+       "d": "Leer, editar, imprimir o reenviar.",
+       "ia": false
+      },
+      {
+       "t": "Caducidad",
+       "d": "Documentos que dejan de abrirse.",
+       "ia": false
+      },
+      {
+       "t": "Revocación",
+       "d": "Retirar el acceso aunque ya se haya enviado.",
+       "ia": false
+      },
+      {
+       "t": "Registro de accesos",
+       "d": "Quién lo abrió y cuándo.",
+       "ia": false
+      },
+      {
+       "t": "Integración con Office",
+       "d": "Word, Excel, PDF y correo.",
+       "ia": false
+      },
+      {
+       "t": "Formación",
+       "d": "Cómo proteger un documento.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Despachos",
+       "d": "Documentación de clientes."
+      },
+      {
+       "t": "Recursos humanos",
+       "d": "Nóminas y contratos."
+      },
+      {
+       "t": "Industria",
+       "d": "Planos y fórmulas."
+      },
+      {
+       "t": "Dirección",
+       "d": "Documentos estratégicos."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre gestión de derechos de información (IRM).</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es IRM?",
+       "a": [
+        "Una tecnología que protege documentos con permisos que viajan con ellos."
+       ]
+      },
+      {
+       "q": "¿Funciona fuera de la empresa?",
+       "a": [
+        "Sí, ese es su objetivo."
+       ]
+      },
+      {
+       "q": "¿Necesita licencias?",
+       "a": [
+        "Según la solución; Microsoft 365 incluye opciones según el plan."
+       ]
+      },
+      {
+       "q": "¿Es complicado para el usuario?",
+       "a": [
+        "Se configura para que proteger un documento sea un clic."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Protección de endpoint ThreatDown",
+       "h": "/threatdown/"
+      },
+      {
+       "t": "Seguridad del correo",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/seguridad-del-correo/"
+      },
+      {
+       "t": "Firewall como servicio (FWaaS)",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/firewall-como-servicio/"
+      },
+      {
+       "t": "SASE",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/sase/"
+      },
+      {
+       "t": "Cifrado corporativo",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/cifrado-corporativo/"
+      },
+      {
+       "t": "Borrado seguro de datos",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/borrado-seguro-de-datos/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

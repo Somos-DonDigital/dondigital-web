@@ -1,0 +1,270 @@
+{
+ "u": "/soluciones/por-sector/energia-y-utilities/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Informática y ciberseguridad para energía y utilities | DonDigital",
+  "d": "Informática y ciberseguridad para empresas de energía y utilities: oficinas, instalaciones remotas, redes OT y continuidad.",
+  "ogt": "Informática y ciberseguridad para energía y utilities | DonDigital",
+  "ogd": "Informática y ciberseguridad para empresas de energía y utilities: oficinas, instalaciones remotas, redes OT y continuidad.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/soluciones/por-sector/energia-y-utilities/#service\", \"name\": \"Energía y utilities\", \"serviceType\": \"Energía y utilities\", \"url\": \"https://dondigital.es/soluciones/por-sector/energia-y-utilities/\", \"description\": \"Informática y ciberseguridad para empresas de energía y utilities: oficinas, instalaciones remotas, redes OT y continuidad.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/soluciones/por-sector/energia-y-utilities/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Trabajáis con redes industriales?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con servicios de ciberseguridad OT.\"}}, {\"@type\": \"Question\", \"name\": \"¿Conectáis instalaciones remotas?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con routers 4G/5G y VPN.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué normas aplican?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende de la actividad; lo vemos en la evaluación.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hay soporte presencial?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Según la ubicación.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Informática para energía y utilities, <em>sin margen para fallos.</em>",
+  "lead": "Oficinas, instalaciones remotas y redes de control protegidas, con continuidad y ciberseguridad adaptadas al sector.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Oficinas e instalaciones",
+       "d": "Conectadas de forma segura.",
+       "ia": false
+      },
+      {
+       "t": "Redes OT",
+       "d": "Separadas de la oficina.",
+       "ia": false
+      },
+      {
+       "t": "Accesos remotos",
+       "d": "Controlados y registrados.",
+       "ia": false
+      },
+      {
+       "t": "Continuidad",
+       "d": "Planes ante incidentes.",
+       "ia": false
+      },
+      {
+       "t": "Ciberseguridad",
+       "d": "Vigilancia y respuesta.",
+       "ia": false
+      },
+      {
+       "t": "Cumplimiento",
+       "d": "Normas del sector.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Instaladoras",
+       "d": "Oficina y obras."
+      },
+      {
+       "t": "Comercializadoras",
+       "d": "Datos de clientes."
+      },
+      {
+       "t": "Gestión de agua",
+       "d": "Instalaciones remotas."
+      },
+      {
+       "t": "Renovables",
+       "d": "Plantas conectadas."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre energía y utilities.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Trabajáis con redes industriales?",
+       "a": [
+        "Sí, con servicios de ciberseguridad OT."
+       ]
+      },
+      {
+       "q": "¿Conectáis instalaciones remotas?",
+       "a": [
+        "Sí, con routers 4G/5G y VPN."
+       ]
+      },
+      {
+       "q": "¿Qué normas aplican?",
+       "a": [
+        "Depende de la actividad; lo vemos en la evaluación."
+       ]
+      },
+      {
+       "q": "¿Hay soporte presencial?",
+       "a": [
+        "Según la ubicación."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Soluciones",
+       "h": "/soluciones/"
+      },
+      {
+       "t": "Despachos de abogados",
+       "h": "/soluciones/por-sector/despachos-de-abogados/"
+      },
+      {
+       "t": "Notarías y registros",
+       "h": "/soluciones/por-sector/notarias-y-registros/"
+      },
+      {
+       "t": "Sanidad y clínicas",
+       "h": "/soluciones/por-sector/sanidad-y-clinicas/"
+      },
+      {
+       "t": "Comercio y ecommerce",
+       "h": "/soluciones/por-sector/comercio-y-ecommerce/"
+      },
+      {
+       "t": "Logística y transporte",
+       "h": "/soluciones/por-sector/logistica-y-transporte/"
+      },
+      {
+       "t": "Defensa y aeronáutica",
+       "h": "/soluciones/por-sector/defensa-y-aeronautica/"
+      },
+      {
+       "t": "Industria y fabricación",
+       "h": "/soluciones/por-sector/industria-y-fabricacion/"
+      },
+      {
+       "t": "Banca y seguros",
+       "h": "/soluciones/por-sector/banca-y-seguros/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

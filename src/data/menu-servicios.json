@@ -5,6 +5,7 @@
   "grupos": [
    {
     "g": "Mantenimiento y soporte",
+    "u": "/servicios-it/mantenimiento-y-soporte/",
     "s": [
      {
       "n": "Mantenimiento informático",
@@ -12,59 +13,107 @@
       "u": "/servicios-informaticos/"
      },
      {
+      "n": "Soporte informático en Ceuta",
+      "d": "Técnicos en Ceuta y soporte remoto",
+      "u": "/servicios-informaticos/ceuta/"
+     },
+     {
       "n": "Soporte técnico",
       "d": "Remoto en el momento o presencial",
-      "u": "/servicios-it/soporte-tecnico-informatico/"
+      "u": "/servicios-it/mantenimiento-y-soporte/soporte-tecnico-informatico/"
+     },
+     {
+      "n": "Despliegues y mantenimiento",
+      "d": "Equipos y sistemas nuevos sin parar",
+      "u": "/servicios-it/mantenimiento-y-soporte/despliegues-y-mantenimiento/"
      },
      {
       "n": "Mantenimiento preventivo",
       "d": "Revisiones para que nada falle",
-      "u": "/servicios-it/mantenimiento-preventivo/"
+      "u": "/servicios-it/mantenimiento-y-soporte/mantenimiento-preventivo/"
      },
      {
-      "n": "Despliegues y puesta en marcha",
-      "d": "Equipos y sistemas nuevos sin parar",
-      "u": "/servicios-it/despliegues-y-puesta-en-marcha/"
+      "n": "Planes de mantenimiento",
+      "d": "Cuota mensual según tus equipos",
+      "u": "/servicios-it/mantenimiento-y-soporte/planes-de-mantenimiento/"
      }
     ]
    },
    {
     "g": "Atención al usuario",
+    "u": "/servicios-it/atencion-al-usuario/",
     "s": [
      {
-      "n": "Service Desk y CAU",
+      "n": "Service Desk",
       "d": "Un punto único para las incidencias",
-      "u": "/servicios-it/service-desk/"
+      "u": "/servicios-it/atencion-al-usuario/service-desk/"
+     },
+     {
+      "n": "Centro de Soporte TIC",
+      "d": "Soporte técnico organizado por niveles",
+      "u": "/servicios-it/atencion-al-usuario/centro-de-soporte-tic/"
+     },
+     {
+      "n": "Centro de Atención al Usuario",
+      "d": "El CAU de tu empresa, externo",
+      "u": "/servicios-it/atencion-al-usuario/centro-de-atencion-al-usuario-cau/"
+     },
+     {
+      "n": "Técnicos in house",
+      "d": "Un técnico en tus oficinas",
+      "u": "/servicios-it/atencion-al-usuario/servicios-tecnicos-in-house/"
+     },
+     {
+      "n": "Soporte in situ",
+      "d": "Técnicos donde estén tus equipos",
+      "u": "/servicios-it/atencion-al-usuario/soporte-in-situ/"
      },
      {
       "n": "Soporte para franquicias",
       "d": "El mismo soporte en cada tienda",
-      "u": "/servicios-it/soporte-informatico-para-franquicias/"
+      "u": "/servicios-it/atencion-al-usuario/soporte-informatico-para-franquicias/"
      }
     ]
    },
    {
-    "g": "Servicios gestionados",
+    "g": "Servicios gestionados y operaciones",
+    "u": "/servicios-it/servicios-gestionados/",
     "s": [
      {
       "n": "Gestión de sistemas",
       "d": "Servidores y servicios cuidados",
-      "u": "/servicios-it/gestion-de-sistemas/"
+      "u": "/servicios-it/servicios-gestionados/gestion-de-sistemas/"
      },
      {
-      "n": "Monitorización y alertas",
+      "n": "Monitorización y alertas IT",
       "d": "Avisos antes de que algo falle",
-      "u": "/servicios-it/monitorizacion-y-alertas/"
+      "u": "/servicios-it/servicios-gestionados/monitorizacion-y-alertas-it/"
+     },
+     {
+      "n": "Servicios gestionados de infraestructura",
+      "d": "Tu infraestructura en nuestras manos",
+      "u": "/servicios-it/servicios-gestionados/servicios-gestionados-de-infraestructura-it/"
+     },
+     {
+      "n": "Centro de Operaciones de Red (NOC)",
+      "d": "Tu red vigilada y operada",
+      "u": "/servicios-it/servicios-gestionados/centro-de-operaciones-de-red-noc/"
      }
     ]
    },
    {
     "g": "Outsourcing IT",
+    "u": "/servicios-it/outsourcing-it/",
     "s": [
      {
       "n": "Outsourcing IT",
       "d": "Tu departamento IT, externo",
-      "u": "/servicios-it/outsourcing-it/"
+      "u": "/servicios-it/outsourcing-it/outsourcing/"
+     },
+     {
+      "n": "Servicios IT para empresas",
+      "d": "Todo lo que tu empresa necesita en IT",
+      "u": "/servicios-it/outsourcing-it/servicios-it-para-empresas/"
      }
     ]
    }
@@ -75,67 +124,228 @@
   "u": "/ciberseguridad-para-empresas/",
   "grupos": [
    {
-    "g": "Consultoría y concienciación",
+    "g": "Consultoría, gobierno y concienciación",
+    "u": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/",
     "s": [
      {
       "n": "Auditoría de seguridad",
       "d": "Dónde estás expuesto y qué mejorar",
-      "u": "/ciberseguridad-para-empresas/auditoria-de-seguridad-informatica/"
+      "u": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/auditoria-de-seguridad-informatica/"
+     },
+     {
+      "n": "CISO como servicio",
+      "d": "Un responsable de seguridad externo",
+      "u": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciso-como-servicio/"
      },
      {
       "n": "Gestión de vulnerabilidades",
       "d": "Fallos detectados y corregidos",
-      "u": "/ciberseguridad-para-empresas/gestion-de-vulnerabilidades/"
+      "u": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/gestion-de-vulnerabilidades/"
      },
      {
       "n": "Formación y concienciación",
       "d": "Tu equipo, la primera defensa",
-      "u": "/ciberseguridad-para-empresas/formacion-y-concienciacion/"
+      "u": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/formacion-y-concienciacion/"
+     },
+     {
+      "n": "Ciberseguridad para pymes",
+      "d": "Lo esencial, bien hecho",
+      "u": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciberseguridad-para-pymes/"
+     }
+    ]
+   },
+   {
+    "g": "Seguridad ofensiva",
+    "u": "/ciberseguridad-para-empresas/seguridad-ofensiva/",
+    "s": [
+     {
+      "n": "Pentesting",
+      "d": "Pruebas de intrusión controladas",
+      "u": "/ciberseguridad-para-empresas/seguridad-ofensiva/pentesting/"
+     },
+     {
+      "n": "Red Team",
+      "d": "Un ataque real simulado",
+      "u": "/ciberseguridad-para-empresas/seguridad-ofensiva/red-team/"
+     },
+     {
+      "n": "OSINT",
+      "d": "Qué saben de tu empresa en internet",
+      "u": "/ciberseguridad-para-empresas/seguridad-ofensiva/osint/"
+     }
+    ]
+   },
+   {
+    "g": "Ciberseguridad gestionada y detección",
+    "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/",
+    "s": [
+     {
+      "n": "Ciberseguridad gestionada 24x7 (MSSP)",
+      "d": "Tu seguridad gestionada día y noche",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-24x7-mssp/"
+     },
+     {
+      "n": "Servicios gestionados de ciberseguridad",
+      "d": "Protección, vigilancia y respuesta continuas",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/servicios-gestionados-ciberseguridad-24x7/"
+     },
+     {
+      "n": "Proveedor de ciberseguridad gestionada",
+      "d": "Cómo elegir y qué exigir",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proveedor-ciberseguridad-gestionada-24x7/"
+     },
+     {
+      "n": "Ciberseguridad gestionada para pymes",
+      "d": "Vigilancia continua a medida de una pyme",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-pymes-24x7/"
+     },
+     {
+      "n": "Detección y respuesta gestionada",
+      "d": "Detectar el ataque y pararlo",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/deteccion-y-respuesta-gestionada-24x7/"
+     },
+     {
+      "n": "SOC como servicio",
+      "d": "Un centro de operaciones de seguridad externo",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soc-como-servicio-mdr/"
+     },
+     {
+      "n": "SIEM y SOAR gestionado",
+      "d": "Registros centralizados y respuesta automática",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/siem-soar-gestionado/"
+     },
+     {
+      "n": "Respuesta a incidentes",
+      "d": "Ayuda inmediata ante un ataque",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/respuesta-a-incidentes/"
+     },
+     {
+      "n": "Soluciones open source",
+      "d": "Seguridad con software libre",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soluciones-ciberseguridad-open-source/"
+     },
+     {
+      "n": "Apoyo técnico para aseguradoras",
+      "d": "Seguro de ciberriesgo con respaldo técnico",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/apoyo-tecnico-aseguradora/"
+     },
+     {
+      "n": "Protección y resolución de ransomware",
+      "d": "Prevenir, detectar y recuperar",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proteccion-y-resolucion-de-ransomware/"
+     },
+     {
+      "n": "Prevención de fuga de datos (DLP)",
+      "d": "Que la información no salga",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/prevencion-fuga-de-datos-dlp/"
+     },
+     {
+      "n": "SOC gestionado (SOCaaS)",
+      "d": "Vigilancia de seguridad por suscripción",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soc-gestionado-socaas/"
+     },
+     {
+      "n": "Análisis de comportamiento (UEBA)",
+      "d": "Detectar lo que no es normal",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/analisis-de-comportamiento-ueba/"
+     },
+     {
+      "n": "Monitorización de la dark web",
+      "d": "Avisos de filtraciones de tu empresa",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/monitorizacion-dark-web/"
      }
     ]
    },
    {
     "g": "Protección de infraestructura y datos",
+    "u": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/",
     "s": [
      {
-      "n": "Antivirus ThreatDown",
-      "d": "Protección de equipos, partner oficial",
+      "n": "Protección de endpoint ThreatDown",
+      "d": "Antivirus y EDR, partner oficial",
       "u": "/threatdown/"
      },
      {
       "n": "Seguridad del correo",
       "d": "Phishing y suplantaciones fuera",
-      "u": "/ciberseguridad-para-empresas/seguridad-del-correo/"
+      "u": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/seguridad-del-correo/"
      },
      {
-      "n": "Protección frente al ransomware",
-      "d": "Prevenir, detectar y recuperar",
-      "u": "/ciberseguridad-para-empresas/proteccion-ransomware/"
+      "n": "Firewall como servicio (FWaaS)",
+      "d": "Cortafuegos gestionado",
+      "u": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/firewall-como-servicio/"
+     },
+     {
+      "n": "SASE",
+      "d": "Seguridad y red desde la nube",
+      "u": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/sase/"
+     },
+     {
+      "n": "Gestión de derechos de información (IRM)",
+      "d": "Control de documentos aunque salgan",
+      "u": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/gestion-de-derechos-de-informacion-irm/"
+     },
+     {
+      "n": "Cifrado corporativo",
+      "d": "Datos ilegibles si se pierden",
+      "u": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/cifrado-corporativo/"
      },
      {
       "n": "Borrado seguro de datos",
       "d": "Equipos retirados sin riesgo",
-      "u": "/ciberseguridad-para-empresas/borrado-seguro-de-datos/"
+      "u": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/borrado-seguro-de-datos/"
+     }
+    ]
+   },
+   {
+    "g": "Ciberseguridad industrial",
+    "u": "/ciberseguridad-para-empresas/ciberseguridad-industrial/",
+    "s": [
+     {
+      "n": "Seguridad IoT y OT",
+      "d": "Dispositivos y máquinas conectados",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-industrial/seguridad-iot-y-ot/"
+     },
+     {
+      "n": "Ciberseguridad OT",
+      "d": "Redes de planta protegidas",
+      "u": "/ciberseguridad-para-empresas/ciberseguridad-industrial/ciberseguridad-ot/"
      }
     ]
    },
    {
     "g": "Cumplimiento normativo",
+    "u": "/ciberseguridad-para-empresas/cumplimiento-normativo/",
     "s": [
+     {
+      "n": "Consultoría RGPD",
+      "d": "Documentación y medidas al día",
+      "u": "/ciberseguridad-para-empresas/cumplimiento-normativo/consultoria-rgpd/"
+     },
      {
       "n": "Delegado de Protección de Datos",
       "d": "DPD certificado, desde 475 € al año",
       "u": "/delegado-proteccion-datos/"
      },
      {
-      "n": "Consultoría RGPD",
-      "d": "Documentación y medidas al día",
-      "u": "/ciberseguridad-para-empresas/consultoria-rgpd/"
+      "n": "ISO 27001",
+      "d": "Sistema de gestión de seguridad",
+      "u": "/ciberseguridad-para-empresas/cumplimiento-normativo/iso-27001/"
      },
      {
       "n": "Esquema Nacional de Seguridad",
       "d": "Adecuación al ENS",
-      "u": "/ciberseguridad-para-empresas/esquema-nacional-de-seguridad/"
+      "u": "/ciberseguridad-para-empresas/cumplimiento-normativo/esquema-nacional-de-seguridad/"
+     },
+     {
+      "n": "ISO 22301",
+      "d": "Continuidad de negocio certificable",
+      "u": "/ciberseguridad-para-empresas/cumplimiento-normativo/iso-22301/"
+     },
+     {
+      "n": "DORA",
+      "d": "Resiliencia digital en el sector financiero",
+      "u": "/ciberseguridad-para-empresas/cumplimiento-normativo/dora/"
      }
     ]
    }
@@ -147,71 +357,200 @@
   "grupos": [
    {
     "g": "Servidores y cloud",
+    "u": "/infraestructura-it/servidores-y-cloud/",
     "s": [
+     {
+      "n": "Data Center",
+      "d": "Tus sistemas en un centro de datos",
+      "u": "/infraestructura-it/servidores-y-cloud/data-center/"
+     },
+     {
+      "n": "Cloud Computing",
+      "d": "Recursos en la nube a demanda",
+      "u": "/infraestructura-it/servidores-y-cloud/cloud-computing/"
+     },
      {
       "n": "Servidores para empresas",
       "d": "Físicos o virtuales, bien dimensionados",
-      "u": "/infraestructura-it/servidores-para-empresas/"
+      "u": "/infraestructura-it/servidores-y-cloud/servidores-para-empresas/"
      },
      {
-      "n": "Cloud y migración a la nube",
-      "d": "Trabaja desde cualquier sitio",
-      "u": "/infraestructura-it/cloud-y-migracion/"
+      "n": "Servidores",
+      "d": "Físicos, con garantía y bien montados",
+      "u": "/infraestructura-it/servidores-y-cloud/servidores/"
      },
      {
-      "n": "NAS y almacenamiento",
-      "d": "Datos centralizados y protegidos",
-      "u": "/infraestructura-it/nas-y-almacenamiento/"
+      "n": "Almacenamiento de datos",
+      "d": "Espacio seguro para crecer",
+      "u": "/infraestructura-it/servidores-y-cloud/almacenamiento-de-datos/"
+     },
+     {
+      "n": "Servidores virtuales VPS",
+      "d": "Servidores en la nube a buen precio",
+      "u": "/infraestructura-it/servidores-y-cloud/servidores-virtuales-vps/"
+     },
+     {
+      "n": "Servidores en la nube",
+      "d": "Tu servidor de oficina, en la nube",
+      "u": "/infraestructura-it/servidores-y-cloud/servidores-en-la-nube/"
+     },
+     {
+      "n": "Escritorios virtuales VDI",
+      "d": "El puesto de trabajo en la nube",
+      "u": "/infraestructura-it/servidores-y-cloud/escritorios-vdi/"
+     },
+     {
+      "n": "Contenedores y Kubernetes",
+      "d": "Aplicaciones modernas desplegadas",
+      "u": "/infraestructura-it/servidores-y-cloud/contenedores-y-kubernetes/"
+     },
+     {
+      "n": "Migración cloud",
+      "d": "Llevar tu empresa a la nube",
+      "u": "/infraestructura-it/servidores-y-cloud/migracion-cloud/"
+     },
+     {
+      "n": "Colocation o housing",
+      "d": "Tu servidor en un centro de datos",
+      "u": "/infraestructura-it/servidores-y-cloud/colocation-o-housing/"
+     },
+     {
+      "n": "Servidores gestionados en la nube",
+      "d": "Nosotros lo administramos todo",
+      "u": "/infraestructura-it/servidores-y-cloud/servidores-gestionados-cloud/"
+     },
+     {
+      "n": "Virtualización con Proxmox",
+      "d": "Varios servidores en una máquina",
+      "u": "/infraestructura-it/servidores-y-cloud/virtualizacion-proxmox/"
      }
     ]
    },
    {
     "g": "Hardware y puesto de trabajo",
+    "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/",
     "s": [
      {
-      "n": "Hardware para empresas",
-      "d": "PC, Mac, portátiles y SAI",
-      "u": "/infraestructura-it/hardware-para-empresas/"
+      "n": "Suministro y gestión de hardware",
+      "d": "Compra, configuración y control del parque",
+      "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/suministro-y-gestion-integral-de-hardware/"
      },
      {
-      "n": "Renting tecnológico",
-      "d": "Equipos por una cuota mensual",
-      "u": "/infraestructura-it/renting-tecnologico/"
+      "n": "Portátiles y accesorios",
+      "d": "Para trabajar en cualquier sitio",
+      "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/portatiles-y-accesorios/"
      },
      {
-      "n": "Onboarding y offboarding IT",
-      "d": "Altas y bajas de empleados",
-      "u": "/infraestructura-it/onboarding-y-offboarding-it/"
-     }
-    ]
-   },
-   {
-    "g": "Redes y seguridad física",
-    "s": [
+      "n": "Estaciones de trabajo",
+      "d": "Potencia para diseño, vídeo e ingeniería",
+      "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/estaciones-de-trabajo/"
+     },
      {
-      "n": "Redes y wifi",
-      "d": "Cableado, switches y wifi profesional",
-      "u": "/infraestructura-it/redes-y-wifi/"
+      "n": "PC, Mac y tabletas",
+      "d": "Equipos para cada puesto",
+      "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/pc-mac-y-tabletas/"
+     },
+     {
+      "n": "NAS, cabinas y cintas",
+      "d": "Datos centralizados y protegidos",
+      "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/nas-cabinas-y-sistemas-de-cintas/"
      },
      {
       "n": "Videovigilancia",
       "d": "Cámaras IP para tu negocio",
-      "u": "/infraestructura-it/videovigilancia/"
+      "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/videovigilancia/"
+     },
+     {
+      "n": "SAI",
+      "d": "Que un apagón no tumbe nada",
+      "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/sistema-de-alimentacion-ininterrumpida/"
      },
      {
       "n": "Videoconferencia",
       "d": "Salas de reuniones que funcionan",
-      "u": "/infraestructura-it/videoconferencia/"
+      "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/videoconferencia/"
+     },
+     {
+      "n": "Software para empresas",
+      "d": "Licencias y programas en regla",
+      "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/software-para-empresas/"
+     },
+     {
+      "n": "Welcome packs IT",
+      "d": "El kit de bienvenida tecnológico",
+      "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/welcome-packs-it/"
+     },
+     {
+      "n": "Onboarding IT para empleados",
+      "d": "Altas sin olvidos",
+      "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/onboarding-it-para-empleados/"
+     },
+     {
+      "n": "Offboarding IT de empleados",
+      "d": "Bajas ordenadas y seguras",
+      "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/offboarding-it-de-empleados/"
+     },
+     {
+      "n": "Renting tecnológico",
+      "d": "Equipos por una cuota mensual",
+      "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/renting-tecnologico/"
      }
     ]
    },
    {
-    "g": "Microsoft 365",
+    "g": "Infraestructura de red",
+    "u": "/infraestructura-it/infraestructura-de-red/",
     "s": [
      {
-      "n": "Microsoft 365 para empresas",
-      "d": "Migración, seguridad y gestión",
-      "u": "/infraestructura-it/microsoft-365-para-empresas/"
+      "n": "Equipamiento de red",
+      "d": "Routers, cortafuegos y puntos de acceso",
+      "u": "/infraestructura-it/infraestructura-de-red/equipamiento-de-red/"
+     },
+     {
+      "n": "Cableado estructurado",
+      "d": "Puntos de red ordenados",
+      "u": "/infraestructura-it/infraestructura-de-red/cableado-estructurado/"
+     },
+     {
+      "n": "Switches de red",
+      "d": "El corazón de tu red",
+      "u": "/infraestructura-it/infraestructura-de-red/switches-de-red/"
+     },
+     {
+      "n": "Redes inalámbricas y wifi",
+      "d": "Wifi profesional sin cortes",
+      "u": "/infraestructura-it/infraestructura-de-red/redes-inalambricas-y-wifi/"
+     },
+     {
+      "n": "Seguridad en red",
+      "d": "Que nadie entre donde no debe",
+      "u": "/infraestructura-it/infraestructura-de-red/seguridad-en-red/"
+     }
+    ]
+   },
+   {
+    "g": "Microsoft 365 para empresas",
+    "u": "/infraestructura-it/microsoft-365-para-empresas/",
+    "s": [
+     {
+      "n": "Migración e implementación",
+      "d": "Llegar a Microsoft 365 sin perder nada",
+      "u": "/infraestructura-it/microsoft-365-para-empresas/migracion-e-implementacion-microsoft-365/"
+     },
+     {
+      "n": "Seguridad Microsoft 365",
+      "d": "Cuentas y datos protegidos",
+      "u": "/infraestructura-it/microsoft-365-para-empresas/seguridad-microsoft-365/"
+     },
+     {
+      "n": "Backup de Microsoft 365",
+      "d": "Copias propias del correo y OneDrive",
+      "u": "/infraestructura-it/microsoft-365-para-empresas/backup-microsoft-365/"
+     },
+     {
+      "n": "Proyectos Microsoft 365",
+      "d": "Sacar partido a Teams, SharePoint y Copilot",
+      "u": "/infraestructura-it/microsoft-365-para-empresas/proyectos-microsoft-365/"
      }
     ]
    }
@@ -223,31 +562,131 @@
   "grupos": [
    {
     "g": "Backup empresarial",
+    "u": "/backup-y-continuidad/backup-empresarial/",
     "s": [
      {
-      "n": "Copias de seguridad",
-      "d": "En la nube e inmutables",
-      "u": "/backup-y-continuidad/copias-de-seguridad-para-empresas/"
+      "n": "Backup en la nube",
+      "d": "Copias fuera de la oficina",
+      "u": "/backup-y-continuidad/backup-empresarial/backup-en-la-nube/"
+     },
+     {
+      "n": "Copia de seguridad para empresas",
+      "d": "La regla 3-2-1 bien aplicada",
+      "u": "/backup-y-continuidad/backup-empresarial/copia-de-seguridad-para-empresas/"
+     },
+     {
+      "n": "Backup para empresas",
+      "d": "Estrategia de copias completa",
+      "u": "/backup-y-continuidad/backup-empresarial/backup-para-empresas/"
+     },
+     {
+      "n": "Backup inmutable",
+      "d": "Copias que nadie puede borrar",
+      "u": "/backup-y-continuidad/backup-empresarial/backup-inmutable/"
+     },
+     {
+      "n": "Backup como servicio (BaaS)",
+      "d": "Copias gestionadas por cuota",
+      "u": "/backup-y-continuidad/backup-empresarial/backup-como-servicio-baas/"
      },
      {
       "n": "Recuperación ante desastres",
       "d": "Volver a trabajar en horas",
-      "u": "/backup-y-continuidad/recuperacion-ante-desastres/"
+      "u": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres/"
+     },
+     {
+      "n": "DRaaS",
+      "d": "Recuperación ante desastres como servicio",
+      "u": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres-como-servicio-draas/"
      },
      {
       "n": "Plan de continuidad de negocio",
       "d": "Qué hacer si algo para la empresa",
-      "u": "/backup-y-continuidad/plan-de-continuidad-de-negocio/"
+      "u": "/backup-y-continuidad/backup-empresarial/plan-de-continuidad-de-negocio/"
      }
     ]
    },
    {
     "g": "Recuperación de datos",
+    "u": "/backup-y-continuidad/recuperacion-de-datos/",
     "s": [
      {
-      "n": "Recuperación de datos",
+      "n": "Servicio de recuperación de datos",
       "d": "Discos, NAS y archivos borrados",
-      "u": "/backup-y-continuidad/recuperacion-de-datos/"
+      "u": "/backup-y-continuidad/recuperacion-de-datos/servicio-recuperacion-datos/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "area": "Soluciones",
+  "u": "/soluciones/",
+  "grupos": [
+   {
+    "g": "Soluciones por sector",
+    "u": "/soluciones/por-sector/",
+    "s": [
+     {
+      "n": "Despachos de abogados",
+      "d": "Confidencialidad y expedientes protegidos",
+      "u": "/soluciones/por-sector/despachos-de-abogados/"
+     },
+     {
+      "n": "Notarías y registros",
+      "d": "Sistemas críticos y documentación protegida",
+      "u": "/soluciones/por-sector/notarias-y-registros/"
+     },
+     {
+      "n": "Sanidad y clínicas",
+      "d": "Datos de salud protegidos",
+      "u": "/soluciones/por-sector/sanidad-y-clinicas/"
+     },
+     {
+      "n": "Comercio y ecommerce",
+      "d": "Tienda física y online sin cortes",
+      "u": "/soluciones/por-sector/comercio-y-ecommerce/"
+     },
+     {
+      "n": "Logística y transporte",
+      "d": "Operaciones que no pueden parar",
+      "u": "/soluciones/por-sector/logistica-y-transporte/"
+     },
+     {
+      "n": "Energía y utilities",
+      "d": "Infraestructuras que deben funcionar siempre",
+      "u": "/soluciones/por-sector/energia-y-utilities/"
+     },
+     {
+      "n": "Defensa y aeronáutica",
+      "d": "Seguridad y cumplimiento exigentes",
+      "u": "/soluciones/por-sector/defensa-y-aeronautica/"
+     },
+     {
+      "n": "Industria y fabricación",
+      "d": "Oficina y planta conectadas y protegidas",
+      "u": "/soluciones/por-sector/industria-y-fabricacion/"
+     },
+     {
+      "n": "Banca y seguros",
+      "d": "Resiliencia digital y DORA",
+      "u": "/soluciones/por-sector/banca-y-seguros/"
+     },
+     {
+      "n": "Administraciones públicas",
+      "d": "ENS y servicios al ciudadano",
+      "u": "/soluciones/por-sector/administraciones-publicas/"
+     }
+    ]
+   },
+   {
+    "g": "Partners",
+    "u": "/soluciones/partners/",
+    "s": [
+     {
+      "n": "ThreatDown",
+      "d": "Partner oficial: antivirus y EDR",
+      "u": "/threatdown/"
      }
     ]
    }
@@ -259,6 +698,7 @@
   "grupos": [
    {
     "g": "Diseño y web",
+    "u": null,
     "s": [
      {
       "n": "Diseño web",
@@ -294,6 +734,7 @@
    },
    {
     "g": "Marketing digital",
+    "u": null,
     "s": [
      {
       "n": "Posicionamiento SEO",
@@ -314,6 +755,7 @@
    },
    {
     "g": "Marca y vídeo",
+    "u": null,
     "s": [
      {
       "n": "Branding y logotipo",
@@ -329,6 +771,7 @@
    },
    {
     "g": "IA y digitalización",
+    "u": null,
     "s": [
      {
       "n": "Inteligencia artificial",

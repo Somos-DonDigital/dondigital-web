@@ -1,0 +1,242 @@
+{
+ "u": "/ciberseguridad-para-empresas/ciberseguridad-industrial/seguridad-iot-y-ot/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Seguridad IoT y OT para empresas | DonDigital",
+  "d": "Seguridad IoT y OT: inventario y protección de dispositivos conectados, cámaras, sensores y máquinas en la red de la empresa.",
+  "ogt": "Seguridad IoT y OT para empresas | DonDigital",
+  "ogd": "Seguridad IoT y OT: inventario y protección de dispositivos conectados, cámaras, sensores y máquinas en la red de la empresa.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-industrial/seguridad-iot-y-ot/#service\", \"name\": \"Seguridad IoT y OT\", \"serviceType\": \"Seguridad IoT y OT\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-industrial/seguridad-iot-y-ot/\", \"description\": \"Seguridad IoT y OT: inventario y protección de dispositivos conectados, cámaras, sensores y máquinas en la red de la empresa.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-industrial/seguridad-iot-y-ot/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es OT?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"La tecnología que controla procesos físicos: máquinas, sensores y autómatas.\"}}, {\"@type\": \"Question\", \"name\": \"¿Por qué son un riesgo las cámaras?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Muchas vienen con contraseñas débiles y fallos sin corregir.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hay que parar la producción?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No; se planifica para no afectarla.\"}}, {\"@type\": \"Question\", \"name\": \"¿Trabajáis con el fabricante de la máquina?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, coordinamos los accesos remotos.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Seguridad IoT y OT, <em>cada dispositivo conectado cuenta.</em>",
+  "lead": "Cámaras, sensores, impresoras y máquinas conectadas también son una puerta de entrada. Los identificamos y los protegemos.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Inventario de dispositivos",
+       "d": "Qué hay conectado en la red.",
+       "ia": false
+      },
+      {
+       "t": "Segmentación",
+       "d": "Dispositivos separados de los equipos de oficina.",
+       "ia": false
+      },
+      {
+       "t": "Contraseñas por defecto",
+       "d": "Cambiadas.",
+       "ia": false
+      },
+      {
+       "t": "Actualizaciones",
+       "d": "Firmware al día cuando es posible.",
+       "ia": false
+      },
+      {
+       "t": "Accesos remotos",
+       "d": "Fabricantes conectados con control.",
+       "ia": false
+      },
+      {
+       "t": "Vigilancia",
+       "d": "Comportamientos anómalos.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Industria",
+       "d": "Máquinas conectadas."
+      },
+      {
+       "t": "Edificios",
+       "d": "Climatización, accesos y cámaras."
+      },
+      {
+       "t": "Comercio",
+       "d": "Cámaras y sensores."
+      },
+      {
+       "t": "Logística",
+       "d": "Terminales y lectores."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre seguridad IoT y OT.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es OT?",
+       "a": [
+        "La tecnología que controla procesos físicos: máquinas, sensores y autómatas."
+       ]
+      },
+      {
+       "q": "¿Por qué son un riesgo las cámaras?",
+       "a": [
+        "Muchas vienen con contraseñas débiles y fallos sin corregir."
+       ]
+      },
+      {
+       "q": "¿Hay que parar la producción?",
+       "a": [
+        "No; se planifica para no afectarla."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con el fabricante de la máquina?",
+       "a": [
+        "Sí, coordinamos los accesos remotos."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Ciberseguridad OT",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-industrial/ciberseguridad-ot/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

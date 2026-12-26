@@ -1,0 +1,270 @@
+{
+ "u": "/soluciones/por-sector/despachos-de-abogados/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Informática y ciberseguridad para despachos de abogados | DonDigital",
+  "d": "Informática para despachos de abogados: expedientes protegidos, correo seguro, LexNET, copias y protección de datos de clientes.",
+  "ogt": "Informática y ciberseguridad para despachos de abogados | DonDigital",
+  "ogd": "Informática para despachos de abogados: expedientes protegidos, correo seguro, LexNET, copias y protección de datos de clientes.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/soluciones/por-sector/despachos-de-abogados/#service\", \"name\": \"Despachos de abogados\", \"serviceType\": \"Despachos de abogados\", \"url\": \"https://dondigital.es/soluciones/por-sector/despachos-de-abogados/\", \"description\": \"Informática para despachos de abogados: expedientes protegidos, correo seguro, LexNET, copias y protección de datos de clientes.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/soluciones/por-sector/despachos-de-abogados/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Dais soporte con LexNET?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con certificados y configuración de equipos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Ciframos los portátiles?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, es muy recomendable en un despacho.\"}}, {\"@type\": \"Question\", \"name\": \"¿Ayudáis con el RGPD?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, y tenemos servicio de DPD certificado.\"}}, {\"@type\": \"Question\", \"name\": \"¿Trabajáis con despachos de Ceuta?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, y de otras zonas de España en remoto.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Informática para despachos de abogados, <em>confidencialidad ante todo.</em>",
+  "lead": "Expedientes, correo, LexNET y datos de clientes protegidos, con soporte rápido para que el despacho no se pare.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Expedientes centralizados",
+       "d": "Carpetas por cliente con permisos.",
+       "ia": false
+      },
+      {
+       "t": "LexNET y certificados",
+       "d": "Funcionando cuando hacen falta.",
+       "ia": false
+      },
+      {
+       "t": "Correo seguro",
+       "d": "Contra suplantaciones y fraudes.",
+       "ia": false
+      },
+      {
+       "t": "Copias inmutables",
+       "d": "Años de trabajo protegidos.",
+       "ia": false
+      },
+      {
+       "t": "Cifrado",
+       "d": "Portátiles y documentos.",
+       "ia": false
+      },
+      {
+       "t": "Protección de datos",
+       "d": "RGPD y deber de secreto.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Despachos individuales",
+       "d": "Todo cubierto sin informático."
+      },
+      {
+       "t": "Despachos con varios abogados",
+       "d": "Permisos por asunto."
+      },
+      {
+       "t": "Despachos con sedes",
+       "d": "Archivos compartidos."
+      },
+      {
+       "t": "Asesorías jurídicas",
+       "d": "Datos de clientes."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre despachos de abogados.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Dais soporte con LexNET?",
+       "a": [
+        "Sí, con certificados y configuración de equipos."
+       ]
+      },
+      {
+       "q": "¿Ciframos los portátiles?",
+       "a": [
+        "Sí, es muy recomendable en un despacho."
+       ]
+      },
+      {
+       "q": "¿Ayudáis con el RGPD?",
+       "a": [
+        "Sí, y tenemos servicio de DPD certificado."
+       ]
+      },
+      {
+       "q": "¿Trabajáis con despachos de Ceuta?",
+       "a": [
+        "Sí, y de otras zonas de España en remoto."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Soluciones",
+       "h": "/soluciones/"
+      },
+      {
+       "t": "Notarías y registros",
+       "h": "/soluciones/por-sector/notarias-y-registros/"
+      },
+      {
+       "t": "Sanidad y clínicas",
+       "h": "/soluciones/por-sector/sanidad-y-clinicas/"
+      },
+      {
+       "t": "Comercio y ecommerce",
+       "h": "/soluciones/por-sector/comercio-y-ecommerce/"
+      },
+      {
+       "t": "Logística y transporte",
+       "h": "/soluciones/por-sector/logistica-y-transporte/"
+      },
+      {
+       "t": "Energía y utilities",
+       "h": "/soluciones/por-sector/energia-y-utilities/"
+      },
+      {
+       "t": "Defensa y aeronáutica",
+       "h": "/soluciones/por-sector/defensa-y-aeronautica/"
+      },
+      {
+       "t": "Industria y fabricación",
+       "h": "/soluciones/por-sector/industria-y-fabricacion/"
+      },
+      {
+       "t": "Banca y seguros",
+       "h": "/soluciones/por-sector/banca-y-seguros/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

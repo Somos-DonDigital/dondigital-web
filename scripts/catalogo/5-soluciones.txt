@@ -1,0 +1,209 @@
+# sol | /soluciones/ | Soluciones
+TA Soluciones IT por sector para empresas | DonDigital
+MA Soluciones IT por sector: informática, ciberseguridad y protección de datos adaptadas a despachos, notarías, sanidad, comercio, logística, industria y más.
+HA Soluciones IT por sector, <em>pensadas para tu actividad.</em>
+LA Cada sector tiene sus programas, sus datos y sus obligaciones. Adaptamos la informática, la seguridad y la protección de datos a lo que hace tu empresa.
+
+## /soluciones/por-sector/ | Soluciones por sector | Informática, ciberseguridad y protección de datos adaptadas a las necesidades de cada sector. | Soluciones IT <em>por sector.</em>
+@ /soluciones/por-sector/despachos-de-abogados/ | Despachos de abogados | Confidencialidad y expedientes protegidos
+T Informática y ciberseguridad para despachos de abogados | DonDigital
+M Informática para despachos de abogados: expedientes protegidos, correo seguro, LexNET, copias y protección de datos de clientes.
+H Informática para despachos de abogados, <em>confidencialidad ante todo.</em>
+L Expedientes, correo, LexNET y datos de clientes protegidos, con soporte rápido para que el despacho no se pare.
+I Expedientes centralizados :: Carpetas por cliente con permisos.
+I LexNET y certificados :: Funcionando cuando hacen falta.
+I Correo seguro :: Contra suplantaciones y fraudes.
+I Copias inmutables :: Años de trabajo protegidos.
+I Cifrado :: Portátiles y documentos.
+I Protección de datos :: RGPD y deber de secreto.
+P Despachos individuales :: Todo cubierto sin informático.
+P Despachos con varios abogados :: Permisos por asunto.
+P Despachos con sedes :: Archivos compartidos.
+P Asesorías jurídicas :: Datos de clientes.
+F ¿Dais soporte con LexNET? :: Sí, con certificados y configuración de equipos.
+F ¿Ciframos los portátiles? :: Sí, es muy recomendable en un despacho.
+F ¿Ayudáis con el RGPD? :: Sí, y tenemos servicio de DPD certificado.
+F ¿Trabajáis con despachos de Ceuta? :: Sí, y de otras zonas de España en remoto.
+
+@ /soluciones/por-sector/notarias-y-registros/ | Notarías y registros | Sistemas críticos y documentación protegida
+T Informática para notarías y registros | DonDigital
+M Informática para notarías y registros: sistemas siempre disponibles, firma electrónica, copias, seguridad y protección de datos.
+H Informática para notarías y registros, <em>sin interrupciones.</em>
+L Sistemas siempre disponibles, firma electrónica, documentación protegida y copias que se pueden recuperar.
+I Puestos y servidores :: Siempre operativos.
+I Firma electrónica :: Certificados y lectores funcionando.
+I Documentación protegida :: Permisos y cifrado.
+I Copias y continuidad :: Recuperación rápida.
+I Seguridad del correo :: Contra fraudes.
+I Soporte prioritario :: Incidencias atendidas primero.
+P Notarías :: Firma y protocolo.
+P Registros :: Sistemas críticos.
+P Gestorías :: Trámites electrónicos.
+P Oficinas públicas :: Atención al ciudadano.
+F ¿Trabajáis con sus programas específicos? :: Damos soporte al entorno y nos coordinamos con el proveedor del programa.
+F ¿Qué pasa si se cae el sistema? :: Actuamos con prioridad según lo pactado.
+F ¿Hacéis copias externas? :: Sí, cifradas e inmutables.
+F ¿Ayudáis con la protección de datos? :: Sí.
+
+@ /soluciones/por-sector/sanidad-y-clinicas/ | Sanidad y clínicas | Datos de salud protegidos
+T Informática para clínicas y centros sanitarios | DonDigital
+M Informática para clínicas y centros sanitarios: programas de gestión, historias clínicas protegidas, copias, ciberseguridad y RGPD.
+H Informática para clínicas, <em>datos de salud protegidos.</em>
+L Programas de citas e historias clínicas funcionando, datos de pacientes protegidos y protección de datos al día.
+I Programas de gestión clínica :: Citas, historias y facturación.
+I Recepción y consultas :: Equipos siempre listos.
+I Datos de salud protegidos :: Cifrado y accesos controlados.
+I Copias inmutables :: Historias recuperables.
+I Firma de consentimientos :: Con tableta.
+I Protección de datos :: Datos de categoría especial.
+P Clínicas de fisioterapia :: Agenda y bonos.
+P Clínicas dentales :: Radiología y gestión.
+P Centros médicos :: Varios profesionales.
+P Ópticas y farmacias :: Programas del sector.
+F ¿Los datos de salud tienen más protección? :: Sí, son datos de categoría especial y exigen medidas reforzadas.
+F ¿Necesitamos DPD? :: Muchos centros sanitarios sí; te lo confirmamos.
+F ¿Dais soporte a nuestro programa? :: Al entorno, y nos coordinamos con el fabricante del programa.
+F ¿Trabajáis con clínicas fuera de Ceuta? :: Sí.
+
+@ /soluciones/por-sector/comercio-y-ecommerce/ | Comercio y ecommerce | Tienda física y online sin cortes
+T Informática para comercios y tiendas online | DonDigital
+M Informática para comercios y ecommerce: TPV, red, cámaras, tienda online, pagos seguros y copias para vender sin interrupciones.
+H Informática para comercios, <em>vender sin cortes.</em>
+L TPV, red, cámaras y tienda online funcionando y protegidos, para que ni la tienda física ni la online se paren.
+I TPV y caja :: Equipos, impresoras y datáfonos.
+I Red y wifi :: Con red de clientes separada.
+I Videovigilancia :: Cámaras con acceso desde el móvil.
+I Tienda online :: Diseño, mantenimiento y seguridad.
+I Pagos seguros :: Pasarelas bien configuradas.
+I Copias :: Pedidos y clientes protegidos.
+P Tiendas físicas :: Caja que no falla.
+P Tiendas online :: WooCommerce y pagos.
+P Cadenas :: Varias tiendas iguales.
+P Hostelería :: Comanderas y TPV.
+F ¿Hacéis también la tienda online? :: Sí, diseño, SEO y mantenimiento.
+F ¿Ponéis cámaras? :: Sí, con los avisos de protección de datos.
+F ¿Qué pasa si falla el TPV un sábado? :: La cobertura se pacta en la propuesta.
+F ¿Trabajáis con franquicias? :: Sí.
+
+@ /soluciones/por-sector/logistica-y-transporte/ | Logística y transporte | Operaciones que no pueden parar
+T Informática para logística y transporte | DonDigital
+M Informática para logística y transporte: red en naves, terminales, programas de gestión, continuidad y ciberseguridad.
+H Informática para logística, <em>que los envíos no se paren.</em>
+L Red en naves y almacenes, terminales, programas de gestión y un plan para seguir operando si algo falla.
+I Red en naves :: Wifi para terminales y lectores.
+I Puestos y terminales :: Oficina y almacén.
+I Programas de gestión :: Servidores y nube.
+I Continuidad :: Seguir enviando ante un fallo.
+I Ciberseguridad :: El sector es objetivo frecuente.
+I Soporte in situ :: Cuando hace falta en la nave.
+P Empresas de transporte :: Oficinas y flotas.
+P Almacenes :: Inventario y expediciones.
+P Transitarios :: Documentación y aduanas.
+P Distribución :: Pedidos y rutas.
+F ¿Instaláis wifi en naves grandes? :: Sí, con puntos de acceso profesionales.
+F ¿Qué pasa si cae el sistema de gestión? :: Planificamos la continuidad para seguir operando.
+F ¿Trabajáis con terminales de mano? :: Sí, en la red y la configuración.
+F ¿Ofrecéis soporte presencial? :: Según la zona.
+
+@ /soluciones/por-sector/energia-y-utilities/ | Energía y utilities | Infraestructuras que deben funcionar siempre
+T Informática y ciberseguridad para energía y utilities | DonDigital
+M Informática y ciberseguridad para empresas de energía y utilities: oficinas, instalaciones remotas, redes OT y continuidad.
+H Informática para energía y utilities, <em>sin margen para fallos.</em>
+L Oficinas, instalaciones remotas y redes de control protegidas, con continuidad y ciberseguridad adaptadas al sector.
+I Oficinas e instalaciones :: Conectadas de forma segura.
+I Redes OT :: Separadas de la oficina.
+I Accesos remotos :: Controlados y registrados.
+I Continuidad :: Planes ante incidentes.
+I Ciberseguridad :: Vigilancia y respuesta.
+I Cumplimiento :: Normas del sector.
+P Instaladoras :: Oficina y obras.
+P Comercializadoras :: Datos de clientes.
+P Gestión de agua :: Instalaciones remotas.
+P Renovables :: Plantas conectadas.
+F ¿Trabajáis con redes industriales? :: Sí, con servicios de ciberseguridad OT.
+F ¿Conectáis instalaciones remotas? :: Sí, con routers 4G/5G y VPN.
+F ¿Qué normas aplican? :: Depende de la actividad; lo vemos en la evaluación.
+F ¿Hay soporte presencial? :: Según la ubicación.
+
+@ /soluciones/por-sector/defensa-y-aeronautica/ | Defensa y aeronáutica | Seguridad y cumplimiento exigentes
+T Informática y ciberseguridad para defensa y aeronáutica | DonDigital
+M Informática y ciberseguridad para empresas del sector de defensa y aeronáutica: seguridad reforzada, ENS y protección de la información.
+H Informática para defensa y aeronáutica, <em>seguridad exigente.</em>
+L Empresas que trabajan con información sensible necesitan seguridad reforzada, cumplimiento y control de cada acceso.
+I Seguridad reforzada :: Accesos y equipos controlados.
+I ENS :: Adecuación para trabajar con la Administración.
+I Protección de la información :: Cifrado y control de documentos.
+I Proveedores :: Control de terceros.
+I Registros :: Trazabilidad de accesos.
+I Formación :: Concienciación del personal.
+P Proveedores de defensa :: Requisitos de seguridad.
+P Talleres aeronáuticos :: Documentación técnica.
+P Ingenierías :: Proyectos confidenciales.
+P Subcontratas :: Cumplir lo que exige el cliente.
+F ¿Ayudáis con el ENS? :: Sí, con la adecuación y la documentación.
+F ¿Protegéis documentación técnica? :: Sí, con cifrado y gestión de derechos.
+F ¿Trabajáis con normas específicas del sector? :: Lo valoramos según los requisitos de cada cliente.
+F ¿Se puede auditar? :: Sí, con registros y evidencias.
+
+@ /soluciones/por-sector/industria-y-fabricacion/ | Industria y fabricación | Oficina y planta conectadas y protegidas
+T Informática para industria y fabricación | DonDigital
+M Informática para industria: equipos de oficina y planta, servidores, redes, ciberseguridad OT y continuidad de la producción.
+H Informática para la industria, <em>que la producción no se pare.</em>
+L Oficina y planta conectadas y protegidas: servidores, red, equipos de producción y ciberseguridad OT.
+I Servidores y ERP :: Gestión de la producción.
+I Red de planta :: Separada de la oficina.
+I Equipos industriales :: Puestos en entornos exigentes.
+I Ciberseguridad OT :: Máquinas protegidas.
+I Continuidad :: Plan ante paradas.
+I Soporte in situ :: Cuando la planta lo necesita.
+P Fábricas :: Líneas conectadas.
+P Talleres :: Máquinas y oficina.
+P Alimentación :: Trazabilidad y procesos.
+P Construcción :: Obras y oficinas.
+F ¿Trabajáis con redes de planta? :: Sí, separándolas de la oficina.
+F ¿Qué pasa si hay que parar máquinas? :: Planificamos para no afectar a la producción.
+F ¿Dais soporte al ERP? :: Al entorno, y nos coordinamos con el proveedor.
+F ¿Hay soporte presencial? :: Según la ubicación.
+
+@ /soluciones/por-sector/banca-y-seguros/ | Banca y seguros | Resiliencia digital y DORA
+T Informática y ciberseguridad para banca y seguros | DonDigital
+M Informática y ciberseguridad para banca, seguros y corredurías: DORA, protección de datos financieros, continuidad y vigilancia.
+H Informática para banca y seguros, <em>resiliencia digital.</em>
+L Entidades y corredurías necesitan proteger datos financieros, cumplir DORA y demostrar que pueden seguir operando ante un incidente.
+I DORA :: Adecuación al reglamento.
+I Protección de datos financieros :: Cifrado y accesos.
+I Continuidad :: Planes y pruebas.
+I Vigilancia :: Detección y respuesta.
+I Proveedores :: Control de terceros TIC.
+I Formación :: Fraude y phishing.
+P Corredurías de seguros :: Datos de clientes.
+P Agencias financieras :: Operaciones seguras.
+P Fintech :: Cumplimiento desde el principio.
+P Gestorías financieras :: Información sensible.
+F ¿Nos afecta DORA? :: Depende del tipo de entidad; lo analizamos contigo.
+F ¿Ayudáis con auditorías del supervisor? :: Sí, con documentación y evidencias.
+F ¿Ofrecéis vigilancia continua? :: Sí, con servicios gestionados de ciberseguridad.
+F ¿Trabajáis con corredurías pequeñas? :: Sí.
+
+@ /soluciones/por-sector/administraciones-publicas/ | Administraciones públicas | ENS y servicios al ciudadano
+T Informática para administraciones públicas | DonDigital
+M Informática y ciberseguridad para administraciones públicas y entidades: ENS, soporte, protección de datos y continuidad del servicio.
+H Informática para administraciones públicas, <em>servicio continuo y seguro.</em>
+L Ayuntamientos, organismos y entidades públicas necesitan cumplir el ENS, proteger datos de ciudadanos y no interrumpir el servicio.
+I ENS :: Adecuación y mantenimiento.
+I Soporte a usuarios :: Personal atendido.
+I Protección de datos :: Datos de ciudadanos.
+I Copias y continuidad :: Servicio sin cortes.
+I Ciberseguridad :: Vigilancia y respuesta.
+I Webs accesibles :: Diseño web y mantenimiento.
+P Ayuntamientos :: Oficinas y servicios.
+P Organismos públicos :: Sistemas críticos.
+P Fundaciones y asociaciones :: Que gestionan servicios públicos.
+P Empresas públicas :: Requisitos de la Administración.
+F ¿Cumplís el ENS? :: Sí, DonDigital tiene la declaración de conformidad del ENS en categoría básica.
+F ¿Os presentáis a licitaciones? :: Sí.
+F ¿Hacéis webs para entidades públicas? :: Sí, con accesibilidad.
+F ¿Ofrecéis DPD? :: Sí, certificado.
+
+## /soluciones/partners/ | Partners | Fabricantes con los que trabajamos como partner oficial. | Nuestros <em>partners.</em>
+= /threatdown/ | ThreatDown | Partner oficial: antivirus y EDR

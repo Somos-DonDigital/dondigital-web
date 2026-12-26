@@ -1,0 +1,254 @@
+{
+ "u": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciso-como-servicio/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "CISO como servicio (vCISO) para empresas | DonDigital",
+  "d": "CISO como servicio: un responsable de seguridad externo que define la estrategia, prioriza riesgos y coordina las medidas de ciberseguridad.",
+  "ogt": "CISO como servicio (vCISO) para empresas | DonDigital",
+  "ogd": "CISO como servicio: un responsable de seguridad externo que define la estrategia, prioriza riesgos y coordina las medidas de ciberseguridad.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciso-como-servicio/#service\", \"name\": \"CISO como servicio\", \"serviceType\": \"CISO como servicio\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciso-como-servicio/\", \"description\": \"CISO como servicio: un responsable de seguridad externo que define la estrategia, prioriza riesgos y coordina las medidas de ciberseguridad.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciso-como-servicio/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es un vCISO?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Un responsable de seguridad externo que trabaja para tu empresa a tiempo parcial.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuántas horas dedica?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Las que pactemos según el tamaño y el riesgo de la empresa.\"}}, {\"@type\": \"Question\", \"name\": \"¿Sustituye al informático?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No, lo complementa: marca el rumbo y supervisa.\"}}, {\"@type\": \"Question\", \"name\": \"¿Ayuda con normas como el ENS o la ISO 27001?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, coordina la adecuación.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "CISO como servicio, <em>un responsable de seguridad externo.</em>",
+  "lead": "Un responsable de seguridad de la información a tiempo parcial: define la estrategia, prioriza riesgos y coordina las medidas.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Estrategia de seguridad",
+       "d": "Objetivos y prioridades para los próximos meses.",
+       "ia": false
+      },
+      {
+       "t": "Análisis de riesgos",
+       "d": "Qué puede pasar y cuánto costaría.",
+       "ia": false
+      },
+      {
+       "t": "Políticas",
+       "d": "Normas internas claras y aplicables.",
+       "ia": false
+      },
+      {
+       "t": "Coordinación",
+       "d": "Proveedores, equipo interno y medidas técnicas.",
+       "ia": false
+      },
+      {
+       "t": "Informes a dirección",
+       "d": "Estado de la seguridad en lenguaje de negocio.",
+       "ia": false
+      },
+      {
+       "t": "Respuesta a clientes",
+       "d": "Cuestionarios de seguridad y auditorías de terceros.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Pymes sin responsable de seguridad",
+       "d": "Alguien que lleve el timón."
+      },
+      {
+       "t": "Empresas con clientes grandes",
+       "d": "Que piden garantías."
+      },
+      {
+       "t": "Sectores regulados",
+       "d": "Salud, finanzas, Administración."
+      },
+      {
+       "t": "Empresas tras un incidente",
+       "d": "Ordenar la casa."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre cISO como servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es un vCISO?",
+       "a": [
+        "Un responsable de seguridad externo que trabaja para tu empresa a tiempo parcial."
+       ]
+      },
+      {
+       "q": "¿Cuántas horas dedica?",
+       "a": [
+        "Las que pactemos según el tamaño y el riesgo de la empresa."
+       ]
+      },
+      {
+       "q": "¿Sustituye al informático?",
+       "a": [
+        "No, lo complementa: marca el rumbo y supervisa."
+       ]
+      },
+      {
+       "q": "¿Ayuda con normas como el ENS o la ISO 27001?",
+       "a": [
+        "Sí, coordina la adecuación."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Auditoría de seguridad",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/auditoria-de-seguridad-informatica/"
+      },
+      {
+       "t": "Gestión de vulnerabilidades",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/gestion-de-vulnerabilidades/"
+      },
+      {
+       "t": "Formación y concienciación",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/formacion-y-concienciacion/"
+      },
+      {
+       "t": "Ciberseguridad para pymes",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciberseguridad-para-pymes/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

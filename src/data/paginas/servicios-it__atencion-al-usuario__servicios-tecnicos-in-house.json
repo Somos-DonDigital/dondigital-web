@@ -1,0 +1,258 @@
+{
+ "u": "/servicios-it/atencion-al-usuario/servicios-tecnicos-in-house/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Servicios técnicos in house: técnico en tu empresa | DonDigital",
+  "d": "Técnicos informáticos in house: un técnico de DonDigital en tus oficinas los días que lo necesites, con el respaldo de todo el equipo.",
+  "ogt": "Servicios técnicos in house: técnico en tu empresa | DonDigital",
+  "ogd": "Técnicos informáticos in house: un técnico de DonDigital en tus oficinas los días que lo necesites, con el respaldo de todo el equipo.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/atencion-al-usuario/servicios-tecnicos-in-house/#service\", \"name\": \"Técnicos in house\", \"serviceType\": \"Técnicos in house\", \"url\": \"https://dondigital.es/servicios-it/atencion-al-usuario/servicios-tecnicos-in-house/\", \"description\": \"Técnicos informáticos in house: un técnico de DonDigital en tus oficinas los días que lo necesites, con el respaldo de todo el equipo.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/servicios-it/atencion-al-usuario/servicios-tecnicos-in-house/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Cuántos días viene el técnico?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Los que pactemos: desde un día a la semana hasta jornada completa.\"}}, {\"@type\": \"Question\", \"name\": \"¿Y si el técnico está de vacaciones?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Cubrimos la ausencia con otro técnico o en remoto.\"}}, {\"@type\": \"Question\", \"name\": \"¿Trabajáis fuera de Ceuta?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Lo valoramos según la ubicación de la empresa.\"}}, {\"@type\": \"Question\", \"name\": \"¿El técnico es empleado vuestro?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, es personal de DonDigital.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Técnicos in house, <em>un informático en tu oficina.</em>",
+  "lead": "Un técnico de DonDigital trabaja en tus oficinas los días pactados, con el respaldo remoto del resto del equipo.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Presencia en la oficina",
+       "d": "Los días y horas que necesites.",
+       "ia": false
+      },
+      {
+       "t": "Respaldo del equipo",
+       "d": "Especialistas en remoto para lo que el técnico no cubra.",
+       "ia": false
+      },
+      {
+       "t": "Soporte a usuarios",
+       "d": "Atención directa en el puesto.",
+       "ia": false
+      },
+      {
+       "t": "Equipos y periféricos",
+       "d": "Instalaciones, cambios y reparaciones.",
+       "ia": false
+      },
+      {
+       "t": "Inventario y compras",
+       "d": "Control del material informático.",
+       "ia": false
+      },
+      {
+       "t": "Sustituciones",
+       "d": "Vacaciones y bajas cubiertas.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas grandes",
+       "d": "Muchos usuarios en un mismo edificio."
+      },
+      {
+       "t": "Centros educativos",
+       "d": "Aulas y equipos de profesores."
+      },
+      {
+       "t": "Hospitales y clínicas",
+       "d": "Equipos que no pueden esperar."
+      },
+      {
+       "t": "Eventos y temporadas",
+       "d": "Refuerzo durante un tiempo."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre técnicos in house.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cuántos días viene el técnico?",
+       "a": [
+        "Los que pactemos: desde un día a la semana hasta jornada completa."
+       ]
+      },
+      {
+       "q": "¿Y si el técnico está de vacaciones?",
+       "a": [
+        "Cubrimos la ausencia con otro técnico o en remoto."
+       ]
+      },
+      {
+       "q": "¿Trabajáis fuera de Ceuta?",
+       "a": [
+        "Lo valoramos según la ubicación de la empresa."
+       ]
+      },
+      {
+       "q": "¿El técnico es empleado vuestro?",
+       "a": [
+        "Sí, es personal de DonDigital."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Service Desk",
+       "h": "/servicios-it/atencion-al-usuario/service-desk/"
+      },
+      {
+       "t": "Centro de Soporte TIC",
+       "h": "/servicios-it/atencion-al-usuario/centro-de-soporte-tic/"
+      },
+      {
+       "t": "Centro de Atención al Usuario",
+       "h": "/servicios-it/atencion-al-usuario/centro-de-atencion-al-usuario-cau/"
+      },
+      {
+       "t": "Soporte in situ",
+       "h": "/servicios-it/atencion-al-usuario/soporte-in-situ/"
+      },
+      {
+       "t": "Soporte para franquicias",
+       "h": "/servicios-it/atencion-al-usuario/soporte-informatico-para-franquicias/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

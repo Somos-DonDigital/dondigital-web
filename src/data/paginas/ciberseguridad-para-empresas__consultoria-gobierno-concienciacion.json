@@ -1,0 +1,191 @@
+{
+ "u": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Consultoría, gobierno y concienciación, para empresas | DonDigital",
+  "d": "Saber dónde estás, decidir con criterio y formar a tu equipo para que la seguridad no dependa de la suerte.",
+  "ogt": "Consultoría, gobierno y concienciación, para empresas | DonDigital",
+  "ogd": "Saber dónde estás, decidir con criterio y formar a tu equipo para que la seguridad no dependa de la suerte.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/#service\", \"name\": \"Consultoría, gobierno y concienciación\", \"serviceType\": \"Consultoría, gobierno y concienciación\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/\", \"description\": \"Saber dónde estás, decidir con criterio y formar a tu equipo para que la seguridad no dependa de la suerte.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Consultoría, gobierno y concienciación, <em>para empresas.</em>",
+  "lead": "Saber dónde estás, decidir con criterio y formar a tu equipo para que la seguridad no dependa de la suerte.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#servicios"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Nuestros servicios de <em>consultoría, gobierno y concienciación.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Auditoría de seguridad",
+       "d": "Revisamos equipos, red, correo, contraseñas, copias y accesos. Te entregamos un informe con los riesgos y un plan de mejoras por prioridad.",
+       "href": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/auditoria-de-seguridad-informatica/"
+      },
+      {
+       "t": "CISO como servicio",
+       "d": "Un responsable de seguridad de la información a tiempo parcial: define la estrategia, prioriza riesgos y coordina las medidas.",
+       "href": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciso-como-servicio/"
+      },
+      {
+       "t": "Gestión de vulnerabilidades",
+       "d": "Analizamos periódicamente equipos, servidores y web en busca de fallos conocidos, los ordenamos por riesgo y los corregimos.",
+       "href": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/gestion-de-vulnerabilidades/"
+      },
+      {
+       "t": "Formación y concienciación",
+       "d": "La mayoría de ataques empiezan con un correo o una contraseña débil. Formamos a tu equipo para que sepa reconocerlos y qué hacer.",
+       "href": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/formacion-y-concienciacion/"
+      },
+      {
+       "t": "Ciberseguridad para pymes",
+       "d": "Las pymes son el objetivo más fácil para los ataques. Te ayudamos a cubrir lo esencial sin gastar en lo que no necesitas.",
+       "href": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciberseguridad-para-pymes/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Otras áreas de <em>ciberseguridad.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Seguridad ofensiva",
+       "h": "/ciberseguridad-para-empresas/seguridad-ofensiva/"
+      },
+      {
+       "t": "Ciberseguridad gestionada y detección",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/"
+      },
+      {
+       "t": "Protección de infraestructura y datos",
+       "h": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/"
+      },
+      {
+       "t": "Ciberseguridad industrial",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-industrial/"
+      },
+      {
+       "t": "Cumplimiento normativo",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

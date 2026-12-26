@@ -3,17 +3,17 @@
  "tipo": "servicio",
  "seo": {
   "t": "Servicios IT para empresas: soporte y mantenimiento | DonDigital",
-  "d": "Servicios IT para empresas: mantenimiento informático, soporte técnico, atención al usuario, gestión de sistemas y outsourcing IT. Remoto y presencial.",
+  "d": "Servicios IT para empresas: mantenimiento informático, soporte técnico, atención al usuario, servicios gestionados y outsourcing IT. Remoto y presencial.",
   "ogt": "Servicios IT para empresas: soporte y mantenimiento | DonDigital",
-  "ogd": "Servicios IT para empresas: mantenimiento informático, soporte técnico, atención al usuario, gestión de sistemas y outsourcing IT. Remoto y presencial.",
+  "ogd": "Servicios IT para empresas: mantenimiento informático, soporte técnico, atención al usuario, servicios gestionados y outsourcing IT. Remoto y presencial.",
   "og": "",
   "ld": [
-   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/#service\", \"name\": \"Servicios IT\", \"serviceType\": \"Servicios IT\", \"url\": \"https://dondigital.es/servicios-it/\", \"description\": \"Servicios IT para empresas: mantenimiento informático, soporte técnico, atención al usuario, gestión de sistemas y outsourcing IT. Remoto y presencial.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/#service\", \"name\": \"Servicios IT\", \"serviceType\": \"Servicios IT\", \"url\": \"https://dondigital.es/servicios-it/\", \"description\": \"Servicios IT para empresas: mantenimiento informático, soporte técnico, atención al usuario, servicios gestionados y outsourcing IT. Remoto y presencial.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
   ]
  },
  "hero": {
   "h1": "Servicios IT para empresas, <em>tu departamento de informática.</em>",
-  "lead": "Mantenimiento, soporte a usuarios, gestión de sistemas y outsourcing IT para empresas que dependen de sus equipos y no quieren un departamento propio.",
+  "lead": "Mantenimiento, soporte a usuarios, servicios gestionados y outsourcing IT para empresas que dependen de sus equipos y no quieren un departamento propio.",
   "botones": [
    {
     "t": "Te llamamos",
@@ -32,30 +32,42 @@
   {
    "fondo": "gris",
    "h2": "Mantenimiento y soporte.",
-   "intro": [],
+   "intro": [
+    "Revisión de equipos, soporte técnico y atención a incidencias para empresas que dependen de sus ordenadores, sistemas y redes."
+   ],
    "bloques": [
     {
      "tipo": "servicios",
      "items": [
       {
        "t": "Mantenimiento informático",
-       "d": "Ordenadores, servidores, redes y copias cuidados cada mes, con soporte por teléfono y ticket.",
+       "d": "Equipos, redes y usuarios al día",
        "href": "/servicios-informaticos/"
+      },
+      {
+       "t": "Soporte informático en Ceuta",
+       "d": "Técnicos en Ceuta y soporte remoto",
+       "href": "/servicios-informaticos/ceuta/"
       },
       {
        "t": "Soporte técnico",
        "d": "Cuando un equipo, el correo o la impresora fallan, nos conectamos en remoto y lo resolvemos. Si hace falta, vamos a tu empresa.",
-       "href": "/servicios-it/soporte-tecnico-informatico/"
+       "href": "/servicios-it/mantenimiento-y-soporte/soporte-tecnico-informatico/"
+      },
+      {
+       "t": "Despliegues y mantenimiento",
+       "d": "Equipos nuevos, cambio de servidor, mudanza de oficina o una sede más. Lo planificamos y lo instalamos en el orden y el horario que menos os afecte.",
+       "href": "/servicios-it/mantenimiento-y-soporte/despliegues-y-mantenimiento/"
       },
       {
        "t": "Mantenimiento preventivo",
        "d": "Revisamos tus equipos cada mes: actualizaciones, discos, copias y protección. Así los problemas se arreglan antes de parar el trabajo.",
-       "href": "/servicios-it/mantenimiento-preventivo/"
+       "href": "/servicios-it/mantenimiento-y-soporte/mantenimiento-preventivo/"
       },
       {
-       "t": "Despliegues y puesta en marcha",
-       "d": "Equipos nuevos, cambio de servidor, mudanza de oficina o una sede más. Lo planificamos y lo instalamos en el orden y el horario que menos os afecte.",
-       "href": "/servicios-it/despliegues-y-puesta-en-marcha/"
+       "t": "Planes de mantenimiento",
+       "d": "Pagas una cuota mensual según tus equipos y servidores, y nos encargamos de que todo funcione: soporte, revisiones, copias y protección.",
+       "href": "/servicios-it/mantenimiento-y-soporte/planes-de-mantenimiento/"
       }
      ]
     }
@@ -66,20 +78,42 @@
   {
    "fondo": "",
    "h2": "Atención al usuario.",
-   "intro": [],
+   "intro": [
+    "Un punto único para que tu equipo pida ayuda: Service Desk, CAU, técnicos en tu oficina y soporte en cada sede."
+   ],
    "bloques": [
     {
      "tipo": "servicios",
      "items": [
       {
-       "t": "Service Desk y CAU",
+       "t": "Service Desk",
        "d": "Tu equipo abre la incidencia por teléfono, correo o en nuestro centro de soporte. Nosotros la clasificamos, la resolvemos y os informamos.",
-       "href": "/servicios-it/service-desk/"
+       "href": "/servicios-it/atencion-al-usuario/service-desk/"
+      },
+      {
+       "t": "Centro de Soporte TIC",
+       "d": "Organizamos el soporte de tu empresa por niveles: las dudas sencillas se resuelven al momento y lo complejo pasa al técnico especialista.",
+       "href": "/servicios-it/atencion-al-usuario/centro-de-soporte-tic/"
+      },
+      {
+       "t": "Centro de Atención al Usuario",
+       "d": "Tu equipo tiene un número y un portal donde pedir ayuda. Nosotros atendemos, resolvemos y dejamos constancia de cada caso.",
+       "href": "/servicios-it/atencion-al-usuario/centro-de-atencion-al-usuario-cau/"
+      },
+      {
+       "t": "Técnicos in house",
+       "d": "Un técnico de DonDigital trabaja en tus oficinas los días pactados, con el respaldo remoto del resto del equipo.",
+       "href": "/servicios-it/atencion-al-usuario/servicios-tecnicos-in-house/"
+      },
+      {
+       "t": "Soporte in situ",
+       "d": "Cuando el remoto no basta, enviamos un técnico a tu oficina, tienda o nave para instalar, reparar o poner en marcha.",
+       "href": "/servicios-it/atencion-al-usuario/soporte-in-situ/"
       },
       {
        "t": "Soporte para franquicias",
        "d": "TPV, red, impresoras y equipos de todos los locales con el mismo procedimiento, el mismo contacto y un inventario común.",
-       "href": "/servicios-it/soporte-informatico-para-franquicias/"
+       "href": "/servicios-it/atencion-al-usuario/soporte-informatico-para-franquicias/"
       }
      ]
     }
@@ -88,8 +122,10 @@
   },
   {
    "fondo": "gris",
-   "h2": "Servicios gestionados.",
-   "intro": [],
+   "h2": "Servicios gestionados y operaciones.",
+   "intro": [
+    "Sistemas, red e infraestructura administrados y vigilados por nosotros, para que funcionen siempre."
+   ],
    "bloques": [
     {
      "tipo": "servicios",
@@ -97,12 +133,22 @@
       {
        "t": "Gestión de sistemas",
        "d": "Nos encargamos de tus servidores, usuarios, permisos y servicios: que estén actualizados, protegidos y funcionando.",
-       "href": "/servicios-it/gestion-de-sistemas/"
+       "href": "/servicios-it/servicios-gestionados/gestion-de-sistemas/"
       },
       {
-       "t": "Monitorización y alertas",
+       "t": "Monitorización y alertas IT",
        "d": "Vigilamos el estado de servidores, equipos, copias y conexión. Cuando algo empieza a ir mal, nos llega el aviso y actuamos.",
-       "href": "/servicios-it/monitorizacion-y-alertas/"
+       "href": "/servicios-it/servicios-gestionados/monitorizacion-y-alertas-it/"
+      },
+      {
+       "t": "Servicios gestionados de infraestructura",
+       "d": "Administramos servidores, red, copias y seguridad de tu empresa con una cuota mensual y responsabilidades claras.",
+       "href": "/servicios-it/servicios-gestionados/servicios-gestionados-de-infraestructura-it/"
+      },
+      {
+       "t": "Centro de Operaciones de Red (NOC)",
+       "d": "Vigilamos y operamos la red de tu empresa: conexiones, cortafuegos, wifi y servidores, con alertas y actuación cuando algo falla.",
+       "href": "/servicios-it/servicios-gestionados/centro-de-operaciones-de-red-noc/"
       }
      ]
     }
@@ -112,7 +158,9 @@
   {
    "fondo": "",
    "h2": "Outsourcing IT.",
-   "intro": [],
+   "intro": [
+    "Un departamento de informática externo, completo y a tu medida."
+   ],
    "bloques": [
     {
      "tipo": "servicios",
@@ -120,7 +168,12 @@
       {
        "t": "Outsourcing IT",
        "d": "Todo lo que haría un departamento de informática, sin tener que contratarlo: soporte, sistemas, seguridad, compras y proyectos.",
-       "href": "/servicios-it/outsourcing-it/"
+       "href": "/servicios-it/outsourcing-it/outsourcing/"
+      },
+      {
+       "t": "Servicios IT para empresas",
+       "d": "Soporte, sistemas, ciberseguridad, cloud, copias y equipos con un mismo proveedor que conoce tu empresa.",
+       "href": "/servicios-it/outsourcing-it/servicios-it-para-empresas/"
       }
      ]
     }
@@ -208,5 +261,6 @@
  "contacto": {
   "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
   "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
- }
+ },
+ "gen": true
 }

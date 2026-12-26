@@ -1,0 +1,266 @@
+{
+ "u": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres-como-servicio-draas/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Recuperación ante desastres como servicio (DRaaS) | DonDigital",
+  "d": "DRaaS: tus servidores replicados en la nube y listos para arrancar si la oficina queda inutilizada, con una cuota mensual.",
+  "ogt": "Recuperación ante desastres como servicio (DRaaS) | DonDigital",
+  "ogd": "DRaaS: tus servidores replicados en la nube y listos para arrancar si la oficina queda inutilizada, con una cuota mensual.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres-como-servicio-draas/#service\", \"name\": \"DRaaS\", \"serviceType\": \"DRaaS\", \"url\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres-como-servicio-draas/\", \"description\": \"DRaaS: tus servidores replicados en la nube y listos para arrancar si la oficina queda inutilizada, con una cuota mensual.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres-como-servicio-draas/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿En cuánto tiempo arranca?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende de lo contratado; lo definimos al principio.\"}}, {\"@type\": \"Question\", \"name\": \"¿Es lo mismo que una copia en la nube?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No: la copia guarda datos; el DRaaS permite arrancar los sistemas.\"}}, {\"@type\": \"Question\", \"name\": \"¿Se prueba?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con simulacros.\"}}, {\"@type\": \"Question\", \"name\": \"¿Es asequible para una pyme?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Hay modalidades adaptadas a pymes.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "DRaaS, <em>tus servidores listos para arrancar en la nube.</em>",
+  "lead": "Replicamos tus servidores en la nube para que, si la oficina queda inutilizada, puedan arrancar allí y sigas trabajando.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Réplica continua",
+       "d": "Servidores copiados en la nube.",
+       "ia": false
+      },
+      {
+       "t": "Arranque en la nube",
+       "d": "Sistemas funcionando fuera de la oficina.",
+       "ia": false
+      },
+      {
+       "t": "Acceso para el equipo",
+       "d": "Trabajar mientras se recupera la oficina.",
+       "ia": false
+      },
+      {
+       "t": "Pruebas",
+       "d": "Simulacros planificados.",
+       "ia": false
+      },
+      {
+       "t": "Vuelta atrás",
+       "d": "Regresar a la oficina cuando esté lista.",
+       "ia": false
+      },
+      {
+       "t": "Cuota mensual",
+       "d": "Sin segunda infraestructura propia.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas que no pueden parar",
+       "d": "Producción, ventas o atención."
+      },
+      {
+       "t": "Clínicas",
+       "d": "Agenda e historias."
+      },
+      {
+       "t": "Logística",
+       "d": "Pedidos y envíos."
+      },
+      {
+       "t": "Empresas con un solo servidor",
+       "d": "Punto único de fallo."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos son críticos y cuánto tiempo podéis estar sin ellos."
+      },
+      {
+       "t": "Diseño de las copias",
+       "d": "Qué se copia, cada cuánto, dónde y cuánto tiempo se guarda."
+      },
+      {
+       "t": "Puesta en marcha",
+       "d": "Configuramos las copias y hacemos la primera restauración de prueba."
+      },
+      {
+       "t": "Vigilancia y pruebas",
+       "d": "Revisamos que las copias terminan bien y probamos a recuperar."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre dRaaS.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿En cuánto tiempo arranca?",
+       "a": [
+        "Depende de lo contratado; lo definimos al principio."
+       ]
+      },
+      {
+       "q": "¿Es lo mismo que una copia en la nube?",
+       "a": [
+        "No: la copia guarda datos; el DRaaS permite arrancar los sistemas."
+       ]
+      },
+      {
+       "q": "¿Se prueba?",
+       "a": [
+        "Sí, con simulacros."
+       ]
+      },
+      {
+       "q": "¿Es asequible para una pyme?",
+       "a": [
+        "Hay modalidades adaptadas a pymes."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Backup y continuidad",
+       "h": "/backup-y-continuidad/"
+      },
+      {
+       "t": "Backup en la nube",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-en-la-nube/"
+      },
+      {
+       "t": "Copia de seguridad para empresas",
+       "h": "/backup-y-continuidad/backup-empresarial/copia-de-seguridad-para-empresas/"
+      },
+      {
+       "t": "Backup para empresas",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-para-empresas/"
+      },
+      {
+       "t": "Backup inmutable",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-inmutable/"
+      },
+      {
+       "t": "Backup como servicio (BaaS)",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-como-servicio-baas/"
+      },
+      {
+       "t": "Recuperación ante desastres",
+       "h": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres/"
+      },
+      {
+       "t": "Plan de continuidad de negocio",
+       "h": "/backup-y-continuidad/backup-empresarial/plan-de-continuidad-de-negocio/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

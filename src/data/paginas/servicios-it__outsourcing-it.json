@@ -2,26 +2,26 @@
  "u": "/servicios-it/outsourcing-it/",
  "tipo": "servicio",
  "seo": {
-  "t": "Outsourcing IT: departamento informático externo | DonDigital",
-  "d": "Outsourcing IT para empresas: soporte, sistemas, seguridad y proyectos con un departamento informático externo a tu medida.",
-  "ogt": "Outsourcing IT: departamento informático externo | DonDigital",
-  "ogd": "Outsourcing IT para empresas: soporte, sistemas, seguridad y proyectos con un departamento informático externo a tu medida.",
+  "t": "Outsourcing IT, para empresas | DonDigital",
+  "d": "Un departamento de informática externo, completo y a tu medida.",
+  "ogt": "Outsourcing IT, para empresas | DonDigital",
+  "ogd": "Un departamento de informática externo, completo y a tu medida.",
   "og": "",
   "ld": [
-   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/outsourcing-it/#service\", \"name\": \"Outsourcing IT\", \"serviceType\": \"Outsourcing IT\", \"url\": \"https://dondigital.es/servicios-it/outsourcing-it/\", \"description\": \"Outsourcing IT para empresas: soporte, sistemas, seguridad y proyectos con un departamento informático externo a tu medida.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/servicios-it/outsourcing-it/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Es más caro que tener un informático?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Normalmente no: pagas por un equipo completo con distintos perfiles sin los costes de una contratación.\"}}, {\"@type\": \"Question\", \"name\": \"¿Podéis trabajar con nuestro informático?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, como apoyo en lo que necesite.\"}}, {\"@type\": \"Question\", \"name\": \"¿Venís a la empresa?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Cuando hace falta. El resto se resuelve en remoto.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué permanencia tiene?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Lo concretamos en la propuesta, según el alcance.\"}}]}]}"
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/outsourcing-it/#service\", \"name\": \"Outsourcing IT\", \"serviceType\": \"Outsourcing IT\", \"url\": \"https://dondigital.es/servicios-it/outsourcing-it/\", \"description\": \"Un departamento de informática externo, completo y a tu medida.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
   ]
  },
  "hero": {
-  "h1": "Outsourcing IT, <em>un departamento informático externo.</em>",
-  "lead": "Todo lo que haría un departamento de informática, sin tener que contratarlo: soporte, sistemas, seguridad, compras y proyectos.",
+  "h1": "Outsourcing IT, <em>para empresas.</em>",
+  "lead": "Un departamento de informática externo, completo y a tu medida.",
   "botones": [
    {
     "t": "Te llamamos",
     "h": "#te-llamamos"
    },
    {
-    "t": "Qué incluye",
-    "h": "#incluye"
+    "t": "Ver servicios",
+    "h": "#servicios"
    }
   ],
   "img": "",
@@ -31,76 +31,27 @@
  "secciones": [
   {
    "fondo": "gris",
-   "h2": "Qué incluye <em>el servicio.</em>",
+   "h2": "Nuestros servicios de <em>outsourcing IT.</em>",
    "intro": [],
    "bloques": [
     {
-     "tipo": "checks",
+     "tipo": "servicios",
      "items": [
       {
-       "t": "Soporte a usuarios",
-       "d": "Incidencias y peticiones del día a día.",
-       "ia": false
+       "t": "Outsourcing IT",
+       "d": "Todo lo que haría un departamento de informática, sin tener que contratarlo: soporte, sistemas, seguridad, compras y proyectos.",
+       "href": "/servicios-it/outsourcing-it/outsourcing/"
       },
       {
-       "t": "Sistemas y servidores",
-       "d": "Administración y mantenimiento.",
-       "ia": false
-      },
-      {
-       "t": "Ciberseguridad",
-       "d": "Protección de equipos, correo y copias.",
-       "ia": false
-      },
-      {
-       "t": "Compras y renovaciones",
-       "d": "Qué comprar, cuándo y a qué precio.",
-       "ia": false
-      },
-      {
-       "t": "Proyectos",
-       "d": "Migraciones, nuevas sedes, cambios de programa.",
-       "ia": false
-      },
-      {
-       "t": "Asesoría a dirección",
-       "d": "Un interlocutor técnico para decidir con criterio.",
-       "ia": false
+       "t": "Servicios IT para empresas",
+       "d": "Soporte, sistemas, ciberseguridad, cloud, copias y equipos con un mismo proveedor que conoce tu empresa.",
+       "href": "/servicios-it/outsourcing-it/servicios-it-para-empresas/"
       }
      ]
     }
    ],
-   "cta": "Pedir presupuesto",
-   "id": "incluye"
-  },
-  {
-   "fondo": "",
-   "h2": "Para quién <em>es este servicio.</em>",
-   "intro": [],
-   "bloques": [
-    {
-     "tipo": "tipos",
-     "items": [
-      {
-       "t": "Empresas de 5 a 100 puestos",
-       "d": "Demasiado grandes para improvisar, pequeñas para un departamento propio."
-      },
-      {
-       "t": "Empresas con un informático",
-       "d": "Reforzamos a vuestro técnico cuando no llega."
-      },
-      {
-       "t": "Empresas en crecimiento",
-       "d": "Escala sin contratar de golpe."
-      },
-      {
-       "t": "Dirección",
-       "d": "Que la informática deje de ser un problema."
-      }
-     ]
-    }
-   ],
-   "cta": "Te llamamos"
+   "cta": "Te llamamos",
+   "id": "servicios"
   },
   {
    "fondo": "azul",
@@ -127,10 +78,6 @@
        "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
       }
      ]
-    },
-    {
-     "tipo": "nota",
-     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
     }
    ],
    "cta": "Empezar ahora"
@@ -185,38 +132,9 @@
   },
   {
    "fondo": "",
-   "h2": "Preguntas frecuentes <em>sobre outsourcing IT.</em>",
+   "h2": "Otras áreas de <em>servicios it.</em>",
    "intro": [],
    "bloques": [
-    {
-     "tipo": "faq",
-     "items": [
-      {
-       "q": "¿Es más caro que tener un informático?",
-       "a": [
-        "Normalmente no: pagas por un equipo completo con distintos perfiles sin los costes de una contratación."
-       ]
-      },
-      {
-       "q": "¿Podéis trabajar con nuestro informático?",
-       "a": [
-        "Sí, como apoyo en lo que necesite."
-       ]
-      },
-      {
-       "q": "¿Venís a la empresa?",
-       "a": [
-        "Cuando hace falta. El resto se resuelve en remoto."
-       ]
-      },
-      {
-       "q": "¿Qué permanencia tiene?",
-       "a": [
-        "Lo concretamos en la propuesta, según el alcance."
-       ]
-      }
-     ]
-    },
     {
      "tipo": "rel",
      "items": [
@@ -225,37 +143,26 @@
        "h": "/servicios-it/"
       },
       {
-       "t": "Mantenimiento informático",
-       "h": "/servicios-informaticos/"
+       "t": "Mantenimiento y soporte",
+       "h": "/servicios-it/mantenimiento-y-soporte/"
       },
       {
-       "t": "Soporte técnico",
-       "h": "/servicios-it/soporte-tecnico-informatico/"
+       "t": "Atención al usuario",
+       "h": "/servicios-it/atencion-al-usuario/"
       },
       {
-       "t": "Mantenimiento preventivo",
-       "h": "/servicios-it/mantenimiento-preventivo/"
-      },
-      {
-       "t": "Despliegues y puesta en marcha",
-       "h": "/servicios-it/despliegues-y-puesta-en-marcha/"
-      },
-      {
-       "t": "Service Desk y CAU",
-       "h": "/servicios-it/service-desk/"
-      },
-      {
-       "t": "Soporte para franquicias",
-       "h": "/servicios-it/soporte-informatico-para-franquicias/"
+       "t": "Servicios gestionados y operaciones",
+       "h": "/servicios-it/servicios-gestionados/"
       }
      ]
     }
    ],
-   "cta": "Solicitar presupuesto"
+   "cta": "Te llamamos"
   }
  ],
  "contacto": {
   "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
   "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
- }
+ },
+ "gen": true
 }

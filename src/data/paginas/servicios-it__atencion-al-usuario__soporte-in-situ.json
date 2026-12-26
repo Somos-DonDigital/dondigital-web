@@ -1,0 +1,258 @@
+{
+ "u": "/servicios-it/atencion-al-usuario/soporte-in-situ/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Soporte informático in situ para empresas | DonDigital",
+  "d": "Soporte informático in situ: técnicos desplazados a tu oficina, tienda o nave para instalaciones, averías y proyectos.",
+  "ogt": "Soporte informático in situ para empresas | DonDigital",
+  "ogd": "Soporte informático in situ: técnicos desplazados a tu oficina, tienda o nave para instalaciones, averías y proyectos.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/atencion-al-usuario/soporte-in-situ/#service\", \"name\": \"Soporte in situ\", \"serviceType\": \"Soporte in situ\", \"url\": \"https://dondigital.es/servicios-it/atencion-al-usuario/soporte-in-situ/\", \"description\": \"Soporte informático in situ: técnicos desplazados a tu oficina, tienda o nave para instalaciones, averías y proyectos.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/servicios-it/atencion-al-usuario/soporte-in-situ/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿En qué zonas trabajáis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"En Ceuta y, según el proyecto, en otras zonas de España.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuánto se tarda en enviar a alguien?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende de la zona y de la prioridad pactada.\"}}, {\"@type\": \"Question\", \"name\": \"¿Se cobra el desplazamiento?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Se indica en la propuesta según la ubicación.\"}}, {\"@type\": \"Question\", \"name\": \"¿Recibo un parte de la visita?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con lo que se ha hecho.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Soporte in situ, <em>vamos donde estén tus equipos.</em>",
+  "lead": "Cuando el remoto no basta, enviamos un técnico a tu oficina, tienda o nave para instalar, reparar o poner en marcha.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Averías de hardware",
+       "d": "Equipos, impresoras, red y TPV.",
+       "ia": false
+      },
+      {
+       "t": "Instalaciones",
+       "d": "Puestos nuevos, cableado y periféricos.",
+       "ia": false
+      },
+      {
+       "t": "Aperturas y mudanzas",
+       "d": "Todo funcionando el primer día.",
+       "ia": false
+      },
+      {
+       "t": "Intervenciones planificadas",
+       "d": "Fuera de horario si hace falta.",
+       "ia": false
+      },
+      {
+       "t": "Coordinación remota",
+       "d": "El técnico trabaja con el apoyo del equipo en remoto.",
+       "ia": false
+      },
+      {
+       "t": "Parte de trabajo",
+       "d": "Lo que se ha hecho en cada visita.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con varias sedes",
+       "d": "Técnicos en cada ubicación."
+      },
+      {
+       "t": "Comercios",
+       "d": "Tiendas que no pueden cerrar."
+      },
+      {
+       "t": "Naves y almacenes",
+       "d": "Equipos lejos de la oficina."
+      },
+      {
+       "t": "Proyectos puntuales",
+       "d": "Despliegues y mudanzas."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre soporte in situ.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿En qué zonas trabajáis?",
+       "a": [
+        "En Ceuta y, según el proyecto, en otras zonas de España."
+       ]
+      },
+      {
+       "q": "¿Cuánto se tarda en enviar a alguien?",
+       "a": [
+        "Depende de la zona y de la prioridad pactada."
+       ]
+      },
+      {
+       "q": "¿Se cobra el desplazamiento?",
+       "a": [
+        "Se indica en la propuesta según la ubicación."
+       ]
+      },
+      {
+       "q": "¿Recibo un parte de la visita?",
+       "a": [
+        "Sí, con lo que se ha hecho."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Service Desk",
+       "h": "/servicios-it/atencion-al-usuario/service-desk/"
+      },
+      {
+       "t": "Centro de Soporte TIC",
+       "h": "/servicios-it/atencion-al-usuario/centro-de-soporte-tic/"
+      },
+      {
+       "t": "Centro de Atención al Usuario",
+       "h": "/servicios-it/atencion-al-usuario/centro-de-atencion-al-usuario-cau/"
+      },
+      {
+       "t": "Técnicos in house",
+       "h": "/servicios-it/atencion-al-usuario/servicios-tecnicos-in-house/"
+      },
+      {
+       "t": "Soporte para franquicias",
+       "h": "/servicios-it/atencion-al-usuario/soporte-informatico-para-franquicias/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

@@ -1,0 +1,250 @@
+{
+ "u": "/servicios-it/servicios-gestionados/servicios-gestionados-de-infraestructura-it/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Servicios gestionados de infraestructura IT | DonDigital",
+  "d": "Servicios gestionados de infraestructura IT: servidores, red, copias y seguridad administrados por DonDigital con una cuota mensual.",
+  "ogt": "Servicios gestionados de infraestructura IT | DonDigital",
+  "ogd": "Servicios gestionados de infraestructura IT: servidores, red, copias y seguridad administrados por DonDigital con una cuota mensual.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/servicios-gestionados/servicios-gestionados-de-infraestructura-it/#service\", \"name\": \"Servicios gestionados de infraestructura\", \"serviceType\": \"Servicios gestionados de infraestructura\", \"url\": \"https://dondigital.es/servicios-it/servicios-gestionados/servicios-gestionados-de-infraestructura-it/\", \"description\": \"Servicios gestionados de infraestructura IT: servidores, red, copias y seguridad administrados por DonDigital con una cuota mensual.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/servicios-it/servicios-gestionados/servicios-gestionados-de-infraestructura-it/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué significa «servicio gestionado»?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Que nos responsabilizamos de que algo funcione, no solo de arreglarlo cuando falla.\"}}, {\"@type\": \"Question\", \"name\": \"¿Necesitamos cambiar nuestros equipos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No necesariamente; empezamos por revisar lo que tenéis.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cómo se calcula la cuota?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Según servidores, equipos, sedes y nivel de servicio.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hay informes?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, periódicos y comprensibles.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Servicios gestionados de infraestructura IT, <em>sin preocuparte de nada.</em>",
+  "lead": "Administramos servidores, red, copias y seguridad de tu empresa con una cuota mensual y responsabilidades claras.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Servidores",
+       "d": "Administración, actualizaciones y vigilancia.",
+       "ia": false
+      },
+      {
+       "t": "Red y conexión",
+       "d": "Router, cortafuegos, wifi y VPN.",
+       "ia": false
+      },
+      {
+       "t": "Copias de seguridad",
+       "d": "Configuradas, vigiladas y probadas.",
+       "ia": false
+      },
+      {
+       "t": "Seguridad",
+       "d": "Antivirus gestionado y parches al día.",
+       "ia": false
+      },
+      {
+       "t": "Monitorización",
+       "d": "Alertas antes de que algo falle.",
+       "ia": false
+      },
+      {
+       "t": "Informes y reuniones",
+       "d": "Estado de la infraestructura y próximos pasos.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con servidor propio",
+       "d": "Que alguien responda por él."
+      },
+      {
+       "t": "Varias sedes",
+       "d": "Toda la red gestionada."
+      },
+      {
+       "t": "Empresas en crecimiento",
+       "d": "Infraestructura que acompaña."
+      },
+      {
+       "t": "Dirección",
+       "d": "Un coste fijo y previsible."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre servicios gestionados de infraestructura.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué significa «servicio gestionado»?",
+       "a": [
+        "Que nos responsabilizamos de que algo funcione, no solo de arreglarlo cuando falla."
+       ]
+      },
+      {
+       "q": "¿Necesitamos cambiar nuestros equipos?",
+       "a": [
+        "No necesariamente; empezamos por revisar lo que tenéis."
+       ]
+      },
+      {
+       "q": "¿Cómo se calcula la cuota?",
+       "a": [
+        "Según servidores, equipos, sedes y nivel de servicio."
+       ]
+      },
+      {
+       "q": "¿Hay informes?",
+       "a": [
+        "Sí, periódicos y comprensibles."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Gestión de sistemas",
+       "h": "/servicios-it/servicios-gestionados/gestion-de-sistemas/"
+      },
+      {
+       "t": "Monitorización y alertas IT",
+       "h": "/servicios-it/servicios-gestionados/monitorizacion-y-alertas-it/"
+      },
+      {
+       "t": "Centro de Operaciones de Red (NOC)",
+       "h": "/servicios-it/servicios-gestionados/centro-de-operaciones-de-red-noc/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

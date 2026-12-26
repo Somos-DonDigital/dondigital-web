@@ -1,0 +1,270 @@
+{
+ "u": "/infraestructura-it/servidores-y-cloud/cloud-computing/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Cloud computing para empresas | DonDigital",
+  "d": "Cloud computing para empresas: servidores, almacenamiento y aplicaciones en la nube, con pago por uso y gestión profesional.",
+  "ogt": "Cloud computing para empresas | DonDigital",
+  "ogd": "Cloud computing para empresas: servidores, almacenamiento y aplicaciones en la nube, con pago por uso y gestión profesional.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/cloud-computing/#service\", \"name\": \"Cloud Computing\", \"serviceType\": \"Cloud Computing\", \"url\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/cloud-computing/\", \"description\": \"Cloud computing para empresas: servidores, almacenamiento y aplicaciones en la nube, con pago por uso y gestión profesional.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/cloud-computing/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué nube usáis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Según el caso: Microsoft Azure, proveedores europeos u otros.\"}}, {\"@type\": \"Question\", \"name\": \"¿Es más caro que un servidor propio?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende del uso; lo comparamos contigo.\"}}, {\"@type\": \"Question\", \"name\": \"¿Mis datos están en España?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Elegimos centros de datos en Europa.\"}}, {\"@type\": \"Question\", \"name\": \"¿Quién lo gestiona?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nosotros.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Cloud computing, <em>paga por lo que usas.</em>",
+  "lead": "Servidores, almacenamiento y aplicaciones en la nube que crecen o bajan según tu necesidad, gestionados por nosotros.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Servidores en la nube",
+       "d": "Para programas, webs y bases de datos.",
+       "ia": false
+      },
+      {
+       "t": "Almacenamiento",
+       "d": "Archivos y copias.",
+       "ia": false
+      },
+      {
+       "t": "Escalabilidad",
+       "d": "Más recursos en minutos.",
+       "ia": false
+      },
+      {
+       "t": "Seguridad",
+       "d": "Accesos, cortafuegos y copias.",
+       "ia": false
+      },
+      {
+       "t": "Control de costes",
+       "d": "Revisamos el gasto cada mes.",
+       "ia": false
+      },
+      {
+       "t": "Gestión",
+       "d": "Actualizaciones y vigilancia.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas que crecen",
+       "d": "Sin comprar servidores."
+      },
+      {
+       "t": "Teletrabajo",
+       "d": "Acceso desde cualquier lugar."
+      },
+      {
+       "t": "Temporadas",
+       "d": "Más capacidad cuando hace falta."
+      },
+      {
+       "t": "Desarrollo de software",
+       "d": "Entornos de prueba."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre cloud Computing.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué nube usáis?",
+       "a": [
+        "Según el caso: Microsoft Azure, proveedores europeos u otros."
+       ]
+      },
+      {
+       "q": "¿Es más caro que un servidor propio?",
+       "a": [
+        "Depende del uso; lo comparamos contigo."
+       ]
+      },
+      {
+       "q": "¿Mis datos están en España?",
+       "a": [
+        "Elegimos centros de datos en Europa."
+       ]
+      },
+      {
+       "q": "¿Quién lo gestiona?",
+       "a": [
+        "Nosotros."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Data Center",
+       "h": "/infraestructura-it/servidores-y-cloud/data-center/"
+      },
+      {
+       "t": "Servidores para empresas",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-para-empresas/"
+      },
+      {
+       "t": "Servidores",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores/"
+      },
+      {
+       "t": "Almacenamiento de datos",
+       "h": "/infraestructura-it/servidores-y-cloud/almacenamiento-de-datos/"
+      },
+      {
+       "t": "Servidores virtuales VPS",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-virtuales-vps/"
+      },
+      {
+       "t": "Servidores en la nube",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-en-la-nube/"
+      },
+      {
+       "t": "Escritorios virtuales VDI",
+       "h": "/infraestructura-it/servidores-y-cloud/escritorios-vdi/"
+      },
+      {
+       "t": "Contenedores y Kubernetes",
+       "h": "/infraestructura-it/servidores-y-cloud/contenedores-y-kubernetes/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

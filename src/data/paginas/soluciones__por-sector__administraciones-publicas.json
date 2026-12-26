@@ -1,0 +1,270 @@
+{
+ "u": "/soluciones/por-sector/administraciones-publicas/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Informática para administraciones públicas | DonDigital",
+  "d": "Informática y ciberseguridad para administraciones públicas y entidades: ENS, soporte, protección de datos y continuidad del servicio.",
+  "ogt": "Informática para administraciones públicas | DonDigital",
+  "ogd": "Informática y ciberseguridad para administraciones públicas y entidades: ENS, soporte, protección de datos y continuidad del servicio.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/soluciones/por-sector/administraciones-publicas/#service\", \"name\": \"Administraciones públicas\", \"serviceType\": \"Administraciones públicas\", \"url\": \"https://dondigital.es/soluciones/por-sector/administraciones-publicas/\", \"description\": \"Informática y ciberseguridad para administraciones públicas y entidades: ENS, soporte, protección de datos y continuidad del servicio.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/soluciones/por-sector/administraciones-publicas/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Cumplís el ENS?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, DonDigital tiene la declaración de conformidad del ENS en categoría básica.\"}}, {\"@type\": \"Question\", \"name\": \"¿Os presentáis a licitaciones?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hacéis webs para entidades públicas?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con accesibilidad.\"}}, {\"@type\": \"Question\", \"name\": \"¿Ofrecéis DPD?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, certificado.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Informática para administraciones públicas, <em>servicio continuo y seguro.</em>",
+  "lead": "Ayuntamientos, organismos y entidades públicas necesitan cumplir el ENS, proteger datos de ciudadanos y no interrumpir el servicio.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "ENS",
+       "d": "Adecuación y mantenimiento.",
+       "ia": false
+      },
+      {
+       "t": "Soporte a usuarios",
+       "d": "Personal atendido.",
+       "ia": false
+      },
+      {
+       "t": "Protección de datos",
+       "d": "Datos de ciudadanos.",
+       "ia": false
+      },
+      {
+       "t": "Copias y continuidad",
+       "d": "Servicio sin cortes.",
+       "ia": false
+      },
+      {
+       "t": "Ciberseguridad",
+       "d": "Vigilancia y respuesta.",
+       "ia": false
+      },
+      {
+       "t": "Webs accesibles",
+       "d": "Diseño web y mantenimiento.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Ayuntamientos",
+       "d": "Oficinas y servicios."
+      },
+      {
+       "t": "Organismos públicos",
+       "d": "Sistemas críticos."
+      },
+      {
+       "t": "Fundaciones y asociaciones",
+       "d": "Que gestionan servicios públicos."
+      },
+      {
+       "t": "Empresas públicas",
+       "d": "Requisitos de la Administración."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre administraciones públicas.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cumplís el ENS?",
+       "a": [
+        "Sí, DonDigital tiene la declaración de conformidad del ENS en categoría básica."
+       ]
+      },
+      {
+       "q": "¿Os presentáis a licitaciones?",
+       "a": [
+        "Sí."
+       ]
+      },
+      {
+       "q": "¿Hacéis webs para entidades públicas?",
+       "a": [
+        "Sí, con accesibilidad."
+       ]
+      },
+      {
+       "q": "¿Ofrecéis DPD?",
+       "a": [
+        "Sí, certificado."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Soluciones",
+       "h": "/soluciones/"
+      },
+      {
+       "t": "Despachos de abogados",
+       "h": "/soluciones/por-sector/despachos-de-abogados/"
+      },
+      {
+       "t": "Notarías y registros",
+       "h": "/soluciones/por-sector/notarias-y-registros/"
+      },
+      {
+       "t": "Sanidad y clínicas",
+       "h": "/soluciones/por-sector/sanidad-y-clinicas/"
+      },
+      {
+       "t": "Comercio y ecommerce",
+       "h": "/soluciones/por-sector/comercio-y-ecommerce/"
+      },
+      {
+       "t": "Logística y transporte",
+       "h": "/soluciones/por-sector/logistica-y-transporte/"
+      },
+      {
+       "t": "Energía y utilities",
+       "h": "/soluciones/por-sector/energia-y-utilities/"
+      },
+      {
+       "t": "Defensa y aeronáutica",
+       "h": "/soluciones/por-sector/defensa-y-aeronautica/"
+      },
+      {
+       "t": "Industria y fabricación",
+       "h": "/soluciones/por-sector/industria-y-fabricacion/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

@@ -1,0 +1,201 @@
+{
+ "u": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Protección de infraestructura y datos, para empresas | DonDigital",
+  "d": "Equipos, correo, red y datos protegidos con tecnología gestionada por nosotros.",
+  "ogt": "Protección de infraestructura y datos, para empresas | DonDigital",
+  "ogd": "Equipos, correo, red y datos protegidos con tecnología gestionada por nosotros.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/#service\", \"name\": \"Protección de infraestructura y datos\", \"serviceType\": \"Protección de infraestructura y datos\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/\", \"description\": \"Equipos, correo, red y datos protegidos con tecnología gestionada por nosotros.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Protección de infraestructura y datos, <em>para empresas.</em>",
+  "lead": "Equipos, correo, red y datos protegidos con tecnología gestionada por nosotros.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Ver servicios",
+    "h": "#servicios"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Nuestros servicios de <em>protección de infraestructura y datos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "servicios",
+     "items": [
+      {
+       "t": "Protección de endpoint ThreatDown",
+       "d": "Antivirus y EDR, partner oficial",
+       "href": "/threatdown/"
+      },
+      {
+       "t": "Seguridad del correo",
+       "d": "Configuramos y protegemos el correo de tu empresa para frenar el phishing, el spam y las suplantaciones de tu dominio.",
+       "href": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/seguridad-del-correo/"
+      },
+      {
+       "t": "Firewall como servicio (FWaaS)",
+       "d": "Un cortafuegos profesional instalado, configurado y vigilado por nosotros, con una cuota mensual que incluye el equipo y la gestión.",
+       "href": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/firewall-como-servicio/"
+      },
+      {
+       "t": "SASE",
+       "d": "Unimos red y seguridad en la nube: el equipo se conecta igual de protegido desde la oficina, desde casa o de viaje.",
+       "href": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/sase/"
+      },
+      {
+       "t": "Gestión de derechos de información (IRM)",
+       "d": "Protegemos los documentos sensibles con permisos que viajan con el archivo: quién puede abrirlo, editarlo o imprimirlo, aunque salga de la empresa.",
+       "href": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/gestion-de-derechos-de-informacion-irm/"
+      },
+      {
+       "t": "Cifrado corporativo",
+       "d": "Ciframos los discos de portátiles y equipos, las memorias externas y los archivos sensibles. Si un equipo se pierde, los datos no se pueden leer.",
+       "href": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/cifrado-corporativo/"
+      },
+      {
+       "t": "Borrado seguro de datos",
+       "d": "Antes de reciclar, vender o reutilizar un ordenador, borramos sus datos de forma que no se puedan recuperar y te entregamos el informe.",
+       "href": "/ciberseguridad-para-empresas/proteccion-de-infraestructura-y-datos/borrado-seguro-de-datos/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos",
+   "id": "servicios"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Otras áreas de <em>ciberseguridad.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Consultoría, gobierno y concienciación",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/"
+      },
+      {
+       "t": "Seguridad ofensiva",
+       "h": "/ciberseguridad-para-empresas/seguridad-ofensiva/"
+      },
+      {
+       "t": "Ciberseguridad gestionada y detección",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/"
+      },
+      {
+       "t": "Ciberseguridad industrial",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-industrial/"
+      },
+      {
+       "t": "Cumplimiento normativo",
+       "h": "/ciberseguridad-para-empresas/cumplimiento-normativo/"
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

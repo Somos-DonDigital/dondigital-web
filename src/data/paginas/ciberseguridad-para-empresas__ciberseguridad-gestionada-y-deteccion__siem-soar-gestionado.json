@@ -1,0 +1,270 @@
+{
+ "u": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/siem-soar-gestionado/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "SIEM y SOAR gestionado para empresas | DonDigital",
+  "d": "SIEM y SOAR gestionado: registros de seguridad centralizados, correlación de eventos y respuestas automáticas ante amenazas.",
+  "ogt": "SIEM y SOAR gestionado para empresas | DonDigital",
+  "ogd": "SIEM y SOAR gestionado: registros de seguridad centralizados, correlación de eventos y respuestas automáticas ante amenazas.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/siem-soar-gestionado/#service\", \"name\": \"SIEM y SOAR gestionado\", \"serviceType\": \"SIEM y SOAR gestionado\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/siem-soar-gestionado/\", \"description\": \"SIEM y SOAR gestionado: registros de seguridad centralizados, correlación de eventos y respuestas automáticas ante amenazas.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/siem-soar-gestionado/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es un SIEM?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Un sistema que centraliza y analiza los registros de seguridad.\"}}, {\"@type\": \"Question\", \"name\": \"¿Y SOAR?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Automatiza la respuesta ante ciertas alertas.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo necesita una pyme?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende de sus sistemas y obligaciones; lo valoramos contigo.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuánto tiempo se guardan los registros?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Según la normativa y lo que pactemos.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "SIEM y SOAR gestionado, <em>todos los registros en un sitio.</em>",
+  "lead": "Centralizamos los registros de seguridad de tus sistemas, los correlacionamos para detectar ataques y automatizamos las primeras respuestas.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Recogida de registros",
+       "d": "Servidores, cortafuegos, equipos y nube.",
+       "ia": false
+      },
+      {
+       "t": "Correlación",
+       "d": "Eventos sueltos que juntos indican un ataque.",
+       "ia": false
+      },
+      {
+       "t": "Alertas priorizadas",
+       "d": "Lo importante primero.",
+       "ia": false
+      },
+      {
+       "t": "Respuestas automáticas",
+       "d": "Bloquear, aislar o avisar sin esperar.",
+       "ia": false
+      },
+      {
+       "t": "Conservación de registros",
+       "d": "Para investigaciones y normas.",
+       "ia": false
+      },
+      {
+       "t": "Cuadros de mando",
+       "d": "Estado de la seguridad de un vistazo.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con muchos sistemas",
+       "d": "Demasiados registros para mirarlos a mano."
+      },
+      {
+       "t": "Sectores regulados",
+       "d": "Obligación de conservar registros."
+      },
+      {
+       "t": "Empresas con ENS",
+       "d": "Medidas de registro de actividad."
+      },
+      {
+       "t": "Equipos IT pequeños",
+       "d": "Automatizar lo repetitivo."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre sIEM y SOAR gestionado.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es un SIEM?",
+       "a": [
+        "Un sistema que centraliza y analiza los registros de seguridad."
+       ]
+      },
+      {
+       "q": "¿Y SOAR?",
+       "a": [
+        "Automatiza la respuesta ante ciertas alertas."
+       ]
+      },
+      {
+       "q": "¿Lo necesita una pyme?",
+       "a": [
+        "Depende de sus sistemas y obligaciones; lo valoramos contigo."
+       ]
+      },
+      {
+       "q": "¿Cuánto tiempo se guardan los registros?",
+       "a": [
+        "Según la normativa y lo que pactemos."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Ciberseguridad gestionada 24x7 (MSSP)",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-24x7-mssp/"
+      },
+      {
+       "t": "Servicios gestionados de ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/servicios-gestionados-ciberseguridad-24x7/"
+      },
+      {
+       "t": "Proveedor de ciberseguridad gestionada",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/proveedor-ciberseguridad-gestionada-24x7/"
+      },
+      {
+       "t": "Ciberseguridad gestionada para pymes",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/ciberseguridad-gestionada-pymes-24x7/"
+      },
+      {
+       "t": "Detección y respuesta gestionada",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/deteccion-y-respuesta-gestionada-24x7/"
+      },
+      {
+       "t": "SOC como servicio",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soc-como-servicio-mdr/"
+      },
+      {
+       "t": "Respuesta a incidentes",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/respuesta-a-incidentes/"
+      },
+      {
+       "t": "Soluciones open source",
+       "h": "/ciberseguridad-para-empresas/ciberseguridad-gestionada-y-deteccion/soluciones-ciberseguridad-open-source/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

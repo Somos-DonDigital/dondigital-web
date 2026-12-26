@@ -1,0 +1,266 @@
+{
+ "u": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Recuperación ante desastres para empresas | DonDigital",
+  "d": "Recuperación ante desastres: sistemas replicados y procedimientos para volver a trabajar en horas tras un incendio, un ataque o una avería grave.",
+  "ogt": "Recuperación ante desastres para empresas | DonDigital",
+  "ogd": "Recuperación ante desastres: sistemas replicados y procedimientos para volver a trabajar en horas tras un incendio, un ataque o una avería grave.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres/#service\", \"name\": \"Recuperación ante desastres\", \"serviceType\": \"Recuperación ante desastres\", \"url\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres/\", \"description\": \"Recuperación ante desastres: sistemas replicados y procedimientos para volver a trabajar en horas tras un incendio, un ataque o una avería grave.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿En cuánto tiempo volvemos a trabajar?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende de lo que se contrate. Lo definimos con vosotros al principio.\"}}, {\"@type\": \"Question\", \"name\": \"¿Es lo mismo que una copia?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No. La copia guarda los datos; la recuperación ante desastres permite seguir trabajando.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo probáis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con pruebas periódicas planificadas.\"}}, {\"@type\": \"Question\", \"name\": \"¿Es solo para grandes empresas?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"No; hay soluciones adaptadas a pymes.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Recuperación ante desastres, <em>volver a trabajar en horas.</em>",
+  "lead": "Si se quema la oficina, roban el servidor o llega un ataque, tus sistemas pueden arrancar desde una copia preparada para eso.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Análisis de impacto",
+       "d": "Qué sistemas son críticos y cuánto podéis esperar.",
+       "ia": false
+      },
+      {
+       "t": "Réplica de sistemas",
+       "d": "Servidores listos para arrancar fuera de la oficina.",
+       "ia": false
+      },
+      {
+       "t": "Procedimiento escrito",
+       "d": "Qué hacer, quién y en qué orden.",
+       "ia": false
+      },
+      {
+       "t": "Pruebas periódicas",
+       "d": "Simulamos el desastre para comprobar que funciona.",
+       "ia": false
+      },
+      {
+       "t": "Comunicación",
+       "d": "A quién avisar: equipo, clientes, proveedores.",
+       "ia": false
+      },
+      {
+       "t": "Vuelta a la normalidad",
+       "d": "Recuperar el sistema original cuando sea posible.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas que no pueden parar",
+       "d": "Cada hora parada cuesta dinero."
+      },
+      {
+       "t": "Industria y logística",
+       "d": "Producción y envíos."
+      },
+      {
+       "t": "Clínicas",
+       "d": "Agenda e historias clínicas."
+      },
+      {
+       "t": "Tiendas online",
+       "d": "Ventas 24 horas."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos son críticos y cuánto tiempo podéis estar sin ellos."
+      },
+      {
+       "t": "Diseño de las copias",
+       "d": "Qué se copia, cada cuánto, dónde y cuánto tiempo se guarda."
+      },
+      {
+       "t": "Puesta en marcha",
+       "d": "Configuramos las copias y hacemos la primera restauración de prueba."
+      },
+      {
+       "t": "Vigilancia y pruebas",
+       "d": "Revisamos que las copias terminan bien y probamos a recuperar."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre recuperación ante desastres.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿En cuánto tiempo volvemos a trabajar?",
+       "a": [
+        "Depende de lo que se contrate. Lo definimos con vosotros al principio."
+       ]
+      },
+      {
+       "q": "¿Es lo mismo que una copia?",
+       "a": [
+        "No. La copia guarda los datos; la recuperación ante desastres permite seguir trabajando."
+       ]
+      },
+      {
+       "q": "¿Lo probáis?",
+       "a": [
+        "Sí, con pruebas periódicas planificadas."
+       ]
+      },
+      {
+       "q": "¿Es solo para grandes empresas?",
+       "a": [
+        "No; hay soluciones adaptadas a pymes."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Backup y continuidad",
+       "h": "/backup-y-continuidad/"
+      },
+      {
+       "t": "Backup en la nube",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-en-la-nube/"
+      },
+      {
+       "t": "Copia de seguridad para empresas",
+       "h": "/backup-y-continuidad/backup-empresarial/copia-de-seguridad-para-empresas/"
+      },
+      {
+       "t": "Backup para empresas",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-para-empresas/"
+      },
+      {
+       "t": "Backup inmutable",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-inmutable/"
+      },
+      {
+       "t": "Backup como servicio (BaaS)",
+       "h": "/backup-y-continuidad/backup-empresarial/backup-como-servicio-baas/"
+      },
+      {
+       "t": "DRaaS",
+       "h": "/backup-y-continuidad/backup-empresarial/recuperacion-ante-desastres-como-servicio-draas/"
+      },
+      {
+       "t": "Plan de continuidad de negocio",
+       "h": "/backup-y-continuidad/backup-empresarial/plan-de-continuidad-de-negocio/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

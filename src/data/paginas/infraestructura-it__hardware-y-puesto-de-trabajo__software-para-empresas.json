@@ -1,0 +1,270 @@
+{
+ "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/software-para-empresas/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Software y licencias para empresas | DonDigital",
+  "d": "Software para empresas: licencias de Microsoft, antivirus, gestión y diseño, con instalación, renovaciones y control de lo que se paga.",
+  "ogt": "Software y licencias para empresas | DonDigital",
+  "ogd": "Software para empresas: licencias de Microsoft, antivirus, gestión y diseño, con instalación, renovaciones y control de lo que se paga.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/hardware-y-puesto-de-trabajo/software-para-empresas/#service\", \"name\": \"Software para empresas\", \"serviceType\": \"Software para empresas\", \"url\": \"https://dondigital.es/infraestructura-it/hardware-y-puesto-de-trabajo/software-para-empresas/\", \"description\": \"Software para empresas: licencias de Microsoft, antivirus, gestión y diseño, con instalación, renovaciones y control de lo que se paga.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/hardware-y-puesto-de-trabajo/software-para-empresas/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Vendéis licencias?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, de los principales fabricantes.\"}}, {\"@type\": \"Question\", \"name\": \"¿Revisáis las que ya tenemos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, y te decimos dónde se puede ahorrar.\"}}, {\"@type\": \"Question\", \"name\": \"¿Instaláis el software?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí.\"}}, {\"@type\": \"Question\", \"name\": \"¿Avisáis de las renovaciones?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, antes de que caduquen.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Software para empresas, <em>licencias en regla.</em>",
+  "lead": "Te ayudamos a elegir, comprar, instalar y renovar el software de tu empresa, y a no pagar licencias que no usas.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Microsoft 365 y Windows",
+       "d": "Licencias adecuadas a cada usuario.",
+       "ia": false
+      },
+      {
+       "t": "Antivirus",
+       "d": "ThreatDown, como partner oficial.",
+       "ia": false
+      },
+      {
+       "t": "Gestores de contraseñas",
+       "d": "LastPass para empresas.",
+       "ia": false
+      },
+      {
+       "t": "Programas de gestión",
+       "d": "Instalación y soporte.",
+       "ia": false
+      },
+      {
+       "t": "Inventario de licencias",
+       "d": "Qué tenéis y cuándo caduca.",
+       "ia": false
+      },
+      {
+       "t": "Ahorro",
+       "d": "Licencias que sobran, fuera.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con licencias desordenadas",
+       "d": "Saber qué se paga."
+      },
+      {
+       "t": "Nuevas oficinas",
+       "d": "Todo en regla desde el principio."
+      },
+      {
+       "t": "Auditorías de software",
+       "d": "Estar preparados."
+      },
+      {
+       "t": "Empresas que crecen",
+       "d": "Licencias que escalan."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre software para empresas.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Vendéis licencias?",
+       "a": [
+        "Sí, de los principales fabricantes."
+       ]
+      },
+      {
+       "q": "¿Revisáis las que ya tenemos?",
+       "a": [
+        "Sí, y te decimos dónde se puede ahorrar."
+       ]
+      },
+      {
+       "q": "¿Instaláis el software?",
+       "a": [
+        "Sí."
+       ]
+      },
+      {
+       "q": "¿Avisáis de las renovaciones?",
+       "a": [
+        "Sí, antes de que caduquen."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Suministro y gestión de hardware",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/suministro-y-gestion-integral-de-hardware/"
+      },
+      {
+       "t": "Portátiles y accesorios",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/portatiles-y-accesorios/"
+      },
+      {
+       "t": "Estaciones de trabajo",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/estaciones-de-trabajo/"
+      },
+      {
+       "t": "PC, Mac y tabletas",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/pc-mac-y-tabletas/"
+      },
+      {
+       "t": "NAS, cabinas y cintas",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/nas-cabinas-y-sistemas-de-cintas/"
+      },
+      {
+       "t": "Videovigilancia",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/videovigilancia/"
+      },
+      {
+       "t": "SAI",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/sistema-de-alimentacion-ininterrumpida/"
+      },
+      {
+       "t": "Videoconferencia",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/videoconferencia/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

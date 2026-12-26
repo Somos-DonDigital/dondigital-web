@@ -1,0 +1,258 @@
+{
+ "u": "/servicios-it/atencion-al-usuario/service-desk/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Service Desk y CAU para empresas | DonDigital",
+  "d": "Service Desk y Centro de Atención al Usuario para empresas: un punto único para incidencias y peticiones, con tickets, prioridades e informes.",
+  "ogt": "Service Desk y CAU para empresas | DonDigital",
+  "ogd": "Service Desk y Centro de Atención al Usuario para empresas: un punto único para incidencias y peticiones, con tickets, prioridades e informes.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/atencion-al-usuario/service-desk/#service\", \"name\": \"Service Desk\", \"serviceType\": \"Service Desk\", \"url\": \"https://dondigital.es/servicios-it/atencion-al-usuario/service-desk/\", \"description\": \"Service Desk y Centro de Atención al Usuario para empresas: un punto único para incidencias y peticiones, con tickets, prioridades e informes.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/servicios-it/atencion-al-usuario/service-desk/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué diferencia hay entre Service Desk y CAU?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"En la práctica, ambos son el punto donde los usuarios piden ayuda. Nosotros lo llevamos con tickets y prioridades.\"}}, {\"@type\": \"Question\", \"name\": \"¿Los usuarios hablan con una persona?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí. El ticket queda registrado, pero hablas con un técnico de DonDigital.\"}}, {\"@type\": \"Question\", \"name\": \"¿Podemos ver las incidencias abiertas?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, en el centro de soporte se ve el estado de cada una.\"}}, {\"@type\": \"Question\", \"name\": \"¿Atendéis en otros idiomas?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Consultadlo en la videollamada inicial según el caso.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Service Desk y CAU, <em>un solo sitio para pedir ayuda.</em>",
+  "lead": "Tu equipo abre la incidencia por teléfono, correo o en nuestro centro de soporte. Nosotros la clasificamos, la resolvemos y os informamos.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Centro de soporte propio",
+       "d": "Tickets en soporte.dondigital.es, con el historial de cada caso.",
+       "ia": false
+      },
+      {
+       "t": "Varios canales",
+       "d": "Teléfono, correo, WhatsApp y portal de tickets.",
+       "ia": false
+      },
+      {
+       "t": "Prioridades claras",
+       "d": "Lo que para el trabajo va primero.",
+       "ia": false
+      },
+      {
+       "t": "Altas y bajas de usuarios",
+       "d": "Cuentas, permisos y equipos para quien entra y sale.",
+       "ia": false
+      },
+      {
+       "t": "Base de conocimiento",
+       "d": "Las dudas frecuentes resueltas para que el equipo gane autonomía.",
+       "ia": false
+      },
+      {
+       "t": "Informes",
+       "d": "Qué se ha pedido, cuánto se ha tardado y qué se repite.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con muchos usuarios",
+       "d": "Que nadie se quede esperando sin saber a quién llamar."
+      },
+      {
+       "t": "Franquicias y cadenas",
+       "d": "El mismo soporte para todas las tiendas."
+      },
+      {
+       "t": "Empresas con varias sedes",
+       "d": "Un único punto de contacto."
+      },
+      {
+       "t": "Departamentos IT pequeños",
+       "d": "Quitamos el primer nivel de encima a vuestro informático."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre service Desk.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué diferencia hay entre Service Desk y CAU?",
+       "a": [
+        "En la práctica, ambos son el punto donde los usuarios piden ayuda. Nosotros lo llevamos con tickets y prioridades."
+       ]
+      },
+      {
+       "q": "¿Los usuarios hablan con una persona?",
+       "a": [
+        "Sí. El ticket queda registrado, pero hablas con un técnico de DonDigital."
+       ]
+      },
+      {
+       "q": "¿Podemos ver las incidencias abiertas?",
+       "a": [
+        "Sí, en el centro de soporte se ve el estado de cada una."
+       ]
+      },
+      {
+       "q": "¿Atendéis en otros idiomas?",
+       "a": [
+        "Consultadlo en la videollamada inicial según el caso."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Centro de Soporte TIC",
+       "h": "/servicios-it/atencion-al-usuario/centro-de-soporte-tic/"
+      },
+      {
+       "t": "Centro de Atención al Usuario",
+       "h": "/servicios-it/atencion-al-usuario/centro-de-atencion-al-usuario-cau/"
+      },
+      {
+       "t": "Técnicos in house",
+       "h": "/servicios-it/atencion-al-usuario/servicios-tecnicos-in-house/"
+      },
+      {
+       "t": "Soporte in situ",
+       "h": "/servicios-it/atencion-al-usuario/soporte-in-situ/"
+      },
+      {
+       "t": "Soporte para franquicias",
+       "h": "/servicios-it/atencion-al-usuario/soporte-informatico-para-franquicias/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

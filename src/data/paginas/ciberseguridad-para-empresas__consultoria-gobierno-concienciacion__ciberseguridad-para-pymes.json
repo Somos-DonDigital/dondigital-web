@@ -1,0 +1,254 @@
+{
+ "u": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciberseguridad-para-pymes/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Ciberseguridad para pymes: protección esencial | DonDigital",
+  "d": "Ciberseguridad para pymes: antivirus gestionado, copias, correo seguro, contraseñas y formación, con un plan adaptado al tamaño de tu empresa.",
+  "ogt": "Ciberseguridad para pymes: protección esencial | DonDigital",
+  "ogd": "Ciberseguridad para pymes: antivirus gestionado, copias, correo seguro, contraseñas y formación, con un plan adaptado al tamaño de tu empresa.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciberseguridad-para-pymes/#service\", \"name\": \"Ciberseguridad para pymes\", \"serviceType\": \"Ciberseguridad para pymes\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciberseguridad-para-pymes/\", \"description\": \"Ciberseguridad para pymes: antivirus gestionado, copias, correo seguro, contraseñas y formación, con un plan adaptado al tamaño de tu empresa.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciberseguridad-para-pymes/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Una pyme necesita ciberseguridad?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí: la mayoría de ataques van dirigidos a empresas pequeñas porque suelen estar menos protegidas.\"}}, {\"@type\": \"Question\", \"name\": \"¿Por dónde empiezo?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Por copias, antivirus gestionado, doble factor y formación.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuánto cuesta?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende del número de equipos; lo vemos en la videollamada inicial.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo puede pagar el Kit Digital?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende de la convocatoria vigente; te lo confirmamos en cada caso.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Ciberseguridad para pymes, <em>lo esencial bien hecho.</em>",
+  "lead": "Las pymes son el objetivo más fácil para los ataques. Te ayudamos a cubrir lo esencial sin gastar en lo que no necesitas.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Antivirus gestionado",
+       "d": "ThreatDown en todos los equipos.",
+       "ia": false
+      },
+      {
+       "t": "Copias fuera de la oficina",
+       "d": "Y probadas.",
+       "ia": false
+      },
+      {
+       "t": "Correo protegido",
+       "d": "Contra el phishing y las suplantaciones.",
+       "ia": false
+      },
+      {
+       "t": "Contraseñas y doble factor",
+       "d": "Con LastPass y verificación en dos pasos.",
+       "ia": false
+      },
+      {
+       "t": "Actualizaciones",
+       "d": "Equipos al día.",
+       "ia": false
+      },
+      {
+       "t": "Formación básica",
+       "d": "Para todo el equipo.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Comercios",
+       "d": "Caja, correo y datos de clientes."
+      },
+      {
+       "t": "Despachos y asesorías",
+       "d": "Información confidencial."
+      },
+      {
+       "t": "Clínicas",
+       "d": "Datos de salud."
+      },
+      {
+       "t": "Autónomos con empleados",
+       "d": "Lo básico desde el principio."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre ciberseguridad para pymes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Una pyme necesita ciberseguridad?",
+       "a": [
+        "Sí: la mayoría de ataques van dirigidos a empresas pequeñas porque suelen estar menos protegidas."
+       ]
+      },
+      {
+       "q": "¿Por dónde empiezo?",
+       "a": [
+        "Por copias, antivirus gestionado, doble factor y formación."
+       ]
+      },
+      {
+       "q": "¿Cuánto cuesta?",
+       "a": [
+        "Depende del número de equipos; lo vemos en la videollamada inicial."
+       ]
+      },
+      {
+       "q": "¿Lo puede pagar el Kit Digital?",
+       "a": [
+        "Depende de la convocatoria vigente; te lo confirmamos en cada caso."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Auditoría de seguridad",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/auditoria-de-seguridad-informatica/"
+      },
+      {
+       "t": "CISO como servicio",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/ciso-como-servicio/"
+      },
+      {
+       "t": "Gestión de vulnerabilidades",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/gestion-de-vulnerabilidades/"
+      },
+      {
+       "t": "Formación y concienciación",
+       "h": "/ciberseguridad-para-empresas/consultoria-gobierno-concienciacion/formacion-y-concienciacion/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

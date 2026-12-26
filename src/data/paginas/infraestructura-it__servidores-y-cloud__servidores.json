@@ -1,0 +1,270 @@
+{
+ "u": "/infraestructura-it/servidores-y-cloud/servidores/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Servidores físicos: suministro e instalación | DonDigital",
+  "d": "Servidores físicos para empresas: Dell, HP, Lenovo y Supermicro, configurados con RAID, SAI y copias, instalados y mantenidos por DonDigital.",
+  "ogt": "Servidores físicos: suministro e instalación | DonDigital",
+  "ogd": "Servidores físicos para empresas: Dell, HP, Lenovo y Supermicro, configurados con RAID, SAI y copias, instalados y mantenidos por DonDigital.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/servidores/#service\", \"name\": \"Servidores\", \"serviceType\": \"Servidores\", \"url\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/servidores/\", \"description\": \"Servidores físicos para empresas: Dell, HP, Lenovo y Supermicro, configurados con RAID, SAI y copias, instalados y mantenidos por DonDigital.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/servidores-y-cloud/servidores/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Torre o rack?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Torre para oficinas pequeñas; rack si hay armario de red.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué garantía tiene?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"La del fabricante, ampliable a varios años con atención in situ.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo instaláis vosotros?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, incluida la migración de datos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué sistema operativo?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Windows Server, Linux o virtualización, según el uso.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Servidores físicos, <em>bien elegidos y bien montados.</em>",
+  "lead": "Suministramos e instalamos servidores físicos de primeras marcas, con los discos, la protección eléctrica y las copias que necesitan.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Primeras marcas",
+       "d": "Dell, HP, Lenovo y Supermicro.",
+       "ia": false
+      },
+      {
+       "t": "Discos en RAID",
+       "d": "Si falla un disco, no se pierde nada.",
+       "ia": false
+      },
+      {
+       "t": "SAI",
+       "d": "Apagado ordenado ante cortes de luz.",
+       "ia": false
+      },
+      {
+       "t": "Armario o torre",
+       "d": "Según el espacio.",
+       "ia": false
+      },
+      {
+       "t": "Garantía in situ",
+       "d": "Gestionada con el fabricante.",
+       "ia": false
+      },
+      {
+       "t": "Puesta en marcha",
+       "d": "Sistema, roles y migración.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Oficinas con programa de gestión",
+       "d": "ERP en red."
+      },
+      {
+       "t": "Industria",
+       "d": "Servidores en planta."
+      },
+      {
+       "t": "Despachos",
+       "d": "Expedientes centralizados."
+      },
+      {
+       "t": "Clínicas",
+       "d": "Historias clínicas."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre servidores.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Torre o rack?",
+       "a": [
+        "Torre para oficinas pequeñas; rack si hay armario de red."
+       ]
+      },
+      {
+       "q": "¿Qué garantía tiene?",
+       "a": [
+        "La del fabricante, ampliable a varios años con atención in situ."
+       ]
+      },
+      {
+       "q": "¿Lo instaláis vosotros?",
+       "a": [
+        "Sí, incluida la migración de datos."
+       ]
+      },
+      {
+       "q": "¿Qué sistema operativo?",
+       "a": [
+        "Windows Server, Linux o virtualización, según el uso."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Data Center",
+       "h": "/infraestructura-it/servidores-y-cloud/data-center/"
+      },
+      {
+       "t": "Cloud Computing",
+       "h": "/infraestructura-it/servidores-y-cloud/cloud-computing/"
+      },
+      {
+       "t": "Servidores para empresas",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-para-empresas/"
+      },
+      {
+       "t": "Almacenamiento de datos",
+       "h": "/infraestructura-it/servidores-y-cloud/almacenamiento-de-datos/"
+      },
+      {
+       "t": "Servidores virtuales VPS",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-virtuales-vps/"
+      },
+      {
+       "t": "Servidores en la nube",
+       "h": "/infraestructura-it/servidores-y-cloud/servidores-en-la-nube/"
+      },
+      {
+       "t": "Escritorios virtuales VDI",
+       "h": "/infraestructura-it/servidores-y-cloud/escritorios-vdi/"
+      },
+      {
+       "t": "Contenedores y Kubernetes",
+       "h": "/infraestructura-it/servidores-y-cloud/contenedores-y-kubernetes/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

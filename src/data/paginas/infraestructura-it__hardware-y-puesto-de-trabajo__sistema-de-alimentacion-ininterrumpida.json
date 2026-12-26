@@ -1,0 +1,270 @@
+{
+ "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/sistema-de-alimentacion-ininterrumpida/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Sistemas de alimentación ininterrumpida (SAI) | DonDigital",
+  "d": "SAI para empresas: protección de servidores, equipos y red ante cortes de luz, con apagado ordenado y mantenimiento de baterías.",
+  "ogt": "Sistemas de alimentación ininterrumpida (SAI) | DonDigital",
+  "ogd": "SAI para empresas: protección de servidores, equipos y red ante cortes de luz, con apagado ordenado y mantenimiento de baterías.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/hardware-y-puesto-de-trabajo/sistema-de-alimentacion-ininterrumpida/#service\", \"name\": \"SAI\", \"serviceType\": \"SAI\", \"url\": \"https://dondigital.es/infraestructura-it/hardware-y-puesto-de-trabajo/sistema-de-alimentacion-ininterrumpida/\", \"description\": \"SAI para empresas: protección de servidores, equipos y red ante cortes de luz, con apagado ordenado y mantenimiento de baterías.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/hardware-y-puesto-de-trabajo/sistema-de-alimentacion-ininterrumpida/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Cuánto aguanta un SAI?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Desde minutos hasta horas, según el modelo y la carga.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cada cuánto se cambian las baterías?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Normalmente cada tres a cinco años.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo instaláis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con el apagado automático configurado.\"}}, {\"@type\": \"Question\", \"name\": \"¿Protege de picos de tensión?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "SAI, <em>que un apagón no tumbe nada.</em>",
+  "lead": "Protegemos servidores, equipos y red frente a cortes y picos de luz, con apagado ordenado y baterías vigiladas.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Dimensionado",
+       "d": "Según lo que hay que proteger y cuánto tiempo.",
+       "ia": false
+      },
+      {
+       "t": "Servidores y red",
+       "d": "Lo primero que se protege.",
+       "ia": false
+      },
+      {
+       "t": "Apagado automático",
+       "d": "Los servidores se apagan solos y bien.",
+       "ia": false
+      },
+      {
+       "t": "Avisos",
+       "d": "Cortes de luz y estado de baterías.",
+       "ia": false
+      },
+      {
+       "t": "Cambio de baterías",
+       "d": "Antes de que fallen.",
+       "ia": false
+      },
+      {
+       "t": "Marcas reconocidas",
+       "d": "Como Eaton o Vertiv.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con servidor",
+       "d": "Evitar corrupción de datos."
+      },
+      {
+       "t": "Comercios",
+       "d": "TPV y caja."
+      },
+      {
+       "t": "Zonas con cortes frecuentes",
+       "d": "Picos y microcortes."
+      },
+      {
+       "t": "Clínicas",
+       "d": "Equipos que no pueden apagarse de golpe."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre sAI.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Cuánto aguanta un SAI?",
+       "a": [
+        "Desde minutos hasta horas, según el modelo y la carga."
+       ]
+      },
+      {
+       "q": "¿Cada cuánto se cambian las baterías?",
+       "a": [
+        "Normalmente cada tres a cinco años."
+       ]
+      },
+      {
+       "q": "¿Lo instaláis?",
+       "a": [
+        "Sí, con el apagado automático configurado."
+       ]
+      },
+      {
+       "q": "¿Protege de picos de tensión?",
+       "a": [
+        "Sí."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Suministro y gestión de hardware",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/suministro-y-gestion-integral-de-hardware/"
+      },
+      {
+       "t": "Portátiles y accesorios",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/portatiles-y-accesorios/"
+      },
+      {
+       "t": "Estaciones de trabajo",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/estaciones-de-trabajo/"
+      },
+      {
+       "t": "PC, Mac y tabletas",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/pc-mac-y-tabletas/"
+      },
+      {
+       "t": "NAS, cabinas y cintas",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/nas-cabinas-y-sistemas-de-cintas/"
+      },
+      {
+       "t": "Videovigilancia",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/videovigilancia/"
+      },
+      {
+       "t": "Videoconferencia",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/videoconferencia/"
+      },
+      {
+       "t": "Software para empresas",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/software-para-empresas/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

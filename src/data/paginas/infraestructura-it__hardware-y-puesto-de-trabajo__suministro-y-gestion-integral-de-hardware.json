@@ -1,0 +1,270 @@
+{
+ "u": "/infraestructura-it/hardware-y-puesto-de-trabajo/suministro-y-gestion-integral-de-hardware/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Hardware para empresas: ordenadores, portátiles y SAI | DonDigital",
+  "d": "Suministro de hardware para empresas: ordenadores, Mac, portátiles, monitores, SAI y periféricos, preparados y listos para trabajar.",
+  "ogt": "Hardware para empresas: ordenadores, portátiles y SAI | DonDigital",
+  "ogd": "Suministro de hardware para empresas: ordenadores, Mac, portátiles, monitores, SAI y periféricos, preparados y listos para trabajar.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/hardware-y-puesto-de-trabajo/suministro-y-gestion-integral-de-hardware/#service\", \"name\": \"Suministro y gestión de hardware\", \"serviceType\": \"Suministro y gestión de hardware\", \"url\": \"https://dondigital.es/infraestructura-it/hardware-y-puesto-de-trabajo/suministro-y-gestion-integral-de-hardware/\", \"description\": \"Suministro de hardware para empresas: ordenadores, Mac, portátiles, monitores, SAI y periféricos, preparados y listos para trabajar.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/hardware-y-puesto-de-trabajo/suministro-y-gestion-integral-de-hardware/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Trabajáis con marcas concretas?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Con las principales: Dell, HP, Lenovo, Apple y otras según el uso.\"}}, {\"@type\": \"Question\", \"name\": \"¿Me lo entregáis configurado?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, listo para encender y trabajar.\"}}, {\"@type\": \"Question\", \"name\": \"¿Puedo pagarlo a plazos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, con renting tecnológico.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué hago con los equipos viejos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Borramos los datos de forma segura y os ayudamos a reciclarlos.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Hardware para empresas, <em>listo para trabajar.</em>",
+  "lead": "Te asesoramos y suministramos ordenadores, portátiles, monitores, SAI y periféricos, y te los entregamos configurados.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Asesoramiento",
+       "d": "El equipo justo para cada puesto, sin pagar de más.",
+       "ia": false
+      },
+      {
+       "t": "PC, Mac y portátiles",
+       "d": "Primeras marcas con garantía.",
+       "ia": false
+      },
+      {
+       "t": "Monitores y periféricos",
+       "d": "Puestos cómodos y completos.",
+       "ia": false
+      },
+      {
+       "t": "SAI",
+       "d": "Que un corte de luz no tumbe servidores ni equipos.",
+       "ia": false
+      },
+      {
+       "t": "Configuración previa",
+       "d": "Llegan con programas, usuario y seguridad.",
+       "ia": false
+      },
+      {
+       "t": "Garantías",
+       "d": "Gestionamos las averías con el fabricante.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Renovación de equipos",
+       "d": "Cambiar varios puestos de golpe."
+      },
+      {
+       "t": "Nuevas incorporaciones",
+       "d": "Equipo listo el primer día."
+      },
+      {
+       "t": "Diseño y vídeo",
+       "d": "Estaciones de trabajo potentes."
+      },
+      {
+       "t": "Comercios",
+       "d": "TPV e impresoras."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre suministro y gestión de hardware.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Trabajáis con marcas concretas?",
+       "a": [
+        "Con las principales: Dell, HP, Lenovo, Apple y otras según el uso."
+       ]
+      },
+      {
+       "q": "¿Me lo entregáis configurado?",
+       "a": [
+        "Sí, listo para encender y trabajar."
+       ]
+      },
+      {
+       "q": "¿Puedo pagarlo a plazos?",
+       "a": [
+        "Sí, con renting tecnológico."
+       ]
+      },
+      {
+       "q": "¿Qué hago con los equipos viejos?",
+       "a": [
+        "Borramos los datos de forma segura y os ayudamos a reciclarlos."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Portátiles y accesorios",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/portatiles-y-accesorios/"
+      },
+      {
+       "t": "Estaciones de trabajo",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/estaciones-de-trabajo/"
+      },
+      {
+       "t": "PC, Mac y tabletas",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/pc-mac-y-tabletas/"
+      },
+      {
+       "t": "NAS, cabinas y cintas",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/nas-cabinas-y-sistemas-de-cintas/"
+      },
+      {
+       "t": "Videovigilancia",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/videovigilancia/"
+      },
+      {
+       "t": "SAI",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/sistema-de-alimentacion-ininterrumpida/"
+      },
+      {
+       "t": "Videoconferencia",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/videoconferencia/"
+      },
+      {
+       "t": "Software para empresas",
+       "h": "/infraestructura-it/hardware-y-puesto-de-trabajo/software-para-empresas/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

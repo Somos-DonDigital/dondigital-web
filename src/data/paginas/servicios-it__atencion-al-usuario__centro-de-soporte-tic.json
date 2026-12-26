@@ -1,0 +1,258 @@
+{
+ "u": "/servicios-it/atencion-al-usuario/centro-de-soporte-tic/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Centro de Soporte TIC (CSTIC) para empresas | DonDigital",
+  "d": "Centro de Soporte TIC para empresas: soporte técnico por niveles, tickets, prioridades e informes para usuarios, equipos y sistemas.",
+  "ogt": "Centro de Soporte TIC (CSTIC) para empresas | DonDigital",
+  "ogd": "Centro de Soporte TIC para empresas: soporte técnico por niveles, tickets, prioridades e informes para usuarios, equipos y sistemas.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/servicios-it/atencion-al-usuario/centro-de-soporte-tic/#service\", \"name\": \"Centro de Soporte TIC\", \"serviceType\": \"Centro de Soporte TIC\", \"url\": \"https://dondigital.es/servicios-it/atencion-al-usuario/centro-de-soporte-tic/\", \"description\": \"Centro de Soporte TIC para empresas: soporte técnico por niveles, tickets, prioridades e informes para usuarios, equipos y sistemas.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/servicios-it/atencion-al-usuario/centro-de-soporte-tic/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es un CSTIC?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Un centro que concentra el soporte tecnológico de la empresa, organizado por niveles.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cómo se abren las incidencias?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Por teléfono, correo, WhatsApp o en nuestro centro de soporte.\"}}, {\"@type\": \"Question\", \"name\": \"¿Podemos ver el estado de cada ticket?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, en soporte.dondigital.es.\"}}, {\"@type\": \"Question\", \"name\": \"¿Se adapta a nuestro horario?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"La cobertura se pacta en la propuesta.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Centro de Soporte TIC, <em>soporte por niveles.</em>",
+  "lead": "Organizamos el soporte de tu empresa por niveles: las dudas sencillas se resuelven al momento y lo complejo pasa al técnico especialista.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Primer nivel",
+       "d": "Dudas, contraseñas, correo e impresoras resueltos al momento.",
+       "ia": false
+      },
+      {
+       "t": "Segundo nivel",
+       "d": "Equipos, programas y redes con un técnico especialista.",
+       "ia": false
+      },
+      {
+       "t": "Tercer nivel",
+       "d": "Servidores, seguridad y proyectos.",
+       "ia": false
+      },
+      {
+       "t": "Tickets y prioridades",
+       "d": "Cada incidencia registrada y atendida según su urgencia.",
+       "ia": false
+      },
+      {
+       "t": "Inventario",
+       "d": "Equipos, licencias y usuarios controlados.",
+       "ia": false
+      },
+      {
+       "t": "Informes",
+       "d": "Incidencias, tiempos y problemas que se repiten.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con muchos usuarios",
+       "d": "Soporte ordenado y medible."
+      },
+      {
+       "t": "Varias sedes",
+       "d": "Un único centro de soporte para todas."
+      },
+      {
+       "t": "Departamentos IT pequeños",
+       "d": "Les quitamos el primer nivel de encima."
+      },
+      {
+       "t": "Entidades y asociaciones",
+       "d": "Usuarios con perfiles muy distintos."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Usuarios, sedes, equipos y qué problemas tenéis ahora."
+      },
+      {
+       "t": "Evaluación IT",
+       "d": "Revisamos equipos, red, copias y seguridad, y te decimos qué hay que mejorar."
+      },
+      {
+       "t": "Puesta a punto",
+       "d": "Instalamos acceso remoto, protección, copias y monitorización."
+      },
+      {
+       "t": "Soporte continuo",
+       "d": "Tickets, mantenimiento preventivo e informes de lo que se ha hecho."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre centro de Soporte TIC.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es un CSTIC?",
+       "a": [
+        "Un centro que concentra el soporte tecnológico de la empresa, organizado por niveles."
+       ]
+      },
+      {
+       "q": "¿Cómo se abren las incidencias?",
+       "a": [
+        "Por teléfono, correo, WhatsApp o en nuestro centro de soporte."
+       ]
+      },
+      {
+       "q": "¿Podemos ver el estado de cada ticket?",
+       "a": [
+        "Sí, en soporte.dondigital.es."
+       ]
+      },
+      {
+       "q": "¿Se adapta a nuestro horario?",
+       "a": [
+        "La cobertura se pacta en la propuesta."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Servicios IT",
+       "h": "/servicios-it/"
+      },
+      {
+       "t": "Service Desk",
+       "h": "/servicios-it/atencion-al-usuario/service-desk/"
+      },
+      {
+       "t": "Centro de Atención al Usuario",
+       "h": "/servicios-it/atencion-al-usuario/centro-de-atencion-al-usuario-cau/"
+      },
+      {
+       "t": "Técnicos in house",
+       "h": "/servicios-it/atencion-al-usuario/servicios-tecnicos-in-house/"
+      },
+      {
+       "t": "Soporte in situ",
+       "h": "/servicios-it/atencion-al-usuario/soporte-in-situ/"
+      },
+      {
+       "t": "Soporte para franquicias",
+       "h": "/servicios-it/atencion-al-usuario/soporte-informatico-para-franquicias/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

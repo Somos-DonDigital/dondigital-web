@@ -1,0 +1,250 @@
+{
+ "u": "/infraestructura-it/microsoft-365-para-empresas/proyectos-microsoft-365/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "Proyectos con Microsoft 365: Teams, SharePoint y Copilot | DonDigital",
+  "d": "Proyectos con Microsoft 365: intranets en SharePoint, Teams organizado, automatizaciones con Power Automate y puesta en marcha de Copilot.",
+  "ogt": "Proyectos con Microsoft 365: Teams, SharePoint y Copilot | DonDigital",
+  "ogd": "Proyectos con Microsoft 365: intranets en SharePoint, Teams organizado, automatizaciones con Power Automate y puesta en marcha de Copilot.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/infraestructura-it/microsoft-365-para-empresas/proyectos-microsoft-365/#service\", \"name\": \"Proyectos Microsoft 365\", \"serviceType\": \"Proyectos Microsoft 365\", \"url\": \"https://dondigital.es/infraestructura-it/microsoft-365-para-empresas/proyectos-microsoft-365/\", \"description\": \"Proyectos con Microsoft 365: intranets en SharePoint, Teams organizado, automatizaciones con Power Automate y puesta en marcha de Copilot.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/infraestructura-it/microsoft-365-para-empresas/proyectos-microsoft-365/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es Power Automate?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"La herramienta de Microsoft para automatizar tareas entre aplicaciones.\"}}, {\"@type\": \"Question\", \"name\": \"¿Copilot puede ver todos los datos?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ve lo que el usuario puede ver; por eso revisamos los permisos antes.\"}}, {\"@type\": \"Question\", \"name\": \"¿Incluye formación?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo puede pagar el Kit Digital?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende de la convocatoria vigente.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "Proyectos con Microsoft 365, <em>sácale todo el partido.</em>",
+  "lead": "Organizamos Teams y SharePoint, automatizamos tareas con Power Automate y preparamos Copilot para que tu empresa trabaje mejor.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Intranet en SharePoint",
+       "d": "Documentos y noticias en un sitio.",
+       "ia": false
+      },
+      {
+       "t": "Teams organizado",
+       "d": "Equipos y canales con sentido.",
+       "ia": false
+      },
+      {
+       "t": "Power Automate",
+       "d": "Tareas repetitivas automatizadas.",
+       "ia": false
+      },
+      {
+       "t": "Formularios y listas",
+       "d": "Procesos sin papel.",
+       "ia": false
+      },
+      {
+       "t": "Copilot",
+       "d": "Preparado con los permisos correctos.",
+       "ia": false
+      },
+      {
+       "t": "Formación",
+       "d": "Para que el equipo lo use de verdad.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Empresas con Microsoft 365 infrautilizado",
+       "d": "Pagar por algo que no se usa."
+      },
+      {
+       "t": "Procesos en papel o Excel",
+       "d": "Digitalizarlos."
+      },
+      {
+       "t": "Varias sedes",
+       "d": "Trabajo en común."
+      },
+      {
+       "t": "Empresas que quieren IA",
+       "d": "Copilot bien implantado."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué tenéis, qué falla y hacia dónde queréis crecer."
+      },
+      {
+       "t": "Estudio y propuesta",
+       "d": "Equipos, marcas y configuración pensados para vuestro uso real."
+      },
+      {
+       "t": "Instalación",
+       "d": "Montamos, configuramos y migramos sin parar el trabajo diario."
+      },
+      {
+       "t": "Mantenimiento",
+       "d": "Seguimos cuidando lo instalado: actualizaciones, garantías y soporte."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre proyectos Microsoft 365.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es Power Automate?",
+       "a": [
+        "La herramienta de Microsoft para automatizar tareas entre aplicaciones."
+       ]
+      },
+      {
+       "q": "¿Copilot puede ver todos los datos?",
+       "a": [
+        "Ve lo que el usuario puede ver; por eso revisamos los permisos antes."
+       ]
+      },
+      {
+       "q": "¿Incluye formación?",
+       "a": [
+        "Sí."
+       ]
+      },
+      {
+       "q": "¿Lo puede pagar el Kit Digital?",
+       "a": [
+        "Depende de la convocatoria vigente."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Infraestructura IT",
+       "h": "/infraestructura-it/"
+      },
+      {
+       "t": "Migración e implementación",
+       "h": "/infraestructura-it/microsoft-365-para-empresas/migracion-e-implementacion-microsoft-365/"
+      },
+      {
+       "t": "Seguridad Microsoft 365",
+       "h": "/infraestructura-it/microsoft-365-para-empresas/seguridad-microsoft-365/"
+      },
+      {
+       "t": "Backup de Microsoft 365",
+       "h": "/infraestructura-it/microsoft-365-para-empresas/backup-microsoft-365/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}

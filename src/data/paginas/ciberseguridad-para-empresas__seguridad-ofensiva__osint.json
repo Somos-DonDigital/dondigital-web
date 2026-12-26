@@ -1,0 +1,246 @@
+{
+ "u": "/ciberseguridad-para-empresas/seguridad-ofensiva/osint/",
+ "tipo": "servicio",
+ "seo": {
+  "t": "OSINT: análisis de exposición en internet | DonDigital",
+  "d": "OSINT para empresas: qué información pública de tu empresa y de tu plantilla puede usar un atacante, y cómo reducir esa exposición.",
+  "ogt": "OSINT: análisis de exposición en internet | DonDigital",
+  "ogd": "OSINT para empresas: qué información pública de tu empresa y de tu plantilla puede usar un atacante, y cómo reducir esa exposición.",
+  "og": "",
+  "ld": [
+   "{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Service\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/seguridad-ofensiva/osint/#service\", \"name\": \"OSINT\", \"serviceType\": \"OSINT\", \"url\": \"https://dondigital.es/ciberseguridad-para-empresas/seguridad-ofensiva/osint/\", \"description\": \"OSINT para empresas: qué información pública de tu empresa y de tu plantilla puede usar un atacante, y cómo reducir esa exposición.\", \"provider\": {\"@id\": \"https://dondigital.es/#organization\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"España\"}}, {\"@type\": \"FAQPage\", \"@id\": \"https://dondigital.es/ciberseguridad-para-empresas/seguridad-ofensiva/osint/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué es OSINT?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Inteligencia obtenida de fuentes abiertas: información pública en internet.\"}}, {\"@type\": \"Question\", \"name\": \"¿Es legal?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, se trabaja con información pública.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué hacéis con lo que encontráis?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Te lo entregamos en un informe con medidas para reducir la exposición.\"}}, {\"@type\": \"Question\", \"name\": \"¿Incluye la dark web?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, en lo relativo a credenciales filtradas.\"}}]}]}"
+  ]
+ },
+ "hero": {
+  "h1": "OSINT, <em>lo que internet sabe de tu empresa.</em>",
+  "lead": "Buscamos la información pública de tu empresa y de tu equipo que podría usar un atacante: correos, contraseñas filtradas, documentos y servicios expuestos.",
+  "botones": [
+   {
+    "t": "Te llamamos",
+    "h": "#te-llamamos"
+   },
+   {
+    "t": "Qué incluye",
+    "h": "#incluye"
+   }
+  ],
+  "img": "",
+  "alt": "",
+  "chips": []
+ },
+ "secciones": [
+  {
+   "fondo": "gris",
+   "h2": "Qué incluye <em>el servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "checks",
+     "items": [
+      {
+       "t": "Correos y cuentas",
+       "d": "Direcciones expuestas y su uso en filtraciones.",
+       "ia": false
+      },
+      {
+       "t": "Contraseñas filtradas",
+       "d": "Credenciales de la empresa en brechas conocidas.",
+       "ia": false
+      },
+      {
+       "t": "Documentos públicos",
+       "d": "Archivos con datos internos.",
+       "ia": false
+      },
+      {
+       "t": "Servicios expuestos",
+       "d": "Lo que se ve desde internet.",
+       "ia": false
+      },
+      {
+       "t": "Redes sociales",
+       "d": "Información útil para un engaño.",
+       "ia": false
+      },
+      {
+       "t": "Informe y medidas",
+       "d": "Qué retirar y cómo protegerse.",
+       "ia": false
+      }
+     ]
+    }
+   ],
+   "cta": "Pedir presupuesto",
+   "id": "incluye"
+  },
+  {
+   "fondo": "",
+   "h2": "Para quién <em>es este servicio.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "tipos",
+     "items": [
+      {
+       "t": "Dirección y administración",
+       "d": "Objetivos del fraude del CEO."
+      },
+      {
+       "t": "Empresas con mucha presencia online",
+       "d": "Más superficie expuesta."
+      },
+      {
+       "t": "Antes de un pentest o Red Team",
+       "d": "Fase de reconocimiento."
+      },
+      {
+       "t": "Tras una filtración",
+       "d": "Saber qué salió."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "azul",
+   "h2": "Cómo trabajamos, <em>en cuatro pasos.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "pasos",
+     "items": [
+      {
+       "t": "Videollamada de 15 minutos",
+       "d": "Qué datos manejáis, quién accede y qué os preocupa."
+      },
+      {
+       "t": "Revisión de seguridad",
+       "d": "Equipos, correo, contraseñas, copias y accesos."
+      },
+      {
+       "t": "Plan de mejoras",
+       "d": "Lo urgente primero, con prioridades y presupuesto claros."
+      },
+      {
+       "t": "Protección continua",
+       "d": "Vigilancia, actualizaciones y avisos cuando algo no cuadra."
+      }
+     ]
+    },
+    {
+     "tipo": "nota",
+     "html": "Trabajamos en remoto y vamos a la empresa cuando hace falta."
+    }
+   ],
+   "cta": "Empezar ahora"
+  },
+  {
+   "fondo": "",
+   "h2": "Por qué <em>DonDigital.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "porque",
+     "items": [
+      {
+       "t": "Todo con nosotros, sin terceros",
+       "d": "Informática, ciberseguridad, web y protección de datos con el mismo equipo."
+      },
+      {
+       "t": "Centro de soporte propio",
+       "d": "Cada incidencia queda registrada en soporte.dondigital.es y sabes en qué punto está."
+      },
+      {
+       "t": "Prevención antes que avería",
+       "d": "Revisamos los equipos antes de que fallen, no cuando ya han parado el trabajo."
+      },
+      {
+       "t": "Remoto y en persona",
+       "d": "Casi todo se resuelve en remoto; vamos a tu empresa cuando hace falta."
+      },
+      {
+       "t": "Partner oficial de ThreatDown",
+       "d": "Protección de equipos gestionada por nosotros, con licencias oficiales."
+      },
+      {
+       "t": "Propuesta clara",
+       "d": "Te presentamos alcance, precio y plazos antes de empezar."
+      }
+     ]
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "gris",
+   "h2": "Lo que dicen <em>nuestros clientes.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "opiniones"
+    }
+   ],
+   "cta": "Te llamamos"
+  },
+  {
+   "fondo": "",
+   "h2": "Preguntas frecuentes <em>sobre oSINT.</em>",
+   "intro": [],
+   "bloques": [
+    {
+     "tipo": "faq",
+     "items": [
+      {
+       "q": "¿Qué es OSINT?",
+       "a": [
+        "Inteligencia obtenida de fuentes abiertas: información pública en internet."
+       ]
+      },
+      {
+       "q": "¿Es legal?",
+       "a": [
+        "Sí, se trabaja con información pública."
+       ]
+      },
+      {
+       "q": "¿Qué hacéis con lo que encontráis?",
+       "a": [
+        "Te lo entregamos en un informe con medidas para reducir la exposición."
+       ]
+      },
+      {
+       "q": "¿Incluye la dark web?",
+       "a": [
+        "Sí, en lo relativo a credenciales filtradas."
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "rel",
+     "items": [
+      {
+       "t": "Ciberseguridad",
+       "h": "/ciberseguridad-para-empresas/"
+      },
+      {
+       "t": "Pentesting",
+       "h": "/ciberseguridad-para-empresas/seguridad-ofensiva/pentesting/"
+      },
+      {
+       "t": "Red Team",
+       "h": "/ciberseguridad-para-empresas/seguridad-ofensiva/red-team/"
+      }
+     ]
+    }
+   ],
+   "cta": "Solicitar presupuesto"
+  }
+ ],
+ "contacto": {
+  "h2": "Cuéntanos qué necesitas <em>y te llamamos.</em>",
+  "p": "Como parte de nuestro procedimiento, el primer paso es una videollamada de 15 minutos para conocer tu empresa."
+ },
+ "gen": true
+}
