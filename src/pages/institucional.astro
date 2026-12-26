@@ -40,6 +40,9 @@ const metodo = [
 const puerto = (n: string) => `${B}img/proyectos/puerto-benalmadena/${n}`;
 const videoPuerto = `${B}video/puerto-benalmadena/`;
 /** Cinta de trabajos (fotos propias) */
+/** Fotos de trabajos alojadas en la propia web (1200 y 2400 px) */
+const trabajo = (n: string, w = 2400) => `${B}img/proyectos/trabajos/${n}-${w}.webp`;
+
 /** Trabajos destacados de la home: maqueta, nombre, etiquetas y su página */
 const TRABAJOS = [
   { f: 'greennap-tienda', t: 'Greennap: tienda online de CBD', tags: ['Tienda online', 'SEO', 'Marca'], u: '/greennap-cbd/', alt: 'Tienda online de Greennap en un móvil' },
